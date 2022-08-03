@@ -1,2 +1,4 @@
 - [[Miniso ($MNSO)]]
 - [[Celsius ($CELH)]]
+- [[Cazoo ($CZOO)]]
+- 
