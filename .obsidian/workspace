@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Short Stories.md",
+            "file": "Introduction.md",
             "mode": "source",
             "source": false
           }
@@ -21,7 +21,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Cazoo ($CZOO).md",
+            "file": "Long Ideas.md",
             "mode": "source",
             "source": false
           }
@@ -89,7 +89,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Cazoo ($CZOO).md",
+                "file": "Introduction.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +106,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Cazoo ($CZOO).md",
+                "file": "Introduction.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -129,7 +129,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Cazoo ($CZOO).md"
+                "file": "Introduction.md"
               }
             }
           }
@@ -140,14 +140,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "17dcd5cd6698b251",
+  "active": "dbc9796fbef0c48c",
   "lastOpenFiles": [
+    "Short/Sunrun $RUN.md",
+    "Short/Miniso ($MNSO).md",
     "Short Stories.md",
     "Long Ideas.md",
-    "$QDEL.md",
-    "$CNR.md",
-    "$MRO.md",
-    "$BBBY.md",
-    "$BLDR.md"
+    "Short/Cazoo ($CZOO).md",
+    "Long/$QDEL.md",
+    "Long/$CNR.md",
+    "Long/$MRO.md",
+    "Long/$BBBY.md",
+    "Long/$BLDR.md"
   ]
 }
