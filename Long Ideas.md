@@ -1,3 +1,7 @@
 - [[Ranpack ($PACK)]]
 - [[Nestlé ($NESN.SW)]]
+- [[$BBBY]]
+- [[$MRO]]
+- [[$CNR]]
+- [[$QDEL]]
 - 
