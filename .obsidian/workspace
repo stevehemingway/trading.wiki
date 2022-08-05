@@ -4,27 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "dbc9796fbef0c48c",
+        "id": "8a839b15479947fe",
         "type": "leaf",
         "state": {
-          "type": "markdown",
-          "state": {
-            "file": "README.md",
-            "mode": "source",
-            "source": false
-          }
-        }
-      },
-      {
-        "id": "17dcd5cd6698b251",
-        "type": "leaf",
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Long Ideas.md",
-            "mode": "source",
-            "source": false
-          }
+          "type": "graph",
+          "state": {}
         }
       }
     ],
@@ -73,7 +57,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b6279e05a79d05ed",
@@ -89,7 +74,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +90,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -128,9 +111,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "README.md"
-              }
+              "state": {}
             }
           }
         ]
@@ -140,17 +121,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "dbc9796fbef0c48c",
+  "active": "8a839b15479947fe",
   "lastOpenFiles": [
-    "Short/Sunrun $RUN.md",
+    "$SSTI.md",
     "Short/Miniso ($MNSO).md",
-    "Short Stories.md",
-    "Long Ideas.md",
+    "Short/Meta ($FB).md",
+    "Short/Celsius ($CELH).md",
     "Short/Cazoo ($CZOO).md",
-    "Long/$QDEL.md",
-    "Long/$CNR.md",
-    "Long/$MRO.md",
-    "Long/$BBBY.md",
-    "Long/$BLDR.md"
+    "$DDOG.md",
+    "Short/long-short-list.md",
+    "Short/Short Stories.md",
+    "Short/Yahoo-finance-stats.md",
+    "Short/$RUN.md"
   ]
 }

@@ -1,0 +1,7 @@
+# Data Dog
+
+Data Dog makes it easier to run applications in the cloud.
+[This](https://seekingalpha.com/article/4528355-datadog-what-you-need-to-know-before-the-earnings-on-thursday) is a great explanation 
+
+I think this may be the exception that proves the rule.
+By most conventional metrics, $DDOG

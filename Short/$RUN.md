@@ -1,8 +1,10 @@
 ---
 tags: short-stories
 
-
 ---
+
+# Sunrun inc
+
 > # Sunrun: “ESG” is for Everybody Screws the Government (RUN US)
 
 
@@ -10,3 +12,9 @@ tags: short-stories
 
 [More here](https://www.muddywatersresearch.com/research/run/mw-is-short-run)
 
+Basically, this is a solar panel installation company.
+It sells batteries too.
+It makes no profits, and burns through $2mmm a year, on a revenue of $1.77 pa. 
+It pays out $170mm of SBC and for some bizarre reason spent $1.75 mmm on PPE in the last twelve months.
+
+Frankly, there is no bull case for this stock, except that a Ponzi can keep operating longer than you can avoid a margin call.
