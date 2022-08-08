@@ -4,11 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "8a839b15479947fe",
+        "id": "9d4c8c1d33471b2d",
         "type": "leaf",
         "state": {
-          "type": "graph",
-          "state": {}
+          "type": "markdown",
+          "state": {
+            "file": "$AHCO.md",
+            "mode": "source",
+            "backlinks": true,
+            "source": false
+          }
         }
       }
     ],
@@ -36,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "$ahco",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -53,12 +58,12 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b6279e05a79d05ed",
@@ -74,6 +79,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "$AHCO.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -90,6 +96,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "$AHCO.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -111,7 +118,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "$AHCO.md"
+              }
             }
           }
         ]
@@ -121,17 +130,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "8a839b15479947fe",
+  "active": "9d4c8c1d33471b2d",
   "lastOpenFiles": [
+    "Short/long-short-list.md",
+    "$ONDS.md",
+    "Short/Bear Cave/VCP.L.md",
+    "Short/Short Stories.md",
+    "$LWLG.md",
     "$SSTI.md",
     "Short/Miniso ($MNSO).md",
     "Short/Meta ($FB).md",
     "Short/Celsius ($CELH).md",
-    "Short/Cazoo ($CZOO).md",
-    "$DDOG.md",
-    "Short/long-short-list.md",
-    "Short/Short Stories.md",
-    "Short/Yahoo-finance-stats.md",
-    "Short/$RUN.md"
+    "Short/Cazoo ($CZOO).md"
   ]
 }
