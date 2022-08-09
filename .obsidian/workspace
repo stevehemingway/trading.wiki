@@ -7,13 +7,8 @@
         "id": "9d4c8c1d33471b2d",
         "type": "leaf",
         "state": {
-          "type": "markdown",
-          "state": {
-            "file": "$AHCO.md",
-            "mode": "source",
-            "backlinks": true,
-            "source": false
-          }
+          "type": "graph",
+          "state": {}
         }
       }
     ],
@@ -41,7 +36,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "$ahco",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -63,7 +58,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b6279e05a79d05ed",
@@ -79,7 +75,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$AHCO.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -96,7 +91,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$AHCO.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,9 +112,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "$AHCO.md"
-              }
+              "state": {}
             }
           }
         ]
@@ -132,6 +124,7 @@
   },
   "active": "9d4c8c1d33471b2d",
   "lastOpenFiles": [
+    "$AHCO.md",
     "Short/long-short-list.md",
     "$ONDS.md",
     "Short/Bear Cave/VCP.L.md",
@@ -140,7 +133,6 @@
     "$SSTI.md",
     "Short/Miniso ($MNSO).md",
     "Short/Meta ($FB).md",
-    "Short/Celsius ($CELH).md",
-    "Short/Cazoo ($CZOO).md"
+    "Short/Celsius ($CELH).md"
   ]
 }
