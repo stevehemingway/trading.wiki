@@ -178,3 +178,10 @@
 [[$ZETA]]
 [[$ZM]]
 [[$ZYXI]]
+[[9984.T]]
+[[VCP.L]]
+
+- [[Miniso ($MNSO)]]
+- [[Celsius ($CELH)]]
+- [[Cazoo ($CZOO)]]
+- 

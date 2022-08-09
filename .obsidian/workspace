@@ -15,6 +15,19 @@
             "source": false
           }
         }
+      },
+      {
+        "id": "6df79dd0324af119",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "conflict-files-obsidian-git.md",
+            "mode": "source",
+            "backlinks": true,
+            "source": false
+          }
+        }
       }
     ],
     "direction": "vertical"
@@ -78,7 +91,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$MU.md",
+                "file": "conflict-files-obsidian-git.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +108,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$MU.md",
+                "file": "conflict-files-obsidian-git.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +131,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "$MU.md"
+                "file": "conflict-files-obsidian-git.md"
               }
             }
           }
@@ -129,8 +142,9 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "8a839b15479947fe",
+  "active": "6df79dd0324af119",
   "lastOpenFiles": [
+    "$MU.md",
     "Short/long-short-list.md",
     "2022-08-09.md",
     "2022-08-04.md",
@@ -139,7 +153,6 @@
     "Short/$DDOG.md",
     "Short/Miniso ($MNSO).md",
     "Short/Meta ($FB).md",
-    "Short/Celsius ($CELH).md",
-    "Short/Cazoo ($CZOO).md"
+    "Short/Celsius ($CELH).md"
   ]
 }
