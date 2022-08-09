@@ -7,8 +7,13 @@
         "id": "8a839b15479947fe",
         "type": "leaf",
         "state": {
-          "type": "graph",
-          "state": {}
+          "type": "markdown",
+          "state": {
+            "file": "$MU.md",
+            "mode": "source",
+            "backlinks": true,
+            "source": false
+          }
         }
       }
     ],
@@ -57,8 +62,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b6279e05a79d05ed",
@@ -74,6 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "$MU.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -90,6 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "$MU.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -111,7 +117,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "$MU.md"
+              }
             }
           }
         ]
@@ -123,15 +131,15 @@
   },
   "active": "8a839b15479947fe",
   "lastOpenFiles": [
-    "$SSTI.md",
+    "Short/long-short-list.md",
+    "2022-08-09.md",
+    "2022-08-04.md",
+    "Short/$UHAL.md",
+    "Short/$SSTI.md",
+    "Short/$DDOG.md",
     "Short/Miniso ($MNSO).md",
     "Short/Meta ($FB).md",
     "Short/Celsius ($CELH).md",
-    "Short/Cazoo ($CZOO).md",
-    "$DDOG.md",
-    "Short/long-short-list.md",
-    "Short/Short Stories.md",
-    "Short/Yahoo-finance-stats.md",
-    "Short/$RUN.md"
+    "Short/Cazoo ($CZOO).md"
   ]
 }
