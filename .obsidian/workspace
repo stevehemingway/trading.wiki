@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "$WEN.md",
+            "file": "2022-08-10.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$WEN.md",
+                "file": "2022-08-10.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$WEN.md",
+                "file": "2022-08-10.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "$WEN.md"
+                "file": "2022-08-10.md"
               }
             }
           }
@@ -131,8 +131,8 @@
   },
   "active": "2a7ed625952ce917",
   "lastOpenFiles": [
-    "2022-08-10.md",
     "$WEN.md",
+    "2022-08-10.md",
     "$COIN.md",
     "Long/Long Ideas.md",
     "2022-08-09.md",
