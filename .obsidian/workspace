@@ -4,12 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "9d4c8c1d33471b2d",
+        "id": "2a7ed625952ce917",
         "type": "leaf",
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-08-10.md",
+            "file": "$WEN.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "$coin",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-08-10.md",
+                "file": "$WEN.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-08-10.md",
+                "file": "$WEN.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-08-10.md"
+                "file": "$WEN.md"
               }
             }
           }
@@ -129,17 +129,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "9d4c8c1d33471b2d",
+  "active": "2a7ed625952ce917",
   "lastOpenFiles": [
+    "2022-08-10.md",
+    "$WEN.md",
+    "$COIN.md",
+    "Long/Long Ideas.md",
     "2022-08-09.md",
     "$BHC.md",
-    "Long/Long Ideas.md",
     "$AHCO.md",
     "Short/long-short-list.md",
     "$ONDS.md",
-    "Short/Bear Cave/VCP.L.md",
-    "Short/Short Stories.md",
-    "$LWLG.md",
-    "$SSTI.md"
+    "Short/Bear Cave/VCP.L.md"
   ]
 }
