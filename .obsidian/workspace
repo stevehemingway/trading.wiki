@@ -4,12 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "2a7ed625952ce917",
+        "id": "196015d63be68ec2",
         "type": "leaf",
         "state": {
           "type": "markdown",
           "state": {
-            "file": "$OLPX.md",
+            "file": "2022-08-10.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$OLPX.md",
+                "file": "2022-08-10.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$OLPX.md",
+                "file": "2022-08-10.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "$OLPX.md"
+                "file": "2022-08-10.md"
               }
             }
           }
@@ -129,8 +129,9 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "2a7ed625952ce917",
+  "active": "196015d63be68ec2",
   "lastOpenFiles": [
+    "$OLPX.md",
     "2022-08-10.md",
     "$WEN.md",
     "$COIN.md",
@@ -139,7 +140,6 @@
     "$BHC.md",
     "$AHCO.md",
     "Short/long-short-list.md",
-    "$ONDS.md",
-    "Short/Bear Cave/VCP.L.md"
+    "$ONDS.md"
   ]
 }
