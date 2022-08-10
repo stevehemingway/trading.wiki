@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "$coin",
+                "query": "$qdel",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -58,7 +58,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -131,11 +132,11 @@
   },
   "active": "196015d63be68ec2",
   "lastOpenFiles": [
-    "$OLPX.md",
+    "Long/Long Ideas.md",
     "2022-08-10.md",
+    "$OLPX.md",
     "$WEN.md",
     "$COIN.md",
-    "Long/Long Ideas.md",
     "2022-08-09.md",
     "$BHC.md",
     "$AHCO.md",
