@@ -4,12 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "196015d63be68ec2",
+        "id": "901a7dcad7ca3f37",
         "type": "leaf",
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-08-10.md",
+            "file": "$DWN.L.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -58,8 +58,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -79,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-08-10.md",
+                "file": "$DWN.L.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -96,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-08-10.md",
+                "file": "$DWN.L.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -119,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-08-10.md"
+                "file": "$DWN.L.md"
               }
             }
           }
@@ -130,17 +129,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "196015d63be68ec2",
+  "active": "901a7dcad7ca3f37",
   "lastOpenFiles": [
-    "Long/Long Ideas.md",
-    "2022-08-10.md",
-    "$OLPX.md",
-    "$WEN.md",
-    "$COIN.md",
+    "2022-08-11.md",
     "2022-08-09.md",
-    "$BHC.md",
-    "$AHCO.md",
-    "Short/long-short-list.md",
-    "$ONDS.md"
+    "2022-08-10.md",
+    "Short/Meta ($FB).md",
+    "Short/Short Stories.md",
+    "Untitled.md",
+    "$COIN.md",
+    "Long/Long Ideas.md",
+    "$OLPX.md",
+    "$WEN.md"
   ]
 }
