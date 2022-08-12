@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "$DWN.L.md",
+            "file": "Long/$DLN.L.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$DWN.L.md",
+                "file": "Long/$DLN.L.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$DWN.L.md",
+                "file": "Long/$DLN.L.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "$DWN.L.md"
+                "file": "Long/$DLN.L.md"
               }
             }
           }
@@ -131,15 +131,15 @@
   },
   "active": "901a7dcad7ca3f37",
   "lastOpenFiles": [
-    "2022-08-11.md",
-    "2022-08-09.md",
-    "2022-08-10.md",
-    "Short/Meta ($FB).md",
-    "Short/Short Stories.md",
-    "Untitled.md",
-    "$COIN.md",
-    "Long/Long Ideas.md",
     "$OLPX.md",
-    "$WEN.md"
+    "$LWLG.md",
+    "Long/$DLN.L.md",
+    "Balanced/$DDOG.md",
+    "Short/$COIN.md",
+    "Short/$BHC.md",
+    "Short/$AHCO.md",
+    "Untitled.md",
+    "Untitled 1.md",
+    "Long/$DSK.ASX.md"
   ]
 }

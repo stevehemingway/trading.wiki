@@ -1,1 +1,0 @@
-# Derwent London PLC
