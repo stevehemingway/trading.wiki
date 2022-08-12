@@ -4,16 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "901a7dcad7ca3f37",
+        "id": "ef0abdd429120498",
         "type": "leaf",
         "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Long/$DLN.L.md",
-            "mode": "source",
-            "backlinks": true,
-            "source": false
-          }
+          "type": "empty",
+          "state": {}
         }
       }
     ],
@@ -78,7 +73,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Long/$DLN.L.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +89,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Long/$DLN.L.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,9 +110,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Long/$DLN.L.md"
-              }
+              "state": {}
             }
           }
         ]
@@ -129,16 +120,16 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "901a7dcad7ca3f37",
+  "active": "ef0abdd429120498",
   "lastOpenFiles": [
+    "SLACK (private).md",
+    "Long/$DLN.L.md",
     "$OLPX.md",
     "$LWLG.md",
-    "Long/$DLN.L.md",
     "Balanced/$DDOG.md",
     "Short/$COIN.md",
     "Short/$BHC.md",
     "Short/$AHCO.md",
-    "Untitled.md",
     "Untitled 1.md",
     "Long/$DSK.ASX.md"
   ]
