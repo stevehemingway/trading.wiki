@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-08-15.md",
+            "file": "README.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-08-15.md",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-08-15.md",
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-08-15.md"
+                "file": "README.md"
               }
             }
           }
@@ -131,15 +131,15 @@
   },
   "active": "ef0abdd429120498",
   "lastOpenFiles": [
+    "Short/SLACK (private).md",
+    "Long/$EHAB.md",
+    "2022-08-15.md",
     "$SWK.md",
-    "SLACK (private).md",
     "Long/$DLN.L.md",
     "$OLPX.md",
     "$LWLG.md",
     "Balanced/$DDOG.md",
     "Short/$COIN.md",
-    "Short/$BHC.md",
-    "Short/$AHCO.md",
-    "Untitled 1.md"
+    "Short/$BHC.md"
   ]
 }
