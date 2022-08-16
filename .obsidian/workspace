@@ -4,12 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "ef0abdd429120498",
+        "id": "410b66333d32243e",
         "type": "leaf",
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-08-16.md",
+            "file": "2022-08-10.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-08-16.md",
+                "file": "2022-08-10.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-08-16.md",
+                "file": "2022-08-10.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-08-16.md"
+                "file": "2022-08-10.md"
               }
             }
           }
@@ -129,17 +129,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "ef0abdd429120498",
+  "active": "410b66333d32243e",
   "lastOpenFiles": [
+    "2022-08-11.md",
+    "2022-08-15.md",
+    "2022-08-16.md",
     "README.md",
     "Short/SLACK (private).md",
     "Long/$EHAB.md",
-    "2022-08-15.md",
     "$SWK.md",
     "Long/$DLN.L.md",
     "$OLPX.md",
-    "$LWLG.md",
-    "Balanced/$DDOG.md",
-    "Short/$COIN.md"
+    "$LWLG.md"
   ]
 }
