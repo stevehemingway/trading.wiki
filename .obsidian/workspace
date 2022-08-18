@@ -9,8 +9,8 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "$CNX.md",
-            "mode": "source",
+            "file": "Long/$SWK.md",
+            "mode": "preview",
             "backlinks": true,
             "source": false
           }
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$CNX.md",
+                "file": "Long/$SWK.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$CNX.md",
+                "file": "Long/$SWK.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "$CNX.md"
+                "file": "Long/$SWK.md"
               }
             }
           }
@@ -129,17 +129,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "410b66333d32243e",
+  "active": "d9122adf7cf070be",
   "lastOpenFiles": [
-    "$MU.md",
-    "Short/long-short-list.md",
     "$NVDA.md",
-    "Short/Shitcos.md",
-    "$HSBC.md",
-    "[[$CZOO.md",
-    "Short/Cazoo ($CZOO).md",
-    "2022-08-18.md",
-    "Long/$PACK.md",
-    "Long/$NESN.SW.md"
+    "$LWLG.md",
+    "Balanced/$WEN.md",
+    "Long/$UHAL.md",
+    "Short/Bear Cave/$SSTI.md",
+    "Short/Bear Cave/$OLPX.md",
+    "Short/$MU.md",
+    "Images/EN-Crack2208090439.png",
+    "Short/Night Market Research/$ONDS.md",
+    "Short/Bear Cave/$AMAL.md"
   ]
 }
