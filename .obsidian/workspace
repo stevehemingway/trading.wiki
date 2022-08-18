@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-08-18.md",
+            "file": "Shitcos.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "$CMRT",
+                "query": "$CZOO",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -58,13 +58,11 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b6279e05a79d05ed",
@@ -80,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-08-18.md",
+                "file": "Shitcos.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-08-18.md",
+                "file": "Shitcos.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -120,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-08-18.md"
+                "file": "Shitcos.md"
               }
             }
           }
@@ -133,15 +131,15 @@
   },
   "active": "410b66333d32243e",
   "lastOpenFiles": [
+    "[[$CZOO.md",
+    "Shitcos.md",
+    "Short/Cazoo ($CZOO).md",
+    "2022-08-18.md",
     "Long/$PACK.md",
     "Long/$NESN.SW.md",
     "Long/$CP.md",
     "2022-08-10.md",
     "2022-08-11.md",
-    "2022-08-15.md",
-    "2022-08-16.md",
-    "README.md",
-    "Short/SLACK (private).md",
-    "Long/$EHAB.md"
+    "2022-08-15.md"
   ]
 }
