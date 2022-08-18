@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "$HSBC.md",
+            "file": "Short/Shitcos.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$HSBC.md",
+                "file": "Short/Shitcos.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$HSBC.md",
+                "file": "Short/Shitcos.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "$HSBC.md"
+                "file": "Short/Shitcos.md"
               }
             }
           }
@@ -131,15 +131,15 @@
   },
   "active": "410b66333d32243e",
   "lastOpenFiles": [
+    "$HSBC.md",
     "[[$CZOO.md",
-    "Shitcos.md",
+    "Short/Shitcos.md",
     "Short/Cazoo ($CZOO).md",
     "2022-08-18.md",
     "Long/$PACK.md",
     "Long/$NESN.SW.md",
     "Long/$CP.md",
     "2022-08-10.md",
-    "2022-08-11.md",
-    "2022-08-15.md"
+    "2022-08-11.md"
   ]
 }
