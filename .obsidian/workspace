@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Short/Shitcos.md",
+            "file": "$MU.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "nvidia",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Short/Shitcos.md",
+                "file": "$MU.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Short/Shitcos.md",
+                "file": "$MU.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Short/Shitcos.md"
+                "file": "$MU.md"
               }
             }
           }
@@ -131,15 +131,15 @@
   },
   "active": "410b66333d32243e",
   "lastOpenFiles": [
+    "Short/long-short-list.md",
+    "$NVDA.md",
+    "Short/Shitcos.md",
     "$HSBC.md",
     "[[$CZOO.md",
-    "Short/Shitcos.md",
     "Short/Cazoo ($CZOO).md",
     "2022-08-18.md",
     "Long/$PACK.md",
     "Long/$NESN.SW.md",
-    "Long/$CP.md",
-    "2022-08-10.md",
-    "2022-08-11.md"
+    "Long/$CP.md"
   ]
 }
