@@ -18,3 +18,5 @@ It makes no profits, and burns through $2mmm a year, on a revenue of $1.77 pa.
 It pays out $170mm of SBC and for some bizarre reason spent $1.75 mmm on PPE in the last twelve months.
 
 Frankly, there is no bull case for this stock, except that a Ponzi can keep operating longer than you can avoid a margin call.
+
+On 18 Aug 22 the shareprice was $35.34 (up 4.4% on the day).
