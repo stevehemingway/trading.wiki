@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "REAL.md",
+            "file": "$TGT.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "nvidia",
+                "query": "$wtrh",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "REAL.md",
+                "file": "$TGT.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "REAL.md",
+                "file": "$TGT.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "REAL.md"
+                "file": "$TGT.md"
               }
             }
           }
@@ -131,15 +131,15 @@
   },
   "active": "410b66333d32243e",
   "lastOpenFiles": [
+    "$WTRH.md",
+    "$SKLZ.md",
+    "Short/Shitcos.md",
+    "$MQ.md",
+    "$CYXT.md",
+    "REAL.md",
     "$SBUX.md",
     "Short/$RUN.md",
     "Short/$MU.md",
-    "Short/$IRM.md",
-    "Short/$HSBC.md",
-    "Short/$COIN.md",
-    "Short/$BHC.md",
-    "Short/$AHCO.md",
-    "Long/$SWK.md",
-    "$NVDA.md"
+    "Short/$IRM.md"
   ]
 }
