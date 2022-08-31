@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-08-31.md",
+            "file": "Balanced/$POWW.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "$wtrh",
+                "query": "$poww",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -58,7 +58,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -78,7 +79,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-08-31.md",
+                "file": "Balanced/$POWW.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +96,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-08-31.md",
+                "file": "Balanced/$POWW.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +119,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-08-31.md"
+                "file": "Balanced/$POWW.md"
               }
             }
           }
@@ -131,15 +132,15 @@
   },
   "active": "e89edbbde88e40f2",
   "lastOpenFiles": [
+    "Short/long-short-list.md",
+    "Balanced/$POWW.md",
+    "2022-08-31.md",
     "Bear-Cave-131.md",
     "$HLN.md",
     "$TGT.md",
     "$WTRH.md",
     "$SKLZ.md",
     "Short/Shitcos.md",
-    "$MQ.md",
-    "$CYXT.md",
-    "REAL.md",
-    "$SBUX.md"
+    "$MQ.md"
   ]
 }
