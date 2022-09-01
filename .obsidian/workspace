@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Linear Consumer Staples.md",
+            "file": "Short/$AFRM.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "$uber",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Linear Consumer Staples.md",
+                "file": "Short/$AFRM.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Linear Consumer Staples.md",
+                "file": "Short/$AFRM.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Linear Consumer Staples.md"
+                "file": "Short/$AFRM.md"
               }
             }
           }
@@ -129,17 +129,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "e89edbbde88e40f2",
+  "active": "8a839b15479947fe",
   "lastOpenFiles": [
-    "Short/Bear Cave 132.md",
-    "2022-09-01.md",
+    "$MU.md",
+    "conflict-files-obsidian-git.md",
+    "Short/long-short-list.md",
+    "2022-08-09.md",
     "2022-08-04.md",
-    "Waiting/$SKLZ.md",
-    "Waiting/$LWLG.md",
-    "Short/$TGT.md",
-    "Short/$TTCF.md",
-    "Short/$WTRH.md",
-    "Short/$SBUX.md",
-    "Waiting/$ACT.md"
+    "Short/$UHAL.md",
+    "Short/$SSTI.md",
+    "Short/$DDOG.md",
+    "Short/Miniso ($MNSO).md",
+    "Short/Meta ($FB).md"
   ]
 }
