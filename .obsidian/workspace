@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2022-09-01.md",
+            "file": "Linear Consumer Staples.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "scorpion",
+                "query": "$uber",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -58,8 +58,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -79,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2022-09-01.md",
+                "file": "Linear Consumer Staples.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -96,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2022-09-01.md",
+                "file": "Linear Consumer Staples.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -119,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2022-09-01.md"
+                "file": "Linear Consumer Staples.md"
               }
             }
           }
@@ -132,15 +131,15 @@
   },
   "active": "e89edbbde88e40f2",
   "lastOpenFiles": [
-    "$IONQ.md",
-    "$AFRM.md",
-    "$HASI.md",
-    "Muddy-Waters.md",
-    "Bear Cave 132.md",
-    "$TTCF.md",
-    "Balanced/$POWW.md",
-    "Short/long-short-list.md",
-    "2022-08-31.md",
-    "Bear-Cave-131.md"
+    "Short/Bear Cave 132.md",
+    "2022-09-01.md",
+    "2022-08-04.md",
+    "Waiting/$SKLZ.md",
+    "Waiting/$LWLG.md",
+    "Short/$TGT.md",
+    "Short/$TTCF.md",
+    "Short/$WTRH.md",
+    "Short/$SBUX.md",
+    "Waiting/$ACT.md"
   ]
 }
