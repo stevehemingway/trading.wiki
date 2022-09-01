@@ -4,12 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "8a839b15479947fe",
+        "id": "be195e163518536c",
         "type": "leaf",
         "state": {
           "type": "markdown",
           "state": {
-            "file": "KLIC.md",
+            "file": "2022-09-01.md",
             "mode": "source",
             "backlinks": true,
             "source": false
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "KLIC.md",
+                "file": "2022-09-01.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "KLIC.md",
+                "file": "2022-09-01.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "KLIC.md"
+                "file": "2022-09-01.md"
               }
             }
           }
@@ -129,17 +129,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "8a839b15479947fe",
+  "active": "be195e163518536c",
   "lastOpenFiles": [
+    "$FUBO.md",
     "2022-09-01.md",
+    "$KLIC.md",
     "FUBO.md",
+    "KLIC.md",
     "2022-08-09.md",
     "2022-08-04.md",
     "Short/$MU 1.md",
     "Short/$AFRM.md",
-    "conflict-files-obsidian-git.md",
-    "Short/long-short-list.md",
-    "Short/$UHAL.md",
-    "Short/$SSTI.md"
+    "conflict-files-obsidian-git.md"
   ]
 }
