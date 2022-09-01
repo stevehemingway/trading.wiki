@@ -1,0 +1,10 @@
+{
+  "findText": "\\n",
+  "replaceText": " ",
+  "useRegEx": true,
+  "selOnly": true,
+  "caseInsensitive": false,
+  "processLineBreak": true,
+  "processTab": false,
+  "prefillFind": true
+}

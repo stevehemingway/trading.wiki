@@ -1,1 +1,10 @@
-{}
+{
+  "showFrontmatter": true,
+  "showLineNumber": true,
+  "spellcheckLanguages": [
+    "en-US",
+    "en-GB"
+  ],
+  "autoConvertHtml": true,
+  "alwaysUpdateLinks": true
+}
