@@ -7,13 +7,8 @@
         "id": "35c8df838c2f06fb",
         "type": "leaf",
         "state": {
-          "type": "markdown",
-          "state": {
-            "file": "$SNOW.md",
-            "mode": "source",
-            "backlinks": true,
-            "source": false
-          }
+          "type": "empty",
+          "state": {}
         }
       }
     ],
@@ -78,7 +73,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "$SNOW.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +89,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "$SNOW.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,9 +110,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "$SNOW.md"
-              }
+              "state": {}
             }
           }
         ]
@@ -129,17 +120,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "35c8df838c2f06fb",
+  "active": "d9122adf7cf070be",
   "lastOpenFiles": [
+    "Untitled.md",
+    "2022-09-02.md",
+    "$SNOW.md",
     "2022-09-01.md",
     "$ABNB.md",
     "$RIVN.md",
     "$BYND.md",
     "$PTON.md",
     "$CELH.md",
-    "$FUBO.md",
-    "$KLIC.md",
-    "FUBO.md",
-    "KLIC.md"
+    "$FUBO.md"
   ]
 }
