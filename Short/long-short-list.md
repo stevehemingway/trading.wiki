@@ -114,7 +114,7 @@
 [[$MRNA]]
 [[$MRTX]]
 [[$MSTR]]
-[[$MU]]
+[[$MU 1]]
 [[$NFLX]]
 [[$NIO]]
 [[$NVDA]]
