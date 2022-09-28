@@ -1,5 +1,5 @@
 ---
-tags: short-stories
+tags: #short-stories
 
 ---
 
