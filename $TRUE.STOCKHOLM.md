@@ -1,5 +1,8 @@
 ---
-tags: #viceroy_research, #short, #bear_cave
+tags: 
+	- #viceroy_research
+	- #short
+	- #bear_cave
 ---
 
 # Truecaller

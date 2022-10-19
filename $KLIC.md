@@ -1,2 +1,4 @@
-
+---
+tags: #short
+---
 Short candidate
