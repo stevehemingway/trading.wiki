@@ -1,7 +1,7 @@
 ---
 tags:
-	- short
-	-  housing
+- short
+-  housing
 ---
 # Zillow
 

@@ -1,15 +1,15 @@
 https://www.ft.com/content/e5a807a5-a65f-4885-ab5f-871d545e36a3
 
-- Adler Group,
-- Allen Media,
-- AMC Media,
-- Bed Bath & Beyond,
-- Asda (Bellis Finco),
+- Adler Group, [[$ADJ:DEU]]
+- Allen Media (private),
+- AMC Media [[$AMC]],
+- Bed Bath & Beyond[[$BBBY]],
+- Asda (Bellis Finco) (private),
 - Boparan ('Chicken King'),
-- Carvana,
-- Casino Guichard-Perrachon,
+- Carvana [[$CVNA]],
+- Casino Guichard-Perrachon [[$CO:PAR]],
 - Country Garden (China),
-- Diebold Nixdorf,
+- Diebold Nixdorf [[$DBD:DEU]],
 - Digicel,
 - Douglas (Germany),
 - DTEK Renewables,
@@ -33,7 +33,7 @@ https://www.ft.com/content/e5a807a5-a65f-4885-ab5f-871d545e36a3
 - Very (UK),
 - WeWork,
 - Pizza Express,
-- Wynn Macau,
+- Wynn Macau [[$1128:HKD]],
 - YPF Energia Electrica (Argentina).
 
 
