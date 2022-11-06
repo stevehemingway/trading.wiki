@@ -1,8 +1,8 @@
 ---
 tags:
-	- #oil
-	- #long
-	- #high-risk
+	- oil
+	- long
+	- high-risk
 ---
 # Tamarack Valley Energy
 

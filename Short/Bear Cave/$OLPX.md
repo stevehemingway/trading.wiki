@@ -1,3 +1,6 @@
+---
+tags: bear-cave, short
+---
 > # Olaplex Holdings
 > **Olaplex Holdings** (NASDAQ: OLPX — $10.8 billion) is a company like no other. Olaplex describes itself as “an innovative, science-enabled, technology-driven beauty company.” In reality, Olaplex sells healthy haircare products with sales propelled by an army of TikTok and Instagram influencers. As a sign of its rapid ascent, Olaplex is now worth around $11 billion, up 11x from a ~$1 billion private markets valuation in January 2020. Adding to the intrigue, the company has no physical headquarters, has only ~110 employees, “does not own any real property,” and trades at a hefty 16x sales. Today, Olaplex faces aggressive new competition and waning social media support. With shares priced to perfection, the company’s future looks less than perfect.
 > 

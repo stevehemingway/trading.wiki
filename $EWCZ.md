@@ -1,7 +1,7 @@
 ---
 tags:
-	- #short
-	- #overlooked-alpha
+	- short
+	- overlooked-alpha
 ---
 # European Wax Center
 

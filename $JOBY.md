@@ -1,5 +1,5 @@
 ---
-tags: #bleeker_street_research, #short, #bear_cave
+tags: bleeker_street_research, short, bear-cave
 ---
 # Joby Aviation 
 

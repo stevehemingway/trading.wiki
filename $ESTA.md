@@ -1,7 +1,7 @@
 ---
 tags:
-	- #short
-	- #hindenberg
+	- short
+	- hindenberg
 ---
 # Establishment Labs: A Financially Stretched Silicone Safety Charade
 

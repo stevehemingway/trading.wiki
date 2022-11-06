@@ -1,3 +1,6 @@
+---
+tags: bear-cave, short
+---
 # Shotspotter Inc.
 
 Bear case:

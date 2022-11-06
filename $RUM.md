@@ -1,7 +1,7 @@
 ---
 tags:
-	- #short
-	- #Bear-Cave
+	- short
+	- Bear-Cave
 ---
 # Rumble Inc
 

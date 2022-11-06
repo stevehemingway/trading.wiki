@@ -1,11 +1,11 @@
 ---
 tags:
- - #short
- - #kerrisdale-capital
- - #overlooked-alpha
+ - short
+ - kerrisdale-capital
+ - overlooked-alpha
 ---
 The following is copied from Vince Martin (@overlookedalpha) dated 27 Oct 2022.
-## Short AST SpaceMobile
+# Short AST SpaceMobile
 
 We took a long look at shorting ASTS earlier this year. The case is relatively simple. The company aims to provide mobile broadband service via satellite in a manner that can be accessed by standard smartphones. And that’s a model that many bigger, better companies have failed at.
 

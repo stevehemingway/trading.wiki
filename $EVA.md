@@ -1,5 +1,5 @@
 ---
-tags: #short, #bear-cave
+tags: short, bear-cave
 ---
 ## Enviva Inc. -- biomass Ponzi
 
