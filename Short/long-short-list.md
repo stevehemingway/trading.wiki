@@ -1,3 +1,6 @@
+---
+tags: short
+---
 [[$POWW]]
 [[$MNSO]]
 [[$NRGV]]
@@ -182,6 +185,6 @@
 [[VCP.L]]
 
 - [[Miniso ($MNSO)]]
-- [[Celsius ($CELH)]]
-- [[Cazoo ($CZOO)]]
+- [[Short/$CELH]]
+- [[$CZOO]]
 - 

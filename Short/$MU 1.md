@@ -1,3 +1,6 @@
+---
+tags: short
+---
 # Micron
 This is a stock that makes memory.
 Memory is a commodity, and there are a lot of producers.

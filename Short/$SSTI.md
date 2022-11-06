@@ -1,3 +1,6 @@
+---
+tags: short
+---
 # Shotspotter Inc.
 
 Bear case:

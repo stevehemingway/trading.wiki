@@ -1,6 +1,5 @@
 ---
 tags:
- - Kuppy
  - praetorian-capital
  - long
 ---

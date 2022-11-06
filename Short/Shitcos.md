@@ -1,9 +1,12 @@
+---
+tags: short
+---
 # Shitcos according to Overlooked Alpha
 
 The numbers are the short interest plus the increase in share price (over a year) both in percent. Basically, the higher the worse.
 
 1. Upstart [[$UPST]] / 119
-1. Carvana / 114
+1. Carvana [[$CVNA]] / 114
 1. Cassava Sciences [[$SAVA]] / 113
 3. Cazoo [[$CZOO]] / 111
 4. FuboTV [[FUBO]] / 108

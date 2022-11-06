@@ -1,3 +1,6 @@
+---
+tags: short
+---
 # Amerco
 
 This is better known as U-Haul: self-drive trailers and vans and storage in the USA and Canada.

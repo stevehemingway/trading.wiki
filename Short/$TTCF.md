@@ -1,4 +1,7 @@
 ---
+tags: short
+---
+---
 tags: '@BlueSkyMngmt'
 ---
 # The Tattooed Chef

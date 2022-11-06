@@ -1,3 +1,6 @@
+---
+tags: short
+---
 # Iron Mountain Inc
 
 Bear case:
