@@ -1,5 +1,5 @@
 ---
-tags: short
+tags: short, health
 ---
 # Adaptive Health
 

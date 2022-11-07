@@ -117,7 +117,7 @@ tags: short
 [[$MRNA]]
 [[$MRTX]]
 [[$MSTR]]
-[[$MU 1]]
+[[$MU]]
 [[$NFLX]]
 [[$NIO]]
 [[$NVDA]]
@@ -184,7 +184,7 @@ tags: short
 [[9984.T]]
 [[VCP.L]]
 
-- [[Miniso ($MNSO)]]
+- [[$MNSO]]
 - [[Short/$CELH]]
 - [[$CZOO]]
 - 

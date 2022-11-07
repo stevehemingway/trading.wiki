@@ -2,7 +2,7 @@
 tags: short
 ---
 ---
-tags: #short-stories
+tags: [[short-stories]]
 
 ---
 

@@ -3,6 +3,7 @@ tags:
 - long
 - overlooked-alpha
 - further-work-required
+- fintech
 ---
 # Interesting?
 

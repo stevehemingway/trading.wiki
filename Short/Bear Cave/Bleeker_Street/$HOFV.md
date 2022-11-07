@@ -1,5 +1,5 @@
 ---
-tags: bear-cave, short
+tags: bear-cave, short, bleeker-street-research
 ---
 # Hall of Fame Resort and Entertainment
 
