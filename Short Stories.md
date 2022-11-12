@@ -1,0 +1,2 @@
+- [[Miniso ($MNSO)]]
+- [[Celsius ($CELH)]]
