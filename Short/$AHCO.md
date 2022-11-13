@@ -1,5 +1,5 @@
 ---
-tags: short, health
+tags: potential/short, health
 ---
 # Adaptive Health
 

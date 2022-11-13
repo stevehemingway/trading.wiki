@@ -1,5 +1,5 @@
 ---
-tags: short
+tags: potential/short
 ---
 - [$POWW](https://finance.yahoo.com/quote/POWW/key-statistics?p=POWW)
 - [$MNSO](https://finance.yahoo.com/quote/MNSO/key-statistics?p=MNSO)

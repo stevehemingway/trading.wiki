@@ -1,5 +1,5 @@
 ---
-tags: short, blue-orca-capital
+tags: potential/short, blue-orca-capital
 ---
 # Miniso
 ### _**New Activist Reports**_

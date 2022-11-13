@@ -1,5 +1,5 @@
 ---
-tags: short
+tags: potential/short
 ---
 # Shitcos according to Overlooked Alpha
 

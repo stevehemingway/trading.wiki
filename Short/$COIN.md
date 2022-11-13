@@ -1,5 +1,5 @@
 ---
-tags: short
+tags: potential/short
 ---
 # Coinbase
 The stats on this are irrelevant.

@@ -1,6 +1,5 @@
 ---
-tags: 
-tags: short, fintech
+tags: potential/short, fintech
  , potential/short
 ---
 # Affirm

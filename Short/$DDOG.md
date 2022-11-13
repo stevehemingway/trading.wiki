@@ -1,5 +1,5 @@
 ---
-tags: short
+tags: potential/short
 ---
 # Data Dog
 

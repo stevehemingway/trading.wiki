@@ -1,5 +1,5 @@
 ---
-tags: short
+tags: potential/short
 ---
 # Micron
 This is a stock that makes memory.
