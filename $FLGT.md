@@ -12,4 +12,3 @@ tags:
 > 
 > Today, Fulgent Genetics has only three board members. One is Michael Nohaile, who joined in August. Another is Linda Marsh, a Senior Executive Vice President of AHMC Healthcare, a for-profit hospital that does business with Fulgent. The third is Ming Hsieh, the company’s founder and CEO.
 
--- Bear Cave #142
