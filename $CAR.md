@@ -1,7 +1,5 @@
 ---
-tags:
- - overlooked-alpha
- - interesting
+tags: analyst/overlooked-alpha,  interesting
 ---
 ```
 Avis Budget

@@ -1,7 +1,5 @@
 ---
-tags:
-- short
--  housing
+tags: short, sector/housing
 ---
 # Zillow
 

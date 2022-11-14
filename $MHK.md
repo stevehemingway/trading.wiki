@@ -1,5 +1,5 @@
 ---
-tags: Peek-Behind-the-Numbers
+tags: analyst/Peek-Behind-the-Numbers
 ---
 # Mohawk Industries
 ---

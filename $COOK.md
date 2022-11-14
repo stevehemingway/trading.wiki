@@ -1,10 +1,5 @@
-<<<<<<< HEAD
 ---
-tags:
-  - short
-  - overlooked-alpha
-  - recent-ipo
-  - vince-martin
+tags:  short,  analyst/overlooked-alpha,  recent-ipo,  vince-martin
 ---
 # Traeger
 
@@ -491,27 +486,3 @@ May 5
 
 [Vince Martin](https://substack.com/profile/83251778-vince-martin)
 
-May 15
-
-8
-
-[](https://www.overlookedalpha.com/p/farfetch-ftch-luxury-growth-should/comments)[
-
-3
-
-](https://www.overlookedalpha.com/p/farfetch-ftch-luxury-growth-should/comments)[See all](https://www.overlookedalpha.com/archive?sort=top)
-
-© 2022 Joe Marwood & Vince Martin
-
-Market data by [Intrinio](https://intrinio.com/)
-
-[Privacy](https://www.overlookedalpha.com/privacy) ∙ [Terms](https://www.overlookedalpha.com/tos) ∙ [Collection notice](https://substack.com/ccpa#personal-data-collected)
-
-[](https://your.substack.com/publish)
-
-[Publish on Substack](https://your.substack.com/publish)[](https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&utm_content=web-footer-button)
-
-[Get the app](https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&utm_content=web-footer-button)
-
->>>>>>> b4c967d (fixed tags)
-[Substack](https://substack.com) is the home for great writing

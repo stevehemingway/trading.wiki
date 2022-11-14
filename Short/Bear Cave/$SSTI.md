@@ -1,5 +1,5 @@
 ---
-tags: bear-cave, short
+tags: analyst/bear-cave, short
 ---
 # Shotspotter Inc.
 

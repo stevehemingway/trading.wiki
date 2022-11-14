@@ -1,17 +1,5 @@
 ---
-tags: 
- - short
- - bear-cave
- - spruce-point
----
-
-=======
----
-tags: 
-tags: 
- - short
- - bear-cave
- - spruce-point
+tags:  short,  bear-cave, analyst/spruce-point
 ---
 
 

@@ -1,7 +1,5 @@
 ---
-tags:
- - praetorian-capital
- - long
+tags: analyst/praetorian-capital,  long
 ---
 # St Joe
 

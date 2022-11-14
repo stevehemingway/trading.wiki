@@ -1,6 +1,5 @@
 ---
-tags: 
- - short
+tags:  short
 ---
 # Redfin
 Somewhat like [[$ZI]]
