@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 tags:
 - long
@@ -63,4 +62,3 @@ It still doesn’t. But the stock is cheap enough to be a bet on the business wo
 
 It’s so difficult to step into a stock like this in a market like this. But it’s understandable why some investors took the plunge on Thursday. And for a lower-risk play on Cardlytics, it’s worth noting the company’s busted (I mean, really busted³) 2025 converts have a yield-to-maturity of 31%.
 ```
->>>>>>> b4c967d (fixed tags)
