@@ -1,5 +1,5 @@
 ---
-tags:  short,  analyst/kerrisdale-capital, analyst/overlooked-alpha
+tags:  potential/short,  analyst/kerrisdale-capital, analyst/overlooked-alpha
 ---
 The following is copied from Vince Martin (@overlookedalpha) dated 27 Oct 2022.
 # Short AST SpaceMobile

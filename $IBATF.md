@@ -1,5 +1,5 @@
 ---
-tags:  short, analyst/night-market-research, country/canada
+tags:  potential/short, analyst/night-market-research, country/canada
 ---
 # International Battery Metals
 International Battery Metals: Overinflated And Precariously Underfunded
