@@ -1,11 +1,6 @@
 ---
-tags: potential/short
+tags: potential/short, thesis/esg-crap
 ---
----
-tags: [[short-stories]]
-
----
-
 # Sunrun inc
 
 > # Sunrun: “ESG” is for Everybody Screws the Government (RUN US)

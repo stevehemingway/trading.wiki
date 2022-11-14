@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: potential/short, thesis/fraud
 ---
 # Shotspotter Inc.
 
