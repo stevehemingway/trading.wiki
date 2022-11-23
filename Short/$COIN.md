@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: potential/short, thesis/crypto
 ---
 # Coinbase
 The stats on this are irrelevant.

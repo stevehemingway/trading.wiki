@@ -13,6 +13,7 @@ Bull case:
 - return on equity > 50%,
 - trading below 200 DMA (and roughly at 50 DMA),
 - price/sales ~1.9.
+- Price has crashed a lot.
 
 Bear case:
 
