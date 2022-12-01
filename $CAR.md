@@ -1,9 +1,8 @@
 ---
 tags: analyst/overlooked-alpha,  interesting
 ---
+# Avis Budget
 ```
-Avis Budget
-
 The short case for Avis Budget $CAR seems absolutely airtight. Between a still-strong economy, low unemployment, and two years of pent-up demand, consumer demand for travel is at a multi-year high. Given remote work and the continued growth of ridesharing, corporate demand may be headed for a secular decline.
 
 The same spike in used car prices that rescued rival Hertz $HTZ from bankruptcy has benefited Avis. The same supply chain constraints that created that spike kept the company (and its rival) from needing to upgrade its fleet.

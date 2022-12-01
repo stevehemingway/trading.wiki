@@ -1,5 +1,5 @@
 ---
-tags: analyst/bear-cave, short
+tags: source/bear-cave, potential/short, analyst/edwin-dorsey
 ---
 # Shotspotter Inc.
 

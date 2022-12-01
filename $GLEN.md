@@ -1,4 +1,4 @@
 ---
-tags: commodities, long
+tags: commodities/energy, commodities/metals, potential/long
 ---
 # Glencore

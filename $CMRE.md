@@ -1,5 +1,5 @@
 ---
-tags: tankers, commodities/oil, potential/long
+tags: sector/energy/oil, industry/tankers, commodities/oil, potential/long
 ---
 # Costamare 
 

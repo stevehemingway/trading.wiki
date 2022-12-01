@@ -1,5 +1,5 @@
 ---
-tags: potential/long, theme/civil-unrest
+tags: potential/long, thesis/civil-unrest
 ---
 # Ammo Inc.
 This is a Kuppy story stock.

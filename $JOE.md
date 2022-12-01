@@ -1,5 +1,5 @@
 ---
-tags: analyst/praetorian-capital,  long
+tags: analyst/praetorian-capital,  potential/long
 ---
 # St Joe
 

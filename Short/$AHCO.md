@@ -1,5 +1,5 @@
 ---
-tags: potential/short, health
+tags: potential/short, sector/healthcare
 ---
 # Adaptive Health
 
