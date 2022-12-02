@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/cheap
+tags: potential/long, thesis/value
 ---
 # Amerco
 

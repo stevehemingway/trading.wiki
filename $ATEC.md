@@ -1,5 +1,5 @@
 ---
-tags: sector/healthcare, thesis/cheap, thesis/technicals, potential/short
+tags: sector/healthcare, thesis/value, thesis/technicals, potential/short
 ---
 # Alphatech
 

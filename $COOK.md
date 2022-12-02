@@ -1,5 +1,5 @@
 ---
-tags:  potential/short,  analyst/overlooked-alpha,  recent-ipo,  vince-martin
+tags:  potential/short,  analyst/overlooked-alpha,  analyst/vince-martin
 ---
 # Traeger
 

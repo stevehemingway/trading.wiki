@@ -1,5 +1,5 @@
 ---
-tags: actual/short, analyst/spruce-point-capital, thesis/pension-liabilities
+tags: potential/short, analyst/spruce-point-capital, thesis/pension-liabilities
 ---
 # Saputo
 

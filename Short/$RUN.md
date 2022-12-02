@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/esg-crap
+tags: potential/short, thesis/esg-crap, thesis/fraud, analyst/muddy-waters
 ---
 # Sunrun inc
 

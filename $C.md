@@ -1,5 +1,6 @@
 ---
-tags: potential/long, thesis/cheap
+tags: potential/long, thesis/value
 ---
-# Citigrou-
-|
+# Citigroup Inc
+Well, it's global and prudent, mostly. 
+
