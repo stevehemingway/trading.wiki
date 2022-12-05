@@ -1,7 +1,6 @@
 ---
-tags: potential/long
+tags: potential/long, thesis/value, sector/real-estate
 ---
-# Derwent London PLC
 # Derwent London PLC
 This has fairly strong balance sheet: debt/equity of 22%, it's P/B is about 70%, it has £12 of cashflow per share (~£27), it's exposed a lot to London, but this is likely to continue to recover after the pandemic.
 Rental income seems to be increasing again.
