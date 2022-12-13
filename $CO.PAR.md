@@ -1,3 +1,3 @@
 ---
-tags: potential/short, thesis/too-much-debt
+tags: potential/short, thesis/overleveraged
 ---

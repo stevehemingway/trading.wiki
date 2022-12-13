@@ -1,5 +1,5 @@
 ---
-tags: open-position/long, technicals, thesis/growth
+tags: potential/long, technicals, thesis/growth
 ---
 
 | **Metric**             |**Values**                               |

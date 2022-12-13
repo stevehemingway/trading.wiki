@@ -1,3 +1,6 @@
+---
+tags: potential/short, source/bear-cave, thesis/fraud, analyst/iceberg-research
+---
 # Victoria Carpet PLC
 ### _**New Activist Reports**_
 

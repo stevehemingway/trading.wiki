@@ -1,5 +1,5 @@
 ---
-tags: sector/mining, commodities/non-ferrous-metals, open-position/long
+tags: sector/mining, commodities/metals/non-ferrous-metals, potential/long
 ---
 # Alphamin Resources
 Tin mining in the DRC. What could possibly go wrong?
