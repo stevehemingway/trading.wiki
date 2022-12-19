@@ -1,6 +1,7 @@
 ---
 tags: analyst/spruce-point, potential/short
 ---
+# Broadridge
 **Believes That Broadridge’s Claims of Being a Fintech Leader with SaaS Qualities and a $60 Billion TAM Are Exaggerated. In Reality, We Believe It Is Primarily a Low Margin Business Process Outsourcer Exhibiting Rising Financial Strains and Long-Term Disintermediation Risks**
 
 **Raises Concerns That by Aggressively Capitalizing Hundreds of Millions in Project Development Costs Related to Building UBS’s Behind Schedule Wealth Management Platform, Broadridge is Circumventing a Debt Covenant Violation**
