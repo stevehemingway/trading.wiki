@@ -12,3 +12,5 @@ https://www.muddywatersresearch.com/research/dlo/mw-is-short-dlo/
 > As we dug in, we found a series of lies that the company has told, along with accounts it has altered to corroborate the lies.  This series of lies had to do with disguising the timing of an option exercise and the source of funding for that insider option exercise. Absent the most glaring level of incompetence, these account alterations should point to fraud.  This line of research also gives rise to concerns about the flow of funds around DLO’s PrimeiroPay asset acquisition in 2021.
 >
 > We are skeptical of DLO’s reported TPVs, but we are highly skeptical of its Take Rates.  Approximately half of DLO’s revenue and Take Rates are comprised of foreign exchange gains and fees.  We estimate that DLO’s FX gains are roughly double – if not close to triple – what they should be.
+
+I can't find this stock on Interactive Brokers.

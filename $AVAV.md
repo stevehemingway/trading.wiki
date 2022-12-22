@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: potential/short, analyst/overlooked-alpha
 ---
 # AeroVironment
 

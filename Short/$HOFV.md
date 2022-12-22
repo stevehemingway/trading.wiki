@@ -1,5 +1,5 @@
 ---
-tags: source/bear-cave, potential/short, analyst/bleeker-street-research
+tags: potential/short, thesis/economics, analyst/bleeker-street, source/bear-cave
 ---
 # Hall of Fame Resort and Entertainment
 
