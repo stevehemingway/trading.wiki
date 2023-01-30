@@ -30,3 +30,11 @@ The numbers are the short interest plus the increase in share price (over a year
 22. SpringWorks Therapeutics [[$SWTX]] / 90
 23. Heron Therapeutics [[$HRTX]] / 89
 24. Big Lots [[$BIG]] / 88
+25. [[$KAL]]
+26. [[$APRN]]
+27. [[$APE]]
+28. [[$APCX]]
+29. [[$TOPS]]
+30. 
+
+Happy TGIF what are we finishing the week with? [$KAL](https://twitter.com/search?q=%24KAL&src=cashtag_click) [$APRN](https://twitter.com/search?q=%24APRN&src=cashtag_click) [$APE](https://twitter.com/search?q=%24APE&src=cashtag_click) [$APCX](https://twitter.com/search?q=%24APCX&src=cashtag_click) [$TOPS](https://twitter.com/search?q=%24TOPS&src=cashtag_click)

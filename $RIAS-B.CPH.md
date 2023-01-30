@@ -1,5 +1,5 @@
 ---
-	tags: thesis/cheap, sector/industrials, source/self
+tags: thesis/cheap, sector/industrials, source/self
 ---
 
 # Rias A/S (Denmark)
