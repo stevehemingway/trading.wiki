@@ -7,3 +7,4 @@ tags: potential/short,  source/Bear-Cave
 
 > Founded in 2013, Rumble’s transition to conservative politics happened in July 2020 after Republican Congressman Devin Nunes joined the platform. Today, Rumble is home to channels like NewsMax TV, One America News Network, and The Lindell Report by MyPillow CEO Mike Lindell.
 
+[Jan 2022 update](https://thebearcave.substack.com/p/more-problems-at-rumble-rum?utm_source=substack&utm_medium=email)

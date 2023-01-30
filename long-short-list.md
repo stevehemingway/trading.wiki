@@ -105,7 +105,7 @@ tags: potential/short
 [[$KPITTECH.NS]]
 [[$KRC]]
 [[$LILM]]
-[[$LMND]]
+[[$LMNT]]
 [[$LVS]]
 [[$LWLG]]
 [[$LYFT]]
