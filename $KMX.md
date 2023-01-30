@@ -1,3 +1,7 @@
+---
+tags: potential/short
+---
+
 # Carmax
 
 Basically, used car retailers might have hit bottom and may start to improve. 
