@@ -8,3 +8,23 @@ Aggressive healthcare property roll-up caters almost exclusively to distressed t
 The value of MPW’s assets, as a result of capitalizing these uncommercial transactions, are massively overstated. MPW employed an aggressive, debt-fuelled roll-up strategy in order to affect these transactions. We believe the true value of MPW’s LTV is ~85%, creating enormous **credit risk**. We believe MPW will have no choice but to significantly **cut dividends**.
 
 https://viceroyresearch.org/2023/01/26/medical-properties-distrust/
+
+MPW commit $35 million to complete a $17 million build in McKinney Texas following sale-leaseback transaction with Springstone (49% owned by MPW).
+
+MPW Case Study – Springstone Texas
+
+MPW commit $35 million to complete a $17 million build in McKinney Texas following sale-leaseback transaction with Springstone (49% owned by MPW).
+Link to Report (https://viceroyresearch.org/2023/02/07/mpw-case-study-springstone-texas/)
+
+In Q2 2022, MPW committed $34.6m in funding for a new facility in McKinney, Texas, which would be leased to Springstone LLC. MPW did not disclose that the site was also purchased from Springstone, who already lease 18 facilities from MPW.
+
+Project details of the Springstone facility were submitted to the Texas Department of Licensing and Regulation, which show estimated project costs to be $17.5m.
+
+MPW will pay over 2x the development cost of a new facility in McKinney.
+
+Investors & creditors should demand an independent investigation into management conduct.
+
+A title search on the McKinney plot shows that MPW purchased the facility from Carrolton Springs, a Springstone subsidiary. It will be leased back to Springstone. This does not appear to have been disclosed.
+
+The cherry on top: MPW owns 49% of Springstone. It appears MPW is round tripping cash even between their own off-balance sheet JVs.
+
