@@ -27,3 +27,8 @@ https://viceroyresearch.org/2023/01/26/medical-properties-distrust/
 > The cherry on top: MPW owns 49% of Springstone. It appears MPW is round tripping cash even between their own off-balance sheet JVs.
 > 
 > https://viceroyresearch.org/2023/02/01/mpw-case-study-neuropsychiatric-hospitals/
+
+New research:
+https://viceroyresearch.org/2023/02/15/mpw-case-study-tenet-florida-hospitals/
+
+![tradingview one year](https://www.tradingview.com/x/5e12PAFv/)

@@ -7,3 +7,5 @@ tags: analyst/wolfpack-research, potential/short, thesis/bad-lending
       basis, it trades at a 110% premium compared to its peers whose assets
       are, in our opinion, much higher quality. We are short RILY."
 
+
+Follow-up (22 Feb 22): https://wolfpackresearch.com/research/rily2/
