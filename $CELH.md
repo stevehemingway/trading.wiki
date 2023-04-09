@@ -42,3 +42,6 @@ To be sure, external news hasn’t been entirely unfavorable. A key catalyst for
 Still, Celsius has clearly taken advantage of the opportunity. Revenue has more than doubled year-to-date, and **EBITDA margins have expanded** despite inflationary pressures.
 
 This increasingly looks like Monster Beverage [MNST -0.20%↓](https://substack.com/discover/stocks/MNST) redux (complete with, at the moment, heavy short interest). Admittedly, given that MNST was, before the pandemic, [the best stock of the century](https://markets.businessinsider.com/news/stocks/this-centurys-best-performing-us-stock-sells-energy-drinks-not-iphones-2019-4-1028114374), perhaps that level of praise hasn’t _quite_ been earned. Celsius will have to settle for a spot on this list instead.
+
+---
+Update Mar 2023. Stock price meandering. No trend. Suprisingly strong, given risk.

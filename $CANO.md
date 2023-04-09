@@ -17,3 +17,6 @@ But CVS in fact walked away, as did Humana (the latter perhaps because its inter
 It’s probably too aggressive to believe that Cano would be defensive enough to survive the 2022 bear market without some decline. Peer Oak Street Health [$OSH](https://substack.com/redirect/a52d9c39-2abf-4001-b43d-3bdcf744ff8b?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/a52d9c39-2abf-4001-b43d-3bdcf744ff8b?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98") , for instance, is down 37% year-to-date.
 
 CANO, however, is off 88%. Institutional investors — including Daniel Loeb’s Third Point — are [fleeing amid liquidity concerns](https://substack.com/redirect/99633e8d-9cb0-4800-a943-0c77c8e22574?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/99633e8d-9cb0-4800-a943-0c77c8e22574?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98"). It’s possible Cano can right the ship in 2023, but there seems a very real possibility that the poor performance this year will lead to the stock being zeroed next year.
+
+## Update 28 Mar 2023
+The stock has gone to 1.3. You don't know enough about the US health care system to plunge in here.
