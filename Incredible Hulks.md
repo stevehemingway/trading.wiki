@@ -1,8 +1,8 @@
 # Tankers etc.
 - [[ATCO]]
 - [[CMRE]]
-- [[$CPLP]]
-- [[$DAC]]
+- [[CPLP]]
+- [[DAC]]
 - [[DHT]]
 - [[DLNG]]
 - [[DSSI]]
