@@ -2,13 +2,13 @@
 
 Interesting tanker stocks:
 
-- [[$EURN]]
-- [[$INSW]]
-- [[$FRO]]
-- [[$NAT]]
-- [[$NMM]]
-- [[$OET]]
-- [[$ASC]]
-- [[$TNP]]
-- [[$TRMD]]
-- [[$DHT]]
+- [[EURN]]
+- [[INSW]]
+- [[FRO]]
+- [[NAT]]
+- [[NMM]]
+- [[OET]]
+- [[ASC]]
+- [[TNP]]
+- [[TRMD]]
+- [[DHT]]

@@ -2,4 +2,4 @@
 tags:  potential/short
 ---
 # Redfin
-Somewhat like [[$ZI]]
+Somewhat like [[ZI]]
