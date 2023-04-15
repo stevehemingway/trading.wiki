@@ -2,6 +2,7 @@
 tags: analyst/mare-labs, thesis/defence
 ---
 # Leonardo
+
 ## Summary
 
 -   Leonardo announces the early repayment of the Term Loan of €500 million with an expected interest rate expenses saving of almost €25 million per year.
@@ -37,3 +38,11 @@ Here are the main key takeaways for the company for the next period:
 ## Conclusion And Valuation
 
 Over the years, Leonardo suffered from poor cash flow for various reasons (mainly due to the losses of the Aerostructures division). However, we estimate an FCF of around 9% for the whole of 2022 with an expected increase to around 13% in 2025. While we understand that high net debt may be a cause for concern, the latest debt development might soften the Investor community sentiment. Since the Russian invasion of Ukraine, armaments demand has increased globally and Leonardo is certainly benefiting from this. So much meat for Leonardo, given the stock derating to €7.5 per share, we confirm our previous target at €10.5 per share.
+
+
+2023-04-15
+
+Leonardo recovered quite a bit 
+but is only now back to where it was five years ago.
+
+![tradingview, five years](https://www.tradingview.com/x/OBIBdbJN/)
