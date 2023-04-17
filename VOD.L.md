@@ -1,5 +1,5 @@
 ---
-tags: to-do
+tags: todo
 ---
 # Vodafone
 Maybe it's finally got cheap enough to buy.

@@ -1,7 +1,8 @@
 ---
-tags: todo
+tags: todo, potential/short
 ---
 # KPIT Technologies
+
 Indian, self-driving, battery management etc. IT systems for EV cars.
 
 Expensive: P/E is 61.
