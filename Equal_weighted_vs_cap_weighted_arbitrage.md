@@ -1,3 +1,7 @@
+---
+tags: potential/long-short
+...
+
 
 # Long $RSP, short $SPY
 

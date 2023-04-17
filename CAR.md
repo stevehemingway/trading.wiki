@@ -1,7 +1,8 @@
 ---
-tags: analyst/overlooked-alpha,  interesting
+tags: analyst/overlooked-alpha,  interesting, potential/long
 ---
 # Avis Budget
+
 ```
 The short case for Avis Budget $CAR seems absolutely airtight. Between a still-strong economy, low unemployment, and two years of pent-up demand, consumer demand for travel is at a multi-year high. Given remote work and the continued growth of ridesharing, corporate demand may be headed for a secular decline.
 
@@ -22,3 +23,10 @@ Avis does seem to have improved its operations. It’s repurchased a ton of stoc
 
 After this bounce, the short case seems to make sense. But it’s a case that the market is keenly aware of. Investors are buying CAR anyway, and that seems to mean something.
 ```
+
+
+# 2023-04-17 -- CAR=$177.8
+
+Car has gone basically nowhere for the last year.
+Not sure when the above was copied in, but the forecast has been pretty poor.
+

@@ -1,3 +1,9 @@
+---
+tags: potential/long , thesis/growth , analyst/vince-martin
+...
+
+# J. Jill
+
 Of the 29 apparel retail stocks (as defined by finviz.com) that are $10 billion or less, just [three are positive YTD](https://finviz.com/screener.ashx?v=141&f=cap_midunder,ind_apparelretail&o=-perfytd). The **mean decline is 43%**; the median 45%.
 
 J. Jill [JILL -0.27%↓](https://substack.com/discover/stocks/JILL) has been far and away the winner of the group, posting a 17% return. Shares in fact touched a three-year high this month before retreating with the rest of the group in recent sessions.

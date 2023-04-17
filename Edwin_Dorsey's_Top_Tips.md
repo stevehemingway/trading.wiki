@@ -1,3 +1,8 @@
+---
+tags: type/research-sources
+...
+# Blog collection
+
 
 This the latest Bear Cave newsletter.
 A bit different to the regular one, gives a list of dozens of useful, and often free, information 

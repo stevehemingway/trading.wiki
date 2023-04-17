@@ -1,5 +1,5 @@
 ---
-tags: thesis/growth, analyst/stock-research-bot
+tags: thesis/growth, analyst/stock-research-bot, potential/long
 ---
 
 # Biolase

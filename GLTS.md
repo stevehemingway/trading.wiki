@@ -1,7 +1,9 @@
 ---
-tags: analyst/overlooked-alpha, thesis/undervalued, thesis/energy-transition
+tags: analyst/overlooked-alpha, thesis/undervalued, thesis/energy-transition, potential/long
 ---
+
 # Chart Industries
+
 [Overlooked Alpha buy note.](https://www.overlookedalpha.com/p/chart-industries-massive-overreaction)
 
 This company purchased Howdens and its price cratered. 
