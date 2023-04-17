@@ -1,5 +1,5 @@
 ---
-tags: analyst/white-diamond, thesis/fraud, potential/fraud
+tags: analyst/white-diamond, thesis/fraud, potential/short
 ...
 
 # Greenwich LifeSciences

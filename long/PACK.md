@@ -1,3 +1,7 @@
+---
+tags: potential/long
+...
+
 # Ranpack
 
 # Ranpak Holdings: The Case For A Busted Pandemic Winner

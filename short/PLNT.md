@@ -1,3 +1,6 @@
+---
+tags: potential/short
+...
 # Planet Fitness
 
 [Edwin Dorsey is on the case.](https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt?utm_source=post-email-title&publication_id=26828&post_id=97683720&isFreemail=true&utm_medium=email)

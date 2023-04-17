@@ -1,5 +1,5 @@
 ---
-tags: type/screen-results
+tags: type/screen-results, potential/long, sector/energy
 ...
 
 - STEP Energy Services [[STEP.TO]]

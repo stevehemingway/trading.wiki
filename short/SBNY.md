@@ -1,3 +1,8 @@
+---
+tags: analyst/dirty-media-bubble, potential/short, result/winner
+...
+
+# Signature Bank (etc.)
 
 
 Dirty Media Bubble [has published](https://dirtybubblemedia.substack.com/p/signs-of-trouble-at-signature-bank) on Signature Bank, which they allege is similar to

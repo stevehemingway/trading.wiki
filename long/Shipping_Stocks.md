@@ -1,4 +1,9 @@
+---
+tags: potential/long, analyst/mintzmeyer
+...
+
 # Time to overweight shipping?
+
 > Excellent Time To Overweight Shipping Positions
 > Sep. 26, 2022 10:05 AM ETGNK, INSW, TGH, TGH.PA, GSL41 Comments
 > Summary
@@ -136,52 +141,4 @@
 > Not ready to make the commitment? We also offer an affordable shipping newsletter: Learn more about VIE Lite.
 > 
 > This article was written by
-> J Mintzmyer profile picture
 > J Mintzmyer
-> 18.62K Followers
-> Author of
-> Value Investor's Edge
-> The ultimate shipping and logistics platform.
-> BS in Economics, MA in Public Policy (International Economics), pursuing Doctoral in Public Policy (Intl Relations). J is an established independent research provider and hedge fund consultant in the maritime shipping sector.
-> 
-> Mintzmyer founded Value Investor's Edge, a top-ranked deep value research service in May 2015, with the goal of establishing a top-tier community of deep value investors and activists. Value Investor's Edge subscribers leverage exclusive in-depth analytic reports and community investment experience to discover disconnects in global shipping and a variety of other beaten down sectors.
-> 
-> As part of directing Value Investor's Edge, Mintzmyer works with a team of five analysts and data technicians to deliver quality research and analytics to over 500 members. He has interviewed numerous management teams at public maritime firms, and has worked with a multitude of investors. Mintzmyer's exclusive analysis has received frequent 'Top Idea,' 'Must Read,' and 'Small Cap Insight' awards at Seeking Alpha and he is commonly cited in industry news such as TradeWinds and Splash 24/7.
-> 
-> Pursuing a Doctorate in Public Policy (Intl Relations) from Harvard University. M.A. in Public Policy, with focus on International Security & Economic Policy from the University of Maryland. Distinguished Graduate of the United States Air Force Academy with a B.S. in Economics. Extensive background in financial analysis, equity research, accounting, portfolio management, and customized asset allocation through nearly a decade of formalized education, personal studies, and practical experience. Avid reader of business/investments and biographies.
-> 
-> Legal Disclaimer: Any related contributions to Seeking Alpha, or elsewhere on the web, are to be construed as personal opinion only and do NOT constitute investment advice. An investor should always conduct personal due diligence before initiating a position. Provided articles and comments should NEVER be construed as official business recommendations. In efforts to keep full transparency, related positions will be disclosed at the end of each article to the maximum extent practicable. The majority of trades are reported live on Twitter, but this cannot be guaranteed due to technical constraints.
-> 
-> My premium service is a research and opinion subscription. No personalized investment advice will ever be given. I am not registered as an investment adviser, nor do I have any plans to pursue this path. No statements should be construed as anything but opinion, and the liability of all investment decisions reside with the individual. Although I do my utmost to procure high quality information, investors should always do their own due diligence and fact check all research prior to making any investment decisions. Any direct engagements with readers should always be viewed as hypothetical examples or simple exchanges of opinion as nothing is ever classified as “advice” in any sense of the word.
-> Show more
-> 
-> Disclosure: I/we have a beneficial long position in the shares of DAC, GNK, GSL, TGH either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article.
-> Comments [[41]]
-> Recommended For You
-> Comments [[41]]
-> Sort by
-> Want to be a better investor? Become a Premium member.
-> Our Strong Buy recommendations are beating the market by over 4-1
-> Stocks Rated As Strong Buy
-> Average Annualized Return
-> 29%
-> Join 200,000+ subscribers
-> Seeking Alpha - Power to Investors
-> Power to Investors
-> 
->     RSS Feed
->     Sitemap
->     Affiliate Program
->     About Us
->     Feedback
->     Careers
->     Contact Us
-> 
->     Terms Of Use
->     Privacy
->     Do Not Sell My Personal Information
-> 
->     Market Data Sources
-> 
-> © 2022 Seeking Alpha
-> 

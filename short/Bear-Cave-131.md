@@ -1,5 +1,5 @@
 ---
-tags: overview
+tags: overview, potential/short, analyst/edwin-dorsey
 ---
 # Bear Cave #131
 

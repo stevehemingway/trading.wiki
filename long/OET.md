@@ -1,7 +1,11 @@
 
+---
+tags: potential/long
+...
+
 # Okeanis
 
-https://twitter.com/search?q=%24OET&src=cashtag_click
+<https://twitter.com/search?q=%24OET&src=cashtag_click>
 
 Tanker stock. Some good Twitter vibes.
 

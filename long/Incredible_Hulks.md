@@ -1,3 +1,7 @@
+---
+tags: potential/long
+...
+
 # Tankers etc.
 - [[ATCO]]
 - [[CMRE]]

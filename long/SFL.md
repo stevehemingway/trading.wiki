@@ -1,5 +1,5 @@
 ---
-tags: analyst/tudor-invest-holdings, thesis/undervalued, sector/tankers
+tags: analyst/tudor-invest-holdings, thesis/undervalued, sector/tankers, potential/long
 ---
 
 https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet?mailingid=30365976&messageid=2850&serial=30365976.260&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=30365976.260
