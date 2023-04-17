@@ -2,6 +2,10 @@
 tags: analyst/white-diamond, thesis/fraud, potential/fraud
 ...
 
+# Greenwich LifeSciences
+
+2023-04-11
+
 We've got a good short idea for you guys today. It's a small biotech called Greenwich Lifesciences (GLSI).
 
 Greenwich LifeSciences (GLSI) is a Phase 3 biotech that has only one experimental drug in its pipeline, GP2, which is a vaccine to prevent the recurrence of breast cancer following surgery.
@@ -15,3 +19,6 @@ Patel had the company buy a Covid vaccine from him, then did nothing with it.
 To pump the stock, Patel and another executive, Jaye Thompson, have made tiny insider buys that are much less than what they receive in salary from GLSI.
 Galena, which tried to develop a similar vaccine and was initially led by the same group of people, was a pump and dump scheme; we see GLSI as a similar insider enrichment scheme.
 We assign a $3 price target on GLSI.
+
+2023-04-17 Mon 11:58 AM: 
+stockprice has gone down a bit, not cratered, with latest revelation. Maybe worth a punt.

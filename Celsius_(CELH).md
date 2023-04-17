@@ -1,3 +1,9 @@
+---
+tags: potential/short, thesis/value
+...
+
+# Celsius Holdings Inc
+
 Celsius is a maker of soft drinks.
 It's expensive, having a P/E of 684, going down to 227 on a forward (forecast earnings) basis.
 It operates in a crowded segment, and has to stand up to companies like Coca Cola.
@@ -8,3 +14,9 @@ The bull case for the stock seems to be that it's growing sales rapidly, it's a 
 
 
 	
+
+# 2023-04-17
+
+Stock price hasn't crashed, but hasn't soared.
+Still loss making.
+Worth watching for a catalyst.

@@ -1,4 +1,4 @@
 ---
-tags: thesis/shitco
+tags: thesis/shitco, potential/short
 ---
 # Blue Apron

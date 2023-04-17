@@ -1,3 +1,7 @@
+---
+tags: potential/long, market-depth/shallow
+...
+
 # Amerigo Resources (Toronto Listed) 
 ## Also trades as ARREF in the US
 ![candle chart](arg.to.png)
