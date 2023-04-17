@@ -1,1 +1,0 @@
-Teck Resources Inc.
