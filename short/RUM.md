@@ -1,5 +1,5 @@
 ---
-tags: potential/short,  source/Bear-Cave
+tags: [potential/short,  source/Bear-Cave]
 ---
 # Rumble Inc
 

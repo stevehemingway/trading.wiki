@@ -1,5 +1,5 @@
 ---
-tags: potential/long, market-depth/shallow
+tags: [potential/long, market-depth/shallow]
 ...
 
 # Amerigo Resources (Toronto Listed) 

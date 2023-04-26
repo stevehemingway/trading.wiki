@@ -1,5 +1,5 @@
 ---
-tags: analyst/overlooked-alpha, potential/long
+tags: [analyst/overlooked-alpha, potential/long]
 ---
 # Cano Health
 ## via Overlooked Alpha

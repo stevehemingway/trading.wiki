@@ -1,5 +1,5 @@
 ---
-tags: thesis/undervalued, sector/energy, analyst/kuppy, potential/long
+tags: [thesis/undervalued, sector/energy, analyst/kuppy, potential/long]
 ---
 # Journey Energy
 

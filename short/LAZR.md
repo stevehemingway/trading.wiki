@@ -1,5 +1,5 @@
 ---
-tags: analyst/citron, thesis/fraud, potential/short
+tags: [analyst/citron, thesis/fraud, potential/short]
 ---
 
 ## _**New Activist Reports**_

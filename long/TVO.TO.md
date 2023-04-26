@@ -1,5 +1,5 @@
 ---
-tags: sector/oil, potential/long, comment/high-risk
+tags: [sector/oil, potential/long, comment/high-risk]
 ---
 
 # Tamarack Valley Energy

@@ -1,5 +1,5 @@
 ---
-tags: potential/long, potential/short
+tags: [potential/long, potential/short]
 ...
 
 # Real Estate Stocks

@@ -1,5 +1,5 @@
 ---
-tags: potential/long, analyst/rogue-funds, thesis/undervalued, thesis/misunderstood
+tags: [potential/long, analyst/rogue-funds, thesis/undervalued, thesis/misunderstood]
 ---
 [![Rogue Funds](https://images.squarespace-cdn.com/content/v1/63ea7c750528e32fcc1f1305/113603fa-525c-46ae-9ae5-9af1232f0bca/Rogue+Funds%2C+LLC+White+Background.png)](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.rogue-funds.com%2F%3Fss_source%3Dsscampaigns%26ss_campaign_id%3D6423091bbe7c913fff2b3fbc%26ss_email_id%3D642314058281cc45fdf75ddd%26ss_campaign_name%3DRimini%2BStreet%253A%2BA%2BRecession%2BHedge%2Bwith%2BIncredible%2BUpside%2B%2528Part%2B1%2529%26ss_campaign_sent_date%3D2023-03-28T16%253A21%253A56Z&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=vymfPLChK3JYSt2OTfYbtRHSn6A%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.rogue-funds.com%2F%3Fss_source%3Dsscampaigns%2…")
 

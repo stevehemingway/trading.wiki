@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: [potential/short]
 ---
 # Bausch Health Companies Inc.
 This is the rump of Valeant. 

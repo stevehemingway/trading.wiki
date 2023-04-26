@@ -1,5 +1,5 @@
 ---
-tags: analyst/dirty-media-bubble, potential/short, result/winner
+tags: [analyst/dirty-media-bubble, potential/short, result/winner]
 ...
 
 # Signature Bank (etc.)

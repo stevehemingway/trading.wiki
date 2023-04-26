@@ -1,5 +1,5 @@
 ---
-tags: analyst/hindenberg-research, thesis/fraud, sector/reit, potential/short
+tags: [analyst/hindenberg-research, thesis/fraud, sector/reit, potential/short]
 ---
 
 # Welltower: Exposing The Shell Game

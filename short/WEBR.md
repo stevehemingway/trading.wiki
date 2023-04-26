@@ -1,5 +1,5 @@
 ---
-tags: source/bear-cave, potential/short, analyst/edwin-dorsey
+tags: [source/bear-cave, potential/short, analyst/edwin-dorsey]
 ---
 # Weber Inc
 Maker of BBQ grills.

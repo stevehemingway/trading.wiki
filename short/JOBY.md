@@ -1,5 +1,5 @@
 ---
-tags: analyst/bleeker-street-research, potential/short, source/bear-cave
+tags: [analyst/bleeker-street-research, potential/short, source/bear-cave]
 ---
 # Joby Aviation 
 

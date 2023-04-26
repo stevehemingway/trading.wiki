@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/optimism, thesis/fraud
+tags: [potential/short, thesis/optimism, thesis/fraud]
 ...
 
 # Vertiv Holdings

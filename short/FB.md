@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: [potential/short]
 ...
 
 # Meta might be going down

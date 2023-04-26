@@ -1,5 +1,5 @@
 ---
-tags: potential/short, source/fleckenstein
+tags: [potential/short, source/fleckenstein]
 ---
 # Micron
 This is a stock that makes memory.

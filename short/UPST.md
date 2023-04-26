@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/dinosaur, thesis/pandemic-winner-gone-bad, todo
+tags: [potential/short, thesis/dinosaur, thesis/pandemic-winner-gone-bad, todo]
 ...
 
 # UPS

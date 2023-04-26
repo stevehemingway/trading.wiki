@@ -1,5 +1,5 @@
 ---
-tags: potential/short, potential/long, 
+tags: [potential/short, potential/long, ]
 ---
 # Skechers USA, Inc.
 This is basically a shoe brand, sold through dedicated retail outlets.

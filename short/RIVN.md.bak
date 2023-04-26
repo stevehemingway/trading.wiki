@@ -1,0 +1,5 @@
+---
+tags: potential/short
+...
+
+# Rivian

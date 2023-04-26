@@ -1,5 +1,5 @@
 ---
-tags: analyst/overlooked-alpha, thesis/value, sector/consumer-cyclical, potential/long
+tags: [analyst/overlooked-alpha, thesis/value, sector/consumer-cyclical, potential/long]
 ---
 # Caesarstone Corp
 

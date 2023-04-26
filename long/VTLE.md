@@ -1,5 +1,5 @@
 ---
-tags: analyst/bison-interests, potential/long, thesis/undervalued, sector/energy
+tags: [analyst/bison-interests, potential/long, thesis/undervalued, sector/energy]
 ---
 
 # Vital Energy

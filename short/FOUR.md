@@ -1,5 +1,5 @@
 ---
-tags: analyst/blue-orca-capital
+tags: [analyst/blue-orca-capital]
 ...
 
 > Blue Orca is Short Shift4 Payments, Inc. (NYSE: FOUR)

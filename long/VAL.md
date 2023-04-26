@@ -1,5 +1,5 @@
 ---
-tags: potential/long, sector/drilling
+tags: [potential/long, sector/drilling]
 ---
 # Valaris
 

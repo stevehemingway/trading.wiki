@@ -1,5 +1,5 @@
 ---
-tags: potential/short,  source/bear-cave
+tags: [potential/short,  source/bear-cave]
 ---
 # Fulgent Genetics
 > There were no new activist reports this past week. However, The Bear Cave would like to draw attention to Fulgent Genetics (NASDAQ: FLGT — $1.15 billion), a genetic testing company that pivoted to coronavirus test kits. In January 2021, The Bear Cave published on the company and wrote, “a series of related party transactions raise concerns about whether the company is being run in the best interest of shareholders.” At the time, The Bear Cave noted that multiple executives were transferring stock into blind trusts and Fulgent had purchased furniture from a company owned by the CEO’s wife.

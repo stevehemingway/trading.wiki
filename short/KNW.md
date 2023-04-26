@@ -1,5 +1,5 @@
 ---
-tags: analyst/white-diamond-research, potential/short, thesis/fraud
+tags: [analyst/white-diamond-research, potential/short, thesis/fraud]
 ---
 # Know Labs
 

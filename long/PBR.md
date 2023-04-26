@@ -1,5 +1,5 @@
 ---
-tags: thesis/undervalued, thesis/energy, potential/long
+tags: [thesis/undervalued, thesis/energy, potential/long]
 ---
 # Petrobras
 

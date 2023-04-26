@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/white-diamond-research
+tags: [potential/short, analyst/white-diamond-research]
 ---
 [![White Diamond Research](https://whitediamondresearch.com/wp-content/uploads/2019/08/final_1logo.png)](https://whitediamondresearch.com/)
 

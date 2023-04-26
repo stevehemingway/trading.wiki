@@ -1,5 +1,5 @@
 ---
-tags: thesis/value, sector/energy, thesis/special-situation, potential/long
+tags: [thesis/value, sector/energy, thesis/special-situation, potential/long]
 ---
 
 # Enwell Energy

@@ -1,5 +1,5 @@
 ---
-tags: potential/long , thesis/market-power , analyst/vince-martin
+tags: [potential/long , thesis/market-power , analyst/vince-martin]
 ...
 
 https://www.overlookedalpha.com/p/mitek-systems-monopoly-business-under?utm_source=post-email-title&publication_id=97545&post_id=99498503&isFreemail=true&utm_medium=email

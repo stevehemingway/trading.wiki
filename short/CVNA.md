@@ -1,4 +1,4 @@
 ---
-tags: potential/short, thesis/overvalued
+tags: [potential/short, thesis/overvalued]
 ---
 # Carvana

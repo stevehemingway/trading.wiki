@@ -1,5 +1,5 @@
 ---
-tags: potential/long , thesis/esg , analyst/paul-krake
+tags: [potential/long , thesis/esg , analyst/paul-krake]
 ...
 
 # Kraneshares Global Carbon Strategy ETF

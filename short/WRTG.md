@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/sprucepoint-capital, thesis/fraud
+tags: [potential/short, analyst/sprucepoint-capital, thesis/fraud]
 ---
 
 # $WRTG

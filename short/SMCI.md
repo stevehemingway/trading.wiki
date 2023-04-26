@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/fraud, thesis/customer, analyst/spruce-point
+tags: [potential/short, thesis/fraud, thesis/customer, analyst/spruce-point]
 ---
 # Super Micro Computers Inc
 ![](https://sable.madmimi.com/view?id=21782.1443100.1.f56d6fd1633e78960b4a6ef371d8fae2)

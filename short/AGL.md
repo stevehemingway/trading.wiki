@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/legal
+tags: [potential/short, thesis/legal]
 ...
 
 # Agilon Health

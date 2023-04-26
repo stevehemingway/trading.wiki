@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/vince-martin
+tags: [potential/short, analyst/vince-martin]
 ...
 
 

@@ -1,5 +1,5 @@
 ---
-tags: thesis/wars, sector/defence, potential/long
+tags: [thesis/wars, sector/defence, potential/long]
 ---
 # Lockheed Martin
 This is a cashflow monster. It is a bit expensive tho.

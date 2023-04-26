@@ -1,5 +1,5 @@
 ---
-tags: analyst/edwin-dorsey, thesis/second-tier, thesis/dubious-practice, potential/short
+tags: [analyst/edwin-dorsey, thesis/second-tier, thesis/dubious-practice, potential/short]
 ---
 # Intuit Inc
 [Problems at Intuit](https://thebearcave.substack.com/p/problems-at-intuit-intu).

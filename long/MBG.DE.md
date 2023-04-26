@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/luxury, thesis/ev-transition, analyst/ben-graham, date/2023-04-14
+tags: [potential/long, thesis/luxury, thesis/ev-transition, analyst/ben-graham, date/2023-04-14]
 ...
 
 # Mercedes Benz Group

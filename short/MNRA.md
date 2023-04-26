@@ -1,5 +1,5 @@
 ---
-tags: source/bear-cave, potential/short
+tags: [source/bear-cave, potential/short]
 ---
 # Moderna
 Based on exit of a couple of CFOs, not an actual analysis.

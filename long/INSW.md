@@ -1,5 +1,5 @@
 ---
-tags: potential/long, analyst/mintzmeyer, sector/shipping, thesis/cheap
+tags: [potential/long, analyst/mintzmeyer, sector/shipping, thesis/cheap]
 ---
 # International Seaways
 

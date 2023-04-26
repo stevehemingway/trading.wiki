@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/viceroy-research
+tags: [potential/short, analyst/viceroy-research]
 ---
 # Medical Properties Trust
 

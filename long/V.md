@@ -1,5 +1,5 @@
 ---
-tags: potential/long, todo
+tags: [potential/long, todo]
 ...
 
 # VISA inc.

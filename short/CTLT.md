@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/fiat-lux-partners, analyst/glasshouse-research
+tags: [potential/short, analyst/fiat-lux-partners, analyst/glasshouse-research]
 ...
 
 # Catalent Inc.

@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/oil, thesis/undervalued
+tags: [potential/long, thesis/oil, thesis/undervalued]
 ---
 # Whitecap
 
