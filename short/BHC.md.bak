@@ -1,7 +1,0 @@
----
-tags: potential/short
----
-# Bausch Health Companies Inc.
-This is the rump of Valeant. 
-It is generating income but has a ton of debt.
-Most of its thin sliver of equity is goodwill.
