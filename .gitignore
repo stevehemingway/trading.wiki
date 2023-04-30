@@ -50,3 +50,6 @@ Thumbs.db
 
 # let each pc configure obsidian as they like
 .obsidian/
+
+# Backups 
+*.bak
