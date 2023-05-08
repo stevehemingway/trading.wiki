@@ -1,6 +1,7 @@
 # vim: set number:
 # vim: shiftwidth=4:
 # must be run via an interpreter in the conda env.
+#!/usr/bin/env python3
 import frontmatter
 import sys
 import io
