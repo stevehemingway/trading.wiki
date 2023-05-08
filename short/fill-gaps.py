@@ -33,7 +33,8 @@ def main():
 
   # print('The name of the person is {}.'.format(args.name))
   # print('The age of the person is {}.'.format(args.age))
-  create_files(args.filenames)
+  actual_filenames = list(map(lambda: x, x + '.md', args.filenames))
+  create_files(actual_filenames)
 
 if __name__ == '__main__':
   main()
