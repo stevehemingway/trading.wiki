@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/buffett
+tags: [potential/long, thesis/buffett]
 ---
 # Berkshire Hathaway
 

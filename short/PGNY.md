@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/jehoshaphat-research, thesis/fraud
+tags: [potential/short, analyst/jehoshaphat-research, thesis/fraud]
 ...
 
 # Progyny

@@ -1,5 +1,5 @@
 ---
-tags: thesis/value, analyst/individual-trader, potential/long
+tags: [thesis/value, analyst/individual-trader, potential/long]
 ---
 
 # Spok Holdings

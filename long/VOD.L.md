@@ -1,5 +1,5 @@
 ---
-tags: todo, potential/long
+tags: [todo, potential/long]
 ---
 # Vodafone
 

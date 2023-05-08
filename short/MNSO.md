@@ -1,5 +1,5 @@
 ---
-tags: potential/short , thesis/fraud , analyst/blue-orca-capital
+tags: [potential/short , thesis/fraud , analyst/blue-orca-capital]
 ...
 
 # Miniso Group

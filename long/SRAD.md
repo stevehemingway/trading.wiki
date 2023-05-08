@@ -1,5 +1,5 @@
 ---
-tags: potential/long, analyst/vince-martin
+tags: [potential/long, analyst/vince-martin]
 ...
 
 # Sportradar

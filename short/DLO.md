@@ -1,5 +1,5 @@
 ---
-tags: analyst/muddy-waters, potential/short, thesis/fraud
+tags: [analyst/muddy-waters, potential/short, thesis/fraud]
 ---
 # DLong
 

@@ -1,7 +1,7 @@
 # Twilio Inc
 ---
-tags: potential/short
-tags: potential/short
+tags: [potential/short]
+tags: [potential/short]
 ---
 # Twilio Inc
 https://twitter.com/search?q=%24twlo&src=typed_query

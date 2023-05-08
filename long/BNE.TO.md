@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/energy 
+tags: [potential/long, thesis/energy ]
 ---
 
 # Bonterra Energy

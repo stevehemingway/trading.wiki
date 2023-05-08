@@ -1,6 +1,6 @@
 
 ---
-tags: potential/short, analyst/scorpion-capital, thesis/fraud
+tags: [potential/short, analyst/scorpion-capital, thesis/fraud]
 ---
 
 Harmony Biosciences (NASDAQ: HRMY)

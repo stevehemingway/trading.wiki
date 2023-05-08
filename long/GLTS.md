@@ -1,5 +1,5 @@
 ---
-tags: analyst/overlooked-alpha, thesis/undervalued, thesis/energy-transition, potential/long
+tags: [analyst/overlooked-alpha, thesis/undervalued, thesis/energy-transition, potential/long]
 ---
 
 # Chart Industries

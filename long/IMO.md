@@ -1,5 +1,5 @@
 ---
-tags: potential/long, sector/energy
+tags: [potential/long, sector/energy]
 ---
 # Imperial Oil Limited
 

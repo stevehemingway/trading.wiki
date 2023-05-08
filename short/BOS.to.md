@@ -1,5 +1,5 @@
 ---
-tags: analyst/OSS-Research, potential/short
+tags: [analyst/OSS-Research, potential/short]
 ---
 
 # AirBoss of America

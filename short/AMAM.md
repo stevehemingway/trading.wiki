@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/kryptonite-value, thesis/fraud
+tags: [potential/short, analyst/kryptonite-value, thesis/fraud]
 ---
 
 # Ambrx Biopharma

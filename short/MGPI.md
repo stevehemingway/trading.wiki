@@ -1,5 +1,5 @@
 ---
-tags:  potential/short,  source/bear-cave, analyst/spruce-point
+tags: [potential/short,  source/bear-cave, analyst/spruce-point]
 ---
 
 

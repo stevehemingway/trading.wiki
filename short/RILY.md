@@ -1,5 +1,5 @@
 ---
-tags: analyst/wolfpack-research, potential/short, thesis/bad-lending
+tags: [analyst/wolfpack-research, potential/short, thesis/bad-lending]
 ---
 # Riley Financial
 > "B. Riley is overleveraged to low quality assets and staring down the

@@ -1,6 +1,6 @@
 
 ---
-tags: potential/long, analyst/nutstuff, thesis/value
+tags: [potential/long, analyst/nutstuff, thesis/value]
 ...
 
 # VEOM

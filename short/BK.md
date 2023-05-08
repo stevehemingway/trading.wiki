@@ -1,4 +1,4 @@
 ---
-tags: thesis/private-equity, potential/short
+tags: [thesis/private-equity, potential/short]
 ---
 # Blackstone

@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: [potential/short]
 ---
 # Lyft
 [This](https://www.fullstackeconomics.com/p/i-drove-for-lyft-for-a-week-and-learned?utm_source=substack&utm_medium=email) is incredible. 

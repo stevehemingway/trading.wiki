@@ -1,5 +1,5 @@
 ---
-tags: analyst/gusty-winds-musings, potential/short, thesis/fraud
+tags: [analyst/gusty-winds-musings, potential/short, thesis/fraud]
 ---
 
 https://guastywinds.substack.com/p/smartrent-smrt-us-how-charlie-munger

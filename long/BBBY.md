@@ -1,5 +1,5 @@
 ---
-tags: potential/long
+tags: [potential/long, potential/short]
 ---
 # Bed, Bath & Beyond Inc
 
@@ -9,7 +9,7 @@ Bull case:
 
 - the company has a big footprint and will reap benefits as shoppers get bored with shopping on Amazon and having to post returns, 
 - $BBBY has invested a lot in securing some low-cost private label products, which will improve margins compared to their previous branded (and white label) offerings,
-- the CEO has been ejected, the recent 'red ink' is the new one kitchen-sinking the bad news so that he can emerge victorious in a couple of years when his stock options come nearer to vesint.
+- the CEO has been ejected, the recent 'red ink' is the new one kitchen-sinking the bad news so that he can emerge victorious in a couple of years when his stock options come nearer to vesting.
 
 Bear case:
 

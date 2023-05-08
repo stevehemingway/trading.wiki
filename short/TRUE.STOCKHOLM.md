@@ -1,5 +1,5 @@
 ---
-tags:  analyst/viceroy_research,  potential/short, thesis/fraud
+tags: [analyst/viceroy_research,  potential/short, thesis/fraud]
 ---
 
 

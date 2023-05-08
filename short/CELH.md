@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/value
+tags: [potential/short, thesis/value]
 ...
 
 # Celsius Holdings Inc

@@ -1,5 +1,5 @@
 ---
-tags: analyst/edwin-dorsey, potential/short
+tags: [analyst/edwin-dorsey, potential/short]
 ---
 # Barings BDC
 

@@ -1,5 +1,5 @@
 ---
-tags: sector/energy/oil/tankers,  potential/long
+tags: [sector/energy/oil/tankers,  potential/long]
 ---
 # Costamare 
 

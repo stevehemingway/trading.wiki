@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/blue-orca-capital, thesis/fraud
+tags: [potential/short, analyst/blue-orca-capital, thesis/fraud]
 ---
 
 

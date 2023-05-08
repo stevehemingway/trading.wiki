@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/undervalued, analyst/scrooge-capital
+tags: [potential/long, thesis/undervalued, analyst/scrooge-capital]
 ---
 
 # News Corp

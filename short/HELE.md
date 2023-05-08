@@ -1,5 +1,5 @@
 ---
-tags: thesis/fraud, thesis/roll-up, potential/short, analyst/cohodes
+tags: [thesis/fraud, thesis/roll-up, potential/short, analyst/cohodes]
 ---
 
 Prolific short-seller Marc Cohodes [spoke critically](https://substack.com/redirect/c5d9b010-943d-4862-89b9-f348fe2cde51?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/c5d9b010-943d-4862-89b9-f348fe2cde51?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98") in a Hedgeye Interview about **Helen of Troy Limited** (NASDAQ: HELE — $2.57 billion), a roll-up of wellness, outdoor, and beauty products. The Hedgeye summary reads, in part,

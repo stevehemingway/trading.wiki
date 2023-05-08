@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/fraud
+tags: [potential/short, thesis/fraud]
 ---
 # Herbalife Nutrition Ltd.
 

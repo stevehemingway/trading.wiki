@@ -1,5 +1,5 @@
 ---
-tags: sector/energy/oil/midstream, thesis/growth, analyst/hfir-energy-income, potential/long
+tags: [sector/energy/oil/midstream, thesis/growth, analyst/hfir-energy-income, potential/long]
 ...
 
 # ONEOK

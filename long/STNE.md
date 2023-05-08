@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/growth, analyst/Jevgenijs-Kazanins
+tags: [potential/long, thesis/growth, analyst/Jevgenijs-Kazanins]
 ---
 
 # Stone

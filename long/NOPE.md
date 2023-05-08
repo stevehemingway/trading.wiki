@@ -1,5 +1,5 @@
 ---
-tags: etf, potential/long, thesis/value
+tags: [etf, potential/long, thesis/value]
 ---
 # Noble Absolute Return ETF
 

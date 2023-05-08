@@ -1,5 +1,5 @@
 ---
-tags: analyst/mare-research, potential/long
+tags: [analyst/mare-research, potential/long]
 ---
 # Exor N.V.
 

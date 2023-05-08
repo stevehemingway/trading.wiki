@@ -1,5 +1,5 @@
 ---
-tags: todo, potential/short
+tags: [todo, potential/short]
 ---
 # KPIT Technologies
 

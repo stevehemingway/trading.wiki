@@ -1,7 +1,7 @@
 ---
 # Builders Firstsource Inc
 ---
-tags: potential/long
+tags: [potential/long]
 ---
 
 [Yahoo summary](https://finance.yahoo.com/quote/BLDR/key-statistics?p=BLDR)

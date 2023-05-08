@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/grizzly-reports, thesis/fraud
+tags: [potential/short, analyst/grizzly-reports, thesis/fraud]
 ---
 
 # Sigma Lithium Corp

@@ -1,5 +1,5 @@
 ---
-tags: sector/energy, potential/long
+tags: [sector/energy, potential/long]
 ---
 # Enel SpA
 

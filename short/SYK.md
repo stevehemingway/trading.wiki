@@ -1,5 +1,5 @@
 ---
-tags: analyst/spruce-point, thesis/management, potential/short
+tags: [analyst/spruce-point, thesis/management, potential/short]
 ---
 # Stryker
 

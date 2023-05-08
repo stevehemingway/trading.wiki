@@ -1,5 +1,5 @@
 ---
-tags: potential/short , thesis/over-owned , analyst/me
+tags: [potential/short , thesis/over-owned , analyst/me]
 ...
 
 # Nvidia Corp

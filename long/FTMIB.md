@@ -1,5 +1,5 @@
 ---
-tags: potential/long
+tags: [potential/long]
 ---
 # FTSE MIB Index (Milan Bourse)
 If Italy crashes out of the Euro, real Italian assets will be rebased against a devalued currency.

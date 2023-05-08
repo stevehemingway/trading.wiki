@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/market-power
+tags: [potential/long, thesis/market-power]
 ---
 # Canadian Pacific
 [Investor page on company's website.](https://investor.cpr.ca/financials/default.aspx?section=results)

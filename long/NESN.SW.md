@@ -1,5 +1,5 @@
 ---
-tags: potential/long , thesis/market-power , analyst/me
+tags: [potential/long , thesis/market-power , analyst/me]
 ...
 
 Everyone knows what Nestlé does.

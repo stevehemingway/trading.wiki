@@ -1,5 +1,5 @@
 ---
-tags: potential/long, sector/insurance, thesis/dividend-growth, analyst/tudor-invest
+tags: [potential/long, sector/insurance, thesis/dividend-growth, analyst/tudor-invest]
 ---
 # Legal and General
 

@@ -1,5 +1,5 @@
 ---
-tags: potential/short, analyst/blue-orca
+tags: [potential/short, analyst/blue-orca-capital]
 ---
 
 **Blue Orca is Short Piedmont Lithium Inc. (NASDAQ: PLL)**  

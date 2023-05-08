@@ -1,3 +1,3 @@
 ---
-tags: thesis/shitco, potential/short
+tags: [thesis/shitco, potential/short]
 ...

@@ -1,5 +1,5 @@
 ---
-tags: potential/short, thesis/china-exposure
+tags: [potential/short, thesis/china-exposure]
 ---
 # Starbucks
 

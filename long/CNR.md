@@ -1,4 +1,4 @@
 # Cornerstone Building Products
 ---
-tags: potential/long
+tags: [potential/long]
 ---

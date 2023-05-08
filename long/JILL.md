@@ -1,5 +1,5 @@
 ---
-tags: potential/long , thesis/growth , analyst/vince-martin
+tags: [potential/long , thesis/growth , analyst/vince-martin]
 ...
 
 # J. Jill

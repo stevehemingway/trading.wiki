@@ -1,5 +1,5 @@
 ---
-tags: analyst/spruce-point, thesis/green-fraud, potential/short
+tags: [analyst/spruce-point, thesis/green-fraud, potential/short]
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/energy, analyst/long-player
+tags: [potential/long, thesis/energy, analyst/long-player]
 ---
 # Evolution Petroleum
 https://seekingalpha.com/article/4544224-evolution-petroleum-stock-jackpot

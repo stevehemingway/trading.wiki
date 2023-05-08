@@ -1,5 +1,5 @@
 ---
-tags: potential/short
+tags: [potential/short]
 ---
 # Meta might be going down
 [Matt Stoller explains why the FB strategy of buying up the competition no longer implementable](https://mattstoller.substack.com/p/faceblocked) Matt is a great guy, but is focussed on the injustices and bad general economic consequences of monopolistic practices in the USA.

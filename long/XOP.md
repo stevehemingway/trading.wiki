@@ -1,5 +1,5 @@
 ---
-tags: potential/long, thesis/energy, sector/energy
+tags: [potential/long, thesis/energy, sector/energy]
 ---
 # SPDR S&P Oil & Gas Exploration & Production ETF (XOP)
 

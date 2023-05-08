@@ -1,6 +1,6 @@
 
 ---
-tags: potential/short, source/bear-cave, analyst/blue-orca-capital
+tags: [potential/short, source/bear-cave, analyst/blue-orca-capital]
 ---
 ## Enviva Inc. -- biomass Ponzi
 

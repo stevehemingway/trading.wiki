@@ -1,5 +1,5 @@
 ---
-tags: analyst/Spruce-Point, source/bear-cave, potential/short
+tags: [analyst/Spruce-Point, source/bear-cave, potential/short]
 ---
 # Figs Inc
 

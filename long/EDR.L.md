@@ -1,5 +1,5 @@
 ---
-tags: sector/energy, thesis/value, size/nano-cap, potential/long
+tags: [sector/energy, thesis/value, size/nano-cap, potential/long]
 ---
 # Egdon Resources
 

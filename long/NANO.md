@@ -1,5 +1,5 @@
 ---
-tags: thesis/ev-transition, analyst/blind-squirrel, potential/long
+tags: [thesis/ev-transition, analyst/blind-squirrel, potential/long]
 ...
 
 # Nano One Materials Corp.

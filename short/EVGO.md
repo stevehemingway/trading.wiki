@@ -1,5 +1,5 @@
 ---
-tags: analyst/fuzzy-panda, thesis/fraud, potential/short
+tags: [analyst/fuzzy-panda, thesis/fraud, potential/short]
 ---
 
 # EVgo Inc.
