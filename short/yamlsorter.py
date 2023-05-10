@@ -1,7 +1,8 @@
-#!/usr/bin/python
+# vim: noai:syntax=python:ts=2:sw=2:spell!
 
 import yaml
 import frontmatter
+import argparse
 
 def get_yaml(f):
   pointer = f.tell()
@@ -48,24 +49,37 @@ def main():
   """
 
   # Get the name of the input file.
-  input_filename = input("Enter the name of the input file: ")
+  # input_filename = input("Enter the name of the input file: ")
+  parser = argparse.ArgumentParser()
+  parser.add_argument("filename")
+  args = parser.parse_args()
 
   # Read the YAML file.
-#  (yaml_data, text) = read_yaml_file(input_filename)
+  input_filename = args.filename
+    #  (yaml_data, text) = read_yaml_file(input_filename)
   with open(input_filename, 'r') as f:
-    yaml_data = frontmatter.load(f)
+   #  yaml_data = frontmatter.load(f)
+    file_as_string = f.read()
+    print("read string {}".format(file_as_string))
+    yaml_data = frontmatter.parse(file_as_string)
+  print("yaml data")
+  print(yaml_data)
+  input("pause")
+  print(yaml_data['tags'])
+  input("pause")
     
-  print("yaml data: {}".format(yaml_data.content))
+  # print("yaml data:\n{}".format(yaml_data.content))
+  print("fontmatter {}:".format(frontmatter.dumps(yaml_data)))
+  # print("yaml data # of items: {}".format(len(yaml_data.keys())))
+  input("pause")
   
   # Order the YAML tags alphabetically.
-  yaml_data = {k: v for k, v in sorted(yaml_data.items())}
+  # yaml_data = {k: v for k, v in sorted(yaml_data.items())}
 
   # Write the YAML file with the ordered tags.
   with open(input_filename, "w") as f:
     write_yaml_file(f, yaml_data)
     f.write(text)
-
-    
 
 if __name__ == "__main__":
   main()
