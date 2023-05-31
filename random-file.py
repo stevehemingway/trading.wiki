@@ -1,6 +1,7 @@
 import os
 import random
 import sys
+import argparse
 
 def select_random_file(directory, extension):
   """Selects a random file from the files in the given directory.
@@ -30,6 +31,11 @@ def select_random_file(directory, extension):
 
 
 def main():
-    print(select_random_file(sys.argv[1], '.md'))
+    parser = argparse.ArgumentParser()
+    parser.add_argument('-d', '--directory', default='.')
+    parser.add_argument('-e', '--extension', default='.md')
+    args = parser.parse_args()
+    print(select_random_file(args.directory, args.extension))
 
 main()
+
