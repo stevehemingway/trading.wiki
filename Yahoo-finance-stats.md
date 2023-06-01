@@ -1,6 +1,6 @@
 ---
 tags: potential/short
----
+...
 - [$POWW](https://finance.yahoo.com/quote/POWW/key-statistics?p=POWW)
 - [$MNSO](https://finance.yahoo.com/quote/MNSO/key-statistics?p=MNSO)
 - [$NRGV](https://finance.yahoo.com/quote/NRGV/key-statistics?p=NRGV)
@@ -181,4 +181,3 @@ tags: potential/short
 - [$ZETA](https://finance.yahoo.com/quote/ZETA/key-statistics?p=ZETA)
 - [$ZM](https://finance.yahoo.com/quote/ZM/key-statistics?p=ZM)
 - [$ZYXI](https://finance.yahoo.com/quote/ZYXI/key-statistics?p=ZYXI)
-- [$](https://finance.yahoo.com/quote//key-statistics?p=)

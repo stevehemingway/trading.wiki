@@ -1,5 +1,5 @@
 ---
-tags: thesis/defence, thesis/sin
+tags: thesis/defence, thesis/sin, potential/long
 ---
 # The Military Industrial Complex
 Eisenhower warned against the rise of the power of the defence industry, aided and abetted by the military, who consume their products.
@@ -15,3 +15,4 @@ These programs are huge, and run for decades.
 There is no possibility of governments negotiating watertight contracts to control costs.
 
 What are the best stocks to action this? I don't know, because I need to do the research. Any ideas?
+

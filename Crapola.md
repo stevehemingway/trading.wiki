@@ -1,12 +1,12 @@
 ---
 tags: potential/short
 ---
-[[$AFRM]]
-[[$TSLA]]
-[[$PTON]]
-[[$CCL]]
-[[$CVNA]]
-[[$MP]]
-[[$SAVA]]
-[[$AMC]]
+[[AFRM]]
+[[TSLA]]
+[[PTON]]
+[[CCL]]
+[[CVNA]]
+[[MP]]
+[[SAVA]]
+[[AMC]]
 
