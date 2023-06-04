@@ -1,7 +1,9 @@
 ---
 tags: [potential/short]
 ---
+
 # Hong Kong and Shanghai Bank
+
 I don't know anything about the financials of this bank, but I know that it makes most of its money in China. The China property market is in a precarious state, and one feels that it's impossible for HSBC to have no exposure to it, even if it's indirect.
 The authorities might choose to bail out the state-controlled banks, but I can't see that happening to HSBC.
 
