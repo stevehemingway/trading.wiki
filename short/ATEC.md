@@ -3,5 +3,5 @@ tags: [sector/healthcare, thesis/value, thesis/technicals, potential/short]
 ---
 # Alphatech
 
-I think that when I first too an intest in this it was generally considered a sell.
+I think that when I first took an interest in this it was generally considered a sell.
 Now it may simply be too cheap to short.
