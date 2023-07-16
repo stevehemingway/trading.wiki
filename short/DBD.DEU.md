@@ -1,4 +1,7 @@
 ---
-tags: [potential/short, thesis/overleveraged]
+tags:
+  - potential/short
+  - thesis/overleveraged
 ---
+
 # Diebold Nixdorf
