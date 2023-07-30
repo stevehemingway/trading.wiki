@@ -1,0 +1,13 @@
+dnl
+define(`thethesis',`product')dnl
+define(`theanalyst',`culper-research')dnl
+define(`thecompany',`Soundhound AI')dnl
+define(`thequote', dnl
+`Culper Research published on SoundHound AI (NASDAQ: SOUN — $524 million), an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically, Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition, multiple customers have complained the company’s speech recognition technology gets orders wrong, and “it was easier to cancel our order, back up, and go inside.”
+
+Culper Research concluded,
+
+“In March 2023, multiple insiders instead set up stock sale plans, and have collectively sold $11.5 million in stock, most of it since June. We're short and think shares are headed lower.”')dnl
+dnl
+include(template.m4)
+
