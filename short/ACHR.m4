@@ -4,8 +4,9 @@ define(`thesector',`aviation')dnl
 define(`theanalyst',`grizzly-research')dnl
 define(`thecompany',`Archer Aviation, Inc.')dnl
 
-define(`thequote', dnl
-`Scarce Flight Activity; Recycled Video material; Misleading DoD Contract; Partners bought with cheap Warrants
+changequote(`«',`»')
+define(«thequote», dnl
+«Scarce Flight Activity; Recycled Video material; Misleading DoD Contract; Partners bought with cheap Warrants
 
     Archer Aviation Inc (ACHR) is an eVTOL company that is seeking to be a leader in urban air mobility. Brought public through a SPAC, we believe the company has made a series of misrepresentations the latest of which being a contract award from the DoD which led a 40% run up in the stock.
     The DoD contracts ACHR received is a noncompetitive award with indefinite quantity and indefinite delivery, meaning the revenue could also be minimal and is also capped at $1.3m total revenue in 2023.
@@ -21,7 +22,7 @@ define(`thequote', dnl
         Even if Archer successfully begins flying Midnight, the path to earning Midnight a Production Certificate required to commence commercial sales seems years away.
         Grizzly consulted with former FAA Certification experts to evaluate the ACHR’s Certification path ahead for its Midnight program, based upon accomplishments so far. The experts we spoke to offered their opinions that for Production Certification (the permit ACHR would need to begin mass-producing aircraft for commercial use), 2028 was a very optimistic estimate and it might well take longer.
     In summary we believe ACHR is another SPAC that achieved a ridiculous valuation through unfounded projections and what we see as clear misrepresentations. Our conclusion is that, as an investment, ACHR seems set up for a metaphoric crash landing.
-')dnl
+»)dnl
 dnl
-include(template.m4)
+include(«../template.m4»)
 
