@@ -24,5 +24,6 @@ define(«thequote», dnl
     In summary we believe ACHR is another SPAC that achieved a ridiculous valuation through unfounded projections and what we see as clear misrepresentations. Our conclusion is that, as an investment, ACHR seems set up for a metaphoric crash landing.
 »)dnl
 dnl
-include(«../template.m4»)
+changequote(«`», «'»)
+include(`../template.m4')
 
