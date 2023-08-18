@@ -1,1 +1,1 @@
-mdl -c mdl_config -g -i short
+mdl -c rules.config -g -i short
