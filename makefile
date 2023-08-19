@@ -1,35 +1,14 @@
+include ~/dev/scripts/implicit.makefile
 
-
-PANDOC_ARGS=--standalone $(EXTRA_ARGS) -f gfm
+# PANDOC_ARGS=--standalone $(EXTRA_ARGS) -f gfm
 # e.g. EXTRA_ARGS=-toc to produce a TOC
 
-PANDOC=pandoc $(PANDOC_ARGS)
+# PANDOC=pandoc $(PANDOC_ARGS)
 
-%.md : %.m4
-	m4 $< > $@
+mds = $(wildcard *.md)
 
-%.docx : %.md
-	$(PANDOC)   -t docx $< -o $@
+chks := $(mds:.md=.chk)
 
-%.odt : %.md
-	$(PANDOC) -t odt $< -o $@
+all : $(chks)
 
-%.html : %.md
-	$(PANDOC)  -t html $< -o $@
-
-# %.pdf : %.md
-#	$(PANDOC)  -t pdf $< -o $@
-
-%.tex : %.md
-	$(PANDOC)  $< -o $@
-# for some reason, if you put -t tex this fails. 
-
-%.pdf : %.yaml
-	mustache $< invoice.mustache | pandoc -f gfm -o $@
-
-# %.pdf : %.md
-#	$(PANDOC) $< -o $@
-
-%.pdf : %.tex
-	pdflatex $(<:.tex=)
-
+.PHONY : all
