@@ -10,7 +10,7 @@ tags: [potential/long, todo]
 
 # [Growing Visa](https://substack.com/app-link/post?publication_id=43559&post_id=99275441&utm_source=post-email-title&isFreemail=true&token=eyJ1c2VyX2lkIjoxMTAyMDI1LCJwb3N0X2lkIjo5OTI3NTQ0MSwiaWF0IjoxNjc0ODM5NTE2LCJleHAiOjE2Nzc0MzE1MTYsImlzcyI6InB1Yi00MzU1OSIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.RVciUfU8ya69hlkO2Wgya2lv8wP3xdGkrs8uH7MUalA "Click to open https://substack.com/app-link/post?publication_id=43559&post_id=99275441&utm_source=post-email-title&isFreemail=true&token=eyJ1c2VyX2lkI…")
 
-### Plus: Charles Schwab, Equity Research, Railsr
+## Plus: Charles Schwab, Equity Research, Railsr
 
 [MARC RUBINSTEIN](https://substack.com/redirect/e5d3a246-f594-4def-8092-44e203ce993e?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/e5d3a246-f594-4def-8092-44e203ce993e?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98")
 

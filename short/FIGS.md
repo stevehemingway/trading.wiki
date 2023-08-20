@@ -5,7 +5,7 @@ tags: [analyst/Spruce-Point, source/bear-cave, potential/short]
 
 From The Bear Cave:
 
-### _**New Activist Reports**_
+## _**New Activist Reports**_
 
 Spruce Point Capital [published](https://substack.com/redirect/979c331f-51cd-4060-b38b-84fc62b826fb?r=nmbt "https://substack.com/redirect/979c331f-51cd-4060-b38b-84fc62b826fb?r=nmbt") on **Figs Inc** (NYSE: FIGS — $1.99 billion), a company that makes fashionable medical scrubs. In its 113-slide report, Spruce Point alleged the company has “a pattern of exaggerating key business and financial claims.” For example, the company claims to have a ~$12 billion total addressable market, but Spruce Point estimates its total addressable market is only ~$5 billion. Spruce Point also said it “believes FIGS was a COVID-19 beneficiary that will fail to sustain momentum due to demand normalization and increasing competition.” In addition, Spruce Point published concerning comments by former Figs Inc employees:
 

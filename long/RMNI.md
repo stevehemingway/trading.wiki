@@ -1,13 +1,16 @@
 ---
 tags: [potential/long, analyst/rogue-funds, thesis/undervalued, thesis/misunderstood]
 ---
+
+# Rimini Street
+
 [![Rogue Funds](https://images.squarespace-cdn.com/content/v1/63ea7c750528e32fcc1f1305/113603fa-525c-46ae-9ae5-9af1232f0bca/Rogue+Funds%2C+LLC+White+Background.png)](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.rogue-funds.com%2F%3Fss_source%3Dsscampaigns%26ss_campaign_id%3D6423091bbe7c913fff2b3fbc%26ss_email_id%3D642314058281cc45fdf75ddd%26ss_campaign_name%3DRimini%2BStreet%253A%2BA%2BRecession%2BHedge%2Bwith%2BIncredible%2BUpside%2B%2528Part%2B1%2529%26ss_campaign_sent_date%3D2023-03-28T16%253A21%253A56Z&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=vymfPLChK3JYSt2OTfYbtRHSn6A%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.rogue-funds.com%2F%3Fss_source%3Dsscampaigns%2…")
 
 ## Rimini Street: A Recession Hedge with Incredible Upside (Part 1)
 
 Jacob Rowe — March 28, 2023
 
-#### **_Don’t Forget to Subscribe by Scrolling to the Bottom of this Article_**
+### **_Don’t Forget to Subscribe by Scrolling to the Bottom of this Article_**
 
 Today, I am going to discuss one of the most interesting stocks I have looked at in a while. When I am investing, I try to identify multi-baggers that have a lot of potential and limited downside. My preferred way of investing is trying to find companies who have a lot of operating leverage they can capitalize on with a well invested management team. I think Rimini meets these all of these standards perfectly. It was originally going to be one part, but I didn’t take into account how much I like to write and so I am turning this into a 2-part analysis. This first part will be summarizing and analyzing the company as a whole while discussing the downside in the investment. The next part will discuss the upside, plans for the future, and valuation.
 

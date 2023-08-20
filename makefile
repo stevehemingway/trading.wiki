@@ -7,7 +7,7 @@ include ~/dev/scripts/implicit.makefile
 
 mds = $(wildcard *.md)
 
-chks := $(mds:.md=.chk)
+chks := $(patsubst %.md,.%.chk,$(mds))
 
 all : $(chks)
 

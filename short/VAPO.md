@@ -1,6 +1,9 @@
 ---
 tags: [potential/short, analyst/white-diamond-research]
 ---
+
+# Vapotherm Inc.
+
 [![White Diamond Research](https://whitediamondresearch.com/wp-content/uploads/2019/08/final_1logo.png)](https://whitediamondresearch.com/)
 
 - 
@@ -142,7 +145,7 @@ On 2/12/21, the HVT 2.0 [received](https://www.fda.gov/medical-devices/coronavir
 
 VAPO’s product has failed to bring the company any meaningful profits. This was apparent during Covid times, when despite a large increase in revenue, its losses continued to be over $20M per quarter. Now that Covid is no longer a pandemic, VAPO is in a much worse position. On top of that, its debt load has more than doubled, and its interest rate has increased. Restructuring actions like moving its manufacturing to Mexico and discontinuing its failed business segments doesn’t solve the underlying issues facing the company. Its product isn’t needed and isn’t proven to be a significant improvement over cheap oxygen masks. The company has been an inevitable failure from day one. Now that the company has been unable to raise capital and its market cap is below $50M, it’s only a matter of waiting for about a month for the company to run out of cash and either do a huge, dilutive equity raise or file for bankruptcy.
 
-##### Share this entry
+## Share this entry
 
 -   [](https://www.facebook.com/sharer.php?u=https://whitediamondresearch.com/archive/vapo-likely-facing-imminent-bankruptcy/&t=VAPO%20Likely%20Facing%20Imminent%20Bankruptcy)
 -   [](https://twitter.com/share?text=VAPO%20Likely%20Facing%20Imminent%20Bankruptcy&url=https://whitediamondresearch.com/?p=2827)

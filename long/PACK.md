@@ -4,7 +4,7 @@ tags: [potential/long]
 
 # Ranpack
 
-# Ranpak Holdings: The Case For A Busted Pandemic Winner
+## Ranpak Holdings: The Case For A Busted Pandemic Winner
 
 ### A stunning round-trip might have gone a bit too far.
 
