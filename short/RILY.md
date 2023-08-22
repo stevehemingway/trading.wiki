@@ -1,5 +1,5 @@
 ---
-tags: [analyst/wolfpack-research, potential/short, thesis/bad-lending]
+tags: [analyst/wolfpack-research, potential/short, thesis/bad-lending, analyst/friendly-bear]
 ---
 # Riley Financial
 > "B. Riley is overleveraged to low quality assets and staring down the
@@ -9,3 +9,5 @@ tags: [analyst/wolfpack-research, potential/short, thesis/bad-lending]
 
 
 Follow-up (22 Feb 22): https://wolfpackresearch.com/research/rily2/
+
+Follow-up 22 Aug 23: Friendly Bear puts out a sell note: https://friendlybearresearch.com/2023/08/21/b-riley-bebe-dont-hurt-me-no-more/?subscribe=already#subscribe-blog-blog_subscription-8
