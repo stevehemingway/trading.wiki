@@ -17,3 +17,9 @@ tags:
 
 Palantir is picking up a lot of business from governments that are terminally hopeless at IT development, so I am not sure this is safe to short.
 I think that the political alignment of Thiel might compromise the ability of Palantir to get contracts with mainstream governments.
+
+SA article: [here](https://seekingalpha.com/article/4629846-palantir-ai-is-eating-the-world). 
+The article is fairly positive, but the comments point out how insanely expensive this stock is. P/S is 20; P/E is 66. It'll need a hell of a lot of growth to justify those. It has a dumb customer (the DoD) but AMZN etc. all want to supply the military and have a lot of compute power. The article sort of argues that Palantir is uniquely positioned to apply AI because it has the perfect data access. Hard to prove, really.
+
+
+
