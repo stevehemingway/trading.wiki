@@ -1,8 +1,21 @@
-include(`setup.m4')dnl
-dnl #theworks(`fraud',`dorsey',`CFO will no longer serve after seven months',`Canoo',`EV')
+dnl divert(`2')
 changequote(`{',`}')
-theworks({economics},{blind squirrel},
-{So far so good. $DASH is a case study in the excesses of ‘sending money to Planet Palo Alto’ that has taken place since the 2008 financial crisis. The trouble is that we are no longer trading our grandfather’s stock market.
+changecom({/*},{*/})dnl (default is '#')
+define({theworks},{
+divert({1})---
+tags:
+  - thesis/$1
+  - sector/$5
+  - analyst/$2
+...undivert({1})
+
+# $4
+
+<blockquote>
+$3
+</blockquote>})
+
+define({quote},{So far so good. $DASH is a case study in the excesses of ‘sending money to Planet Palo Alto’ that has taken place since the 2008 financial crisis. The trouble is that we are no longer trading our grandfather’s stock market.
 
 Identifying bad, overvalued companies with rapacious executive compensation plans is no longer enough. In the age of the meme stock, short selling has become a very different game. This is not a wistful obituary to Melvin Capital, and I will spare you the lecture on the benefits that the short selling community have delivered to overall market health. Listen to the best in the game, Jim Chanos -- slayer of Enron -- on that topic.
 
@@ -15,5 +28,6 @@ Professional traders constantly monitor situations, where short sellers can get 
     The well understood hedging requirements of listed option dealers.
 
 -- [substack post](https://www.blindsquirrelmacro.com/p/the-end-of-the-dash-for-trash)
-}, {DoorDash}, {Communication Services})
+})
+theworks({economics},{blind-squirrel},quote, {DoorDash}, {Communication Services})
 
