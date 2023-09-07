@@ -13,5 +13,6 @@ tags:
 
 <blockquote>
 $3
-</blockquote>})
+</blockquote>
+[More ...]($6)})
 
