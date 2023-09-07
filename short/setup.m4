@@ -1,18 +1,19 @@
-dnl divert(`2')
-changequote(`{',`}')
+divert(`-1')
+changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{
-divert({1})---
+divert(0)---
 tags:
   - thesis/$1
   - sector/$5
   - analyst/$2
-...undivert({1})
+...
 
 # $4
 
 <blockquote>
+<pre>
 $3
+</pre>
 </blockquote>
 [More ...]($6)})
-
