@@ -5,8 +5,8 @@ define({theworks},{
 divert(0)---
 tags:
   - thesis/$1
-  - sector/$5
   - analyst/$2
+  - sector/$5
 ...
 
 # $4
