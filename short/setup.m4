@@ -2,9 +2,9 @@ divert(`-1')
 # 1 - thesis
 # 2 - analyst
 # 3 - quote
-# 4 - company name
+# 4 - company full name
 # 5 - sector
-# 6 - url for further info
+# 6 - url
 changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{

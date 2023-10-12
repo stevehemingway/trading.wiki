@@ -1,12 +1,14 @@
-sources = $(wildcard *.m4)
-targets = $(patsubst %.m4,%.md,$(sources))
+include ~/development/scripts/implicit.makefile
 
-%.md : %.m4
-	m4 $< >$@
+# PANDOC_ARGS=--standalone $(EXTRA_ARGS) -f gfm
+# e.g. EXTRA_ARGS=-toc to produce a TOC
 
-test: 
-	echo $(sources:.m)
+# PANDOC=pandoc $(PANDOC_ARGS)
 
-all: $(targets)
+mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
+
+chks := $(patsubst %.md,.%.chk,$(mds))
+
+all : $(chks)
 
 .PHONY : all

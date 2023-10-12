@@ -32,3 +32,10 @@ New research:
 https://viceroyresearch.org/2023/02/15/mpw-case-study-tenet-florida-hospitals/
 
 ![tradingview one year](https://www.tradingview.com/x/5e12PAFv/)
+
+
+## Update Oct 2023
+
+<blockquote>
+Viceroy Research published an update on Medical Properties Trust (NYSE: MPW — $3.26 billion), a Birmingham-based REIT that owns hospitals typically in long-term sale-leaseback transactions. Viceroy alleged that Infracore, a Medical Properties Trust unconsolidated joint venture, “has round tripped substantially all revenues [for] tenant and related party, Swiss Medical Network.” In essence, Viceroy alleged that the Medical Properties Trust hospital tenant is in distress and can only make rent payments after receiving loans and “cash pooling arrangements” from the Medical Properties Trust joint venture.
+</blockquote>
