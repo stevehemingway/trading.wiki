@@ -1,8 +1,14 @@
 divert(`-1')
+# 1 - thesis
+# 2 - analyst
+# 3 - quote
+# 4 - company name
+# 5 - sector
+# 6 - url for further info
 changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{
-divert(0)---
+undivert---
 tags:
   - thesis/$1
   - analyst/$2

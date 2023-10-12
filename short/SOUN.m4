@@ -9,5 +9,6 @@ Culper Research concluded,
 
 “In March 2023, multiple insiders instead set up stock sale plans, and have collectively sold $11.5 million in stock, most of it since June. We're short and think shares are headed lower.”')dnl
 dnl
-include(template.m4)
 
+include(`setup.m4')
+theworks(thethesis,theanalyst,thequote,thecompany,thesector,theurl)
