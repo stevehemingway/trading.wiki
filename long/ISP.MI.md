@@ -8,7 +8,7 @@ This is an Italian bank.
 These banks were hated, but now have repaired their balance sheets, 
 and can return capital.
 
-There is a detailed post about what's happeneing with interest rates, but I found the section on Italian banks most convincing.
+There is a detailed post about what's happening with interest rates, but I found the section on Italian banks most convincing.
 <https://www.sommacrostrategies.com/single-post/macro-commentary-trade-update>.
 
 Return on equity for Intesa Sanpaolo is 43%!. Price/cashflow-per-share is 7.73 times. 
