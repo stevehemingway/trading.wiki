@@ -20,3 +20,6 @@ tags: [potential/short,  source/Bear-Cave, analyst/culper-research, problem/unbo
 > 
 > 
 
+<blockquote>
+Rumble (NASDAQ: RUM — $1.46 billion) describes itself as “a high-growth neutral video platform designed to be immune to cancel culture.” Rumble is functionally equivalent to a conservative YouTube with stars ranging from Alex Jones to Andrew Tate, many of whom are paid millions to post on the platform. The company now faces a number of headwinds including a shrinking set of users, accelerating losses, continued trouble expanding into mainstream content, a lock-up expiration, legal issues for its major stars, newfound competition from Twitter (now X), and an exodus of advertisers. In sum, The Bear Cave believes Rumble is a business model that simply doesn’t work.
+</blockquote>

@@ -12,3 +12,5 @@ chks := $(patsubst %.md,.%.chk,$(mds))
 all : $(chks)
 
 .PHONY : all
+
+.PRECIOUS: $(mds) 
