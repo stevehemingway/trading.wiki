@@ -8,7 +8,7 @@ divert(`-1')
 changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{
-undivert---
+divert({0})---
 tags:
   - thesis/$1
   - analyst/$2
