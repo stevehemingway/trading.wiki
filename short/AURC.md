@@ -1,17 +1,15 @@
-
-
 ---
 tags:
   - thesis/dilution
   - analyst/guasty-winds
-  - sector/mortgages
+  - sector/Aurora Acquisition Corp
 ...
 
-# Aurora Acquisition Corp
+# the SPAC that will be bringing Better.com to market next week. I think the fair value of the company is ~81 cents - it is currently trading at .
 
 <blockquote>
 <pre>
-I am short AURC
+I am short AURC (Aurora Acquisition Corp)
 </pre>
 </blockquote>
-[More ...](`https://guastywinds.substack.com/p/short-idea-aurc-us-better-mortgage')
+[More ...](mortgages)
