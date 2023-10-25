@@ -15,7 +15,7 @@ tags:
   - sector/$5
 ...
 
-# $4
+# $4 (patsubst(__file__,{\.m4$}))
 
 <blockquote>
 <pre>

@@ -1,3 +1,1 @@
-define(`s',`thisfile.md')
-
-patsubst(s,`\.md$')
+patsubst(__file__,`\.m4$')
