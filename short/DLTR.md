@@ -1,10 +1,40 @@
 <<<<<<< HEAD
+---
+tags:
+  - thesis/notsure
+  - analyst/me
+  - sector/retail
+...
 
-theworks(notsure,me,{nope},Dollar Tree, retail,)
+# Dollar Tree (DLTR)
+
+<blockquote>
+<pre>
+nope
+</pre>
+</blockquote>
+[More ...]()
 
 
-theworks(thesis,analyst,{quote},company name,sector,{https://report-url})
+
+---
+tags:
+  - thesis/thesis
+  - analyst/analyst
+  - sector/sector
+...
+
+# company name (DLTR)
+
+<blockquote>
+<pre>
+quote
+</pre>
+</blockquote>
+[More ...](https://report-url)
 =======
+
+
 ---
 tags:
   - thesis/notsure
