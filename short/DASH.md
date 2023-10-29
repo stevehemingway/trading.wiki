@@ -1,15 +1,4 @@
----
-tags:
-  - thesis/economics
-  - analyst/blind-squirrel
-  - sector/Communication Services
-...
-
-# DoorDash
-
-<blockquote>
-<pre>
-
+theworks({economics},{blind-squirrel},{
 So far so good. $DASH is a case study in the excesses of ‘sending money to Planet Palo Alto’ that has taken place since the 2008 financial crisis. The trouble is that we are no longer trading our grandfather’s stock market.
 
 Identifying bad, overvalued companies with rapacious executive compensation plans is no longer enough. In the age of the meme stock, short selling has become a very different game. This is not a wistful obituary to Melvin Capital, and I will spare you the lecture on the benefits that the short selling community have delivered to overall market health. Listen to the best in the game, Jim Chanos ( slayer of Enron ) on that topic.
@@ -23,8 +12,5 @@ Professional traders constantly monitor situations, where short sellers can get 
     The well understood hedging requirements of listed option dealers.
 
 -- [substack post](https://www.blindsquirrelmacro.com/p/the-end-of-the-dash-for-trash)
-
-</pre>
-</blockquote>
-[More ...]()
+}, {DoorDash}, {Communication Services})
 

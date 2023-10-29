@@ -1,15 +1,6 @@
----
-tags:
-  - thesis/product
-  - analyst/culper-research
-  - sector/Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition
-...
 
-# an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically
+theworks(product,culper-research,Culper Research published on SoundHound AI (NASDAQ: SOUN —  million), an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically, Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition, multiple customers have complained the company’s speech recognition technology gets orders wrong, and “it was easier to cancel our order, back up, and go inside.”
 
-<blockquote>
-<pre>
-Culper Research published on SoundHound AI (NASDAQ: SOUN —  million)
-</pre>
-</blockquote>
-[More ...](multiple customers have complained the company’s speech recognition technology gets orders wrong)
+Culper Research concluded,
+
+“In March 2023, multiple insiders instead set up stock sale plans, and have collectively sold .5 million in stock, most of it since June. Were short and think shares are headed lower.”',Soundhound AI,AI,{https://img1.wsimg.com/blobby/go/cc91fda7-4669-4d1b-81ce-a0b8d77f25ab/downloads/Culper_SOUN_7-27-2023.pdf?ver=1694692593896})

@@ -1,16 +1,2 @@
----
-tags:
-  - thesis/`fraud'
-  - analyst/`dorsey'
-  - sector/`EV'
-...
-
-# `Canoo'
-
-<blockquote>
-<pre>
-`CFO will no longer serve after seven months'
-</pre>
-</blockquote>
-[More ...]()
+theworks(fraud,dorsey,CFO will no longer serve after seven months,Canoo,EV)
 

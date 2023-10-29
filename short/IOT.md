@@ -1,15 +1,1 @@
----
-tags:
-  - thesis/fraud
-  - analyst/spruce-point-capital
-  - sector/IT-hardware
-...
-
-# Samsara Inc.
-
-<blockquote>
-<pre>
-Reveals That Samsara’s Aggressive Accounting Policies Defer Expenses into Future Periods and Have Resulted in Material Overstatement of Gross and EBITDA Margins by an Estimated 664bps and 1,176bps, Respectively
-</pre>
-</blockquote>
-[More ...](https://www.sprucepointcap.com/samsara-inc/)
+theworks(fraud,spruce-point-capital,{Reveals That Samsara’s Aggressive Accounting Policies Defer Expenses into Future Periods and Have Resulted in Material Overstatement of Gross and EBITDA Margins by an Estimated 664bps and 1,176bps, Respectively},Samsara Inc.,IT-hardware,{https://www.sprucepointcap.com/samsara-inc/})
