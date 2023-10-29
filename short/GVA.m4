@@ -1,4 +1,4 @@
-include(`setup.m4')dnl
+include(`../setup.m4')dnl
 theworks(fraud,glasshouse-research,{GVA is significantly behind on many construction projects, well
 beyond what they detail on recent call.
 2. GVA has prematurely recognized revenue on material projects without

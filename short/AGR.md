@@ -1,2 +1,15 @@
+---
+tags:
+  - thesis/resignations
+  - analyst/bear-cave
+  - sector/electricity
+...
 
-theworks(resignations, bear-cave, , Avangrid, electricity,)
+# Avangrid (AGR)
+
+<blockquote>
+<pre>
+
+</pre>
+</blockquote>
+[More ...]()
