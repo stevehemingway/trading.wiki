@@ -1,0 +1,2 @@
+include(`../setup.m4')dnl
+theworks(aggressive-accounting,df-research,{For example, DF Research noted that a key investment in utility infrastructure provider BUUK Infrastructure is carried at a $1.2 billion value by Brookfield, when in reality the equity may be worthless because the company produces minimal free cash flow.},Brookfield Infrastructure Partners, infrastructure,{https://dfresearch.substack.com/p/dfr-is-short-brookfield-infrastructure})
