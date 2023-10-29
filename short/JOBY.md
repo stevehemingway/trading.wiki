@@ -5,7 +5,7 @@ tags:
   - sector/aviation
 ...
 
-# Joby Aviation
+# Joby Aviation (JOBY)
 
 <blockquote>
 <pre>

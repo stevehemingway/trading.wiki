@@ -5,7 +5,7 @@ tags:
   - sector/`EV'
 ...
 
-# `Canoo'
+# `Canoo' (GOEV)
 
 <blockquote>
 <pre>

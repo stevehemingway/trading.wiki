@@ -5,7 +5,7 @@ tags:
   - sector/Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition
 ...
 
-# an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically
+# an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically (SOUN)
 
 <blockquote>
 <pre>

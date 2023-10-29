@@ -5,7 +5,7 @@ tags:
   - sector/construction
 ...
 
-# Granite Construction
+# Granite Construction (GVA)
 
 <blockquote>
 <pre>

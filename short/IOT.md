@@ -5,7 +5,7 @@ tags:
   - sector/IT-hardware
 ...
 
-# Samsara Inc.
+# Samsara Inc. (IOT)
 
 <blockquote>
 <pre>

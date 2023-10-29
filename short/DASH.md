@@ -5,7 +5,7 @@ tags:
   - sector/Communication Services
 ...
 
-# DoorDash
+# DoorDash (DASH)
 
 <blockquote>
 <pre>

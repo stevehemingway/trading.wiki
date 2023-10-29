@@ -5,7 +5,7 @@ tags:
   - sector/pest-control
 ...
 
-# Rollins Inc.
+# Rollins Inc. (ROL)
 
 <blockquote>
 <pre>

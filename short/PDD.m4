@@ -1,4 +1,4 @@
-include(`setup.m4')dnl
+include(`../setup.m4')dnl
 theworks({spyware},{grizzlyreports},{dnl
 TEMU app software has the full array of characteristics of the most aggressive forms of malware /spyware.
 The app has hidden functions that allow for extensive data exfiltration unbeknown to users, potentially giving bad actors full access to almost all data on customers’ mobile devices.

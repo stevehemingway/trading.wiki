@@ -5,7 +5,7 @@ tags:
   - sector/https://twitter.com/CitronResearch/status/1714277628914569539
 ...
 
-# education
+# education (LOPE)
 
 <blockquote>
 <pre>

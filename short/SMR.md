@@ -5,7 +5,7 @@ tags:
   - sector/generation
 ...
 
-# NuScale Power
+# NuScale Power (SMR)
 
 <blockquote>
 <pre>

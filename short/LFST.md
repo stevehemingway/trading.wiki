@@ -5,7 +5,7 @@ tags:
   - sector/health
 ...
 
-# LifeStance Health
+# LifeStance Health (LFST)
 
 <blockquote>
 <pre>

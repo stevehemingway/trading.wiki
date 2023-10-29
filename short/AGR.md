@@ -5,7 +5,7 @@ tags:
   - sector/electricity
 ...
 
-# Avangrid
+# Avangrid (AGR)
 
 <blockquote>
 <pre>

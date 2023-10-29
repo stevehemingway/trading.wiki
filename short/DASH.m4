@@ -1,4 +1,4 @@
-include(`setup.m4')dnl
+include(`../setup.m4')dnl
 theworks({economics},{blind-squirrel},{
 So far so good. $DASH is a case study in the excesses of ‘sending money to Planet Palo Alto’ that has taken place since the 2008 financial crisis. The trouble is that we are no longer trading our grandfather’s stock market.
 

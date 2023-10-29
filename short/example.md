@@ -5,7 +5,7 @@ tags:
   - sector/sector
 ...
 
-# company name
+# company name (example)
 
 <blockquote>
 <pre>

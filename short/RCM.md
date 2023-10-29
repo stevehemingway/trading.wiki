@@ -5,7 +5,7 @@ tags:
   - sector/health-admin
 ...
 
-# R1 RCM
+# R1 RCM (RCM)
 
 <blockquote>
 <pre>

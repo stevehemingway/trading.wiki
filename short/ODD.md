@@ -5,7 +5,7 @@ tags:
   - sector/advertising
 ...
 
-# Oddity
+# Oddity (ODD)
 
 <blockquote>
 <pre>

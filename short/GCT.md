@@ -5,7 +5,7 @@ tags:
   - sector/IT
 ...
 
-# GigaCloud Technology
+# GigaCloud Technology (GCT)
 
 <blockquote>
 <pre>

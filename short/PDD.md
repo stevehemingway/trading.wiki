@@ -5,7 +5,7 @@ tags:
   - sector/Chinese listing
 ...
 
-# PDD Holdings
+# PDD Holdings (PDD)
 
 <blockquote>
 <pre>

@@ -5,7 +5,7 @@ tags:
   - sector/finance
 ...
 
-# Upstart Holdings
+# Upstart Holdings (UPST)
 
 <blockquote>
 <pre>
