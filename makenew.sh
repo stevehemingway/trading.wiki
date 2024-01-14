@@ -1,10 +1,12 @@
-#!/bin/sh
-#
-#
-if [ $# -lt 2 ]
+#!/bin/bash
+
+if [ $# -lt 1 ]
 then
-	echo "$0 subdirectory (e.g. short) ticker (e.g. AAPL)"
+	echo "$0 ticker (e.g. AAPL)"
 else
-	cp example.m4 "$1"/"$2".m4
+	cat <<-"eol"  >"$1.m4"
+	include(`../setup.m4')dnl
+	theworks(thesis,analyst,{quote},company name,sector,{https://report-url})
+eol
 fi
 
