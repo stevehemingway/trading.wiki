@@ -14,3 +14,5 @@ Muddy Waters is short the credit of CPI Property Group ("CPI PG"). We conclude t
 </blockquote>
 
 [More ...](https://www.muddywatersresearch.com/research/cpipgr/mw-short-credit-cpipgr/)
+
+Muddy waters is short the credit of the group. See [this](https://www.muddywatersresearch.com/research/cpipgr/part-2/).
