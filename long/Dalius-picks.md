@@ -8,6 +8,3 @@ SOCI,https://t.co/zp2cPVAivM
 ARIS,https://t.co/o1wjd9BfsZ
 ALOT,https://t.co/44r4DsCVdC
 DSGR,https://t.co/z0AzsnbZj4
-
-
-
