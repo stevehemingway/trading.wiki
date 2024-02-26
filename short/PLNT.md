@@ -1,4 +1,22 @@
 ---
+tags:
+  - thesis/fraud
+  - analyst/dorsey
+  - sector/leisure
+...
+
+# Planet Fitness (PLNT)
+
+<blockquote>
+<pre>
+quote
+</pre>
+</blockquote>
+
+[More ...](https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt)
+
+
+---
 tags: [potential/short]
 ...
 # Planet Fitness
