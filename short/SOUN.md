@@ -1,7 +1,7 @@
 ---
 tags:
-  - thesis/product
-  - analyst/culper-research
+  - thesis/thethesis
+  - analyst/culper-research and capybara-research
   - sector/Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition
 ...
 
@@ -12,4 +12,7 @@ tags:
 Culper Research published on SoundHound AI (NASDAQ: SOUN —  million)
 </pre>
 </blockquote>
+
 [More ...](multiple customers have complained the company’s speech recognition technology gets orders wrong)
+
+Capybara Research published on SoundHound AI (NASDAQ: SOUN — $1.54 billion), an AI-powered speech recognition company. Capybara raised concerns about erroneous media reporting about a “recent” investment from Nvidia that was actually made in 2017 and noted that the company’s AI-powered music detection app ranks far below competitors. In addition, Capybara predicted the company had “a mere 15 months of operational cash left.”
