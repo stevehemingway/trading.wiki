@@ -1,1 +1,1 @@
-theworks(thesis,analyst,{quote},company name,sector,{https://report-url})
+theworks(thesis,analyst,{quote},Himalaya Shipping,sector,{https://report-url})
