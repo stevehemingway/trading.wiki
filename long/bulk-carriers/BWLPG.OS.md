@@ -1,1 +1,16 @@
-theworks(thesis,analyst,{oslo},BW LPG Limited,shipping,{https://report-url})
+---
+tags:
+  - thesis/thesis
+  - analyst/analyst
+  - sector/shipping
+...
+
+# BW LPG Limited (BWLPG.OS)
+
+<blockquote>
+<pre>
+oslo
+</pre>
+</blockquote>
+
+[More ...](https://report-url)

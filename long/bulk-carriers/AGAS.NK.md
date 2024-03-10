@@ -1,1 +1,16 @@
-theworks(thesis,analyst,{quote},Avance Gas Holdings Ltd.,sector,{https://report-url})
+---
+tags:
+  - thesis/thesis
+  - analyst/analyst
+  - sector/shipping
+...
+
+# Avance Gas Holdings Ltd. (AGAS.NK)
+
+<blockquote>
+<pre>
+quote
+</pre>
+</blockquote>
+
+[More ...](https://report-url)
