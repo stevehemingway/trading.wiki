@@ -1,7 +1,7 @@
 ---
 tags:
   - thesis/fraud
-  - analyst/NINGI-research
+  - analyst/NINGI-research; viceroy-research
   - sector/forestry
 ...
 
