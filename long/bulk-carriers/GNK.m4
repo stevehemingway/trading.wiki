@@ -1,2 +1,2 @@
 include(`../setup.m4')dnl
-theworks(thesis,analyst,{quote},company name,sector,{https://report-url})
+theworks(thesis,analyst,{quote},Genco Shipping and Trading Co. Limited,shipping,{https://report-url})

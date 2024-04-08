@@ -14,3 +14,9 @@ Gotham City Research published on Grifols (NASDAQ: GRFS — $5.96 billion), a Sp
 </blockquote>
 
 [More ...](https://www.gothamcityresearch.com/post/grifols-sa-scranton-and-the-undisclosed-debts)
+
+## 2024-3-10 Update from Gotham City
+
+> Gotham City Research published an update on Grifols (NASDAQ: GRFS — $5.77 billion), a Spanish pharmaceutical company. The update focuses on a roughly $300 million loan between Grifols and a related party classified vaguely as “other financial assets with other related parties.”
+
+[Link.](https://www.gothamcityresearch.com/post/grifols-sa-how-an-advance-payment-becomes-a-loan-part-i)
