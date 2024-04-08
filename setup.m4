@@ -5,6 +5,7 @@ divert(`-1')
 # 4 - company full name
 # 5 - sector
 # 6 - url
+define(`get_date', `esyscmd(date +%Y-%m-%d)dnl')dnl
 changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{
@@ -23,4 +24,9 @@ $3
 </pre>
 </blockquote>
 
-[More ...]($6)})
+[More ...]($6)
+latest change: get_date.})
+
+
+
+

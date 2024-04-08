@@ -14,3 +14,5 @@ quote
 </blockquote>
 
 [More ...](https://www.yetanothervalueblog.com/p/bank-opportunity-costs-forgoing-buybacks?r=nmbt&utm_campaign=post&utm_medium=web)
+
+fairly dismal performance.
