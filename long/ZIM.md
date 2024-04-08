@@ -76,3 +76,8 @@ tags: [potential/long, technicals, thesis/growth]
 |SMA200             |-48.75%                              |
 |Volume             |3,875,437                            |
 |Change             |-3.18%                               |
+
+
+ZIM has done nothing but disappoint over two years. 
+2024-4-8
+

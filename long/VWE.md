@@ -23,3 +23,6 @@ Indeed, VWE has probably the most potential for downside of any stock we???ve re
 +business, VWE has probably the highest potential rewards of any stock we???ve recommended as well.
 Introducing Vintage Wine Estates
 
+Update April 2024
+
+Basically gone to zero.
