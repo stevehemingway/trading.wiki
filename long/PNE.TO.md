@@ -1,2 +1,17 @@
-include(`../setup.m4')dnl
-theworks(value,??,{quote},Pine Cliff Energy Ltd.,energy,{https://report-url})
+---
+tags:
+  - thesis/value
+  - analyst/??
+  - sector/energy
+...
+
+# Pine Cliff Energy Ltd. (PNE.TO)
+
+<blockquote>
+<pre>
+quote
+</pre>
+</blockquote>
+
+[More ...](https://report-url)
+latest change: 2024-04-08
