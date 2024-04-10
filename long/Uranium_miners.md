@@ -18,7 +18,7 @@
 - Bannerman
 - Denison Mines
 - Fission Uranium
-- NextGen
+- NexGen
 
 via @mineralstocks on Twitter.
 
