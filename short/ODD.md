@@ -31,4 +31,5 @@ The Bear Cave thinks not.
 In reality, The Bear Cave believes Oddity is a glorified Instagram and Facebook advertiser that has widespread consumer and employee complaints and is endorsed by a firm with a history of public market duds. Let’s dig in.
 </pre>
 </blockquote>
+
 [More ...](https://thebearcave.substack.com/p/problems-at-oddity-tech-odd)
