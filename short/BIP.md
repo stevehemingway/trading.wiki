@@ -14,3 +14,6 @@ For example, DF Research noted that a key investment in utility infrastructure p
 </blockquote>
 
 [More ...](https://dfresearch.substack.com/p/dfr-is-short-brookfield-infrastructure)
+latest change: 2024-04-17
+
+[A further research note](https://substack.com/redirect/38cecdb3-e30c-4029-9a4c-914b7cb3c6a8?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98).
