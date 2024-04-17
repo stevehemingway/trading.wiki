@@ -12,6 +12,7 @@ tags:
 
 </pre>
 </blockquote>
+
 [More ...]()
 
 "“Insiders have dumped $52M in stock in the past year and an astounding $375M since early 2020, both in open market sales and 10b5-1 plans. We think there will be little left of XPEL as investors realize its Tesla and entrotech engines have both flamed out.”"

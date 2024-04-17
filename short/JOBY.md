@@ -13,4 +13,5 @@ tags:
 '“Tesla meets Uber in the sky… [with] some of the most egregious guidance of any SPAC we have seen.”'
 </pre>
 </blockquote>
+
 [More ...](https://twitter.com/KerrisdaleCap/status/1711725862196805928)

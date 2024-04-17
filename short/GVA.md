@@ -18,4 +18,5 @@ due to low-quality revenue projects contradicting management’s
 recent statements.
 </pre>
 </blockquote>
+
 [More ...](https://www.glasshouseresearch.com/uploads/8/9/6/9/89690703/gva_final.pdf)
