@@ -7,3 +7,7 @@ NINGI Research [published](https://substack.com/redirect/d530b178-142a-4198-915
 > “Most of Arbor’s peers trade at a discount to book value. Arbor trades at 1.2x of common book value per share. We think, ABR's stock is significantly overvalued and median downside is 55%.”
 
 https://viceroyresearch.org/2024/02/21/arbor-realty-trust-baloney-with-a-side-of-flimflam/?ct=t(EMAIL_CAMPAIGN_9_26_2023_15_9_COPY_02)&mc_cid=bbb2260385&mc_eid=635208a0c1
+
+## Update on 18 April 2024
+
+<https://viceroyresearch.org/2024/04/17/arbor-april-clo-update/>
