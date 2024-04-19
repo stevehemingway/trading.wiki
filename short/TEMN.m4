@@ -5,3 +5,7 @@ These aggressive accounting practices seemed to be an open secret among many of 
 In October 2021, Temenos announced a strategic partnership with fintech Mbanq to “accelerate banking-as-a-service adoption across the US,” its key strategic market. According to a former Temenos executive, the deal involved Mbanq purchasing $20 million in software and services from Temenos.},Temenos,software,{https://hindenburgresearch.com/temenos/})
 
 Note: not tradeable on IG.
+
+## Update 2024-4-19
+#
+<https://hindenburgresearch.com/temenos-response/>
