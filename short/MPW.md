@@ -14,6 +14,7 @@ Aggressive healthcare property roll-up caters almost exclusively to distressed t
 </blockquote>
 
 [More ...](https://viceroyresearch.org/2023/12/06/mpw-viceroys-briefing-on-discovery-issues/)
+latest change: 2024-04-19
 
 Aggressive healthcare property roll-up caters almost exclusively to distressed tenants. Rent is round-tripped via “fake” purchases of massively inflated assets. The fat lady is singing.
 
@@ -51,3 +52,5 @@ https://viceroyresearch.org/2023/02/15/mpw-case-study-tenet-florida-hospitals/
 <blockquote>
 Viceroy Research published an update on Medical Properties Trust (NYSE: MPW — $3.26 billion), a Birmingham-based REIT that owns hospitals typically in long-term sale-leaseback transactions. Viceroy alleged that Infracore, a Medical Properties Trust unconsolidated joint venture, “has round tripped substantially all revenues [for] tenant and related party, Swiss Medical Network.” In essence, Viceroy alleged that the Medical Properties Trust hospital tenant is in distress and can only make rent payments after receiving loans and “cash pooling arrangements” from the Medical Properties Trust joint venture.
 </blockquote>
+
+New research, April 2024: https://viceroyresearch.org/2024/04/02/mpw-cerberus-letter-to-congress/.

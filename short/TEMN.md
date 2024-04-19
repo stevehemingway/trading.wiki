@@ -17,5 +17,10 @@ In October 2021, Temenos announced a strategic partnership with fintech Mbanq to
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/temenos/)
+latest change: 2024-04-19
 
 Note: not tradeable on IG.
+
+## Update 2024-4-19
+#
+<https://hindenburgresearch.com/temenos-response/>
