@@ -54,7 +54,7 @@ Not easy to trade. A pick of William Nutt (Nutstuff).
 > Stock Exchange Listing
 > The old logo of OJSC VimpelCom during NYSE listing in 1996-2010
 > 
-> VEON is listed on Nasdaq in New York and Euronext in Amsterdam. The company has thousands of shareholders from around the world.
+> VEON is listed on Nasdaq in New York and Euronext in Amsterdam. The company has thousands of shareholders from around the: world.
 > Company History
 > See also: Kyivstar
 > Alexander Izosimov was the CEO of VimpelCom Ltd. until May 2011
