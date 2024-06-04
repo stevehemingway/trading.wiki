@@ -11,3 +11,6 @@ https://viceroyresearch.org/2024/02/21/arbor-realty-trust-baloney-with-a-side-of
 ## Update on 18 April 2024
 
 <https://viceroyresearch.org/2024/04/17/arbor-april-clo-update/>
+
+
+<https://viceroyresearch.org/wp-content/uploads/2024/05/Arbor-Elevate-Case-Study.pdf>
