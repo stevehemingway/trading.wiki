@@ -1,7 +1,7 @@
 ---
 tags:
   - thesis/fraud
-  - analyst/fuzzy-panda-research
+  - analyst/fuzzy-panda-research, friendly-bear
   - sector/insurance
 ...
 
@@ -14,7 +14,12 @@ Short Globe Life (GL) - Executives Disregarded Wide-Spread “Insurance Fraud”
 </blockquote>
 
 [More ...](https://fuzzypandaresearch.com/globe-life-american-income-life-david-zophin-steve-greer/)
-latest change: 2024-05-08
+latest change: 2024-06-07
+
+## Update 24-06-07
+
+Bear Cave ran an article listing problems with Globe Life.
+
 
 ## Update: 30 April 2024
 

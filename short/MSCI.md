@@ -24,3 +24,6 @@ relative to any large cap global equity index. Our fair value target is 55% - 65
 </blockquote>
 
 [More ...](https://assets-global.website-files.com/64dd091f91b3ca8e6309dc0d/65a7d6951629623be5467a96_msci_research_thesis_1-17-2024.pdf)
+latest change: 2024-05-23
+
+[Page at Spruce Point website.](https://www.sprucepointcap.com/research/msci)
