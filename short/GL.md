@@ -1,7 +1,7 @@
 ---
 tags:
   - thesis/fraud
-  - analyst/fuzzy-panda-research, friendly-bear
+  - analyst/fuzzy-panda-research, friendly-bear, viceroy-research
   - sector/insurance
 ...
 
