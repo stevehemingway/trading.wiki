@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/dorsey
   - sector/leisure
-...
+---
 
 # Planet Fitness (PLNT)
 
