@@ -3,20 +3,12 @@
 # must be run via an interpreter in the conda env.
 #!/usr/bin/env python3
 import frontmatter
-import sys
-import io
+import argparse
+# import sys
+# import io
 import glob
 
-# post = frontmatter.load(sys.argv[1])
-
-##print(post)
-##
-##print(post.keys)
-##
-##print(post['tags'])
-##
-##print(post.metadata)
-
+"""
 def notused():
     if post.get('author') == None:
         post['author'] = "alex"
@@ -24,18 +16,17 @@ def notused():
         newfile = io.open(fname, 'w', encoding='utf8')
         frontmatter.dump(post, newfile)
         newfile.close()
-
+"""
 
 def main():
-    path = "*.md"        
-    if len(sys.argv) < 2:
-        print("usage: {} <tag to find> [directory]".format(sys.argv[0]))
-        exit()
-    if len(sys.argv) == 3:
-        path = sys.argv[2]+"/"+path
-    tag_to_find = sys.argv[1]
-    for fname in glob.glob(path):
-        # print(fname)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("extension", type=str, help="extension for filenames", default="md")
+    parser.add_argument("directory", type=str, help="directory to search", default=".")
+    args = parser.parse_args()
+    
+    for fname in glob.glob(f"{args.directory}/*.{args.extension}"):
+        print(fname)
+        input("hit enter")
         with io.open(fname, 'r') as f:
             # Parse file's front matter
             try:
@@ -47,4 +38,5 @@ def main():
             except: 
                 print("could not load frontmatter for {}".format(fname))
 
-main()
+if __name__ == "__main__":
+    main()
