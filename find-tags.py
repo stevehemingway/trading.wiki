@@ -5,7 +5,7 @@
 import frontmatter
 import argparse
 # import sys
-# import io
+import io
 import glob
 
 """
@@ -24,9 +24,11 @@ def main():
     parser.add_argument("directory", type=str, help="directory to search", default=".")
     args = parser.parse_args()
     
-    for fname in glob.glob(f"{args.directory}/*.{args.extension}"):
+    dirspec = (f"{args.directory}/*.{args.extension}")
+    print(f"looking in {dirspec}")
+    for fname in glob.glob(dirspec):
         print(fname)
-        input("hit enter")
+        #        input("hit enter")
         with io.open(fname, 'r') as f:
             # Parse file's front matter
             try:
