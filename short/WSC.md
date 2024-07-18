@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/df-research
   - sector/b-to-b
-...
+---
 
 # Willscot Inc. (WSC)
 

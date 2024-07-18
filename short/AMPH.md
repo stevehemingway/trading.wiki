@@ -3,7 +3,7 @@ tags:
   - thesis/competition
   - analyst/black-mamba-research
   - sector/pharma
-...
+---
 
 # Amphastar Pharma (AMPH)
 

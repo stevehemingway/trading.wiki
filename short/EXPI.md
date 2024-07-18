@@ -1,11 +1,9 @@
-<<<<<<< HEAD
-=======
 ---
 tags:
   - thesis/economics
   - analyst/edwin-dorsey
   - sector/real-estate-brokerages
-...
+---
 
 # eXp World Holdings (EXPI)
 
