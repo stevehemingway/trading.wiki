@@ -3,20 +3,12 @@
 # vim: shiftwidth=4:
 # must be run via an interpreter in the conda env.
 import frontmatter
-import sys
+import argparse
+# import sys
 import io
 import glob
 
-# post = frontmatter.load(sys.argv[1])
-
-##print(post)
-##
-##print(post.keys)
-##
-##print(post['tags'])
-##
-##print(post.metadata)
-
+"""
 def notused():
     if post.get('author') == None:
         post['author'] = "alex"
@@ -24,27 +16,32 @@ def notused():
         newfile = io.open(fname, 'w', encoding='utf8')
         frontmatter.dump(post, newfile)
         newfile.close()
-
+"""
 
 def main():
-    path = "*.md"        
-    if len(sys.argv) < 2:
-        print("usage: {} <tag to find> [directory]".format(sys.argv[0]))
-        exit()
-    if len(sys.argv) == 3:
-        path = sys.argv[2]+"/"+path
-    tag_to_find = sys.argv[1]
-    for fname in glob.glob(path):
-        # print(fname)
-        with io.open(fname, 'r') as f:
-            # Parse file's front matter
-            try:
-                post = frontmatter.load(f)
-                # doesn't work for ESTA.md
-                if post.metadata:
-                    if tag_to_find in post.metadata['tags']:
-                        print(fname)
-            except: 
-                print("could not load frontmatter for {}".format(fname))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("extension", type=str, help="extension for filenames", default="md")
+    parser.add_argument("directory", type=str, help="directory to search", default=".")
+    args = parser.parse_args()
+    
+    dirspec = (f"{args.directory}/*.{args.extension}")
+    print(f"looking in {dirspec}")
+    for fname in glob.glob(dirspec):
+        print(fname)
+        #        input("hit enter")
+        try:
+            with io.open(fname, 'r', encoding='utf-8') as f:
+                # Parse file's front matter
+                    post = frontmatter.load(f)
+                    # doesn't work for ESTA.md
+                    if post.metadata:
+                        if tag_to_find in post.metadata['tags']:
+                            print(fname)
+        except frontmatter.ParseException: 
+            print("could not load frontmatter for {}".format(fname))
+        except UnicodeDecodeError:
+            print(f"Encoding error in file {fname}")
 
-main()
+
+if __name__ == "__main__":
+    main()

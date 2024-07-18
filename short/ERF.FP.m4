@@ -7,3 +7,8 @@ Muddy Waters is short Eurofins Scientific SE (ERF.FP) because the confusion and 
 Eurofins,
 drug testing,
 {https://muddywatersresearch.com/research/erf-fp/mw-is-short-eurofins})
+
+
+## Part II
+
+<https://muddywatersresearch.com/research/erf-fp/nothing-but-net/>
