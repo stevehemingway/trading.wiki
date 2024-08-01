@@ -3,7 +3,7 @@ tags:
   - thesis/macro
   - analyst/me
   - sector/REIT
-...
+---
 
 # Unite Group PLC (UTG.L)
 
@@ -14,6 +14,7 @@ tags:
 </blockquote>
 
 [More ...]()
+latest change: 2024-07-19
 
 # Unite Group PLC
 

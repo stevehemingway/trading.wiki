@@ -3,7 +3,7 @@ tags:
   - thesis/valuation
   - analyst/edwin-dorsey
   - sector/
-...
+---
 
 # Flywire (FLYW)
 
@@ -14,3 +14,4 @@ Flywire (NASDAQ: FLYW — $2.76 billion) describes itself as a “global payment
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-flywire-flyw)
+latest change: 2024-07-19

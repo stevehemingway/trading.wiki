@@ -3,7 +3,7 @@ tags:
   - thesis/competition
   - analyst/bleeker-street-research
   - sector/tech
-...
+---
 
 # NextNav (NN)
 
@@ -14,3 +14,4 @@ Bleecker Street Research published on NextNav (NASDAQ: NN — $432 million), a g
 </blockquote>
 
 [More ...](https://twitter.com/Bleecker__St/status/1732418253966725510)
+latest change: 2024-07-19

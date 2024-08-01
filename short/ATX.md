@@ -3,7 +3,7 @@ tags:
   - thesis/thesis
   - analyst/analyst
   - sector/sector
-...
+---
 
 # company_name (ATX)
 
@@ -14,3 +14,4 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
+latest change: 2024-07-19

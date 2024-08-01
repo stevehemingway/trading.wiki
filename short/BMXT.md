@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/Old Time REITser
   - sector/REIT
-...
+---
 
 # Blackstone Mortgage Trust (BMXT)
 
@@ -18,3 +18,4 @@ tags:
 </blockquote>
 
 [More ...](https://seekingalpha.com/article/4663294-blackstone-mortgage-portfolio-reveals-2024-darker-than-it-appears)
+latest change: 2024-07-19

@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/hindeberg-research
   - sector/software
-...
+---
 
 # Temenos (TEMN)
 
@@ -17,7 +17,7 @@ In October 2021, Temenos announced a strategic partnership with fintech Mbanq to
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/temenos/)
-latest change: 2024-04-19
+latest change: 2024-07-19
 
 Note: not tradeable on IG.
 

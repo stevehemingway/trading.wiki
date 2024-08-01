@@ -3,7 +3,7 @@ tags:
   - thesis/competition
   - analyst/black-mamba-research
   - sector/pharma
-...
+---
 
 # Amphastar Pharma (AMPH)
 
@@ -14,4 +14,4 @@ New activist Black Mamba Research published on Amphastar Pharmaceuticals (NASDAQ
 </blockquote>
 
 [More ...](https://seekingalpha.com/article/4701780-amphastar-pharmaceuticals-shining-star-soon-to-fade-competitive-pressures-looming)
-latest change: 2024-07-08
+latest change: 2024-07-19

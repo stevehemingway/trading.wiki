@@ -3,7 +3,7 @@ tags:
   - thesis/safety
   - analyst/Sunshine Research
   - sector/electric vehicles
-...
+---
 
 # Lion Electric Inc (LEV)
 
@@ -14,6 +14,6 @@ quote
 </blockquote>
 
 [More ...](https://twitter.com/sunshine_rsrch/status/1780986419319644303)
-latest change: 2024-04-21
+latest change: 2024-07-19
 
 

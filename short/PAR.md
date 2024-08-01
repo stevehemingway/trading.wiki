@@ -3,7 +3,7 @@ tags:
   - thesis/thesis
   - analyst/bristlemoon-capital
   - sector/sector
-...
+---
 
 # PAR Technology (prob.) (PAR)
 
@@ -14,4 +14,4 @@ No idea what thesis is. Ticker mentioned in a general newsletter from the fund. 
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-06-04
+latest change: 2024-07-19

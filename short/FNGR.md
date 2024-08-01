@@ -3,7 +3,7 @@ tags:
   - thesis/stock-promotion
   - analyst/capybara-research
   - sector/phone-data
-...
+---
 
 # FingerMotion (FNGR)
 
@@ -14,3 +14,4 @@ For example, the company appears to use its copyright registration numbers as "P
 </blockquote>
 
 [More ...](https://twitter.com/CapybaraShort/status/1716946652475593121)
+latest change: 2024-07-19

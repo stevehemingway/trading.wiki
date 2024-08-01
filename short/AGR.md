@@ -3,7 +3,7 @@ tags:
   - thesis/resignations
   - analyst/bear-cave
   - sector/electricity
-...
+---
 
 # Avangrid (AGR)
 
@@ -14,3 +14,4 @@ tags:
 </blockquote>
 
 [More ...]()
+latest change: 2024-07-19

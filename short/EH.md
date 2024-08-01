@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/hindenberg
   - sector/aviation
-...
+---
 
 # EHang Holdings (EH)
 
@@ -14,6 +14,7 @@ tags:
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/ehang/)
+latest change: 2024-07-19
 
 # Summary: EHang (NASDAQ:EH)
 <pre>

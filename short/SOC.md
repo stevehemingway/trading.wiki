@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/Hunterbrook Media
   - sector/oil-and-gas
-...
+---
 
 # Sable Offshore (SOC)
 
@@ -14,4 +14,4 @@ Hunterbrook Media, a new media outlet that shares its stories in advance with an
 </blockquote>
 
 [More ...](https://hntrbrk.com/sable/)
-latest change: 2024-04-21
+latest change: 2024-07-19

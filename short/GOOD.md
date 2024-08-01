@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/Old Time REITster
   - sector/REIT
-...
+---
 
 # Gladstone Commercial Corp. (GOOD)
 
@@ -14,3 +14,4 @@ Old Time REITster published on Gladstone Commercial Corporation (NASDAQ: GOOD â€
 </blockquote>
 
 [More ...](https://x.com/muddywatersre/status/1770498426179928355?s=20)
+latest change: 2024-07-19

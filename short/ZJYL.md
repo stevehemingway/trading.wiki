@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/culper-research
   - sector/medical devices
-...
+---
 
 # Jin Medical International (ZJYL)
 
@@ -16,3 +16,4 @@ Culper Research published a Twitter thread on Jin Medical International (NASDAQ:
 </blockquote>
 
 [More ...](https://twitter.com/CulperResearch/status/1747650037344092174)
+latest change: 2024-07-19

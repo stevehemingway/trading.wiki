@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/hindenberg
   - sector/retail
-...
+---
 
 # LPP (LPP.WSE)
 
@@ -18,3 +18,4 @@ Russia’s invasion of Ukraine in February 2022 triggered a mass exodus of forei
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/lpp/)
+latest change: 2024-07-19

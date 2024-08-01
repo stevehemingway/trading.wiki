@@ -9,7 +9,7 @@ mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
 
 chks := $(patsubst %.md,.%.chk,$(mds))
 
-all : $(chks)
+all : $(mds)
 
 .PHONY : all
 

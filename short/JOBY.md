@@ -3,7 +3,7 @@ tags:
   - thesis/optimism
   - analyst/bleeker-street-research and kerrisdale-capital
   - sector/aviation
-...
+---
 
 # Joby Aviation (JOBY)
 
@@ -15,3 +15,4 @@ tags:
 </blockquote>
 
 [More ...](https://twitter.com/KerrisdaleCap/status/1711725862196805928)
+latest change: 2024-07-19

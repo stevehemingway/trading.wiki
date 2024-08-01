@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/spruce-point-research
   - sector/retail
-...
+---
 
 # Boot Barn Inc. (BOOT)
 
@@ -18,4 +18,4 @@ Questions if Management Has Misportrayed its New Store Appearances with Evidence
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/boot-barn-holdings-inc)
-latest change: 2024-05-08
+latest change: 2024-07-19

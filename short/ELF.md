@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/spruce-point
   - sector/cosmetics
-...
+---
 
 # e.l.f. Beauty (ELF)
 
@@ -14,3 +14,4 @@ Over the last several years, e.l.f. leveraged the power of viral TikTok and digi
 </blockquote>
 
 [More ...](https://madmimi.com/p/d69dd71?pact=294226-177186956-13184480810-bc581e49663edb294fdcab08f57da39a5a509c4a)
+latest change: 2024-07-19

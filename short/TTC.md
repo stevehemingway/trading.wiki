@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/Jehospaphat-research
   - sector/consumer-discretionary
-...
+---
 
 # The Toro Company (TTC)
 
@@ -14,4 +14,4 @@ Jehoshaphat Research published on The Toro Company (NYSE: TTC — $8.69 billion)
 </blockquote>
 
 [More ...](https://x.com/JehoshaphatRsch/status/1792914581666349413)
-latest change: 2024-05-27
+latest change: 2024-07-19

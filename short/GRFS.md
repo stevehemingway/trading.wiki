@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/gotham-city-research
   - sector/pharma
-...
+---
 
 # Grifols (GRFS)
 
@@ -14,6 +14,7 @@ Gotham City Research published on Grifols (NASDAQ: GRFS — $5.96 billion), a Sp
 </blockquote>
 
 [More ...](https://www.gothamcityresearch.com/post/grifols-sa-scranton-and-the-undisclosed-debts)
+latest change: 2024-07-19
 
 ## 2024-3-10 Update from Gotham City
 

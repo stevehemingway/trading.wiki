@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/spruce-point-capital
   - sector/not sure
-...
+---
 
 # WSP Global Inc. (WSP)
 
@@ -16,4 +16,4 @@ Also, on the day we issued our report, WSP filed its Management Information Circ
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/wsp-global)
-latest change: 2024-04-11
+latest change: 2024-07-19

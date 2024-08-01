@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/bleeker-street
   - sector/mining
-...
+---
 
 # Lithium Americas Corp (LAC)
 
@@ -14,4 +14,4 @@ Bleecker Street Research published on Lithium Americas Corp (NYSE: LAC — $634 
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-05-27
+latest change: 2024-07-19

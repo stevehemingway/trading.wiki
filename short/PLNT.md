@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/dorsey
   - sector/leisure
-...
+---
 
 # Planet Fitness (PLNT)
 
@@ -14,6 +14,7 @@ quote
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt)
+latest change: 2024-07-19
 
 
 ---

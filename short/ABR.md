@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/"ningni-research
   - sector/Arbor Realty Trust
-...
+---
 
 # Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside.  (ABR)
 
@@ -14,7 +14,7 @@ viceroy-research"
 </blockquote>
 
 [More ...](REIT)
-latest change: 2024-06-19
+latest change: 2024-07-19
 
 
 NINGI Research [published](https://substack.com/redirect/d530b178-142a-4198-9152-af06c9a07793?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/d530b178-142a-4198-9152-af06c9a07793?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98") on **Arbor Realty Trust** (NYSE: ABR — $2.01 billion), a mortgage REIT focused on bridge financing. NINGI Research said Arbor “owns a toxic and worthless portfolio of mobile homes called Lexford/Empirian” and alleged the company is understating credit loss allowances. Specifically, NINGI Research highlighted that the company’s credit loss allowance for its multifamily loan portfolio has grown only $1.7 million since 2020 despite a ~$9 billion increase in its multifamily loan portfolio. NINGI Research also highlighted accounting anomalies and alleged the company hides debt off its balance sheet. NINGI Research concluded,

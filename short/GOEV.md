@@ -3,7 +3,7 @@ tags:
   - thesis/`fraud'
   - analyst/`dorsey'
   - sector/`EV'
-...
+---
 
 # `Canoo' (GOEV)
 
@@ -14,4 +14,5 @@ tags:
 </blockquote>
 
 [More ...]()
+latest change: 2024-07-19
 

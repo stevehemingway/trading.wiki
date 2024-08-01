@@ -3,7 +3,7 @@ tags:
   - thesis/thesis
   - analyst/analyst
   - sector/sector
-...
+---
 
 # company name (RENB)
 
@@ -14,3 +14,4 @@ quote
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/renovaro/)
+latest change: 2024-07-19

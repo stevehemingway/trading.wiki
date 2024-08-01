@@ -3,7 +3,7 @@ tags:
   - thesis/demand and supply
   - analyst/bristlemoon-capital
   - sector/retail
-...
+---
 
 # National Vision Holdings (EYE)
 
@@ -14,3 +14,4 @@ Bristlemoon Capital published on National Vision Holdings (NASDAQ: EYE — $1.62
 </blockquote>
 
 [More ...](https://www.bristlemoonresearch.com/p/a-short-we-like-edition-1)
+latest change: 2024-07-19

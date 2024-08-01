@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/iceberg-research
   - sector/generation
-...
+---
 
 # NuScale Power (SMR)
 
@@ -14,7 +14,7 @@ tags:
 </blockquote>
 
 [More ...]()
-latest change: 2024-06-11
+latest change: 2024-07-19
 
 ## Hunterbrook update (2024-6-11)
 

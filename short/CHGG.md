@@ -3,7 +3,7 @@ tags:
   - thesis/competition
   - analyst/dorsey
   - sector/tech
-...
+---
 
 # Chegg (CHGG)
 
@@ -14,3 +14,4 @@ Chegg’s primary business is selling students monthly subscriptions for homewor
 </blockquote>
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-chegg-chgg?r=nmbt&utm_campaign=post&utm_medium=email)
+latest change: 2024-07-19

@@ -3,7 +3,7 @@ tags:
   - thesis/legal-threats
   - analyst/bleeker-street-research
   - sector/finance
-...
+---
 
 # Upstart Holdings (UPST)
 
@@ -14,3 +14,4 @@ an “AI-powered” consumer lending platform. Bleecker Street Research said tha
 </blockquote>
 
 [More ...](https://twitter.com/Bleecker__St/status/1707395821837128085)
+latest change: 2024-07-19

@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/muddy-waters-capital
   - sector/mortgage reit
-...
+---
 
 # Blackstone Mortgage Trust Inc. (BXMT)
 
@@ -14,6 +14,7 @@ Muddy Waters is short BXMT. Interest rate swaps and manipulated risk ratings / l
 </blockquote>
 
 [More ...](https://report-url)
+latest change: 2024-07-19
 
 ## 2024-3-10 Old Time Reitser joins in
 

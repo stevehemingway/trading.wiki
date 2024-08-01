@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/muddy-waters
   - sector/drug testing
-...
+---
 
 # Eurofins (ERF.FP)
 
@@ -16,7 +16,7 @@ Muddy Waters is short Eurofins Scientific SE (ERF.FP) because the confusion and 
 </blockquote>
 
 [More ...](https://muddywatersresearch.com/research/erf-fp/mw-is-short-eurofins)
-latest change: 2024-07-03
+latest change: 2024-07-19
 
 
 ## Part II

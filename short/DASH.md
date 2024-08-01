@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/blind-squirrel
   - sector/Communication Services
-...
+---
 
 # DoorDash (DASH)
 
@@ -28,4 +28,5 @@ Professional traders constantly monitor situations, where short sellers can get 
 </blockquote>
 
 [More ...]()
+latest change: 2024-07-19
 

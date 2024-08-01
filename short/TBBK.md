@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/culper-research
   - sector/finance
-...
+---
 
 # The Bancorp Inc. (TBBK)
 
@@ -14,3 +14,4 @@ Culper Research published on The Bancorp Inc (NASDAQ: TBBK — $1.65 billion), a
 </blockquote>
 
 [More ...](https://report-url)
+latest change: 2024-07-19

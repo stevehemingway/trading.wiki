@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/dorsey
   - sector/real estate
-...
+---
 
 # AXOS (AX)
 
@@ -14,5 +14,5 @@ Our research, including industry analysis, interviews with 21 former employees, 
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/axos/)
-latest change: 2024-06-06
+latest change: 2024-07-19
 

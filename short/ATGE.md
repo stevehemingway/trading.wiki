@@ -3,7 +3,7 @@ tags:
   - thesis/thesis
   - analyst/safkhet-capital
   - sector/universities
-...
+---
 
 # Adtalem Global Education (ATGE)
 
@@ -16,3 +16,4 @@ Safkhet Capital published an update on Adtalem Global Education (NYSE: ATGE 
 </blockquote>
 
 [More ...](https://img1.wsimg.com/blobby/go/14c124c6-8b4b-4fce-aa5b-4fc04834d828/downloads/SCR%20Walden%20University%20Report.pdf?ver=1709820984239)
+latest change: 2024-07-19

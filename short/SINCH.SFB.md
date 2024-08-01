@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/NINGNI
   - sector/cloud computing
-...
+---
 
 # SINCH AB (SINCH.SFB)
 
@@ -14,3 +14,4 @@ NINGI Research is short Sinch AB (Ticker: SINCH.ST) because, in our opinion, the
 </blockquote>
 
 [More ...](https://report-url)
+latest change: 2024-07-19

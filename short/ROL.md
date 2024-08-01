@@ -3,7 +3,7 @@ tags:
   - thesis/pe-rollup
   - analyst/spruce-point-capital
   - sector/pest-control
-...
+---
 
 # Rollins Inc. (ROL)
 
@@ -15,6 +15,7 @@ Rollins, an S&P 500 index component, is the second largest pest control service 
 </blockquote>
 
 [More ...](https://x.com/sprucepointcap/status/1709557968797110398?s=20)
+latest change: 2024-07-19
 
 # Additional comments, 20th Oct 2023
 

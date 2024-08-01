@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/hunterbrook-media
   - sector/retail-finance
-...
+---
 
 # UWM Holdings (UWMC)
 
@@ -14,3 +14,4 @@ Hunterbrook Media, a new media outlet that shares its stories in advance with an
 </blockquote>
 
 [More ...](https://hntrbrk.com/uwm/)
+latest change: 2024-07-19

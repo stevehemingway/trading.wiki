@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/muddy-waters
   - sector/
-...
+---
 
 # Sunrun (RUN)
 
@@ -14,6 +14,7 @@ uneconomic business built on three shaky pillars
 </blockquote>
 
 [More ...]()
+latest change: 2024-07-19
 
 
 # Sunrun: “ESG” is for Everybody Screws the Government (RUN US)

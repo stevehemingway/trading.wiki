@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/Hindenberg-research
   - sector/REIT
-...
+---
 
 # Equinix (EQIX)
 
@@ -16,4 +16,5 @@ Our investigation, which included a review of financial and litigation records a
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/equinix/)
+latest change: 2024-07-19
 

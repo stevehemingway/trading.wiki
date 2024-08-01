@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/viceroy-research
   - sector/REIT
-...
+---
 
 # Medical Properties Trust (MPW)
 
@@ -14,7 +14,7 @@ Aggressive healthcare property roll-up caters almost exclusively to distressed t
 </blockquote>
 
 [More ...](https://viceroyresearch.org/2023/12/06/mpw-viceroys-briefing-on-discovery-issues/)
-latest change: 2024-04-19
+latest change: 2024-07-19
 
 Aggressive healthcare property roll-up caters almost exclusively to distressed tenants. Rent is round-tripped via “fake” purchases of massively inflated assets. The fat lady is singing.
 

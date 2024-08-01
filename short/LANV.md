@@ -3,7 +3,7 @@ tags:
   - thesis/resignation
   - analyst/edwin-dorsey
   - sector/unknown
-...
+---
 
 # Lanvin Group (LANV)
 
@@ -14,3 +14,4 @@ CEO of Lanvin Group Holdings (NYSE: LANV — $392 million) “decided to step d
 </blockquote>
 
 [More ...](bear-cave-199)
+latest change: 2024-07-19

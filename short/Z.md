@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/spruce-point
   - sector/services
-...
+---
 
 # Zillow Group (Z)
 
@@ -20,6 +20,7 @@ Expresses Concern That Zillow’s Aggressive Accounting Methods May Enable the C
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/zillow-group-inc)
+latest change: 2024-07-19
 
 
 # Zillow

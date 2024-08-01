@@ -3,7 +3,7 @@ tags:
   - thesis/economics
   - analyst/edwin-dorsey
   - sector/real-estate-brokerages
-...
+---
 
 # eXp World Holdings (EXPI)
 
@@ -14,7 +14,7 @@ eXp World Holdings (NASDAQ: EXPI — $1.50 billion) describes itself as “one 
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/more-problems-at-exp-world-holdings)
-latest change: 2024-07-02
+latest change: 2024-07-19
 
 ## 2024-07-02 More from edwin-dorsey
 

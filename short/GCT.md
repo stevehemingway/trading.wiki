@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/culper-research
   - sector/IT
-...
+---
 
 # GigaCloud Technology (GCT)
 
@@ -14,7 +14,7 @@ GCT has two main warehouse clusters on the east coast (NJ) and west coast (CA). 
 </blockquote>
 
 [More ...](https://img1.wsimg.com/blobby/go/cc91fda7-4669-4d1b-81ce-a0b8d77f25ab/downloads/Culper_GCT_9-28-2023.pdf?ver=1695909089639)
-latest change: 2024-06-19
+latest change: 2024-07-19
 
 ## Grizzly report
 

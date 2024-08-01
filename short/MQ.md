@@ -3,7 +3,7 @@ tags:
   - thesis/aml-failure
   - analyst/restrinct
   - sector/fintech
-...
+---
 
 # Marqueta (MQ)
 
@@ -14,7 +14,7 @@ tags:
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-marqeta-mq?publication_id=26828&post_id=143262128&isFreemail=true&r=nmbt&triedRedirect=true)
-latest change: 2024-04-21
+latest change: 2024-07-19
 ---
 tags: [potential/short, source/bear-cave, analyst/restrinct]
 ---

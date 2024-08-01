@@ -3,7 +3,7 @@ tags:
   - thesis/economics-fraud-legal
   - analyst/spruce-point-capital
   - sector/education
-...
+---
 
 # PowerSchool Holdings (PWSC)
 
@@ -14,4 +14,4 @@ quote
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/powerschool-holdings-inc)
-latest change: 2024-04-17
+latest change: 2024-07-19

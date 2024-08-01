@@ -3,7 +3,7 @@ tags:
   - thesis/legal
   - analyst/blue-orca-capital
   - sector/medical devices
-...
+---
 
 # Insulet Corp. (PODD)
 
@@ -22,6 +22,6 @@ This presents a massive asymmetric opportunity for investors.  As to Insulet, we
 </blockquote>
 
 [More ...](https://www.blueorcacapital.com/report/blue-orca-is-short-insulet-corporation-and-long-eoflow-co-ltd/)
-latest change: 2024-05-20
+latest change: 2024-07-19
 
 

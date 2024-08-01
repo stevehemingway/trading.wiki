@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/blue-orca-capita
   - sector/energy
-...
+---
 
 # Fluence Energy Inc. (FLNC)
 
@@ -16,3 +16,4 @@ Incredibly, Fluence has yet to disclose this ongoing lawsuit to investors.  News
 </blockquote>
 
 [More ...](https://mailchi.mp/8178314ae4ab/blue-orca-is-short-sy-nasdaq-389289?e=a4ca2830bd)
+latest change: 2024-07-19

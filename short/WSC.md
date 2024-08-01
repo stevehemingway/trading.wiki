@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/df-research
   - sector/b-to-b
-...
+---
 
 # Willscot Inc. (WSC)
 
@@ -16,4 +16,4 @@ We have extensive photographic evidence showing that WSC's modular space fleet c
 </blockquote>
 
 [More ...](https://open.substack.com/pub/dfresearch/p/willscots-overlevered-fleet-with?r=nmbt&utm_campaign=post&utm_medium=web)
-latest change: 2024-07-10
+latest change: 2024-07-19

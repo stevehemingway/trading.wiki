@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/culper-research
   - sector/sector
-...
+---
 
 # company_name (AXSM)
 
@@ -16,4 +16,4 @@ Culper Research published on Axsome Therapeutics (NASDAQ: AXSM — $3.50 billion
 </blockquote>
 
 [More ...](https://img1.wsimg.com/blobby/go/cc91fda7-4669-4d1b-81ce-a0b8d77f25ab/downloads/Culper_AXSM_6-11-2024.pdf?ver=1718112368081)
-latest change: 2024-06-18
+latest change: 2024-07-19

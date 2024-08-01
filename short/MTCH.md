@@ -3,7 +3,7 @@ tags:
   - thesis/declining revenue
   - analyst/bristle moon capital
   - sector/sector
-...
+---
 
 # company name (MTCH)
 
@@ -14,3 +14,4 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
+latest change: 2024-07-19

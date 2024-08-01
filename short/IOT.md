@@ -3,7 +3,7 @@ tags:
   - thesis/fraud
   - analyst/spruce-point-capital
   - sector/IT-hardware
-...
+---
 
 # Samsara Inc. (IOT)
 
@@ -14,3 +14,4 @@ Reveals That Samsara’s Aggressive Accounting Policies Defer Expenses into Futu
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/samsara-inc/)
+latest change: 2024-07-19
