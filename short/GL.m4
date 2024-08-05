@@ -17,3 +17,7 @@ Viceroy Research:
 >
 >    There are an extremely high number of allegations of fraud by AIL and its agents, many of which are disclosed within other cases of unfair dismissal or sexual harassment/assault. Viceroy have pulled dozens of detailed statements from plaintiffs, defendant, and witness statements to paint a fuller picture of the pervasive nature of fraud at AIL.
 
+## Update 2024-08-04
+
+Dorsey mentioned them again. Viceroy is still short. The chart looks ripe for another fall, but the stock did recover from 40 to 90, so it's a treacherous trade.
+
