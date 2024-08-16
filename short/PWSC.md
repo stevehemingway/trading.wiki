@@ -1,17 +1,1 @@
----
-tags:
-  - thesis/economics-fraud-legal
-  - analyst/spruce-point-capital
-  - sector/education
----
-
-# PowerSchool Holdings (PWSC)
-
-<blockquote>
-<pre>
-quote
-</pre>
-</blockquote>
-
-[More ...](https://www.sprucepointcap.com/research/powerschool-holdings-inc)
-latest change: 2024-07-19
+theworks(economics-fraud-legal,spruce-point-capital,{quote},PowerSchool Holdings,education,{https://www.sprucepointcap.com/research/powerschool-holdings-inc})

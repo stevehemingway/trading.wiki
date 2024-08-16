@@ -1,20 +1,4 @@
----
-tags:
-  - thesis/macro
-  - analyst/me
-  - sector/REIT
----
-
-# Unite Group PLC (UTG.L)
-
-<blockquote>
-<pre>
-
-</pre>
-</blockquote>
-
-[More ...]()
-latest change: 2024-07-19
+theworks(macro,me,{},Unite Group PLC,REIT,{})
 
 # Unite Group PLC
 

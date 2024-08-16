@@ -1,17 +1,1 @@
----
-tags:
-  - thesis/thesis
-  - analyst/analyst
-  - sector/sector
----
-
-# company name (RENB)
-
-<blockquote>
-<pre>
-quote
-</pre>
-</blockquote>
-
-[More ...](https://hindenburgresearch.com/renovaro/)
-latest change: 2024-07-19
+theworks(thesis,analyst,{quote},company name,sector,{https://hindenburgresearch.com/renovaro/})

@@ -1,20 +1,4 @@
----
-tags:
-  - thesis/fraud
-  - analyst/fuzzy-panda-research, friendly-bear, viceroy-research
-  - sector/insurance
----
-
-# Globe Life (GL)
-
-<blockquote>
-<pre>
-Short Globe Life (GL) - Executives Disregarded Wide-Spread “Insurance Fraud” While They Received Millions in Undisclosed Kickback Scheme
-</pre>
-</blockquote>
-
-[More ...](https://fuzzypandaresearch.com/globe-life-american-income-life-david-zophin-steve-greer/)
-latest change: 2024-07-19
+theworks(fraud,{fuzzy-panda-research, friendly-bear, viceroy-research},{Short Globe Life (GL) - Executives Disregarded Wide-Spread “Insurance Fraud” While They Received Millions in Undisclosed Kickback Scheme},Globe Life,insurance,{https://fuzzypandaresearch.com/globe-life-american-income-life-david-zophin-steve-greer/})
 
 ## Update 24-06-07
 
@@ -31,4 +15,8 @@ Viceroy Research:
 >    Viceroy have conducted a far more extensive number of background checks on AIL’s most profitable agents, which uncovered allegations of kidnapping, assault, and child grooming.
 >
 >    There are an extremely high number of allegations of fraud by AIL and its agents, many of which are disclosed within other cases of unfair dismissal or sexual harassment/assault. Viceroy have pulled dozens of detailed statements from plaintiffs, defendant, and witness statements to paint a fuller picture of the pervasive nature of fraud at AIL.
+
+## Update 2024-08-04
+
+Dorsey mentioned them again. Viceroy is still short. The chart looks ripe for another fall, but the stock did recover from 40 to 90, so it's a treacherous trade.
 

@@ -1,20 +1,4 @@
----
-tags:
-  - thesis/fraud
-  - analyst/dorsey
-  - sector/leisure
----
-
-# Planet Fitness (PLNT)
-
-<blockquote>
-<pre>
-quote
-</pre>
-</blockquote>
-
-[More ...](https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt)
-latest change: 2024-07-19
+theworks(fraud,dorsey,{quote},Planet Fitness,leisure,{https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt})
 
 
 ---

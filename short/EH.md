@@ -1,20 +1,4 @@
----
-tags:
-  - thesis/fraud
-  - analyst/hindenberg
-  - sector/aviation
----
-
-# EHang Holdings (EH)
-
-<blockquote>
-<pre>
-
-</pre>
-</blockquote>
-
-[More ...](https://hindenburgresearch.com/ehang/)
-latest change: 2024-07-19
+theworks(fraud,hindenberg,{},EHang Holdings,aviation,{https://hindenburgresearch.com/ehang/})
 
 # Summary: EHang (NASDAQ:EH)
 <pre>
