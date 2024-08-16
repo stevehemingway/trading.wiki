@@ -26,6 +26,7 @@ def main():
     dirspec = (f"{args.directory}/*.{args.extension}")
     print(f"looking in {dirspec}")
     for fname in glob.glob(dirspec):
+        print(f"file: {fname}")
         try:
             with io.open(fname, 'r', encoding='utf-8') as f:
                 # Parse file's front matter
@@ -38,8 +39,8 @@ def main():
                     if tag_to_find in post.metadata['tags']:
                         print(fname)
                 """
-            except UnicodeDecodeError:
-                print(f"Encoding error in file {fname}")
+        except UnicodeDecodeError:
+            print(f"Encoding error in file {fname}")
 
 if __name__ == "__main__":
     main()

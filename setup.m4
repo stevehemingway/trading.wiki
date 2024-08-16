@@ -10,10 +10,9 @@ changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{
 divert({0})---
-tags:
-  - thesis/$1
-  - analyst/$2
-  - sector/$5
+thesis: $1
+analyst: $2
+sector: $5
 ---
 
 # $4 (patsubst(__file__,{\.m4$}))
@@ -26,7 +25,3 @@ $3
 
 [More ...]($6)
 latest change: get_date.})
-
-
-
-

@@ -26,7 +26,6 @@ Jan 29
     
 -   The risks are real, but perhaps overblown. Valuation looks cheap enough for investors to take a swing.
     
-    ---
     
 
 Fundamentally speaking, digital identity verification developer Mitek Systems [MITK -0.20%↓](https://substack.com/discover/stocks/MITK) is too cheap. The company has grown at an impressive clip for years and still has opportunity ahead. Any reasonable valuation method, based on what Mitek has achieved to this point and what’s likely to achieve going forward, would suggest that MITK is a steal just below $10.
@@ -180,8 +179,6 @@ If the two scenarios were roughly equally weighted, MITK might be intriguing, bu
 
 Without that evidence, the odds favor Mitek dodging liability from those patents — and that means the odds are significantly in favor of a long position in MITK stock.
 
----
-
 _As of this writing, Vince Martin has no positions in any securities mentioned. He may initiate a long position in MITK in the near future._
 
 Disclaimer: The information in this newsletter is not and should not be construed as investment advice. Overlooked Alpha is for information, entertainment purposes only. Contributors are not registered financial advisors and do not purport to tell or recommend which securities customers should buy or sell for themselves. We strive to provide accurate analysis but mistakes and errors do occur. No warranty is made to the accuracy, completeness or correctness of the information provided. The information in the publication may become outdated and there is no obligation to update any such information. Past performance is not a guide to future performance, future returns are not guaranteed, and a loss of original capital may occur. Contributors may hold or acquire securities covered in this publication, and may purchase or sell such securities at any time, including security positions that are inconsistent or contrary to positions mentioned in this publication, all without prior notice to any of the subscribers to this publication. Investors should make their own decisions regarding the prospects of any company discussed herein based on such investors’ own review of publicly available information and should not rely on the information contained herein.
@@ -200,7 +197,6 @@ Disclosure: I’m a USAA member, and so in theory an indirect recipient of some 
 
 Investing ideas ignored by the mainstream. Join 5000+ likeminded investors receiving actionable stock ideas.
 
----
 
 [![](https://substackcdn.com/image/fetch/w_64,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbe397b9-b849-4bdb-9404-2b4634352879_412x477.png)](https://substack.com/profile/4302592-chris-demuth-jr?utm_source=post-reactions-face)
 
