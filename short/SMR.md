@@ -1,20 +1,5 @@
----
-tags:
-  - thesis/fraud
-  - analyst/iceberg-research
-  - sector/generation
----
 
-# NuScale Power (SMR)
-
-<blockquote>
-<pre>
-
-</pre>
-</blockquote>
-
-[More ...]()
-latest change: 2024-07-19
+theworks(fraud, iceberg-research, {}, NuScale Power, generation, )
 
 ## Hunterbrook update (2024-6-11)
 

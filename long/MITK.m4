@@ -1,6 +1,6 @@
 ---
 tags: [potential/long , thesis/market-power , analyst/vince-martin]
-...
+---
 
 https://www.overlookedalpha.com/p/mitek-systems-monopoly-business-under?utm_source=post-email-title&publication_id=97545&post_id=99498503&isFreemail=true&utm_medium=email
 
@@ -26,7 +26,7 @@ Jan 29
     
 -   The risks are real, but perhaps overblown. Valuation looks cheap enough for investors to take a swing.
     
-    ---
+    
     
 
 Fundamentally speaking, digital identity verification developer Mitek Systems [MITK -0.20%↓](https://substack.com/discover/stocks/MITK) is too cheap. The company has grown at an impressive clip for years and still has opportunity ahead. Any reasonable valuation method, based on what Mitek has achieved to this point and what’s likely to achieve going forward, would suggest that MITK is a steal just below $10.
@@ -180,7 +180,7 @@ If the two scenarios were roughly equally weighted, MITK might be intriguing, bu
 
 Without that evidence, the odds favor Mitek dodging liability from those patents — and that means the odds are significantly in favor of a long position in MITK stock.
 
----
+
 
 _As of this writing, Vince Martin has no positions in any securities mentioned. He may initiate a long position in MITK in the near future._
 
@@ -200,7 +200,7 @@ Disclosure: I’m a USAA member, and so in theory an indirect recipient of some 
 
 Investing ideas ignored by the mainstream. Join 5000+ likeminded investors receiving actionable stock ideas.
 
----
+
 
 [![](https://substackcdn.com/image/fetch/w_64,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbe397b9-b849-4bdb-9404-2b4634352879_412x477.png)](https://substack.com/profile/4302592-chris-demuth-jr?utm_source=post-reactions-face)
 

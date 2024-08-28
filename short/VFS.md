@@ -1,17 +1,1 @@
----
-tags:
-  - thesis/poor product
-  - analyst/hunterbrook media
-  - sector/automotive
----
-
-# VinFast (VFS)
-
-<blockquote>
-<pre>
-Hardly anyone is buying the company’s electric vehicles — at home or abroad — according to months-long investigation spanning satellite imagery, AIS data, trade records, and on-the-ground reporting.
-</pre>
-</blockquote>
-
-[More ...](https://newsletter.hntrbrk.com/p/whats-going-on-with-vinfast?publication_id=2442504&post_id=143814186&isFreemail=true&r=nmbt&triedRedirect=true)
-latest change: 2024-07-19
+theworks(poor product,hunterbrook media,{Hardly anyone is buying the company’s electric vehicles — at home or abroad — according to months-long investigation spanning satellite imagery, AIS data, trade records, and on-the-ground reporting.},VinFast,automotive,{https://newsletter.hntrbrk.com/p/whats-going-on-with-vinfast?publication_id=2442504&post_id=143814186&isFreemail=true&r=nmbt&triedRedirect=true})

@@ -1,15 +1,4 @@
----
-tags:
-  - thesis/management
-  - analyst/spruce-point-research
-  - sector/financial services
----
-
-# MSCI Inc. (MSCI)
-
-<blockquote>
-<pre>
-
+theworks(management,spruce-point-research,{
 Spruce Point Issues “Strong Sell” Opinion On
 MSCI Inc. With 55% - 65% Downside Risk
 After conducting a forensic financial and accounting review of MSCI Inc. (NYSE: MSCI or “the Company”), a $48 billion dollar S&P
@@ -19,11 +8,6 @@ sustainability of its extreme valuation multiple. The world’s largest asset ma
 MSCI’s indices, analytics, and ESG ratings to disburse trillions of dollars globally. However, Spruce Point does not believe that
 anyone has ever fully indexed, benchmarked or evaluated MSCI’s broad range of dubious and aggressive and outright farcical
 business practices. We lay out the case that MSCI’s ESG rating scores as an F and that its stock should be sold or underweighted
-relative to any large cap global equity index. Our fair value target is 55% - 65% ($190 - $244/sh.) downside risk to MSCI’s price%
-</pre>
-</blockquote>
-
-[More ...](https://assets-global.website-files.com/64dd091f91b3ca8e6309dc0d/65a7d6951629623be5467a96_msci_research_thesis_1-17-2024.pdf)
-latest change: 2024-07-19
+relative to any large cap global equity index. Our fair value target is 55% - 65% ($190 - $244/sh.) downside risk to MSCI’s price%},MSCI Inc.,financial services,{https://assets-global.website-files.com/64dd091f91b3ca8e6309dc0d/65a7d6951629623be5467a96_msci_research_thesis_1-17-2024.pdf})
 
 [Page at Spruce Point website.](https://www.sprucepointcap.com/research/msci)

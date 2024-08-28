@@ -3,7 +3,7 @@ tags:
   - thesis/value
   - analyst/greenlight-capital
   - sector/pharma
-...
+---
 
 # Roivant Sciences (ROIV)
 
@@ -33,5 +33,5 @@ average price of $10.96. ROIV ended the quarter at $10.54.
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-06-01
+latest change: 2024-07-18
 

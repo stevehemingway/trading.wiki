@@ -1,20 +1,4 @@
----
-tags:
-  - thesis/aml-failure
-  - analyst/restrinct
-  - sector/fintech
----
-
-# Marqueta (MQ)
-
-<blockquote>
-<pre>
-
-</pre>
-</blockquote>
-
-[More ...](https://thebearcave.substack.com/p/problems-at-marqeta-mq?publication_id=26828&post_id=143262128&isFreemail=true&r=nmbt&triedRedirect=true)
-latest change: 2024-07-19
+theworks(aml-failure,restrinct,{},Marqueta,fintech,{https://thebearcave.substack.com/p/problems-at-marqeta-mq?publication_id=26828&post_id=143262128&isFreemail=true&r=nmbt&triedRedirect=true})
 ---
 tags: [potential/short, source/bear-cave, analyst/restrinct]
 ---

@@ -1,6 +1,10 @@
 ---
-tags: potential/long, thesis/growth, source/JEVGENIJS-KAZANINS
+tags: 
+- potential/long 
+- thesis/growth
+- source/JEVGENIJS-KAZANINS
 ---
+
 # MercardoLibre
 
 ## MercadoLibre Reports Record Profit, Continues to Scale its Fintech Businesses

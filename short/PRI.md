@@ -1,20 +1,4 @@
----
-tags:
-  - thesis/ponzi
-  - analyst/edwin-dorsey
-  - sector/insurance
----
-
-# Primerica Inc (PRI)
-
-<blockquote>
-<pre>
-Primerica’s highest producing agents are engaged in misleading, false, or deceptive conduct 
-</pre>
-</blockquote>
-
-[More ...](https://open.substack.com/pub/thebearcave/p/problems-at-primerica-pri?r=nmbt&utm_campaign=post&utm_medium=email)
-latest change: 2024-07-19
+theworks(ponzi,edwin-dorsey,{Primerica’s highest producing agents are engaged in misleading, false, or deceptive conduct },Primerica Inc,insurance,{https://open.substack.com/pub/thebearcave/p/problems-at-primerica-pri?r=nmbt&utm_campaign=post&utm_medium=email})
 
 
 Primerica (NYSE: PRI — $7.34 billion) describes itself as “a leading provider of financial products and services to middle-income households in the United States and Canada.” The company has over 141,000 “life insurance-licensed sales representatives” who have written 5.7 million life insurance policies and advise “approximately 2.9 million client investment accounts.” Investors believe Primerica’s unique agency recruitment model enables the company to provide much-needed financial advice to low and middle-income households and the company explicitly states it “is not a pyramid scheme.” The Bear Cave sees things differently.
