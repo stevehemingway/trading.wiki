@@ -1,7 +1,7 @@
 include(`./setup.m4')dnl
 theworks(reputation,
 hindenberg,
-{quote},
+{Inflated Key Metrics For Wall Street And A Pedophile Hellscape For Kids},
 Roblox,
 gaming,
 https://hindenburgresearch.com/roblox/)
