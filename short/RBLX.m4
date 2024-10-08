@@ -17,3 +17,7 @@ dnl
 changequote(«`», «'»)
 include(`../template.m4')
 
+## A new report from Dorsey.
+
+<https://open.substack.com/pub/thebearcave/p/problems-at-roblox-rblx-4?r=nmbt&utm_campaign=post&utm_medium=email>
+
