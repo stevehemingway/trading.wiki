@@ -1,19 +1,16 @@
-dnl
-define(`thethesis',`reputation-damage')dnl
-define(`thesector',`gaming')dnl
-define(`theanalyst',`edwin-dorsey')dnl
-define(`thecompany',`Roblox Inc.')dnl
+include(`./setup.m4')dnl
+theworks(reputation,
+hindenberg,
+{Inflated Key Metrics For Wall Street And A Pedophile Hellscape For Kids},
+Roblox,
+gaming,
+https://hindenburgresearch.com/roblox/)
 
-changequote(`«',`»')
-define(«thequote», dnl
-«
+
 Roblox (NYSE: RBLX — $\18.0 billion) is a popular platform for children generally between six and fourteen to play online. The Bear Cave previously published on Roblox in February 2022 and alleged that “the company has engaged in litigation and intimidation to help conceal allegations of pedophilia on the platform.” Today’s investigation by The Bear Cave finds that Roblox has facilitated hundreds of known child abuse cases, popular Roblox game developers have been arrested on child abuse allegations, Roblox games include images of dismembered bodies and Nazi logos, and the company has been linked to child suicide attempts and the widespread production of child pornography. In sum, The Bear Cave believes Roblox has facilitated more child abuse than any public company in history.
 
 In April of this year, FOX2Detroit reported that 21-year-old Danil Baker met a 14-year-old girl through Roblox and “pretended to be a 17-year-old” and “convinced the victim to give him her phone number and started texting, and allegedly convinced the girl to share nude images.” Baker then “picked her up from school in Ohio and took her to a park [and] coerced her to perform sex acts on him.” At the time, Baker was out on bond for a separate pending criminal case also involving a minor.
 
 Ultimately, the 14-year-old girl was “found crying alone in the bathroom of a Kroger.”
-»)dnl
-dnl
-changequote(«`», «'»)
-include(`../template.m4')
 
+<https://open.substack.com/pub/thebearcave/p/problems-at-roblox-rblx-4?r=nmbt&utm_campaign=post&utm_medium=email>

@@ -9,7 +9,7 @@ then
   echo "File $1.m4 exists"
 else
 	cat <<-"eol"  >"$1.m4"
-include(`../setup.m4')dnl
+include(`./setup.m4')dnl
 theworks(thesis,
 analyst,
 {quote},
