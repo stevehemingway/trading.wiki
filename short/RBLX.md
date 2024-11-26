@@ -13,7 +13,7 @@ Inflated Key Metrics For Wall Street And A Pedophile Hellscape For Kids
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/roblox/)
-latest change: 2024-10-15
+latest change: 2024-11-26
 
 
 Roblox (NYSE: RBLX — $\18.0 billion) is a popular platform for children generally between six and fourteen to play online. The Bear Cave previously published on Roblox in February 2022 and alleged that “the company has engaged in litigation and intimidation to help conceal allegations of pedophilia on the platform.” Today’s investigation by The Bear Cave finds that Roblox has facilitated hundreds of known child abuse cases, popular Roblox game developers have been arrested on child abuse allegations, Roblox games include images of dismembered bodies and Nazi logos, and the company has been linked to child suicide attempts and the widespread production of child pornography. In sum, The Bear Cave believes Roblox has facilitated more child abuse than any public company in history.
@@ -23,3 +23,5 @@ In April of this year, FOX2Detroit reported that 21-year-old Danil Baker met a 1
 Ultimately, the 14-year-old girl was “found crying alone in the bathroom of a Kroger.”
 
 <https://open.substack.com/pub/thebearcave/p/problems-at-roblox-rblx-4?r=nmbt&utm_campaign=post&utm_medium=email>
+
+<https://newsletter.hntrbrk.com/p/breaking-roblox-faces-undisclosed?r=nmbt&utm_campaign=post&utm_medium=web>
