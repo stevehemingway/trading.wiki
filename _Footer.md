@@ -1,1 +1,1 @@
-Check out my main blog at [stevehemingway.com](https://www.stevehemingway.com).
+Check out my stuff on Substack: <https://stevehemingway.substack.com/>.

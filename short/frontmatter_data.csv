@@ -1,0 +1,11 @@
+filename,tags,sector,analyst,thesis
+NNE.md,,energy,hunterbrook,economics
+ORCL.md,"['thesis/manipulation', 'analyst/rob s pierre', 'sector/cloud']",,,
+PINS.md,"['thesis/economics', 'analyst/grizzly-research', 'sector/cmt']",,,
+PRGS.md,,IT,dorsey,product
+ATLX.md,"['thesis/fraud', 'sector/thesector', 'analyst/bleeker-street-research']",,,
+WAL.md,"['thesis/fraud', 'sector/thesector', 'analyst/Zatoichigo']",,,
+XP.md,"['thesis/fraud', 'sector/thesector', 'analyst/theanalyst']",,,
+FIVN.md,,IT,dorsey,economics
+NSSC.md,,IT,fuzzy-panda,fraud
+KSPI.md,,payments,culpeper-research,fraud
