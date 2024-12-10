@@ -13,4 +13,4 @@ Kerrisdale Capital published on Oklo (NYSE: OKLO — $3.08 billion), a nuclear e
 </blockquote>
 
 [More ...](kerrisdale-capital)
-latest change: 2024-12-05
+latest change: 2024-11-24
