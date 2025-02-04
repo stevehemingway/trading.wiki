@@ -4,7 +4,7 @@ analyst: hunterbrook
 sector: furniture
 ---
 
-# Restoration Hardware (RH)
+# Restoration Hardware Holdings (RH)
 
 <blockquote>
 <pre>
@@ -13,4 +13,4 @@ The luxury brand has seen its cash position fall from $2.3 billion to just $42 m
 </blockquote>
 
 [More ...](https://hntrbrk.com/rh/)
-latest change: 2025-01-25
+latest change: 2025-02-04
