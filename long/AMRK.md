@@ -14,4 +14,3 @@ Royalty companies have become the instrument of choice, but Franco Nevada’s (F
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-04-09

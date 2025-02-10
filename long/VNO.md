@@ -14,4 +14,3 @@ The reports of New York commercial real estate’s death have… not been exagge
 </blockquote>
 
 [More ...](theurl)
-latest change: 2024-04-08

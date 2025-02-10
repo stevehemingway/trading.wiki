@@ -16,3 +16,5 @@ https://viceroyresearch.org/2024/02/21/arbor-realty-trust-baloney-with-a-side-of
 <https://viceroyresearch.org/wp-content/uploads/2024/05/Arbor-Elevate-Case-Study.pdf>
 
 <https://viceroyresearch.org/2024/06/18/arbor-realty-northbrooke-foreclosure/>
+
+<https://viceroyresearch.org/wp-content/uploads/2024/12/Arbor-December-2024-CLO-Update.pdf>

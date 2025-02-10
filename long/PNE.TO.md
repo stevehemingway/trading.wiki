@@ -14,4 +14,3 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-04-08

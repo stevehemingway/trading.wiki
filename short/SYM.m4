@@ -1,7 +1,13 @@
 include(`../setup.m4')dnl
 theworks(thesis,
-anonymous,
+anonymous and hunterbrook,
 {quote},
 company_name,
 sector,
 https://www.dropbox.com/scl/fi/sh5lzo13fgp9gm6p3dpjy/SYM-thing-isn-t-Right-Picking-apart-a-Case-of-Misleading-Disclosure-8.22.2024-Final.pdf?rlkey=xbwa9v6foj1xsmgsb13vc9mkp&e=4&st=prc9smzt&dl=0)
+
+
+## Update, 2024-12-05 -- delayed 10-K
+#
+#
+<https://newsletter.hntrbrk.com/p/breaking-symbotic-delayed-10-k-reveals?r=nmbt&utm_campaign=post&utm_medium=web>
