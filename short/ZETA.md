@@ -1,1 +1,6 @@
-This is the content of ZETA.m4
+theworks(thesis,
+analyst,
+{quote},
+company_name,
+sector,
+{https://report-url})

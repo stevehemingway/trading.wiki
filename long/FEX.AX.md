@@ -3,7 +3,7 @@ tags:
   - thesis/undervalued port assets
   - analyst/macro-ops
   - sector/mining and logistics
----
+...
 
 # Fenix Resources (FEX.AX)
 
@@ -14,7 +14,6 @@ tags:
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-07-16
 
 
 

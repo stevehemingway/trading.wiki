@@ -11,3 +11,7 @@ include(`../setup.m4')
 theworks(thethesis,theanalyst,thequote,thecompany,AI,{https://img1.wsimg.com/blobby/go/cc91fda7-4669-4d1b-81ce-a0b8d77f25ab/downloads/Culper_SOUN_7-27-2023.pdf?ver=1694692593896})
 
 Capybara Research published on SoundHound AI (NASDAQ: SOUN — $1.54 billion), an AI-powered speech recognition company. Capybara raised concerns about erroneous media reporting about a “recent” investment from Nvidia that was actually made in 2017 and noted that the company’s AI-powered music detection app ranks far below competitors. In addition, Capybara predicted the company had “a mere 15 months of operational cash left.”
+
+Also, in Dec 24, 'Anonymous tech' fingered the same firm.
+
+

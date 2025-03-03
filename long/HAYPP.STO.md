@@ -14,4 +14,3 @@ quote
 </blockquote>
 
 [More ...](https://www.rogue-funds.com/blog/haypp-group)
-latest change: 2024-05-09

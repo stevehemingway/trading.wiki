@@ -3,7 +3,7 @@ tags:
   - thesis/good FCF
   - analyst/brandon-at-Micro Ops
   - sector/gold mining
----
+...
 
 # Mineros SA (MSA.V)
 
@@ -18,4 +18,3 @@ We bought the stock for three main reasons: 
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2024-07-25

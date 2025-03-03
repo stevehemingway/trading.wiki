@@ -5,15 +5,15 @@ divert(`-1')
 # 4 - company full name
 # 5 - sector
 # 6 - url
+define(`get_date', `esyscmd(date +%Y-%m-%d)dnl')dnl
 changequote(`{',`}')dnl
 changecom({/*},{*/})dnl (default is '#')
 define({theworks},{
 divert({0})---
-tags:
-  - thesis/$1
-  - analyst/$2
-  - sector/$5
-...
+thesis: $1
+analyst: $2
+sector: $5
+---
 
 # $4 (patsubst(__file__,{\.m4$}))
 
@@ -23,4 +23,5 @@ $3
 </pre>
 </blockquote>
 
-[More ...]($6)})
+[More ...]($6)
+latest change: get_date.})

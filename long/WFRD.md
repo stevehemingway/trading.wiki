@@ -12,6 +12,7 @@ tags:
 see below
 </pre>
 </blockquote>
+
 [More ...](https://seekingalpha.com/article/4644877-weatherford-unexpected-global-integrated-oilfield-services-winner)
 
 Weatherford International is an unexpected winner in the oil field services boom, with strong earnings and projected double-digit revenue growth.
