@@ -1,1 +1,7 @@
-This is the content of HOOD.m4
+include(`../setup.m4')dnl
+theworks(market,
+me,
+{quote},
+Robin Hood Markets,
+fintech,
+{https://report-url})

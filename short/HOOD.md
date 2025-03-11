@@ -1,1 +1,16 @@
-This is the content of HOOD.m4
+---
+thesis: market
+analyst: me
+sector: fintech
+---
+
+# Robin Hood Markets (HOOD)
+
+<blockquote>
+<pre>
+quote
+</pre>
+</blockquote>
+
+[More ...](https://report-url)
+latest change: 2025-03-10
