@@ -1,21 +1,20 @@
 ---
-thesis: thesis
-analyst: analyst
-sector: sector
+thesis: fraud
+analyst: muddy-waters
+sector: aviation
 ---
 
-# company_name (FTAI)
+# FTAI Aviation (FTAI)
 
 <blockquote>
 <pre>
-quote
+optimistic income projection
 </pre>
 </blockquote>
 
-[More ...](https://report-url)
-latest change: 2025-02-04
+[More ...](https://muddywatersresearch.com/research/2025/mw-short-01152025/)
+latest change: 2025-03-03
 
 
-Snowcap Research published on FTAI Aviation (NASDAQ: FTAI — $11.0 billion), an aerospace products company. Snowcap alleged the company is overstating its inventory value and estimated that “as much as 50% of FTAI’s Aerospace profits are repackaged one-off gains from its Leasing Business.”
-
-Two weeks ago, Muddy Waters Researched published on FTAI and alleged a series of similar accounting problems at the company.
+Also, Snowcap Research has produced a note: 
+https://static1.squarespace.com/static/5fb304fb74a5527435ec0d68/t/679a5150818e7f63a08a46eb/1738166610809/Short+FTAI+Aviation+Final+v1+29012025.pdf

@@ -1,1 +1,1 @@
-This is the content of NAMS.m4
+New Amsterdam Pharma, on NASDAQ, nothing obvious for shorting.
