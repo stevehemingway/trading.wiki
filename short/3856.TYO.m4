@@ -1,11 +1,5 @@
 include(`setup.m4')dnl
-theworks(fraud,viceroy-research,{chinese pass-thru},Abalance,solar-panels,)
----
-tags: 
- - analyst/viceroy-research
- - thesis/fraud
- - thesis/chinese-front
-...
+theworks(fraud,viceroy-research,{chinese pass-thru},Abalance,solar-panels,don\'t know)
 
 {> Abalance – Turning Japanese? We really don’t think so エーバランス – 日本 企業 化 そんなことは ない だろ う
 > 
@@ -21,4 +15,4 @@ tags:
 > We believe Abalance is complicit in evading US AD/CVD order and will find itself shut out from the US in June 2024, if not sooner. The links between VSUN and CSUN are well known, and we believe the DoC will act on this matter. Abalance is extremely dependent on VSUN, making up 88% of sales in FY 2022.
 > Even if VSUN’s cell manufacturing site is developed on-schedule and does not circumvent AD/CVD orders, production capacity will be more than halved for the medium-long term, destroying margins and shareholder value.
 > VSUN appears to be substantially run by former CSUN partners.
-> In light of these extreme risks, we believe that Abalance is not investible.}
+> In light of these extreme risks, we believe that Abalance is not investible.})
