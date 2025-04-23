@@ -1,1 +1,0 @@
-This is the content of HTGC.m4

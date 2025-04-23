@@ -1,6 +1,3 @@
-theworks(fraud,dorsey,{quote},Planet Fitness,leisure,{https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt})
-
-
 ---
 tags: [potential/short]
 ...

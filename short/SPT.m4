@@ -1,1 +1,0 @@
-This is the content of SPT.m4

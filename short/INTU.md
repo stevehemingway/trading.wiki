@@ -1,16 +1,10 @@
 ---
-thesis: economics
-analyst: spruce-point
-sector: software
+tags: [analyst/edwin-dorsey, thesis/second-tier, thesis/dubious-practice, potential/short]
 ---
+# Intuit Inc
+[Problems at Intuit](https://thebearcave.substack.com/p/problems-at-intuit-intu).
 
-# Intuit Inc. (INTU)
+Oddly, the biggest problem seems to be Credit Karma, which is sailing close to the wind in pushing expensive credit to subscribers.
 
-<blockquote>
-<pre>
-unwise acquisitions
-</pre>
-</blockquote>
+2022-12-05
 
-[More ...](https://www.sprucepointcap.com/research/intuit-inc)
-latest change: 2024-09-26

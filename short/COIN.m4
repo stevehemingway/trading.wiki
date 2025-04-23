@@ -1,1 +1,0 @@
-This is the content of COIN.m4
