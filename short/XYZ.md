@@ -1,1 +1,8 @@
-This is the content of XYZ.m4
+---
+tags:
+...
+
+# XYZ Corporation
+
+
+This is a test company.

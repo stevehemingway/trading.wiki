@@ -1,1 +1,6 @@
-This is the content of ABNB.m4
+---
+tags: [potential/short]
+...
+# AirBnB
+
+[Bear Cave](https://thebearcave.substack.com/p/problems-at-airbnb-abnb)

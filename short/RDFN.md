@@ -1,1 +1,5 @@
-This is the content of RDFN.m4
+---
+tags: [potential/short]
+---
+# Redfin
+Somewhat like [[ZI]]

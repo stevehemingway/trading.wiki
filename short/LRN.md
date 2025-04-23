@@ -1,5 +1,5 @@
-This is the content of LRN.m4
-
-Accounting fraud. Dodgy university
-
-<https://mailchi.mp/e0ee8f2d3a11/fuzzy-panda-research-short-napco-nssc-former-employees-allege-accounting-fraud-7507329?e=1d0b75b9db>
+---
+tags: [potential/short, thesis/overvalued]
+---
+# Stride
+https://seekingalpha.com/article/4562584-stride-earnings-projections-continue-to-decline?mailingid=29899304&messageid=2850&serial=29899304.3387&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=29899304.3387

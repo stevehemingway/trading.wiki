@@ -1,1 +1,11 @@
-This is the content of BHC.m4
+---
+tags: [potential/short]
+...
+
+# Bausch Health Companies Inc.
+
+BHC:NYSE
+
+This is the rump of Valeant. 
+It is generating income but has a ton of debt.
+Most of its thin sliver of equity is goodwill.

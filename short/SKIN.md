@@ -1,1 +1,7 @@
-This is the content of SKIN.m4
+---
+tags: [potential/short, analyst/edwin-dorsey]
+---
+
+https://thebearcave.substack.com/p/problems-at-the-beauty-health-co
+
+	

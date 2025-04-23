@@ -1,1 +1,7 @@
-This is the content of BYND.m4
+---
+tags: [potential/short]
+---
+
+# Beyond Meat
+
+Obvious reasons.

@@ -1,1 +1,3 @@
-This is the content of IXR.m4
+# Ionic Rare Earths
+
+https://seekingalpha.com/symbol/IXRRF?hasComeFromMpArticle=false
