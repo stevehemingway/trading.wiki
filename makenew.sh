@@ -11,9 +11,9 @@ then
 else
 	cat <<-"eol"  >"$root.m4"
 include(`../setup.m4')dnl
-theworks(thesis,
+theworks(fraud,
 analyst,
-{quote},
+{see below},
 company_name,
 sector,
 {https://report-url})
