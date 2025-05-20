@@ -1,21 +1,30 @@
-
-
-
 ---
-tags:
-  - thesis/product
-  - sector/aviation
-  - analyst/grizzly-research
-...
+thesis: fraud
+analyst: grizzly-research, culper-research
+sector: vtol aviation
+---
 
-# Archer Aviation, Inc.
+# Archer Aviation Inc. (ACHR)
 
 <blockquote>
+<pre>
+see below
+</pre>
+</blockquote>
+
+[More ...](https://report-url)
+latest change: 2025-05-20
+eol
+	echo "now edit ./$root.m4"
+fi
+
+# Grizzly 
+
 Scarce Flight Activity; Recycled Video material; Misleading DoD Contract; Partners bought with cheap Warrants
 
     Archer Aviation Inc (ACHR) is an eVTOL company that is seeking to be a leader in urban air mobility. Brought public through a SPAC, we believe the company has made a series of misrepresentations the latest of which being a contract award from the DoD which led a 40% run up in the stock.
-    The DoD contracts ACHR received is a noncompetitive award with indefinite quantity and indefinite delivery, meaning the revenue could also be minimal and is also capped at .3m total revenue in 2023.
-    The latest rise in the stock came after ACHR spun its last earnings announcement, which included the costly settlement of a legal dispute, as a big success: “ACHR secures M Investment from Stellantis, Boeing, United Airlines, ARK Invest …”. In reality, ACHR dished out M in free warrants for a ,000,000 investment by Boeing, diluted shareholders by 25%, and must now purchase key tech from a competitor.
+    The DoD contracts ACHR received is a noncompetitive award with indefinite quantity and indefinite delivery, meaning the revenue could also be minimal and is also capped at $1.3m total revenue in 2023.
+    The latest rise in the stock came after ACHR spun its last earnings announcement, which included the costly settlement of a legal dispute, as a big success: “ACHR secures $215M Investment from Stellantis, Boeing, United Airlines, ARK Invest …”. In reality, ACHR dished out $100M in free warrants for a $12,000,000 investment by Boeing, diluted shareholders by 25%, and must now purchase key tech from a competitor.
     ACHR’s CEO has stated that ACHR is conducting daily test flights, sometimes multiple times per day. ACHR frequently uploads new videos that showcase flight testing.
     Our investigators visited ACHR’s flight testing facilities in early August 2022 and late July 2023. Neighboring businesses and former employees reported seeing only a handful of flights conducted solely for special events, far fewer than the company’s statements claimed.
     Our analysis shows that ACHR is recycling heavily edited videos of their earlier test flights to portray longer flight performance, more frequent testing, and a generally more advanced product than reality.
@@ -28,6 +37,5 @@ Scarce Flight Activity; Recycled Video material; Misleading DoD Contract; Partne
         Grizzly consulted with former FAA Certification experts to evaluate the ACHR’s Certification path ahead for its Midnight program, based upon accomplishments so far. The experts we spoke to offered their opinions that for Production Certification (the permit ACHR would need to begin mass-producing aircraft for commercial use), 2028 was a very optimistic estimate and it might well take longer.
     In summary we believe ACHR is another SPAC that achieved a ridiculous valuation through unfounded projections and what we see as clear misrepresentations. Our conclusion is that, as an investment, ACHR seems set up for a metaphoric crash landing.
 
-</blockquote>
-
-
+Culper Research is Short Archer Aviation Inc (NYSE:ACHR)
+We are short Archer Aviation (“ACHR”, “Archer”, “the Company”) because we believe that over the past 12 months, Archer has systematically misled, deceived, or outright lied to investors about virtually every supposed milestone related to its development and testing of its eVTOL aircraft, Midnight. Archer’s misrepresentations have grown increasingly brazen as it attempts to conceal a far more deep-seated, and – in the Company’s very own words – “potentially catastrophic” problem: Midnight’s sham transition flight and underlying instability. In our view, Archer’s continued promotion of near-term commercialization is not only premature, but reckless.

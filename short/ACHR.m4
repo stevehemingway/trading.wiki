@@ -1,12 +1,17 @@
-dnl
-define(`thethesis',`product')dnl
-define(`thesector',`aviation')dnl
-define(`theanalyst',`grizzly-research')dnl
-define(`thecompany',`Archer Aviation, Inc.')dnl
+include(`../setup.m4')dnl
+theworks(fraud,
+{grizzly-research, culper-research},
+{see below},
+Archer Aviation Inc.,
+vtol aviation,
+{https://report-url})
+eol
+	echo "now edit ./$root.m4"
+fi
 
-changequote(`«',`»')
-define(«thequote», dnl
-«Scarce Flight Activity; Recycled Video material; Misleading DoD Contract; Partners bought with cheap Warrants
+# Grizzly 
+
+Scarce Flight Activity; Recycled Video material; Misleading DoD Contract; Partners bought with cheap Warrants
 
     Archer Aviation Inc (ACHR) is an eVTOL company that is seeking to be a leader in urban air mobility. Brought public through a SPAC, we believe the company has made a series of misrepresentations the latest of which being a contract award from the DoD which led a 40% run up in the stock.
     The DoD contracts ACHR received is a noncompetitive award with indefinite quantity and indefinite delivery, meaning the revenue could also be minimal and is also capped at $1.3m total revenue in 2023.
@@ -22,8 +27,6 @@ define(«thequote», dnl
         Even if Archer successfully begins flying Midnight, the path to earning Midnight a Production Certificate required to commence commercial sales seems years away.
         Grizzly consulted with former FAA Certification experts to evaluate the ACHR’s Certification path ahead for its Midnight program, based upon accomplishments so far. The experts we spoke to offered their opinions that for Production Certification (the permit ACHR would need to begin mass-producing aircraft for commercial use), 2028 was a very optimistic estimate and it might well take longer.
     In summary we believe ACHR is another SPAC that achieved a ridiculous valuation through unfounded projections and what we see as clear misrepresentations. Our conclusion is that, as an investment, ACHR seems set up for a metaphoric crash landing.
-»)dnl
-dnl
-changequote(«`», «'»)
-include(`../template.m4')
 
+Culper Research is Short Archer Aviation Inc (NYSE:ACHR)
+We are short Archer Aviation (“ACHR”, “Archer”, “the Company”) because we believe that over the past 12 months, Archer has systematically misled, deceived, or outright lied to investors about virtually every supposed milestone related to its development and testing of its eVTOL aircraft, Midnight. Archer’s misrepresentations have grown increasingly brazen as it attempts to conceal a far more deep-seated, and – in the Company’s very own words – “potentially catastrophic” problem: Midnight’s sham transition flight and underlying instability. In our view, Archer’s continued promotion of near-term commercialization is not only premature, but reckless.
