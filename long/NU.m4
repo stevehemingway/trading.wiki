@@ -1,10 +1,10 @@
 include(`../setup.m4')dnl
-theworks(thesis,
-analyst,
-{quote},
-company_name,
-sector,
-{https://report-url})
+theworks(value,
+Ian Bezek,
+{see below},
+Nu Holdings Inc.,
+fintech,
+see main text)
 
 
 
@@ -132,15 +132,3 @@ Nu has no use for cash. As cash greatly diminishes in importance in Brazilian so
 While Pix was helping Nu by making the economy more digital/less-cash based, it also gave the company a second tailwind. Namely, Nu was the first bank in Brazil to allow customers to fund Pix transactions via credit cards. Meaning, you could use credit up to your limit to purchase goods or send people money via Pix.  
 As a result, Nu got a flood of signups to join its service from people who specifically wanted to link a credit card to Pix. Nu now has a much higher rate of people attaching their identification codes (phone number, e-mail address, whatever) for Pix to a Nu account than you would have expected based on Brazilian bank market share data at the time that Pix launched. This was the first real watershed moment where higher income people with existing bank accounts at a legacy financial institution started to switch their primary banking account over to Nu.  
 Pix may seem like an arcane detail. However, it's worth mentioning since I've seen some people mention it as a risk factor to Nu when it's not really one (yes, they might lose some interchange fees from fewer card transactions but they make this back and more from gaining new accounts tied to Pix plus financing Pix loans). And also, people keep trying to compare Nu to firms like Pagseguro when that's like comparing an apple to a cucumber.  
-But enough on Pix and the Brazilian market, let's turn to Mexico...  
-## Keep reading with a 7-day free trial  
-Subscribe to Ian’s Insider Corner to keep reading this post and get 7 days of free access to the full post archives.  
-[Start trial](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9pYW5iZXplay5zdWJzdGFjay5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9cG9zdCZ1dG1fY2FtcGFpZ249ZW1haWwtY2hlY2tvdXQmbmV4dD1odHRwcyUzQSUyRiUyRmlhbmJlemVrLnN1YnN0YWNrLmNvbSUyRnAlMkZ3aHktaS1hLWZvcm1lci1udWJhbmstc2tlcHRpYy1hbSZyPW5tYnQmdG9rZW49ZXlKMWMyVnlYMmxrSWpveE1UQXlNREkxTENKcFlYUWlPakUzTkRjeE5qTXlNREVzSW1WNGNDSTZNVGMwT1RjMU5USXdNU3dpYVhOeklqb2ljSFZpTFRFd01USXpPRGNpTENKemRXSWlPaUpqYUdWamEyOTFkQ0o5LmZKVXo2Nk5UeDdvZHdQZDY2alBycFljRnA3S3NzSUFkVDdqejdZaThFdnMiLCJwIjoxNjM0OTg4NzEsInMiOjEwMTIzODcsImYiOnRydWUsInUiOjExMDIwMjUsImlhdCI6MTc0NzE2MzIwMSwiZXhwIjoxNzQ5NzU1MjAxLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.jLm8Bq0aE2-PwdlpQX4CM_jmHWWZJO755cHJ2f059N8?simple=true&utm_source=paywall&utm_medium=email&utm_content=163498871&next=https://ianbezek.substack.com/p/why-i-a-former-nubank-skeptic-am&coupon=44801319)  
-### A subscription gets you:  
-Weekly 10-15 page newsletterIn-depth research reports on LatAm & other underfollowed opportunitiesComments, member community, and I answer your questions.  
- [Like](https://substack.com/app-link/post?publication_id=1012387&post_id=163498871&utm_source=substack&isFreemail=true&submitLike=true&token=eyJ1c2VyX2lkIjoxMTAyMDI1LCJwb3N0X2lkIjoxNjM0OTg4NzEsInJlYWN0aW9uIjoi4p2kIiwiaWF0IjoxNzQ3MTYzMjAxLCJleHAiOjE3NDk3NTUyMDEsImlzcyI6InB1Yi0xMDEyMzg3Iiwic3ViIjoicmVhY3Rpb24ifQ.cwhmWnHH09jyC4YDVGTUHgD9oI9I0AW-a0t1bgYFmzM&utm_medium=email&utm_campaign=email-reaction&r=nmbt)[Comment](https://substack.com/app-link/post?publication_id=1012387&post_id=163498871&utm_source=substack&utm_medium=email&isFreemail=true&comments=true&token=eyJ1c2VyX2lkIjoxMTAyMDI1LCJwb3N0X2lkIjoxNjM0OTg4NzEsImlhdCI6MTc0NzE2MzIwMSwiZXhwIjoxNzQ5NzU1MjAxLCJpc3MiOiJwdWItMTAxMjM4NyIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.ox1aIXSW8EgiP8f-E8BSZwfXX1Jl79KI2ANh-hNzGPI&r=nmbt&utm_campaign=email-half-magic-comments&action=post-comment&utm_source=substack&utm_medium=email)[Restack](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9vcGVuLnN1YnN0YWNrLmNvbS9wdWIvaWFuYmV6ZWsvcC93aHktaS1hLWZvcm1lci1udWJhbmstc2tlcHRpYy1hbT91dG1fc291cmNlPXN1YnN0YWNrJnV0bV9tZWRpdW09ZW1haWwmdXRtX2NhbXBhaWduPWVtYWlsLXJlc3RhY2stY29tbWVudCZhY3Rpb249cmVzdGFjay1jb21tZW50JnI9bm1idCZ0b2tlbj1leUoxYzJWeVgybGtJam94TVRBeU1ESTFMQ0p3YjNOMFgybGtJam94TmpNME9UZzROekVzSW1saGRDSTZNVGMwTnpFMk16SXdNU3dpWlhod0lqb3hOelE1TnpVMU1qQXhMQ0pwYzNNaU9pSndkV0l0TVRBeE1qTTROeUlzSW5OMVlpSTZJbkJ2YzNRdGNtVmhZM1JwYjI0aWZRLm94MWFJWFNXOEVnaVA4Zi1FOEJTWndmWFgxSmw3OUtJMkFOaC1oTnpHUEkiLCJwIjoxNjM0OTg4NzEsInMiOjEwMTIzODcsImYiOnRydWUsInUiOjExMDIwMjUsImlhdCI6MTc0NzE2MzIwMSwiZXhwIjoxNzQ5NzU1MjAxLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.STWj43f4ClBf20Pt4oPhQFbgF0QZv9zaQYUGa1oyTRA?&utm_source=substack&utm_medium=email) © 2025 Ian Bezek  
-2650 Sunbird Dr. Colorado Springs, CO 80918  
-[Unsubscribe](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9pYW5iZXplay5zdWJzdGFjay5jb20vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE1UQXlNREkxTENKd2IzTjBYMmxrSWpveE5qTTBPVGc0TnpFc0ltbGhkQ0k2TVRjME56RTJNekl3TVN3aVpYaHdJam94TnpjNE5qazVNakF4TENKcGMzTWlPaUp3ZFdJdE1UQXhNak00TnlJc0luTjFZaUk2SW1ScGMyRmliR1ZmWlcxaGFXd2lmUS5UZEU2S3dyU2V3TmNjMWRnRi1sanNTWTdreGZoY2RISlp0OEVTdXRhUS1jIiwicCI6MTYzNDk4ODcxLCJzIjoxMDEyMzg3LCJmIjp0cnVlLCJ1IjoxMTAyMDI1LCJpYXQiOjE3NDcxNjMyMDEsImV4cCI6MTc0OTc1NTIwMSwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.79Oh4IHxcjd-59L-0yWbAHvinmMpPNr9fEdfGUjjwjA?)  
-[](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXRtX2NhbXBhaWduPWF1dG9maWxsZWQtZm9vdGVyJmZyZWVTaWdudXBFbWFpbD1zdGV2ZWhlbWluZ3dheUBkaXNyb290Lm9yZyZyPW5tYnQiLCJwIjoxNjM0OTg4NzEsInMiOjEwMTIzODcsImYiOnRydWUsInUiOjExMDIwMjUsImlhdCI6MTc0NzE2MzIwMSwiZXhwIjoxNzQ5NzU1MjAxLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.yHVYtp9m8IS1D7M05DNooyolQUqIf7IT5PrDgCPSFzk?)
-
-
