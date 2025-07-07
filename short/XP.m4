@@ -10,5 +10,5 @@ XP earns money through “management fees,” “commissions,” “rebates,” 
 
 That retail segment is crucial to XP and accounts for nearly three-fourths of the company’s revenue.')
 define(`thecompany',`XP')
-include(`../template.m4')
 
+theworks(thethesis, bear-cave, thequote, thecompany, investment-services, unknown)
