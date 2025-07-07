@@ -59,3 +59,9 @@ Thumbs.db
 
 # fake targets
 *.chk
+
+# * editor backups
+*~
+
+# Aider files
+.aider*
