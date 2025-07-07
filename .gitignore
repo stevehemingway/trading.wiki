@@ -65,3 +65,6 @@ Thumbs.db
 
 # Aider files
 .aider*
+
+# markdown: now generated from mp4
+*.md
