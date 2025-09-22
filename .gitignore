@@ -68,3 +68,7 @@ Thumbs.db
 
 # markdown: now generated from mp4
 *.md
+
+# odd typescript file
+long/typescript
+
