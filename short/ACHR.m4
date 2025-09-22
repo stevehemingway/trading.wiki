@@ -5,9 +5,6 @@ theworks(fraud,
 Archer Aviation Inc.,
 vtol aviation,
 {https://report-url})
-eol
-	echo "now edit ./$root.m4"
-fi
 
 # Grizzly 
 

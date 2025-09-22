@@ -7,23 +7,14 @@ import argparse
 import io
 import glob
 
-"""
-def notused():
-    if post.get('author') == None:
-        post['author'] = "alex"
-        # Save the modified file
-        newfile = io.open(fname, 'w', encoding='utf8')
-        frontmatter.dump(post, newfile)
-        newfile.close()
-"""
-
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("extension", type=str, help="extension for filenames", default="md")
-    parser.add_argument("directory", type=str, help="directory to search", default=".")
+    parser.add_argument("extension", type=str, help="extension for filenames", default="md", nargs='?')
+    parser.add_argument("directory", type=str, help="directory to search", default=".", nargs='?')
+    parser.add_argument("--list-notags", action='store_true', help="list files with no tags")
     args = parser.parse_args()
-    
-    dirspec = (f"{args.directory}/*.{args.extension}")
+
+    dirspec = f"{args.directory}/*.{args.extension}"
     print(f"looking in {dirspec}")
     for fname in glob.glob(dirspec):
         print(f"file: {fname}")
@@ -34,11 +25,8 @@ def main():
                 if post.metadata:
                     print(fname)
                     print(post.metadata)
-                """
-                if post.metadata:
-                    if tag_to_find in post.metadata['tags']:
-                        print(fname)
-                """
+                if args.list_notags and 'tags' not in post.metadata:
+                    print(f"{fname} has no tags")
         except UnicodeDecodeError:
             print(f"Encoding error in file {fname}")
 
