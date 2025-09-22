@@ -4,7 +4,7 @@ Ningni research,
 {see below},
 Marex Group plc,
 financial,
-https://ningiresearch.com/2025/08/05/marex-group-plc-nasdaq-mrx-a-financial-house-of-cards/}
+https://ningiresearch.com/2025/08/05/marex-group-plc-nasdaq-mrx-a-financial-house-of-cards/})
 
 
 Marex Group plc (NASDAQ: MRX): A Financial House of Cards
