@@ -1,6 +1,6 @@
 include(`./setup.m4')dnl
 theworks(fraud,
-muddy-waters,
+muddy-waters and snowcap research,
 {optimistic income projection},
 FTAI Aviation,
 aviation,
