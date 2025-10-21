@@ -1,8 +1,12 @@
----
-tags:
-  - analyst/spruce-point-capital
-  - thesis/fraud
-...
+include(`setup.m4')
+theworks(
+fraud,
+{bear-cave, herb-greenberg},
+see below,
+Hims and Hers,
+pharma,
+https://www.herbgreenberg.com/p/weekly-wrap-when-the-music-stops?r=57a252&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
+
 
 # Hims and Hers Health
 
