@@ -1,6 +1,12 @@
----
-tags: [potential/short, thesis/china-exposure]
----
+include(`../setup.m4')dnl
+theworks(china,
+me,
+{see below},
+Starbucks Corp,
+retail,
+"")
+
+
 # Starbucks
 
 Starbucks makes a modest profit from selling coffee from shops.
