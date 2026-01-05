@@ -1,13 +1,22 @@
 <?xml version="1.0"?>
 <todo version="0.1.20">
-    <note priority="medium" time="1759083988">
+    <note priority="medium" time="1759083988" done="1767547938">
         Brunello Cucinelli, MIL:BC. Violating EU sanctions on Russia. Morpheus Research.
+        <comment>
+            captured
+        </comment>
     </note>
-    <note priority="medium" time="1759084072">
+    <note priority="medium" time="1759084072" done="1767547971">
         Aya Gold &amp; Silver, Toronto:AYA, inflating deposits of silver in mine.
+        <comment>
+            cap.
+        </comment>
     </note>
-    <note priority="medium" time="1759084113">
+    <note priority="medium" time="1759084113" done="1767548717">
         Jehoshaphat Research published a 54-page report on goeasy (Toronto: GSY — CAD$2.80 billion), a Canadian subprime lender.
+        <comment>
+            gone
+        </comment>
     </note>
     <note priority="medium" time="1759084151">
         BMF Reports published on US Gold Corp (NASDAQ: USAU —  million), a Nevada-based gold miner that BMF alleged is engaged in paid stock promotion and has “heavy dilution risk ahead.”
