@@ -1,0 +1,30 @@
+
+### **1. Digital Realty Trust, Inc. (DLR)**
+- **Focus**: Data centers globally (U.S., Europe, Asia-Pacific).
+- **Key Points**:
+  - One of the largest and most prominent data center REITs.
+  - Owns high-performance, scalable data centers targeting hyperscale cloud providers (e.g., AWS, Microsoft AZURE) and enterprise clients.
+  - Operates in 34+ global markets.
+- **Acquisitions**: Formerly acquired **DuPont Fabros Technology (DFTE)** and **Colo North REIT** to expand its footprint.
+  - **Note**: Post-acquisition, DLR became a dominant player in the sector.
+
+---
+
+### **2. CyrusOne Inc. (CONE)**
+- **Focus**: U.S. and international data centers.
+- **Key Points**:
+  - Owns 40+ sites in 10 countries, including major hubs in the U.S., Europe, and Asia.
+  - Emphasizes energy-efficient, mission-critical infrastructure.
+  - Clients include AWS, Oracle, and other tech giants.
+- **Recent Developments**: Has invested in green energy and sustainable data center projects (e.g., solar power, modular designs).
+
+---
+
+### **3. QTS Realty Trust (QTS)**
+- **Focus**: Data centers in North America.
+- **Key Points**:
+  - Specializes in colocation services, hybrid cloud solutions, and edge computing.
+  - Operates 45+ facilities with a focus on enterprise and financial clients.
+  - Focus on scalability and connectivity in high-growth tech regions.
+- **Recent Growth**: Aggressively expanded during the cloud and edge computing boom.
+
