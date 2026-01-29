@@ -18,11 +18,20 @@
             gone
         </comment>
     </note>
+    <note priority="medium" time="1762593075" done="1763652653">
+        $DTCK looks an absolute basket case. May be too late to short. Pivot to bitcoin treasury stock is surely a signal that it's going down.
+        <comment>
+            stock has cratered
+        </comment>
+    </note>
     <note priority="medium" time="1759084151">
         BMF Reports published on US Gold Corp (NASDAQ: USAU —  million), a Nevada-based gold miner that BMF alleged is engaged in paid stock promotion and has “heavy dilution risk ahead.”
     </note>
-    <note priority="medium" time="1759219988">
+    <note priority="medium" time="1759219988" done="1769720117">
         SBUX
+        <comment>
+            too easy
+        </comment>
     </note>
     <note priority="medium" time="1759919176">
         read https://open.substack.com/pub/montanaskeptic/p/musks-plan-to-raid-teslas-piggy-bank?utm_campaign=post&amp;utm_medium=email
@@ -63,15 +72,6 @@
     <note priority="medium" time="1762422837">
         HFG.FSE, collapsing economics via Grizzly Reports. Basically, collapse after COVID, no way back. Frankfurt stock.
     </note>
-    <note priority="low" time="1762451080">
-        WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
-    </note>
-    <note priority="medium" time="1762593075" done="1763652653">
-        $DTCK looks an absolute basket case. May be too late to short. Pivot to bitcoin treasury stock is surely a signal that it's going down.
-        <comment>
-            stock has cratered
-        </comment>
-    </note>
     <note priority="medium" time="1762882981">
         AAON -- tidy up
     </note>
@@ -107,5 +107,8 @@
     </note>
     <note priority="medium" time="1768574590">
         Aduro: https://open.substack.com/pub/thebearcave/p/problems-at-aduro-clean-technologies: a fake recycling company
+    </note>
+    <note priority="low" time="1762451080">
+        WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
     </note>
 </todo>
