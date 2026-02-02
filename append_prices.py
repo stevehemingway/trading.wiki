@@ -4,16 +4,21 @@ Append a line with ISO-date, currency, and last/closing price
 to every *.m4 file in the supplied directory, using Alpha-Vantage.
 
 Environment variable ALPHAVANTAGE_API_KEY must be set.
+The script is idempotent: if the last line already looks like
+a price line it will not append again.
 """
 
 import os
 import sys
 import time
+import re
 from datetime import datetime
 import requests
 import glob
 
 API_URL = "https://www.alphavantage.co/query"
+
+PRICE_LINE_RE = re.compile(r"^\d{4}-\d{2}-\d{2} [A-Z]{3} \d+(\.\d+)?$")
 
 
 def get_quote(symbol: str, api_key: str) -> dict:
@@ -69,6 +74,18 @@ def process_directory(directory: str, api_key: str):
 
         # skip files that clearly aren't tickers
         if symbol.startswith(".") or symbol.lower() in {".index", ".todo"}:
+            continue
+
+        # skip if last line already looks like a price line
+        with open(path, "rb") as fh:
+            try:
+                fh.seek(-1024, 2)          # go to last 1 KB
+                last_block = fh.read().decode("utf-8")
+                last_line = last_block.splitlines()[-1]
+            except (OSError, IndexError):
+                last_line = ""
+        if PRICE_LINE_RE.match(last_line):
+            print(f"{basename}: already has price line – skipping")
             continue
 
         try:

@@ -1,0 +1,2 @@
+export ALPHAVANTAGE_API_KEY="YOUR_KEY"
+python append_prices.py short
