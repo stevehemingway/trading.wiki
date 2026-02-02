@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 Append a line with ISO-date, currency, and last/closing price
-to every *.m4 file in the supplied directory, using Alpha-Vantage.
+to every *.m4 file in the supplied directory, using Nasdaq Data Link (Quandl).
 
-Environment variable ALPHAVANTAGE_API_KEY must be set.
+Environment variable NDQ_API_KEY must be set.
 The script is idempotent: if the last line already looks like
 a price line it will not append again.
 """
@@ -16,48 +16,42 @@ from datetime import datetime, timedelta
 import requests
 import glob
 
-API_URL = "https://www.alphavantage.co/query"
+API_URL = "https://data.nasdaq.com/api/v3/datasets"
 
 PRICE_LINE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}) [A-Z]{3} \d+(?:\.\d+)?$")
 
 
 def get_quote(symbol: str, api_key: str) -> dict:
     """
-    Return the most recent price block from Alpha-Vantage.
-    Tries GLOBAL_QUOTE first, then falls back to TIME_SERIES_DAILY.
+    Return the most recent price block from Nasdaq Data Link.
     Returns a dict with 'price', 'currency', 'date'.
     """
+    # Build the dataset code for the WIKI dataset (or adjust as needed)
+    dataset = f"WIKI/{symbol.upper()}"
+
     params = {
-        "function": "GLOBAL_QUOTE",
-        "symbol": symbol,
-        "apikey": api_key,
+        "api_key": api_key,
+        "limit": 2,
     }
-    r = requests.get(API_URL, params=params, timeout=30)
+    url = f"{API_URL}/{dataset}.json"
+    r = requests.get(url, params=params, timeout=30)
     r.raise_for_status()
     data = r.json()
 
-    # GLOBAL_QUOTE gives us what we need directly
-    if "Global Quote" in data and data["Global Quote"]:
-        quote = data["Global Quote"]
-        price = float(quote["05. price"])
-        currency = "USD"  # Alpha-Vantage quotes in USD unless otherwise specified
-        date = quote["07. latest trading day"]
-        return {"price": price, "currency": currency, "date": date}
+    dataset = data.get("dataset")
+    if not dataset:
+        raise RuntimeError(f"No dataset found for {symbol}")
 
-    # Fallback to TIME_SERIES_DAILY if GLOBAL_QUOTE is missing
-    params["function"] = "TIME_SERIES_DAILY"
-    r = requests.get(API_URL, params=params, timeout=30)
-    r.raise_for_status()
-    data = r.json()
+    data_list = dataset.get("data")
+    if not data_list or len(data_list) == 0:
+        raise RuntimeError(f"No data returned for {symbol}")
 
-    if "Time Series (Daily)" in data and data["Time Series (Daily)"]:
-        date = sorted(data["Time Series (Daily)"].keys())[-1]  # most recent
-        day_data = data["Time Series (Daily)"][date]
-        price = float(day_data["4. close"])
-        currency = "USD"
-        return {"price": price, "currency": currency, "date": date}
-
-    raise RuntimeError(f"No price data found for {symbol}")
+    # data_list[0] is the most recent
+    # The columns are typically: Date, Open, High, Low, Close, Volume, etc.
+    recent_entry = data_list[0]
+    date, close_price = recent_entry[0], recent_entry[4]
+    currency = "USD"  # Nasdaq Data Link WIKI data is in USD
+    return {"price": float(close_price), "currency": currency, "date": date}
 
 
 def process_directory(directory: str, api_key: str):
@@ -114,9 +108,9 @@ def main():
         print("Usage: append_prices.py DIRECTORY", file=sys.stderr)
         sys.exit(1)
     directory = sys.argv[1]
-    api_key = os.getenv("ALPHAVANTAGE_API_KEY")
+    api_key = os.getenv("NDQ_API_KEY")
     if not api_key:
-        print("Environment variable ALPHAVANTAGE_API_KEY not set", file=sys.stderr)
+        print("Environment variable NDQ_API_KEY not set", file=sys.stderr)
         sys.exit(1)
 
     process_directory(directory, api_key)
