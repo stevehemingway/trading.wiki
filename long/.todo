@@ -51,7 +51,10 @@
     <note priority="medium" time="1766522813">
         KGHM -- polish miner, going up steeply.  KGH.WA (warsaw)
     </note>
-    <note priority="medium" time="1769326101">
+    <note priority="medium" time="1769326101" done="1769437977">
         Beeline (), home equity withdrawal combined with crypto. What's not to like. Sold home equity owned by Beeline CEO, not company itself.
+        <comment>
+            wrong dir
+        </comment>
     </note>
 </todo>
