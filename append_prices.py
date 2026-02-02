@@ -12,13 +12,13 @@ import os
 import sys
 import time
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 import requests
 import glob
 
 API_URL = "https://www.alphavantage.co/query"
 
-PRICE_LINE_RE = re.compile(r"^\d{4}-\d{2}-\d{2} [A-Z]{3} \d+(\.\d+)?$")
+PRICE_LINE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}) [A-Z]{3} \d+(?:\.\d+)?$")
 
 
 def get_quote(symbol: str, api_key: str) -> dict:
@@ -76,17 +76,22 @@ def process_directory(directory: str, api_key: str):
         if symbol.startswith(".") or symbol.lower() in {".index", ".todo"}:
             continue
 
-        # skip if last line already looks like a price line
-        with open(path, "rb") as fh:
-            try:
-                fh.seek(-1024, 2)          # go to last 1 KB
-                last_block = fh.read().decode("utf-8")
-                last_line = last_block.splitlines()[-1]
-            except (OSError, IndexError):
-                last_line = ""
-        if PRICE_LINE_RE.match(last_line):
-            print(f"{basename}: already has price line – skipping")
-            continue
+        # read last non-empty line
+        last_line = ""
+        try:
+            with open(path, "rb") as fh:
+                fh.seek(-2048, 2)  # last 2 KB
+                last_line = fh.read().decode("utf-8").splitlines()[-1]
+        except (OSError, IndexError):
+            last_line = ""
+
+        m = PRICE_LINE_RE.match(last_line)
+        if m:
+            last_date_str = m.group(1)
+            last_date = datetime.strptime(last_date_str, "%Y-%m-%d").date()
+            if datetime.utcnow().date() - last_date < timedelta(days=7):
+                print(f"{basename}: price line is recent (< 7 days) – skipping")
+                continue
 
         try:
             qt = get_quote(symbol, api_key)
