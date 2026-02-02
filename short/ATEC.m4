@@ -5,3 +5,4 @@ tags: [sector/healthcare, thesis/value, thesis/technicals, potential/short]
 
 I think that when I first took an interest in this it was generally considered a sell.
 Now it may simply be too cheap to short.
+2026-01-30 USD 14.83

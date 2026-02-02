@@ -6,3 +6,5 @@ theworks(fraud,muddy-waters-capital,{Muddy Waters is short BXMT. Interest rate s
 Old Time REITster published a follow-up article on Blackstone Mortgage Trust (NYSE: BXMT — $3.51 billion), a mortgage REIT focused on commercial real estate in North America, Europe, and Australia. Old Time REITster alleged the company was likely to trip its debt covenants in the first half of this year and noted the percentage of performing loans in its portfolio has declined from 99% in September 2022 to 93% today, with more declines likely to follow.
 
 Note that Ariel Cohen has strongly rebutted the short sellers in his tweets (https://twitter.com/arielcohenteam). Maybe dangerous to short still.
+2026-01-30 USD 19.25
+2026-01-30 USD 19.25

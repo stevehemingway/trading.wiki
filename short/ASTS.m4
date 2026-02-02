@@ -50,3 +50,4 @@ Shorts haven’t gone anywhere, however, and with good potential reason. ASTS st
 It’s been nerve-wracking in recent years to bet against these kinds of stocks (28% of the float is sold short). Cost of borrow is about 18% at the moment, and the options market unsurprisingly is skewed toward the put side.
 
 But there are some potential opportunities in call spreads, and this is a stock that can give way in a hurry. This was a great short idea from Kerrisdale at $10, and it still looks like a good idea above $6.
+2026-01-30 USD 111.21

@@ -20,3 +20,5 @@ The bull case for the stock seems to be that it's growing sales rapidly, it's a 
 Stock price hasn't crashed, but hasn't soared.
 Still loss making.
 Worth watching for a catalyst.
+2026-01-30 USD 52.48
+2026-01-30 USD 52.48

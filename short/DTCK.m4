@@ -14,3 +14,5 @@ Our investigation finds that Davis Commodities has evolved from a modest regiona
 Looking on x.com, this is an insanely volatile and thinly-traded stock.
 You should stay away.
 
+2026-01-30 USD 0.2345
+2026-01-30 USD 0.2345

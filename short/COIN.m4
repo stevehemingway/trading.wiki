@@ -12,3 +12,5 @@ I'm bearish, but this trades like a meme stock.
 Silicon Valley Bank has gone into receivership.
 This creates added stress for crypto exchanges. 
 This could be the time that $COIN finally falls to earth.
+2026-01-30 USD 194.74
+2026-01-30 USD 194.74

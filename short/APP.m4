@@ -5,3 +5,4 @@ theworks(fraud,
 AppLovin,
 internet,
 {https://www.thecaptainslog.io/applovin-nasdaq-app-is-a-round-tripping-hellhole/?utm_source=substack&utm_medium=email})
+2026-01-30 USD 473.11

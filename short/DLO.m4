@@ -14,3 +14,4 @@ https://www.muddywatersresearch.com/research/dlo/mw-is-short-dlo/
 > We are skeptical of DLO’s reported TPVs, but we are highly skeptical of its Take Rates.  Approximately half of DLO’s revenue and Take Rates are comprised of foreign exchange gains and fees.  We estimate that DLO’s FX gains are roughly double – if not close to triple – what they should be.
 
 I can't find this stock on Interactive Brokers.
+2026-01-30 USD 13.46

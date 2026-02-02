@@ -9,3 +9,4 @@ define(`thequote', `I am short AURC (Aurora Acquisition Corp), the SPAC that wil
 undivert
 include(`../setup.m4')
 theworks(thethesis, theanalyst, thequote, thecompany, thesector,theurl)
+2023-08-23 USD 17.4425

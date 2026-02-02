@@ -12,3 +12,5 @@ scorpion-capital,
 ginkgo bioworks,
 biotech,
 https://scorpioncapital.s3.us-east-2.amazonaws.com/reports/DNA1.pdf)
+2026-01-30 USD 8.97
+2026-01-30 USD 8.97

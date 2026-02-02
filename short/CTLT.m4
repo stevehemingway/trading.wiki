@@ -12,3 +12,5 @@ Fiat Lux Partners, an anonymous group that “calls out weak short activism,”�
 
 > Catalent, Inc. is a provider of development and manufacturing solutions for drug, cell and gene therapies biologics, vaccines, and consumer health products. The Company’s segments include Biologics, Softgel and Oral Technologies, Oral and Specialty Delivery, and Clinical Supply Services. Its Biologics segment provides development and manufacturing for protein, plasmid DNA mRNA, cell therapy, viral vaccines and viral-based gene therapies. Its Softgel and Oral Technologies segment provide formulation, development, and manufacturing services for soft capsules, as well as large-scale manufacturing of oral solid dose forms. Its Oral and Specialty Delivery segment provides formulation development and manufacturing across a range of technologies along with integrated downstream clinical development and commercial supply solutions. Its Clinical Supply Services segment provides manufacturing, packaging, storage, distribution, and inventory management for, drugs, biologics and clinical trials.
 >
+2024-12-18 USD 63.48
+2024-12-18 USD 63.48

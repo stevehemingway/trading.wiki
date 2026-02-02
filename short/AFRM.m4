@@ -25,3 +25,4 @@ soften and credit normalizes, the illusion of resilience will fade, exposing a b
 built for expansion, not endurance. President Trump’s recent call to rein in high-cost consumer
 credit now places Affirm’s model under direct political scrutiny.
 
+2026-01-30 USD 60.3

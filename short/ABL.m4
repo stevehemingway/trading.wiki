@@ -14,3 +14,4 @@ Morpheus Research published on Abacus Global Management (NASDAQ: ABL — $586 mi
 
 In response, Abacus said the Morpheus article was “a copy and paste of fiction from our largest competitor, who has been shopping this story for months.” Abacus also “authorized a new $20 million share repurchase program” and highlighted recent insider buying.
 
+2023-07-28 USD 6.12

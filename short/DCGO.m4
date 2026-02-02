@@ -10,3 +10,5 @@ Leadership at DocGo has a long history of lies and connections to fraudulent sch
 * Another’s business was financed by the perpetrators of the second largest ponzi scheme in history.
 * CEO who cited ethical integrity that recently resigned for lying about his resume.
 * A Board of Director’s whose backgrounds include multiple pump & dumps, penny stocks, de-listings, reverse mergers, and connections to alleged ponzi schemes.},DocGo,health and transportation(!),{https://fuzzypandaresearch.com/docgo-employees-allege-medicare-fraud/})
+2026-01-30 USD 0.7666
+2026-01-30 USD 0.7666

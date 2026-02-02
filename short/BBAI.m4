@@ -10,3 +10,4 @@ Iceberg Research [published][]
 > “Archived versions of these entities’ websites suggest the portfolio companies were mostly focused on data analytics and other IT consulting services, but for the SPAC merger, they were rebranded as AI-focused.”
 
 [1]<https://substack.com/redirect/65a386d2-b0a4-4ce2-85ce-7fe6049b070b?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98> "Substack post"
+2026-01-30 USD 5.04

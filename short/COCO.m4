@@ -43,3 +43,4 @@ Considering that Vita Coco doesn’t have a diversified product portfolio like i
 Its CEO swiftly liquidated $20.6 million in stock after Vita Coco raised its revenue guidance. Other Vita Coco insiders followed suit and in total, insiders have sold more than $58 million in stock.
 Talking a good game, Vita Coco likes to give the impression that it has a growth plan based on an unbeatable supply chain advantage and a stable of strong products able to win races in a variety of markets. In our opinion, however, Vita Coco is a one-trick pony – one that now can’t even perform its trademark crowd-pleaser.
 Read The Report Here
+2026-01-30 USD 53.35

@@ -3,3 +3,5 @@ theworks(everything,dorsey,{AMC Entertainment (NYSE: AMC — $1.62 billion) is t
 https://thebearcave.substack.com/p/problems-at-amc-entertainment-amc
 )
 
+2026-01-30 USD 1.39
+2026-01-30 USD 1.39
