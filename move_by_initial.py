@@ -63,9 +63,9 @@ def main() -> None:
         help="File extension to process (include the dot, e.g. .txt, .pdf)",
     )
     parser.add_argument(
-        "-d",
-        "--directory",
+        "root_directory",
         type=Path,
+        nargs="?",
         default=Path.cwd(),
         help="Directory to scan (default: current directory)",
     )
@@ -76,7 +76,7 @@ def main() -> None:
     )
 
     args = parser.parse_args()
-    move_by_initial(args.directory, args.extension, dry_run=args.dry_run)
+    move_by_initial(args.root_directory, args.extension, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":
