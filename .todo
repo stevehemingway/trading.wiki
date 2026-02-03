@@ -17,8 +17,11 @@ will mean that retail will be the bag holders,
 - or maybe regional banks, which are exposed to these things.
 - the general conclusion was that we are living in the golden age of grift.
     </note>
-    <note priority="medium" time="1761578074">
+    <note priority="medium" time="1761578074" done="1769885795">
         test task --duration=45min
+        <comment>
+            test task.
+        </comment>
     </note>
     <note priority="medium" time="1763156424">
         NBIS -- like CRWV
