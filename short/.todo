@@ -18,12 +18,6 @@
             gone
         </comment>
     </note>
-    <note priority="medium" time="1762593075" done="1763652653">
-        $DTCK looks an absolute basket case. May be too late to short. Pivot to bitcoin treasury stock is surely a signal that it's going down.
-        <comment>
-            stock has cratered
-        </comment>
-    </note>
     <note priority="medium" time="1759084151">
         BMF Reports published on US Gold Corp (NASDAQ: USAU —  million), a Nevada-based gold miner that BMF alleged is engaged in paid stock promotion and has “heavy dilution risk ahead.”
     </note>
@@ -68,6 +62,15 @@
     </note>
     <note priority="medium" time="1762422837">
         HFG.FSE, collapsing economics via Grizzly Reports. Basically, collapse after COVID, no way back. Frankfurt stock.
+    </note>
+    <note priority="low" time="1762451080">
+        WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
+    </note>
+    <note priority="medium" time="1762593075" done="1763652653">
+        $DTCK looks an absolute basket case. May be too late to short. Pivot to bitcoin treasury stock is surely a signal that it's going down.
+        <comment>
+            stock has cratered
+        </comment>
     </note>
     <note priority="medium" time="1762882981">
         AAON -- tidy up
@@ -120,16 +123,22 @@
     <note priority="medium" time="1766525295">
         SMX -- security matters. See press release. Complete fantasy. Traceability for metallic gold, 'that 'refinining and downstream processing'. What crap!
     </note>
-    <note priority="medium" time="1769438023">
-        Beeline: crypto + home equity withdrawal
-    </note>
-    <note priority="low" time="1762451080">
-        WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
-    </note>
     <note priority="medium" time="1768574590">
         Aduro: https://open.substack.com/pub/thebearcave/p/problems-at-aduro-clean-technologies: a fake recycling company
     </note>
+    <note priority="medium" time="1769438023">
+        Beeline: crypto + home equity withdrawal
+    </note>
     <note priority="medium" time="1769625657">
         REZI, note put out by Spruce Point on 28 Jan 2026
+    </note>
+    <note priority="medium" time="1770304916">
+        ETF,software, IGV, going down!
+    </note>
+    <note priority="medium" time="1770304980">
+        Gaming: ESPO, Cybersecurity: BUG,
+    </note>
+    <note priority="medium" time="1770305027">
+        Cloud computing: SKY.
     </note>
 </todo>
