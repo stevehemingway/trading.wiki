@@ -6,11 +6,19 @@ include ~/development/scripts/implicit.makefile
 # PANDOC=pandoc $(PANDOC_ARGS)
 
 mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
-
 chks := $(patsubst %.md,.%.chk,$(mds))
 
+# --- recurse into every immediate subdirectory --------------------------
+SUBDIRS := $(wildcard */)
+
+recurse: $(SUBDIRS)
+
+$(SUBDIRS):
+	$(MAKE) -C $@
+
+# --- original single-directory behaviour --------------------------------
 all : $(chks)
 
-.PHONY : all
+.PHONY : all recurse $(SUBDIRS)
 
-.PRECIOUS: $(mds) 
+.PRECIOUS: $(mds)
