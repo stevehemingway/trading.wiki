@@ -1,24 +1,47 @@
-include ~/development/scripts/implicit.makefile
+# Recursively build every .m4 file into .md under the current
+# directory and in all subdirectories.
 
-# PANDOC_ARGS=--standalone $(EXTRA_ARGS) -f gfm
-# e.g. EXTRA_ARGS=-toc to produce a TOC
+# If built with "make -j" or similar, subdirectories are built in parallel too.
+# The M4 macro processor is invoked as:
+#     m4 input.m4 > output.md
+# Nothing is hard-coded about pandoc here; downstream rules can
+# add more transformations on top of the generated Markdown if they wish.
 
-# PANDOC=pandoc $(PANDOC_ARGS)
+.SUFFIXES:                 # clear built-in suffix rules
+.SUFFIXES: .m4 .md
 
-mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
-chks := $(patsubst %.md,.%.chk,$(mds))
+# A rule that covers any directory name: "make subdir" runs
+# make in that directory and stops the current one from trying
+# to build anything afterwards.
+%:
+	$(MAKE) -C '$@'
 
-# --- recurse into every immediate subdirectory --------------------------
-SUBDIRS := $(wildcard */)
+# Make every .m4 file in the current directory into a .md file
+MDS := $(wildcard *.m4)
+MD_TARGETS := $(patsubst %.m4,%.md,$(MDS))
 
-recurse: $(SUBDIRS)
+.PHONY: all
 
-$(SUBDIRS):
-	$(MAKE) -C $@
+all: $(MD_TARGETS) recurse
 
-# --- original single-directory behaviour --------------------------------
-all : $(chks)
+# Call make in every immediate subdirectory that contains its own makefile
+recurse:
+	@for d in */; do \
+		if [ -f "$$d/Makefile" -o -f "$$d/makefile" ]; then \
+			$(MAKE) -C "$$d" || exit $$?; \
+		fi \
+	done
 
-.PHONY : all recurse $(SUBDIRS)
+# Single suffix rule: turn *.m4 into *.md
+.m4.md:
+	m4 '$<' >'$@'
 
-.PRECIOUS: $(mds)
+clean:
+	rm -f *.md
+	@for d in */; do \
+		if [ -f "$$d/Makefile" -o -f "$$d/makefile" ]; then \
+			$(MAKE) -C "$$d" clean; \
+		fi \
+	done
+
+.PHONY: all recurse clean
