@@ -7,6 +7,7 @@ of the 'short' directory into the 'short' directory itself.
 import shutil
 from pathlib import Path
 
+
 def unify_files(root: Path, extensions: tuple[str, ...] = (".m4", ".md")) -> None:
     """
     Move files matching any of the given extensions from immediate
@@ -32,8 +33,10 @@ def unify_files(root: Path, extensions: tuple[str, ...] = (".m4", ".md")) -> Non
     for src, dst in moves:
         shutil.move(str(src), str(dst))
 
+
 def main() -> None:
-    unify_files(Path("short"))
+    unify_files(Path("."))
+
 
 if __name__ == "__main__":
     main()
