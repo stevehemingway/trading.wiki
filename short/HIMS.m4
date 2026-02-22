@@ -1,4 +1,4 @@
-include(`setup.m4')
+include(`../setup.m4')
 theworks(
 fraud,
 {bear-cave, herb-greenberg},

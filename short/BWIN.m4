@@ -1,4 +1,4 @@
-include(`./setup.m4')dnl
+include(`../setup.m4')dnl
 theworks(fraud,
 blue-orca,
 {see below},
