@@ -1,4 +1,4 @@
-include(`./setup.m4')dnl
+include(`../setup.m4')dnl
 theworks(thesis,
 spruce-point-management,
 {quote},

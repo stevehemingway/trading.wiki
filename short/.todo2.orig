@@ -222,11 +222,12 @@
       "creation": 1770398106
     },
     {
-<<<<<<< HEAD
       "text": "OWL, ARES, BX, APO: private credit plays",
       "priority": "medium",
       "creation": 1770533820
-=======
+    },
+    {
+<<<<<<< HEAD
       "text": "$ADBE, obviously, https://open.substack.com/pub/bristlemoon/p/adobe-inc-adbe-slowly-then-all-at.",
       "priority": "medium",
       "creation": 1770401879
@@ -235,7 +236,11 @@
       "text": "ADBE Adobe at threat from AI image gen etc.",
       "priority": "medium",
       "creation": 1770634370
->>>>>>> c3b256f (moved files to root)
+=======
+      "text": "NXE: Nextgen Energy, NYSE listed. Uranium miner.",
+      "priority": "medium",
+      "creation": 1770575712
+>>>>>>> 9ce539d (quite a few changes. Mostly short/)
     }
   ]
 }

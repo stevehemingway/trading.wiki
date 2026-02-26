@@ -15,7 +15,9 @@ analyst: $2
 sector: $5
 ---
 
-# $4 (patsubst(__file__,{\.m4$}))
+# $4 (patsubst(__file__,{\.m4$})), $4
+
+Thesis: $1, analyst: $2, sector: $5.
 
 <blockquote>
 <pre>

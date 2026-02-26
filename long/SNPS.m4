@@ -24,3 +24,6 @@ segment due to the high fixed cost of R&D to design the IP. The IP weakness was 
 temporary US EDA export restrictions placed on China in late May and subsequently lifted in early
 July, plus ongoing challenges at Intel’s foundry business which Synopsys supports via IP for Intel 18A
 (Intel is a common source of headaches for its suppliers…)
+
+
+added by openclaw on 2026-02-21

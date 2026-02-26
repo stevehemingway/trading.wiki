@@ -9,3 +9,6 @@ https://open.substack.com/pub/convequity/p/pagaya-from-first-loss-pain-to-forwar
 
  12.PGY -- Pagaya: AI based declined-loan routing provider. Complicated.
 
+
+added by openclaw on 2026-02-21
+
