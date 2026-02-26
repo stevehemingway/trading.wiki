@@ -31,3 +31,4 @@ tags:
 _Initial Disclosure: After extensive research, we have taken a short position in shares of Establishment Labs Holdings Inc. (NASDAQ:ESTA). This report represents our opinion, and we encourage every reader to do their own due diligence. Please see our full disclaimer at the bottom of the report_
 
 [**Read The Full Report Here**](https://hindenburgresearch.us19.list-manage.com/track/click?u=ffb3753afd4493d4fbd300492&id=b342959252&e=42ad85c53c "Read The Full Report Here")
+potential short

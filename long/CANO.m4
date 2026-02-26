@@ -19,4 +19,4 @@ It’s probably too aggressive to believe that Cano would be defensive enough to
 CANO, however, is off 88%. Institutional investors — including Daniel Loeb’s Third Point — are [fleeing amid liquidity concerns](https://substack.com/redirect/99633e8d-9cb0-4800-a943-0c77c8e22574?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/99633e8d-9cb0-4800-a943-0c77c8e22574?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98"). It’s possible Cano can right the ship in 2023, but there seems a very real possibility that the poor performance this year will lead to the stock being zeroed next year.
 
 ## Update 28 Mar 2023
-The stock has gone to 1.3. You don't know enough about the US health care system to plunge in here.
+The stock has gone to 1.3. You don't know enough about the US health care system to plunge in here.potential long

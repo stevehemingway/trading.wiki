@@ -12,3 +12,4 @@ Fuzzy Panda Research published on Rezolve AI (NASDAQ: RZLV — $2.19 billion), w
 
 Grizzly Research also published on Rezolve AI (NASDAQ: RZLV — $2.19 billion) and “[concluded] that the business is nothing more than smoke and mirrors.” Grizzly alleged the company’s growth is being driven by low-quality acquisitions and compared Rezolve AI to previous failed ventures of the CEO. Grizzly also highlighted very critical Glassdoor reviews on the company with one former employee calling it “a complete dumpster fire” and several others complaining of delayed paychecks.
 
+potential short

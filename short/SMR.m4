@@ -16,3 +16,4 @@ NuScale, however, has not yet commercialized any reactors. In its first quarter 
 ## IG situation
 
 SMR cannot be sold short on IG.
+potential short

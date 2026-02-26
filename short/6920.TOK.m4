@@ -5,3 +5,4 @@ scorpion-capital,
 Lasertec Corp,
 semiconductors,
 https://scorpionreports.s3.us-east-2.amazonaws.com/Summary1.pdf)
+potential short

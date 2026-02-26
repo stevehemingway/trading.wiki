@@ -6,3 +6,4 @@ bristlemoon-capital,
 Pinduoduo,
 retail,
 https://www.bristlemoonresearch.com/p/pdd-holdings-pdd-amazons-greatest)
+potential long

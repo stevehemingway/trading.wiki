@@ -2,3 +2,4 @@
 ---
 tags: [potential/long]
 ---
+potential long

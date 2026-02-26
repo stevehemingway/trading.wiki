@@ -25,3 +25,4 @@ $3
 
 [More ...]($6)
 latest change: get_date.})
+potential short

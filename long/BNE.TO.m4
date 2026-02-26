@@ -5,3 +5,4 @@ Hasn't really performed. Shares have meandered for two years.
 
 
 <https://seekingalpha.com/article/4696808-bonterra-energy-remains-undervalued-but-likely-not-much-longer>
+potential long

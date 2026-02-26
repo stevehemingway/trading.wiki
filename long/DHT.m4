@@ -8,3 +8,4 @@ tags: [potential/long, sector/energy, analyst/tudor-invest-holdings, thesis/macr
 
 
 
+potential long

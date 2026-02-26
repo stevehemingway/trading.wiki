@@ -11,3 +11,4 @@ Citron Research tweeted critically on Opendoor Technologies (NASDAQ: OPEN — $4
 
 “The business model is not broken... it has never worked.”
 
+potential short

@@ -21,3 +21,4 @@ Fictitious Cash Flow and Billion-Dollar Discrepancies: Marex claims strong opera
 
 Lehman’s Ghosts - A Legacy of Deception: The questionable accounting surrounding Marex's debt—including its use to create fictitious cash flow and over $550 million in reporting discrepancies—is especially alarming given the leadership's history. According to bankruptcy filings, current CEO Ian Lowitt was embroiled in Lehman Brothers’ infamous “Repo 105” scandal—an accounting scheme used to temporarily hide leverage in the lead-up to the firm’s collapse. Paolo Tonucci, Lehman’s then-treasurer and now head of Marex Capital Markets, allegedly played a role in concealing the scheme from analysts at the time.
 
+potential short

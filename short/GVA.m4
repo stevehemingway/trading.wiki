@@ -6,3 +6,4 @@ reaching the necessary milestones.
 3. The recent CAP (Committed and Awarded Projects) increase is mostly
 due to low-quality revenue projects contradicting management’s
 recent statements.},Granite Construction,construction,{https://www.glasshouseresearch.com/uploads/8/9/6/9/89690703/gva_final.pdf})
+potential short

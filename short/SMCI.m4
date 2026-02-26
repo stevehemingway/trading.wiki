@@ -5,3 +5,4 @@ hindenberg,
 Super Micro,
 IT hardware,
 https://hindenburgresearch.com/smci/)
+potential short

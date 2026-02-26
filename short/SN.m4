@@ -5,3 +5,4 @@ grizzly-research,
 Shark Ninja,
 China IT,
 https://grizzlyreports.com/we-believe-sharkninja-inc-nyse-sn-is-a-china-hustle-based-on-rampant-looting-and-conflicts-of-interest-with-the-chinese-chairman/)
+potential short

@@ -88,3 +88,4 @@ Summary of company as of 23 Nov 2022:
 | Volume              | 1,191,753                       |
 | Change              | 2.66%                           |
 | 
+potential long

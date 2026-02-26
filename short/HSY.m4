@@ -5,3 +5,4 @@ grizzly-research,
 Hershey,
 food,
 {https://grizzlyreports.com/hsy})
+potential short

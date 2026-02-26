@@ -8,3 +8,4 @@ https://open.substack.com/pub/dfresearch/p/bip-the-quiet-collapse?r=nmbt&utm_cam
 <https://open.substack.com/pub/dfresearch/p/bip-the-quiet-collapse?r=nmbt&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false>
 
 2026-01-30 USD 36.15
+potential short

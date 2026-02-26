@@ -27,3 +27,4 @@ July, plus ongoing challenges at Intel’s foundry business which Synopsys suppo
 
 
 added by openclaw on 2026-02-21
+potential long

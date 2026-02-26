@@ -3,3 +3,4 @@ theworks(cheap,robert armstrong,{it's a gift},Coterra Energy,drilling,{https://m
 
 I came across this stock in an article by Robert Armstrong where he said that there
 really weren't any cheap stocks on sale any longer.
+potential long

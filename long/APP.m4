@@ -5,3 +5,4 @@ bristlemoon,
 AppLovin Corp,
 dunno,
 )
+potential long

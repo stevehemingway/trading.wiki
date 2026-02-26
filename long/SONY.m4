@@ -24,3 +24,4 @@ Sales of PS5s were supply constrained during the last two years. As those headwi
 The Image Sensor business has also had headwinds on both the supply and demand side driven by lockdowns in China. As Android volumes normalize, and the company’s supply chain and manufacturing issues ease, margins should increase from ~15% in ‘22 to ~18% by FY ‘25. Avala expects this segment’s profits to CAGR at 22% over the next three years.
 Gaming and sensors are the primary aspects of the thesis but the other segments are attractive as well. Sony Music continues to take share in the market and as the streaming platforms raise prices, the company should benefit.
 (3) Attractive Valuation and Risk/Reward. Sony currently trades at 11x Avala’s FY ‘24 estimates. Based on Avala’s forecast for FY ‘25E, they think the stock has a ~58% upside (~30% IRR) with some call options from the company’s equity investments and other investments.
+potential long

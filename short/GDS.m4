@@ -7,3 +7,4 @@ We believe the company’s growth is largely an illusion, driven by fraudulent s
 GeneDx,
 pharma,
 https://grizzlyreports.com/genedx-20250205/)
+potential short

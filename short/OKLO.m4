@@ -5,3 +5,4 @@ kerrisdale-capital,
 Oklo Inc,
 energy,
 kerrisdale-capital)
+potential short

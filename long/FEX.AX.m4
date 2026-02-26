@@ -227,3 +227,4 @@ mining and logistics,
 > We get this entire transformation for <$0. We currently have a starter position for 5% notional and will add on pullbacks. 
 > 
 > I’d love feedback on this idea … tell me where I’m wrong and what I’m missing. 
+potential long

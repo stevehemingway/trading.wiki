@@ -14,4 +14,4 @@ It has recently had some corporate activity, and some large odd moments on the P
 The stock is wholly non-ESG, and as such a Kuppy favourite.
 Not sure it's that compelling.
 
-	
+	potential long

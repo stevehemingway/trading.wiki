@@ -5,3 +5,4 @@ spruce-point-management,
 Erie Indeminity Company,
 sector,
 https://www.sprucepointcap.com/research/erie-indemnity-company )
+potential short

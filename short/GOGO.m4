@@ -5,3 +5,4 @@ bleeker-street,
 Gogo Inc.,
 TMT,
 {https://www.bleeckerstreetresearch.com/research/gogo})
+potential short

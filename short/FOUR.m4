@@ -14,3 +14,4 @@ tags: [analyst/blue-orca-capital]
 > 
 > A copy of the report can be downloaded here.
 > 
+potential short

@@ -16,3 +16,4 @@ practically unchanged from last quarter, when the company at least cleared a pro
 The stock has had a good year, more than doubling from six months ago. What is not to like?
 
 
+potential short

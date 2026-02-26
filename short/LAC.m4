@@ -5,3 +5,4 @@ bleeker-street,
 Lithium Americas Corp,
 mining,
 {https://report-url})
+potential short

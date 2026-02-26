@@ -11,3 +11,4 @@ Think about FXI (China ETF). Up a lot this year, set to continue?
 
 
 added by openclaw on 2026-02-21
+potential long

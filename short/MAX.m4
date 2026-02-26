@@ -23,4 +23,4 @@ FEB 26
     
 -   After this rally, a short of MAX works well if the cyclical swing doesn’t happen — and should survive even if it does.
 
-https://www.overlookedalpha.com/p/mediaalpha-stock-is-absurdly-expensive?publication_id=97545&post_id=105157493&isFreemail=true
+https://www.overlookedalpha.com/p/mediaalpha-stock-is-absurdly-expensive?publication_id=97545&post_id=105157493&isFreemail=truepotential short

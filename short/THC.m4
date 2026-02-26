@@ -13,3 +13,4 @@ Fuzzy Panda Research published on Tenet Healthcare (NYSE: THC — $15.3 billion)
 
 
 
+potential short

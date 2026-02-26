@@ -12,3 +12,4 @@ Supposedly, great potential, but not a short-term bet.
 
 Basically, no clear momentum. Going up now,but not compelling.
 Analysts are surprisingly upbeat, with a good cluster of 'Buy' and 'Strong Buy' ratings.
+potential long

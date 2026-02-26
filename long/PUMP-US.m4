@@ -36,3 +36,4 @@ Additional data center contract(s) expected in 2026.
 
 
 added by openclaw on 2026-02-21
+potential long

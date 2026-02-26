@@ -9,3 +9,4 @@ Pinterest even pays for search traffic to window-dress key performance indicator
 Pinterest,
 cmt,
 {https://grizzlyreports.com/we-believe-pinterest-inc-nyse-pins-is-in-a-death-spiral-but-misleadingly-doctors-its-terrible-performance-statistics/})
+potential short

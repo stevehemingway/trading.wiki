@@ -24,3 +24,4 @@ The stock’s surge after an unaudited, incomplete H1/25 report is, in our view,
  
  
 We are Short Trustpilot plc ($TRST)
+potential short

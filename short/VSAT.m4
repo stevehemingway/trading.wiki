@@ -6,3 +6,4 @@ Since then, Viasat stock has fallen ~35%:
 Viasat,
 comms,
 https://thebearcave.substack.com/p/exposing-a-multi-billion-dollar-trump)
+potential short

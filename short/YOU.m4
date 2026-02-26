@@ -12,3 +12,4 @@ spruce-point,
 {Clear Secure, Inc.},
 support services,
 https://www.sprucepointcap.com/research/clear-secure-inc)
+potential short

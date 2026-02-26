@@ -29,3 +29,4 @@ In recent quarters, most of SIDU’s revenue has originated from Craig Technolog
     Because operations do not generate sufficient cash to support ongoing activity, SIDU has relied mainly on dilution as its primary financing mechanism. Following a 1-for-100 reverse split on December 20, 2023, in order to regain Nasdaq compliance, the company rapidly re-expanded its share count via equity offerings and warrants. Capital issuance has become the company’s primary source of liquidity - not its core business operations.
 
     In late 2025, SIDU completed a series of equity raises, including a registered direct offering priced at $1.50 per share. These transactions followed sharp upward movements in the stock price. They were managed by ThinkEquity, reinforcing a pattern in which price rallies appear to function as liquidity windows for new capital raises rather than as signals of improving business fundamentals.
+potential short

@@ -16,3 +16,4 @@ Anbio lacks real business substance—no facilities, no supply chain, and likely
 Insider-controlled structure and suspicious investors suggest the IPO enriched a small circle at public expense.
 Extreme price volatility is engineered, not market-driven, making the stock highly dangerous for retail investors.
 
+potential short

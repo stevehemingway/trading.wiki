@@ -12,3 +12,4 @@ tags: [potential/long , thesis/undervalued , analyst/vince-martin]
 -   Valuation in fact is quite reasonable, while federal government spending suggests a tailwind in 2023 and beyond.
     
 -   Mid-term targets suggest enormous upside, though they don’t need to be hit for shareholders to win.
+potential long

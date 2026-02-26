@@ -12,3 +12,4 @@ It'd be interesting to know what happens if oil goes down to $40. If one is bull
 
 2023-4-17: seems to be moribund now
 
+potential long

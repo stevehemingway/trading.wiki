@@ -5,3 +5,4 @@ hunterbrook,
 Evolv Technologies Inc.,
 ai,
 https://newsletter.hntrbrk.com/p/breaking-schools-stick-with-evolv?r=nmbt&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
+potential long

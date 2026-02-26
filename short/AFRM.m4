@@ -27,3 +27,4 @@ credit now places Affirm’s model under direct political scrutiny.
 
 2026-01-30 USD 60.3
 2026-01-30 USD 60.3
+potential short

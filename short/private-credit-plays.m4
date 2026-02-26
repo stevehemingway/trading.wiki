@@ -12,3 +12,4 @@ Not sure of the names, but these players fund the insane datacentre expansion:
 - Oxford Lane Capital
 - Sound Point Meridian Capital
 - Carlyle Credit Income Fund
+potential short

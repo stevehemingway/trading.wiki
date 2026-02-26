@@ -7,3 +7,4 @@ Losing money.
 Possibly about to be taken private.
 
 
+potential short

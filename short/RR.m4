@@ -20,3 +20,4 @@ Reliability problems limit scale. Mechanical failures, support burdens, and laws
 Cash from stock, not sales. Revenue stagnates while losses widen and share count climbs.
 Insiders win, holders dilute. Super-voting stock and low-cost insider awards transfer value upward.
 Reality check. RR operates as a reseller of imported systems—a financial instrument masquerading as robotics innovation.
+potential short

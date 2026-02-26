@@ -63,3 +63,4 @@ Carvana's operational turnaround is genuine—cost discipline and operational ef
 *Share price: ~$400 (Feb 2026) vs. $5 (2023 lows)*
 *Market cap: ~$85B*  
 *Short interest: Elevated, with continued skepticism from Kerrisdale and Hindenburg Research*
+potential short

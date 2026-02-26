@@ -11,3 +11,4 @@ This is a synthetic security that generates an income by writing calls on Micros
 What's not to like?
 
 
+potential short

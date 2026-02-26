@@ -5,3 +5,4 @@ edwin dorsey,
 KinderCare Learning Companies,
 education,
 https://thebearcave.substack.com/p/problems-at-kindercare-learning-companies)
+potential short

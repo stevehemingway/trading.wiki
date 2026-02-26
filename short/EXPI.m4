@@ -9,3 +9,4 @@ eXp’s agent base is important because practically all of the company’s incom
 
 Since its founding in 2009, eXp has grown rapidly with fourteen straight years of agent growth, peaking at 89,156 agents in Q3 2023. Since then, eXp has posted its first-ever agent count declines. The company ended Q4 2023 with 87,515 agents, a decrease of 1,641 agents that quarter, and ended Q1 2024 with 85,780 agents, for a decrease of 1,735 agents in Q1 2024.
 
+potential short

@@ -12,3 +12,4 @@ analyst,
 Kyndryl,
 IT,
 https://www.gothamcityresearch.com/post/kyndryl-like-the-old-ibm-except-with-an-undisclosed-cost-problem-part-i)
+potential short

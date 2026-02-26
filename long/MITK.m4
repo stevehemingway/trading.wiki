@@ -295,3 +295,4 @@ Market data by [Intrinio](https://intrinio.com/)
 [Start Writing](https://your.substack.com/publish)[Get the app](https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&utm_content=web-footer-button)
 
 [Substack](https://substack.com) is the home for great writing
+potential long

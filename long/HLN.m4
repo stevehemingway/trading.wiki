@@ -11,3 +11,4 @@ tags: [potential/long]
 
 Basically, $HLN is purveyor of OTC medicines, which have a great gross margin and not a lot of fixed costs.
 The stock has gone down, because a lot of people were given it, as it was spun off from GSK, and they are just clearing it out of their portfolios: a classic spin-off template.
+potential long

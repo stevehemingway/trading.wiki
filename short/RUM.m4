@@ -28,3 +28,4 @@ Rumble (NASDAQ: RUM — $1.46 billion) describes itself as “a high-growth neu
 
 Mentioned by Bear Cave.
 
+potential short

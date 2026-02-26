@@ -12,3 +12,4 @@ This presents a massive asymmetric opportunity for investors.  As to Insulet, we
 Insulet Corp.,medical devices,{https://www.blueorcacapital.com/report/blue-orca-is-short-insulet-corporation-and-long-eoflow-co-ltd/})
 
 
+potential short

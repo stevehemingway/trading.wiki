@@ -6,3 +6,4 @@ Uranium Enrichment Corporation,
 mining,
 https://www.sprucepointcap.com/research/uranium-energy-corporation
 )
+potential short

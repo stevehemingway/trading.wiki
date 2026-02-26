@@ -24,3 +24,4 @@ on December 19, 2025, then sued T1 alleging that the Company misrepresented its 
 module audits, failed to deliver compliant modules, and breached confidentiality provisions. T1 has not yet
 disclosed either the termination or the lawsuit. For months, T1 touted RWE, all while the relationship deteriorated.
 T1 then replaced RWE with Trina Solar, and called it a “new” offtake agreemen
+potential short

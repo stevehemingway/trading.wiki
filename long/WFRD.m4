@@ -7,3 +7,4 @@ The company offers differentiated services with higher margins and has the capac
 
 Weatherford is undervalued compared to its peers, presenting an investment opportunity with potential for significant upside.
 
+potential long

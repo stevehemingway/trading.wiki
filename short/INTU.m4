@@ -5,3 +5,4 @@ spruce-point,
 Intuit Inc.,
 software,
 https://www.sprucepointcap.com/research/intuit-inc)
+potential short

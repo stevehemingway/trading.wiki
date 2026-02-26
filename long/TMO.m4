@@ -19,3 +19,4 @@ Includes some nifty clever manufacturing techniques for biologics.
 No director has bought shares for 13 years.
 This is not encouraging.
 
+potential long

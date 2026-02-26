@@ -81,3 +81,4 @@ tags: [potential/long, technicals, thesis/growth]
 ZIM has done nothing but disappoint over two years. 
 2024-4-8
 
+potential long

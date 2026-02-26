@@ -5,3 +5,4 @@ tags:
 ...
 
 # Equinor
+potential long

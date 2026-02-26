@@ -5,3 +5,4 @@ dorsey,
 Signet Jewellers,
 retail,
 https://open.substack.com/pub/thebearcave/p/problems-at-signet-jewelers-sig?r=nmbt&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
+potential short

@@ -6,3 +6,4 @@ Mercury General,
 insurance,
 https://www.wolfpackresearch.com/items/california-wildfire-events-a-gamechanger-for-mercury-(mcy)-as-we-estimate-more-than-%242-billion-in-losses-using-zip-code-data) 
 
+potential short

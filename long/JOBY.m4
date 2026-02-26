@@ -9,3 +9,4 @@ But what about [this]("https://open.substack.com/pub/hntrbrk/p/exclusive-joby-hy
 
 Basically, JOBY might be a great investment, or a shit one. 
 Probably safest to stand well back, or buy a straddle.
+potential long

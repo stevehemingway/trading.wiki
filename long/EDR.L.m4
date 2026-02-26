@@ -9,3 +9,4 @@ Egdon Resources PLC is a United Kingdom-based independent onshore focused oil an
 # 2023-04-17
 
 You have a small position in this. The stock price never moves.
+potential long

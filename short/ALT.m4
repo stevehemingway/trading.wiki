@@ -5,3 +5,4 @@ theworks(thesis,kerrisdale-cap,{quote},company name,sector,url)
 2026-01-30 USD 5.6
 2026-01-30 USD 5.6
 2026-01-30 USD 5.6
+potential short

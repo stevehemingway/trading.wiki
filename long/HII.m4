@@ -19,3 +19,4 @@ I did think about [[BA]] and [[LDO.BVME]] and [[RR]] but I decided on HII as mor
 I think it does more actual manufacturing than $RTX, and is less a financial engineering play, 
 but it seems to have a pretty decent return on equity.
 
+potential long

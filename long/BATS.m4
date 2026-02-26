@@ -10,3 +10,4 @@ tags:
 # British American Tobacco
 
 Heavy div
+potential long

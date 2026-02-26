@@ -21,3 +21,4 @@ Viceroy Research:
 
 Dorsey mentioned them again. Viceroy is still short. The chart looks ripe for another fall, but the stock did recover from 40 to 90, so it's a treacherous trade.
 
+potential short

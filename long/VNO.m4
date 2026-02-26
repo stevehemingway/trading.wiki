@@ -19,3 +19,4 @@ Yikes. It’s rare to find a bull for New York Office these days, and Steve Roth
 dnl
 include(`../setup.m4')dnl
 theworks(thethesis,me, {thequote}, thecompany, thesector, theurl)dnl
+potential long

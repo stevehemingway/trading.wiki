@@ -15,3 +15,4 @@ Thesis: house prices will collapse, because of rising rates, volumes will dry up
 ## 2024-3-10
 
 Spruce Point Capital published on Zillow (NASDAQ: Z — $13.4 billion), a leading online real estate platform. Spruce Point claimed that “new growth initiatives will come with significant near-term and long-term headwinds” and that the company’s “core business model is under pressure from declining web traffic and growing industry litigation poised to disrupt the real estate commission structure.”
+potential short

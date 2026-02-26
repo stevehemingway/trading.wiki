@@ -39,3 +39,4 @@ theworks(value,rogue-funds,{For a cyclical company like Costamare I tend to ensu
 | Debt growth                                  | -0.184  | 0.519   | 0.068  | 0.024  | 0.742  |
 | Rdexpense growth                             | 0       | 0       | 0      | 0      | 0      |
 | Sgaexpenses growth                           | -0.154  | 0.017   | 0.072  | 0.061  | 0.423  |
+potential long

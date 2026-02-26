@@ -8,4 +8,4 @@ tags: [potential/long]
 
 Return on equity 43%, P/E around 5 or 6 (going forward).
 
-A favourite of Kuppy's (which is not always a good sign). 
+A favourite of Kuppy's (which is not always a good sign). potential long

@@ -9,3 +9,4 @@ Note: not tradeable on IG.
 ## Update 2024-4-19
 #
 <https://hindenburgresearch.com/temenos-response/>
+potential short

@@ -12,3 +12,4 @@ business practices. We lay out the case that MSCI’s ESG rating scores as an F 
 relative to any large cap global equity index. Our fair value target is 55% - 65% ($190 - $244/sh.) downside risk to MSCI’s price%},MSCI Inc.,financial services,{https://assets-global.website-files.com/64dd091f91b3ca8e6309dc0d/65a7d6951629623be5467a96_msci_research_thesis_1-17-2024.pdf})
 
 [Page at Spruce Point website.](https://www.sprucepointcap.com/research/msci)
+potential short

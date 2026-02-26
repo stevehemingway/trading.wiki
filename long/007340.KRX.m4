@@ -6,3 +6,4 @@ We are long DN Automotive Corporation (“DN Automotive” or the “Company”)
 DN Automotive,
 car parts,
 https://www.blueorcacapital.com/blue-orca-is-long-dn-automotive-corporation-krx-007340/)
+potential long

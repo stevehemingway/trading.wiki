@@ -7,3 +7,4 @@ pharma,
 {https://seekingalpha.com/article/4701780-amphastar-pharmaceuticals-shining-star-soon-to-fade-competitive-pressures-looming})
 2026-01-30 USD 26.49
 2026-01-30 USD 26.49
+potential short

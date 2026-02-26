@@ -5,3 +5,4 @@ https://thebearcave.substack.com/p/problems-at-amc-entertainment-amc
 
 2026-01-30 USD 1.39
 2026-01-30 USD 1.39
+potential short

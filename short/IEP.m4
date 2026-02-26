@@ -249,3 +249,4 @@ on too much leverage in the face of sustained
 losses: a combination that rarely ends well.
 
 [Read More](https://hindenburgresearch.com/icahn/)
+potential short

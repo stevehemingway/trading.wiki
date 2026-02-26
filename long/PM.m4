@@ -16,3 +16,4 @@ Anyway, it's share price has been weak for a month or two.
 
 
 
+potential long

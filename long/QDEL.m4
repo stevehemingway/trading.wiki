@@ -27,3 +27,4 @@ The company operates in the medical field which, to me, is fairly opaque.
 
 [Ortho Clinical Diagnostics Faces Uncertain Merger And Inflation Environment](https://seekingalpha.com/article/4493795-ortho-clinical-diagnostics-ocdx-uncertain-merger-inflation-environment) (Seekingalpha, March 2022).
 
+potential long

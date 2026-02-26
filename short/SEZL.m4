@@ -6,3 +6,4 @@ Insiders have sold ~$71 million in stock this year, including a key pre-IPO inve
 Sezzle,
 personal-finance,
 https://hindenburgresearch.com/sezzle/)
+potential short

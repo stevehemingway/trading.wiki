@@ -64,3 +64,4 @@ Tobacco companies have historically been known for their stable cash flows and c
 
 Keep in mind that dividend yields can fluctuate, and it's essential to analyze the company's financials, payout ratio, and industry trends before making any investment decisions.
 
+potential long

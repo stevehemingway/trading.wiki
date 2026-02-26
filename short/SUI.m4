@@ -5,3 +5,4 @@ blue-orca,
 Sun Communities Inc.,
 RV and mobile home sites,
 {https://mailchi.mp/f342f1ff18bb/blue-orca-is-short-sy-nasdaq-5202764})
+potential short

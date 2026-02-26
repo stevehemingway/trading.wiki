@@ -10,3 +10,4 @@ Guasty Winds published a follow-up article on Applied Digital (NASDAQ: APLD — 
 2026-01-30 USD 33.88
 2026-01-30 USD 33.88
 2026-01-30 USD 33.88
+potential short

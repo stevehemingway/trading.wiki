@@ -19,3 +19,4 @@ Furthermore, GP is currently broke and needs to raise money to keep the lights o
 
 See full lawsuit here.
 
+potential short

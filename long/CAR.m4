@@ -30,3 +30,4 @@ After this bounce, the short case seems to make sense. But it’s a case that th
 Car has gone basically nowhere for the last year.
 Not sure when the above was copied in, but the forecast has been pretty poor.
 
+potential long

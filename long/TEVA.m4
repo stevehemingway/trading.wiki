@@ -8,3 +8,4 @@ tags: [thesis/cheap, analyst/individual-investor, potential/long]
 ## Update April 8 2024
 
 Chart looks very good. Analysts very positive.
+potential long

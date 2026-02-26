@@ -5,3 +5,4 @@ Massif Capital Partners,
 Global Atomic,
 sector,
 seeking alpha)
+potential long

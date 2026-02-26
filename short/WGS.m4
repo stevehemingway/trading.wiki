@@ -44,3 +44,4 @@ Clinical geneticists and industry experts have expressed concerns that GeneDx’
 GeneDx is facing internal morale issues after Katherine Stueland laid off more than half of the company’s staff. Many former employees cite nepotism and favoritism towards ex-Invitae employees.
 
 
+potential short

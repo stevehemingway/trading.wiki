@@ -6,3 +6,4 @@ rogue-funds,
 HAYPP Group (Stockholm),
 retailing,
 {https://www.rogue-funds.com/blog/haypp-group})
+potential long

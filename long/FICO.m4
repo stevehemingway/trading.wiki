@@ -7,3 +7,4 @@ Scores revenues came in at $201.8M for Q3 2023. This was an outstanding 13% grow
 source: https://www.nationalmortgagenews.com/news/credit-score-prices-to-rise-as-much-as-400-in-2023
 
 The setup is significant going forward - where volumes begin to grow in line with these… ahh “substantial” price hikes, we should see very significant financial performance out of Scores. Mortgage is of course one of the FICO Score’s most important end markets as it enjoys a regulatory monopoly.
+potential long

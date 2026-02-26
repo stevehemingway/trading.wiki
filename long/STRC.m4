@@ -11,3 +11,4 @@ $STRC: (Micro)Strategy Stretch Preferred. 10%!
 
 
 added by openclaw on 2026-02-21
+potential long

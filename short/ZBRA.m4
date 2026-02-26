@@ -5,3 +5,4 @@ spruce-point-capital,
 Zebra Technologies Corp.,
 SaaS,
 {https://www.sprucepointcap.com/research/zebra-technologies-corp})
+potential short

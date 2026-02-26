@@ -17,3 +17,4 @@ tags:
 
 Palantir is picking up a lot of business from governments that are terminally hopeless at IT development, so I am not sure this is safe to short.
 I think that the political alignment of Thiel might compromise the ability of Palantir to get contracts with mainstream governments.
+potential short

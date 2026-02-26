@@ -83,4 +83,4 @@ tags: [potential/long, thesis/softs]
 | Volume              | 2,195,190                           |
 | Change              | 1.18%                               |
 
-A bit expensive. Big jump in profits in Q3 2022 is bullish for the sector.
+A bit expensive. Big jump in profits in Q3 2022 is bullish for the sector.potential long

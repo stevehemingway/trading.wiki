@@ -7,3 +7,4 @@ theworks(fraud,culper-research,{GCT has two main warehouse clusters on the east 
 
 
 
+potential short

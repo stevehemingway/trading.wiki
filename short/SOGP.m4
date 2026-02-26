@@ -5,3 +5,4 @@ fugazi-research,
 sound group,
 chinese scam,
 https://substack.com/home/post/p-173227995)
+potential short

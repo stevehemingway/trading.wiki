@@ -73,3 +73,4 @@ Not easy to trade. A pick of William Nutt (Nutstuff).
 > In February 2015, the government of Algeria acquired a 51% stake in Djezzy for US$2.6 billion.[10]
 > 
 > :
+potential long

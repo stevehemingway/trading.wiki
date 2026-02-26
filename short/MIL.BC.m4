@@ -7,3 +7,4 @@ unknown,
 missing)
 
 1.Brunello Cucinelli, MIL:BC. Violating EU sanctions on Russia. Morpheus Research.
+potential short

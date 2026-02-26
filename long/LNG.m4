@@ -11,3 +11,4 @@ LNG stocks, see Massif Capital Q3 2025 letter.
 
 
 added by openclaw on 2026-02-21
+potential long

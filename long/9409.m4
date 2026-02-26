@@ -6,3 +6,4 @@ tags: potential/long, thesis/value
 # Asahi TV
 
 
+potential long

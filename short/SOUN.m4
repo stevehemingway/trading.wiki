@@ -15,3 +15,4 @@ Capybara Research published on SoundHound AI (NASDAQ: SOUN — $1.54 billion), a
 Also, in Dec 24, 'Anonymous tech' fingered the same firm.
 
 
+potential short

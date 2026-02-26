@@ -5,3 +5,4 @@ Jehospaphat-research,
 The Toro Company,
 consumer-discretionary,
 https://x.com/JehoshaphatRsch/status/1792914581666349413)
+potential short

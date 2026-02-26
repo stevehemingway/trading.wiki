@@ -46,3 +46,4 @@ Leonardo recovered quite a bit
 but is only now back to where it was five years ago.
 
 ![tradingview, five years](https://www.tradingview.com/x/OBIBdbJN/)
+potential long

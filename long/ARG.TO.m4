@@ -15,3 +15,4 @@ Amerigo Resources Ltd., through its subsidiary, Minera Valle Central S.A., produ
 
 
 
+potential long

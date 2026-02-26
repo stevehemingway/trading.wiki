@@ -14,3 +14,4 @@ Questions the Quality of Revenues and Adjusted EBITDA Based on Related Party Dea
 Believes That Recent Acquisitions and Changes to Customer Agreements May Be Indications That the Core Business Is Under Pressure
 Believes That Tempus Trades at an Irrational Premium to Peers and Sees 50% – 60% Potential Downside Risk
 NEW YORK, May 28, 2025 /BusinessWire/ -- Spruce Point Capital Management, LLC (“Spruce Point” or “we” or “us”), a New York-based investment management firm that focuses on forensic research and short-selling, today issued a detailed report entitled, “The Tempest Surrounding Tempus AI”, that outlines why we believe and estimate that shares of Tempus AI, Inc. (Nasdaq: TEM) ("Tempus" or the "Company") face up to 50% – 60% potential downside risk, or $26.35 – $32.95 per share. Download and view the report and its Full Legal Disclaimer by visiting www.sprucepointcap.com for additional information and exclusive updates.
+potential short

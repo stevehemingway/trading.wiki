@@ -17,3 +17,4 @@ Despite reportedly saying approvals were “pretty much complete” for a uraniu
 Nanu Nuclear,
 energy,
 {https://open.substack.com/pub/hntrbrk/p/fission-impossible-nano-nuclear-nne?r=nmbt&utm_campaign=post&utm_medium=email})
+potential short

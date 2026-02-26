@@ -6,3 +6,4 @@ KGHM,
 mining,
 {https://report-url})
 
+potential long

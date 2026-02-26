@@ -5,3 +5,4 @@ bristlemoon-capital,
 Timee,
 gig economy,
 {https://report-url})
+potential long

@@ -19,3 +19,4 @@ GSPR (very very small)
 TM (Trigon)
 AMC
 TORQ (Chile)
+potential long

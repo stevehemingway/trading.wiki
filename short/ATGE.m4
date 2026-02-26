@@ -3,3 +3,4 @@ theworks(thesis,safkhet-capital,{Safkhet Capital published an update on Adtal
 
     “Every single former Walden student we spoke to expressed concerns with institutional delays in program completion. Various methods of determining Walden's doctoral graduation rates average at 30%, compared to the 50% national average. Walden students are paying more, earning less, and creating greater potential losses for taxpayers due to their lower repayment capacity.”},Adtalem Global Education,universities,{https://img1.wsimg.com/blobby/go/14c124c6-8b4b-4fce-aa5b-4fc04834d828/downloads/SCR%20Walden%20University%20Report.pdf?ver=1709820984239})
 2026-01-30 USD 103.55
+potential short

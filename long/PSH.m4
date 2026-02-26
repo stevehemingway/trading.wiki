@@ -15,3 +15,4 @@ Obviously, this is fundamentally a bet that Bill Ackman is a better investor tha
 2023-4-17: this stock really hasn't done anything. The SPX has been held up by a small number of overpriced named.
 
 
+potential long

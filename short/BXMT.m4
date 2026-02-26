@@ -8,3 +8,4 @@ Old Time REITster published a follow-up article on Blackstone Mortgage Trust�
 Note that Ariel Cohen has strongly rebutted the short sellers in his tweets (https://twitter.com/arielcohenteam). Maybe dangerous to short still.
 2026-01-30 USD 19.25
 2026-01-30 USD 19.25
+potential short

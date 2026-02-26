@@ -6,3 +6,4 @@ tags: [potential/long]
 [Yet Another Value Blog](https://yetanothervalueblog.substack.com)
 
 Basically, the market is missing how great CNX (and DEC) are as investments because they chose to hedge, but the hedges are good in that their profits will be more sustainable.
+potential long

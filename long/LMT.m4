@@ -18,3 +18,4 @@ This is a cashflow monster. It is a bit expensive tho.
 | 50 day moving average    | 479.59    |
 | Analyst target price     | 482.18    |
 | Beta                     | 0.746     |
+potential long

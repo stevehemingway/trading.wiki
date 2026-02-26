@@ -6,4 +6,4 @@ See [this](https://theboatmancapital.com/wp-content/uploads/2022/12/Home-REIT-Le
 
 Seems to be a developer renting to small charities. 
 Haven't read the report, beyond a quick skim, but the stock price has cratered.
-	
+	potential short

@@ -11,3 +11,4 @@ Ubiquity ($UI), being illegally exported to Russia, because there is no good alt
 
 
 added by openclaw on 2026-02-21
+potential long

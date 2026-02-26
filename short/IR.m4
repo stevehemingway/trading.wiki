@@ -5,3 +5,4 @@ analyst,
 company_name,
 sector,
 {https://report-url})
+potential short

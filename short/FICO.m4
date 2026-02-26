@@ -5,3 +5,4 @@ bristlemoon-capital,
 Fair-Isaac Corp.,
 sector,
 {https://report-url})
+potential short

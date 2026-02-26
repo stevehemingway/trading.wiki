@@ -4,3 +4,4 @@ theworks(economics,Old Time REITser,{    Blackstone Mortgage faces many impairme
     Blackstone Mortgage is providing additional capital to projects with uncertain futures but its actions may not be sustainable.
     Due to the audit of year-end results, by Deloitte & Touche as opposed to the review of quarterly results, 4Q numbers are likely to include an increase in impairments.
     Blackstone Mortgage is already close to violating its Fixed Charge Coverage Covenants.},Blackstone Mortgage Trust,REIT,{https://seekingalpha.com/article/4663294-blackstone-mortgage-portfolio-reveals-2024-darker-than-it-appears})
+potential short

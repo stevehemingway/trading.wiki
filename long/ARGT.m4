@@ -11,3 +11,4 @@ ARGT (Argentina ETF). It has had a torrid time recently, but the country has a l
 
 
 added by openclaw on 2026-02-21
+potential long

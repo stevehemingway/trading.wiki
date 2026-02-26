@@ -25,3 +25,4 @@ _source: finviz.com_
 The return to 2019 lows on its own doesn’t make the stock a buying opportunity. Nor is the chart that outlandish in the context of pandemic winners.
 
 [Read more](https://www.overlookedalpha.com/p/ranpak-holdings-the-case-for-a-busted?utm_source=email)
+potential long

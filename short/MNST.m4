@@ -5,3 +5,4 @@ spruce-point,
 Monster Beverage Corp,
 FMCG,
 https://www.sprucepointcap.com/research/monster-beverage-corp)
+potential short

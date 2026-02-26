@@ -16,3 +16,4 @@ theworks(fraud,viceroy-research,{chinese pass-thru},Abalance,solar-panels,don\'t
 > Even if VSUN’s cell manufacturing site is developed on-schedule and does not circumvent AD/CVD orders, production capacity will be more than halved for the medium-long term, destroying margins and shareholder value.
 > VSUN appears to be substantially run by former CSUN partners.
 > In light of these extreme risks, we believe that Abalance is not investible.})
+potential short

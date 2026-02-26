@@ -10,3 +10,4 @@ Exxon spinoff Sable Offshore faces seven barriers to restart its pipeline, idled
 
 3 Feb 2026, another sell note from Hunterbrook.
 
+potential short

@@ -8,3 +8,4 @@ The chunk of money it takes out of the fare is far too high to make
 it an attractive job for anyone who can work as a taxi-driver (which is, presumably, everyone who can work for Lyft).
 
 
+potential short

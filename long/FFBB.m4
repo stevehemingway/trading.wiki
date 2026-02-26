@@ -5,3 +5,4 @@ rogue-funds,
 FFB Bancorp,
 banking,
 {https://report-url})
+potential long

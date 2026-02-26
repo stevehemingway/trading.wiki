@@ -24,3 +24,4 @@ I am sceptical of fashion as a sector, but this is probably looking cheap.
 
 
 
+potential short

@@ -6,3 +6,4 @@ Chegg,
 tech,
 {https://open.substack.com/pub/thebearcave/p/problems-at-chegg-chgg?r=nmbt&utm_campaign=post&utm_medium=email})
 2026-01-30 USD 0.769
+potential short

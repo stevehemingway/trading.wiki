@@ -17,3 +17,4 @@ Basically, it's cheap!
 - Price/Sales (ttm)	1.24
 - Price/Book (mrq)	0.41
 - 
+potential long

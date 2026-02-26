@@ -21,3 +21,4 @@ a $1.5 billion share repurchase program. We acquired our shares at an
 average price of $10.96. ROIV ended the quarter at $10.54.},
 Roivant Sciences,pharma,{https://report-url})
 
+potential long

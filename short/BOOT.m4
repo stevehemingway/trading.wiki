@@ -4,3 +4,4 @@ theworks(fraud,spruce-point-research,{rovides Evidence That Boot Barn’s CEO Ha
 Provides Evidence That Boot Barn’s Omnichannel Marketing, Ecommerce and Customer Growth is Slowing While it Pursues an Aggressive Large Store Retail Expansion with Declining New Store Unit Economics
 
 Questions if Management Has Misportrayed its New Store Appearances with Evidence That Multiple New Stores Appear Nothing Like Images Presented to Investors},Boot Barn Inc.,retail,{https://www.sprucepointcap.com/research/boot-barn-holdings-inc})
+potential short

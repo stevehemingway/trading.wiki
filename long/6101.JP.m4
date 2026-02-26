@@ -52,3 +52,4 @@ Share Price: ¥3,875 (Feb 2026)
 52-Week Range: ~¥1,660 - ¥4,200
 
 *Note: Financials converted at approximate JPY/USD rate of 150.*
+potential long

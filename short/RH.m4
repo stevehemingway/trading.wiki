@@ -5,3 +5,4 @@ hunterbrook,
 Restoration Hardware Holdings,
 furniture,
 {https://hntrbrk.com/rh/})
+potential short

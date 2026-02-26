@@ -77,3 +77,4 @@ Bottom line
 -------------------------------------------------
 NextGen is the best undeveloped uranium asset in the world, but it is still an option on uranium, not a business. At today’s price you are paying roughly fair value for Arrow at US$80/lb, so your margin of safety is thin. If you are constructive on uranium and can stomach 30-40 % swings, a small, high-conviction position makes sense. If you need current cash flow or can’t monitor permitting headlines, look elsewhere.
 
+potential short
