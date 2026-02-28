@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(thesis,
 anonymous and hunterbrook,
 {quote},
@@ -11,4 +11,5 @@ https://www.dropbox.com/scl/fi/sh5lzo13fgp9gm6p3dpjy/SYM-thing-isn-t-Right-Picki
 #
 #
 <https://newsletter.hntrbrk.com/p/breaking-symbotic-delayed-10-k-reveals?r=nmbt&utm_campaign=post&utm_medium=web>
-potential short
+
+#short

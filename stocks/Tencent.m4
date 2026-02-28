@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(tech_giant,
 howard-yu,
 {Tencent: amazing business with dominant WeChat platform. See Howard Yu post on the panic that built WeChat's 700B value.},
@@ -11,4 +11,5 @@ Tencent: amazing business, https://open.substack.com/pub/howardyu/p/the-panic-th
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

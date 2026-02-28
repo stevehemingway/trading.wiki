@@ -14,4 +14,5 @@ Bear thesis: memory chips are a commodity. There are many manufacturers, so at b
 
 
 
-potential short
+
+#short

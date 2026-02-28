@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 bleekr-street-research,
 {quote},
@@ -10,4 +10,5 @@ Bleecker Street Research published on Rocket Lab (NASDAQ: RKLB — $10.2 billion
 
 “Without Neutron, Rocket Lab’s revenue goals for space don’t add up. SpaceX took a huge bite out of the market for Rocket Lab’s small Electron rocket by offering cheaper satellite rideshare aboard Falcon 9. Electron and Space Systems alone don’t come close to supporting the company’s current valuation.”
 
-potential short
+
+#short

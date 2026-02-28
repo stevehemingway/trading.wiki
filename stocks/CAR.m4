@@ -1,9 +1,10 @@
+include(`setup.m4')dnl
 ---
 tags: [analyst/overlooked-alpha,  interesting, potential/long]
 ---
+
 # Avis Budget
 
-```
 The short case for Avis Budget $CAR seems absolutely airtight. Between a still-strong economy, low unemployment, and two years of pent-up demand, consumer demand for travel is at a multi-year high. Given remote work and the continued growth of ridesharing, corporate demand may be headed for a secular decline.
 
 The same spike in used car prices that rescued rival Hertz $HTZ from bankruptcy has benefited Avis. The same supply chain constraints that created that spike kept the company (and its rival) from needing to upgrade its fleet.
@@ -22,7 +23,6 @@ The concern, however, is that this case isn’t exactly hidden. The market has s
 Avis does seem to have improved its operations. It’s repurchased a ton of stock. Competition is more rational (for now).
 
 After this bounce, the short case seems to make sense. But it’s a case that the market is keenly aware of. Investors are buying CAR anyway, and that seems to mean something.
-```
 
 
 # 2023-04-17 -- CAR=$177.8
@@ -30,4 +30,5 @@ After this bounce, the short case seems to make sense. But it’s a case that th
 Car has gone basically nowhere for the last year.
 Not sure when the above was copied in, but the forecast has been pretty poor.
 
-potential long
+
+#long

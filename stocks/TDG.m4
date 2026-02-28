@@ -5,4 +5,5 @@ dorsey,
 TransDigm,
 manufacturing,
 https://thebearcave.substack.com/p/problems-at-transdigm-tdg)
-potential short
+
+#short

@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 ningi-research,
 {see below},
@@ -29,4 +29,5 @@ Looking ahead, investor enthusiasm appears tethered to speculative catalysts—m
 In our opinion, GRAIL’s fair value should be anchored to its projected cash reserves—approximately $14.28 per share—reflecting a business with no viable reimbursement path, eroding scientific credibility, and limited strategic runway.
 
 
-potential short
+
+#short

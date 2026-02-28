@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 convequity,
 {see below},
@@ -12,4 +12,5 @@ https://open.substack.com/pub/convequity/p/pagaya-from-first-loss-pain-to-forwar
 
 added by openclaw on 2026-02-21
 
-potential long
+
+#long

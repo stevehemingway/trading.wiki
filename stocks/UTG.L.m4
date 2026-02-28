@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(macro,me,{},Unite Group PLC,REIT,{})
 
 # Unite Group PLC
@@ -16,4 +16,5 @@ My best guess is that it will eventually fail, but the price action is not too b
 ## comment 2023-11-28 (P: ~962p)
 
 Price action has been all over the place since May. Sawtooth price history, going up rather rapidly, followed by a slow, steady descent. Something to be avoided, I think.
-potential short
+
+#short

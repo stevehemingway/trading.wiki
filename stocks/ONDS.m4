@@ -10,4 +10,5 @@ The [NMR report](https://seekingalpha.com/article/4529687-ondas-holdings-stock-h
 
 
 
-potential short
+
+#short

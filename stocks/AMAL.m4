@@ -7,4 +7,5 @@ tags: [source/bear-cave, potential/short]
 2026-01-30 USD 38.84
 2026-01-30 USD 38.84
 2026-01-30 USD 38.84
-potential short
+
+#short

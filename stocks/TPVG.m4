@@ -12,4 +12,5 @@ tags: [analyst/edwin-dorsey, thesis/fraud]
 > TriplePoint charges investors 1.75% of the fund’s “average adjusted gross assets” and 20% of net investment income above an 8% hurdle rate.
 > 
 > The Bear Cave believes TriplePoint’s net asset value decline will accelerate in the coming quarters as TriplePoint may need to take significant write-downs in its loan book.
-potential short
+
+#short

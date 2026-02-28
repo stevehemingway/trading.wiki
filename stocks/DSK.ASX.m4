@@ -7,4 +7,5 @@ It's small, highly profitable, has a dominant position in its own market and has
 
 
 
-potential long
+
+#long

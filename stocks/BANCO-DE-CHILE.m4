@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 analyst,
 {see below},
@@ -8,4 +8,5 @@ sector,
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

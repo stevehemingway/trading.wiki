@@ -15,4 +15,5 @@ Unlike peers, however, the women’s retailer has kept the momentum going here i
 Back in September, we highlighted Destination XL [DXLG 4.38%↑](https://substack.com/discover/stocks/DXLG), a big-and-tall retailer that has posted [similarly strong performance](https://www.overlookedalpha.com/p/research-notes-whos-winning) in lapping difficult comparisons. At least in the equity market, JILL has done even better. DXLG has returned ‘only’ 13.6%. And despite JILL’s gains and performance, the market remains skeptical. Shares trade at barely 3x EV/EBITDA. While some investors are [trying to time a recovery](https://www.overlookedalpha.com/p/research-notes-black-friday-specials) in independent apparel retail, it might be worth instead owning the companies that don’t seem to need a recovery at all.
 
 Update 20 May 2024. Chart is wildly volatile, but perfomance seems quite decent. P/E about 10, margin 5%.
-potential long
+
+#long

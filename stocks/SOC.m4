@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 Hunterbrook Media,
 {Hunterbrook Media, a new media outlet that shares its stories in advance with an affiliated hedge fund, published on Sable Offshore (NYSE: SOC — $625 million), an oil and gas company focused on developing “the prolific Santa Ynez Unit in federal waters offshore California.” Hunterbrook wrote, in part,},
@@ -10,4 +10,5 @@ Exxon spinoff Sable Offshore faces seven barriers to restart its pipeline, idled
 
 3 Feb 2026, another sell note from Hunterbrook.
 
-potential short
+
+#short

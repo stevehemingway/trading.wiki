@@ -8,4 +8,5 @@ tags: [potential/long, analyst/individual-trader]
 
 Small and lossmaking.
 The above article is from mid Dec 2022. The stock hasn't moved.
-potential long
+
+#long

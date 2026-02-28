@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks({spyware},{grizzlyreports},{dnl
 TEMU app software has the full array of characteristics of the most aggressive forms of malware /spyware.
 The app has hidden functions that allow for extensive data exfiltration unbeknown to users, potentially giving bad actors full access to almost all data on customers’ mobile devices.
@@ -34,4 +34,5 @@ PDD is a business that is run for the benefit of insiders rather than shareholde
 PDD Holdings built a payments platform that it uses. However, management has carved out the entire payments business for itself (the AliPay playbook). We believe management has privately retained the most attractive part of the business for itself.
 A large number of shares are unaccounted for. Billions of USD worth of stock reportedly went “missing”. Some supposedly went to charity and some to venture capital investor. We see this absence of transparency as another red flag.
 }, {PDD Holdings}, {Chinese listing}, {https://grizzlyreports.com/we-believe-pdd-is-a-dying-fraudulent-company-and-its-shopping-app-temu-is-cleverly-hidden-spyware-that-poses-an-urgent-security-threat-to-u-s-national-interests/})dnl
-potential short
+
+#short

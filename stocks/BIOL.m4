@@ -7,4 +7,5 @@ tags: [thesis/growth, analyst/stock-research-bot, potential/long]
 BIOLASE, Inc [$BIOL](https://twitter.com/search?q=%24BIOL&src=cashtag_click) quarterly revenue growth rate YoY of 26.00% ranked
 
 This has gone to zero!
-potential long
+
+#long

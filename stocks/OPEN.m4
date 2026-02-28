@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 Citron,
 {see below},
@@ -11,4 +11,5 @@ Citron Research tweeted critically on Opendoor Technologies (NASDAQ: OPEN — $4
 
 “The business model is not broken... it has never worked.”
 
-potential short
+
+#short

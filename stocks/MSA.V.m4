@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(good FCF,
 brandon-at-Micro Ops,
 {We bought the stock for three main reasons: 
@@ -9,4 +9,5 @@ brandon-at-Micro Ops,
 Mineros SA,
 gold mining,
 {https://report-url})
-potential long
+
+#long

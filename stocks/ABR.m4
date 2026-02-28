@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,ningni-research, viceroy-research",{Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside. },Arbor Realty Trust,REIT,{https://viceroyresearch.org/wp-content/uploads/2023/11/Arbor-November-CLO-Update.pdf})
 
 
@@ -19,4 +19,5 @@ https://viceroyresearch.org/2024/02/21/arbor-realty-trust-baloney-with-a-side-of
 
 <https://viceroyresearch.org/wp-content/uploads/2024/12/Arbor-December-2024-CLO-Update.pdf>
 2026-01-30 USD 7.7
-potential short
+
+#short

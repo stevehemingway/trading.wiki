@@ -27,4 +27,5 @@ _“I believe that JOE will grow revenue at 30% to 50% each year for the foresee
 
 -   [Latest Annual Report](https://macro-operators.ontraport.com/c/s/p44/6EQwt/Y/s2tu/yZK/6VXWJi/6rfaGytTOT/P/P/YZ)
 -   [Latest Investor Presentation](https://macro-operators.ontraport.com/c/s/p44/6EQwt/e/s2GP/yZK/6VXWJi/6LuJ7JoRca/P/P/YZ)
-potential long
+
+#long

@@ -10,4 +10,5 @@ tags:
 This is a steepener trade wrapped up in an ETF.
 
 <https://kfafunds.com/ivol/>
-potential long
+
+#long

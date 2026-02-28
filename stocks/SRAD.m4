@@ -8,4 +8,5 @@ tags: [potential/long, analyst/vince-martin]
 Recently legalized sports betting in the US should give continued support.
 I missed the note, and this did bounce 11% when results came out. Overlooked Alpha is worth following.
 
-potential long
+
+#long

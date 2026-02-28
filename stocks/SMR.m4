@@ -1,4 +1,4 @@
-include(`../setup.m4')
+include(`setup.m4')
 theworks(fraud, iceberg-research, {}, NuScale Power, generation, )
 
 ## Hunterbrook update (2024-6-11)
@@ -16,4 +16,5 @@ NuScale, however, has not yet commercialized any reactors. In its first quarter 
 ## IG situation
 
 SMR cannot be sold short on IG.
-potential short
+
+#short

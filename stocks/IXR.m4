@@ -1,3 +1,5 @@
 # Ionic Rare Earths
 
-https://seekingalpha.com/symbol/IXRRF?hasComeFromMpArticle=falsepotential short
+https://seekingalpha.com/symbol/IXRRF?hasComeFromMpArticle=false
+
+#short

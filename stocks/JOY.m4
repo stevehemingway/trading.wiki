@@ -8,4 +8,5 @@ He has a high regard for the CEO.
 
 There is a podcast interview with the CEO somewhere.
 
-potential long
+
+#long

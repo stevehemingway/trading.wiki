@@ -10,4 +10,5 @@ Progeny fell ~9% this week and is up ~100% since its October 2019 IPO.
 
 AGM today (2023-5-24). Price has not collapsed since the tweet in Dec 2022.
 
-potential short
+
+#short

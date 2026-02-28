@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,muddy-waters-capital,{Muddy Waters is short BXMT. Interest rate swaps and manipulated risk ratings / loss provisions have obscured serious deterioration in BXMT's loan book. },Blackstone Mortgage Trust Inc.,mortgage reit,{https://report-url})
 
 ## 2024-3-10 Old Time Reitser joins in
@@ -8,4 +8,5 @@ Old Time REITster published a follow-up article on Blackstone Mortgage Trust�
 Note that Ariel Cohen has strongly rebutted the short sellers in his tweets (https://twitter.com/arielcohenteam). Maybe dangerous to short still.
 2026-01-30 USD 19.25
 2026-01-30 USD 19.25
-potential short
+
+#short

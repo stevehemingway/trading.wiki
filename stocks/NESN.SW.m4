@@ -14,4 +14,5 @@ OK, buying the Swiss equity means shorting the CHF, which is always a dangerous 
 but one can hedge cheaply (into Turkish Lira, perhaps?).
 
 Anyway, that's the bull thesis. The bear case is that it's ex-growth, it doesn't have the aggressive management of P&G or the private equity freedom of Mars and that it's just too damn expensive (i.e. the bull case is fully priced in). Well, it was CHF 113 in 2019, and it's about CHF 117 now. 
-potential long
+
+#long

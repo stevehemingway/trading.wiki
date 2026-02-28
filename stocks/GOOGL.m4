@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(underrated,
 bristlemoon,
 {see below},
@@ -11,4 +11,5 @@ Highly rated by Bristlemoon.
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

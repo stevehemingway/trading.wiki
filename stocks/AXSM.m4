@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 culper-research,
 {Culper Research published on Axsome Therapeutics (NASDAQ: AXSM — $3.50 billion), a drugmaker targeting central nervous system conditions like depression and Alzheimer’s. Culper alleged the launch of the company’s major depressive disorder drug, Auvelity, was “aided by undisclosed consignment deals with dodgy mail-order pharmacies” which inflated the company’s revenue. Culper noted that the company “has simply not been paid for 43% of its reported Auvelity revenues since launch” and dismissed its auditor, Ernst & Young, in 2023. Culper also raised concerns about Auvelity’s formulation and price, writing,
@@ -8,4 +8,5 @@ company_name,
 sector,
 {https://img1.wsimg.com/blobby/go/cc91fda7-4669-4d1b-81ce-a0b8d77f25ab/downloads/Culper_AXSM_6-11-2024.pdf?ver=1718112368081})
 2026-01-30 USD 184.25
-potential short
+
+#short

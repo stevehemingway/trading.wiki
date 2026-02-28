@@ -41,4 +41,5 @@ It has now come down to around $5.5. This was not a good call.
 To be fair, it's way down from it's high of $41 after the SPAC closed.
 
 
-potential short
+
+#short

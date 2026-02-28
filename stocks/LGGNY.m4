@@ -9,4 +9,6 @@ It's rare to see a US-focussed analyst recommending a UK stock.
 
 (Tudor Invest Holdings is actually Singapore-based.)
 
-[Update](https://seekingalpha.com/article/4585906-legal-and-general-stock-q4-2022-earnings-growth-story-continues-reiterate-buy?mailingid=30776886&messageid=2850&serial=30776886.1045&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=30776886.1045). Still positive.potential long
+[Update](https://seekingalpha.com/article/4585906-legal-and-general-stock-q4-2022-earnings-growth-story-continues-reiterate-buy?mailingid=30776886&messageid=2850&serial=30776886.1045&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=30776886.1045). Still positive.
+
+#long

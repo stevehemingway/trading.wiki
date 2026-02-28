@@ -14,4 +14,5 @@ tags:
 -   But since its 2015 founding, Nomad has been quite successful, and we believe management has earned the benefit of the doubt.
     
 -   As new initiatives take hold, investor confidence should return. That in turn creates a path toward real upside.
-potential long
+
+#long

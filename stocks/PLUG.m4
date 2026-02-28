@@ -7,4 +7,5 @@ A Hunterbrook investigation finds potential major roadblocks to getting the loan
 Plug Power Inc,
 green energy,
 https://newsletter.hntrbrk.com/p/plug-power-failure-part-i-critical?r=nmbt&utm_campaign=post&utm_medium=web)
-potential short
+
+#short

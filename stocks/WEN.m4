@@ -6,4 +6,5 @@ tags: [sector/consumer-cyclical, potential/long]
 Basically, a solid, steady 24/25 P/E company.
 7% quarterly revenue growth, high payout, recession-proof business.
 OK, but nothing exactly spectacular. Why pay 25 times for a second-tier McDonalds?
-potential long
+
+#long

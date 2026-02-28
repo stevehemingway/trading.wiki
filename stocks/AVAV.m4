@@ -8,4 +8,5 @@ tags: [potential/short, analyst/overlooked-alpha]
 Overlooked Alpha. A short candidate.
 2026-01-30 USD 278.39
 2026-01-30 USD 278.39
-potential short
+
+#short

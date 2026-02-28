@@ -1,5 +1,5 @@
 dnl vim: filetype=mkd
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(legal,blue-orca-capital,{
 
 Blue Orca is Short Insulet Corporation (NASDAQ: PODD) and Long EOFlow Co. Ltd. (KOSDAQ: A294090)
@@ -12,4 +12,5 @@ This presents a massive asymmetric opportunity for investors.  As to Insulet, we
 Insulet Corp.,medical devices,{https://www.blueorcacapital.com/report/blue-orca-is-short-insulet-corporation-and-long-eoflow-co-ltd/})
 
 
-potential short
+
+#short

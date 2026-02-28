@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(undervalued,
 analyst,
 {quote},
@@ -193,4 +193,5 @@ Image
 ChatFile
 Vision
 Full Page
-potential long
+
+#long

@@ -5,4 +5,5 @@ Leo E Perry (leoeperry).
 Basically, capitalizing non-existent research.
 The company provides electrically updatable price displays in French supermarkets (I think).
 <https://open.substack.com/pub/leoeperry/p/hooky-street-part-vi?r=nmbt&utm_campaign=post&utm_medium=email>
-potential short
+
+#short

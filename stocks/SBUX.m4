@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(china,
 me,
 {see below},
@@ -24,4 +24,5 @@ Why would you pay 25 times for the stock?
 
 [This article outlines a bull case. I remain unconvinced.](https://seekingalpha.com/article/4535388-starbucks-heading-to-stardom). To be honest, I forgot how exposed the company is to China. To me, that's all part of the larger bear case.
 
-potential short
+
+#short

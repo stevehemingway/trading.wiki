@@ -12,4 +12,5 @@ I guess it's trading on a P/E of 13, which isn't too demanding, compared to a P/
 
 
 
-potential short
+
+#short

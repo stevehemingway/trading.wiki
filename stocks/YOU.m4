@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 
 define({quote}, {The Following Is an Investment Opinion Issued by Spruce Point Capital Management
 Believes CLEAR’s Pressures Are Likely to Intensify Given Short-Term Challenges With Travel Demand and Longer-Term Questions About Its Product and Service Viability
@@ -12,4 +12,5 @@ spruce-point,
 {Clear Secure, Inc.},
 support services,
 https://www.sprucepointcap.com/research/clear-secure-inc)
-potential short
+
+#short

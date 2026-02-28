@@ -9,4 +9,6 @@ I think this is worth some attention. It is investing and has had recent strong 
 
 The RoE is nearly 20%. This is a long-established strong brand that is still growing and is producing good profits, with a P/E which is under 10.
 
-I need to understand the company more, but it seems to have solid fundamentals.potential long
+I need to understand the company more, but it seems to have solid fundamentals.
+
+#long

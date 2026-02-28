@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(technology,
 kerrisdale-capital,
 {see below},
@@ -11,4 +11,5 @@ Kerrisdale Capital published on Pure Storage (NYSE: PSTG — $26.9 billion), an 
 
 “Despite its perception as a disruptive high-performance pure play, PSTG is poorly positioned to capitalize on cloud or AI infrastructure spend themes. NetApp is arguably better positioned for each, delivers superior profitability, and trades at half the price.”
 
-potential short
+
+#short

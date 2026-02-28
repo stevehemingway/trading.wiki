@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(unprofitable-tech,
 diogenes and kerrisdalecap,
 {},
@@ -27,4 +27,5 @@ credit now places Affirm’s model under direct political scrutiny.
 
 2026-01-30 USD 60.3
 2026-01-30 USD 60.3
-potential short
+
+#short

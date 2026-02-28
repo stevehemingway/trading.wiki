@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 spruce-point-capital,
 {Believes That Floor & Decor’s Ballooning Capital Expenditures and New Store Operating Costs in Lower Income and New Geographic Markets Will Severely Impair its Earnings Potential
@@ -9,4 +9,5 @@ Provides Evidence That Floor & Decor Recently Made Revisions to Key Revenue Clai
 Floor and Decor,
 retail,
 { https://madmimi.com/p/ac28f91?pact=505556-182132803-13184480810-912b0425c416f6bc0d17714863f70130bdfe00c0})
-potential short
+
+#short

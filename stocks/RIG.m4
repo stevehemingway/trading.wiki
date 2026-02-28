@@ -2,4 +2,6 @@
 tags: [potential/long]
 ---
 # Transocean
-	Drill, baby, drill!potential long
+	Drill, baby, drill!
+
+#long

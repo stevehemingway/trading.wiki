@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 grizzly-research,
 {Pinterest is losing user engagement at steep rates, while driving users away with ever- increasing ad spam. We present an unprecedented and comprehensive analysis of a large array of different data sets from mutually independent sources that all confirm this conclusion.
@@ -9,4 +9,5 @@ Pinterest even pays for search traffic to window-dress key performance indicator
 Pinterest,
 cmt,
 {https://grizzlyreports.com/we-believe-pinterest-inc-nyse-pins-is-in-a-death-spiral-but-misleadingly-doctors-its-terrible-performance-statistics/})
-potential short
+
+#short

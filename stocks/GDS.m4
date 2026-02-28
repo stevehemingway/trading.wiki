@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 grizzly-research,
 {GeneDx is a genetic testing company that specializes in advanced genomic testing, particularly for rare and ultra-rare genetic disorders.
@@ -7,4 +7,5 @@ We believe the company’s growth is largely an illusion, driven by fraudulent s
 GeneDx,
 pharma,
 https://grizzlyreports.com/genedx-20250205/)
-potential short
+
+#short

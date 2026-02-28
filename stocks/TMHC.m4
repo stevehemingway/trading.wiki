@@ -6,4 +6,5 @@ tags: [thesis/cfo-departure]
 
 [IG Index](https://www.ig.com/uk/marketanalysis/ig-shares/taylor-morrison-home-corp-TMHC-US/prompts/CASH)
 
-potential short
+
+#short

@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 culper-research,
 {see below},
@@ -20,4 +20,5 @@ simply do not exist. We believe that these consent farms have driven almost the 
 past 2+ years and now represent 56% of reported Adj. EBITDA. We think the Company faces potentially
 devastating regulatory action, as these practices look to us nearly identical to the ones that landed both Fluent
 (FLNT) and MediaAlpha (MAX) in the FTC’s crosshairs.
-potential short
+
+#short

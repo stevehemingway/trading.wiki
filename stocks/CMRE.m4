@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(value,rogue-funds,{For a cyclical company like Costamare I tend to ensure that a company like this is undervalued on its own disregarding macro catalysts or geopolitical events. It’s a shipping company, it isn’t complicated, and we’ll try not to make it that way in this write-up.},Costamare Inc.,bulk-shipping,{https://www.rogue-funds.com/blog/unleashing-the-kraken-why-costamares-debt-is-fueling-not-anchoring-growth})
 
 
@@ -39,4 +39,5 @@ theworks(value,rogue-funds,{For a cyclical company like Costamare I tend to ensu
 | Debt growth                                  | -0.184  | 0.519   | 0.068  | 0.024  | 0.742  |
 | Rdexpense growth                             | 0       | 0       | 0      | 0      | 0      |
 | Sgaexpenses growth                           | -0.154  | 0.017   | 0.072  | 0.061  | 0.423  |
-potential long
+
+#long

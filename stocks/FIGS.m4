@@ -20,4 +20,5 @@ Spruce Point Capital [published](https://substack.com/redirect/979c331f-51cd-40
 > “I would say that if there is a number where there's an opportunity to kind of be aggressive with something, they probably will be.”
 
 
-potential short
+
+#short

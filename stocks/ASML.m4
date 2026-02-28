@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(monopoly,
 bristlemoon,
 {see below},
@@ -7,4 +7,5 @@ IT,
 {https://report-url})
 
 Basically, ASML is the only manufacturer of extreme UV lithography.
-potential long
+
+#long

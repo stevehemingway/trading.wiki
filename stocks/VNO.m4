@@ -17,6 +17,7 @@ dnl
 dnl
 Yikes. It’s rare to find a bull for New York Office these days, and Steve Roth seems unwilling to buck the crowd publicly. However, behind closed doors, Roth and Vornado are acting a little differently...')dnl
 dnl
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(thethesis,me, {thequote}, thecompany, thesector, theurl)dnl
-potential long
+
+#long

@@ -10,4 +10,5 @@ $CP is interesting as it has a monopoly position on direct rail transport betwee
 Mar 2023. Share price hasn't really moved in a year. 
 
 
-potential long
+
+#long

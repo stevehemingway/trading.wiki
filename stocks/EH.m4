@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,hindenberg,{},EHang Holdings,aviation,{https://hindenburgresearch.com/ehang/})
 
 # Summary: EHang (NASDAQ:EH)
@@ -12,4 +12,5 @@ theworks(fraud,hindenberg,{},EHang Holdings,aviation,{https://hindenburgresearch
     EHang’s much-touted, recently granted certification comes with numerous flight restrictions that it has failed to fully disclose to investors. The restrictions invalidate the bulk of its potential commercial use cases, including restrictions against flying in densely populated areas, in shared airspace, and out of sight of a ground crew.
     EHang claims restrictions will be progressively lifted, but according to China-based eVTOL experts, EHang’s flagship aircraft would need a billion-dollar redesign and an entirely different class of certification to avoid the limitations.
 </pre>
-potential short
+
+#short

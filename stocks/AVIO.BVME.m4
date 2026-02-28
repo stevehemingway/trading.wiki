@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 wasteland-capital,
 {see below},
@@ -10,4 +10,5 @@ defence,
 European defence/space play. AVIO is an Italian aerospace company specializing in the design and production of space launch vehicles and propulsion systems. The company plays a crucial role in the European space industry, contributing to various space missions and satellite launches. AVIO's expertise in solid and liquid propulsion technologies makes it a key player in the development of launch vehicles such as the Vega and Ariane rockets. The company's strategic importance is underscored by its involvement in both national and international space programs, supporting Europe's ambitions in space exploration and satellite deployment.
 
 It's had a big ramp up in price, and is expensive, but if Europe is serious about its space ambitions it could have a strong future.
-potential short
+
+#short

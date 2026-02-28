@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 spruce-point-management,
 {},
@@ -32,4 +32,5 @@ asking shareholders at its annual meeting next month to authorize │ an
 additional 20m of shares and cited, “in order to preserve and increase
 our market │ competitiveness and expand our business.”
 
-potential short
+
+#short

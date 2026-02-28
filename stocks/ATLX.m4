@@ -14,4 +14,5 @@ thethesis
 thequote
 2026-01-30 USD 5.03
 2026-01-30 USD 5.03
-potential short
+
+#short

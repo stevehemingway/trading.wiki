@@ -14,4 +14,5 @@ This is an LP with a lot of pipelines. It is trading at an approx 10% yield at t
 For sure, the share price has gone nowhere, and there are Net Zero risks, but there are also opportunities.
 
 Note that there are two stocks: Energy Transfer Equity (ETE) and Energy Transfer Partners, both exposed to the same underlying economics, as far as I can see. 
-potential long
+
+#long

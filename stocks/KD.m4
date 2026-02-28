@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 analyst,
 {
@@ -12,4 +12,5 @@ analyst,
 Kyndryl,
 IT,
 https://www.gothamcityresearch.com/post/kyndryl-like-the-old-ibm-except-with-an-undisclosed-cost-problem-part-i)
-potential short
+
+#short

@@ -1,4 +1,6 @@
 ---
 tags: [sector/shipping, potential/long]
 ---
-# Global Ship Leasepotential long
+# Global Ship Lease
+
+#long

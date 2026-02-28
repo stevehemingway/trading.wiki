@@ -30,4 +30,5 @@ tags: [potential/long]
 > ---
 
 -- [Overlooked Alpha](https://www.overlookedalpha.com/p/research-notes-earnings-season-so?utm_source=email)
-potential long
+
+#long

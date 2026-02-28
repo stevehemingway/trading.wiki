@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(undervalued,
 analyst,
 {Argentina ETF that has had a torrid time recently, but the country has a lot going for it. Milei's reforms may turn things around.},
@@ -11,4 +11,5 @@ ARGT (Argentina ETF). It has had a torrid time recently, but the country has a l
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

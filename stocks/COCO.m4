@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(thesis,
 Ningi-research,
 ,
@@ -44,4 +44,5 @@ Its CEO swiftly liquidated $20.6 million in stock after Vita Coco raised its rev
 Talking a good game, Vita Coco likes to give the impression that it has a growth plan based on an unbeatable supply chain advantage and a stable of strong products able to win races in a variety of markets. In our opinion, however, Vita Coco is a one-trick pony – one that now can’t even perform its trademark crowd-pleaser.
 Read The Report Here
 2026-01-30 USD 53.35
-potential short
+
+#short

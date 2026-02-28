@@ -21,4 +21,5 @@ Bear case:
 
 I am not convinced about the bull case.  Not all 'lockdown losers' are ever going to bounce back.
 There are plenty of formerly huge retail bricks and mortar names that have bled turnover relentlessly.
-potential long
+
+#long

@@ -17,4 +17,5 @@ The stock is down 80% from ATHs; “generational drawdown in biotech. The curren
 The lead drug received approval in Dec '22. The annual revenue opportunity for the drug is ~$600M and the second drug in the company’s pipeline has a 3x addressable population. The second drug is currently still in the pipeline.
 Call options on the rest of the pipeline.
 
-potential long
+
+#long

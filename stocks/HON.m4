@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(elliot,
 ft,
 {none},
@@ -8,4 +8,5 @@ engineering,
 
 
 Basically, Elliot agitated for a breakup, and it's going to happen.
-potential long
+
+#long

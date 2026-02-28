@@ -12,4 +12,5 @@ That retail segment is crucial to XP and accounts for nearly three-fourths of th
 define(`thecompany',`XP')
 
 theworks(thethesis, bear-cave, thequote, thecompany, investment-services, unknown)
-potential short
+
+#short

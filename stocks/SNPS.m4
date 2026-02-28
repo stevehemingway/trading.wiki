@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(monopoly,
 bristlemoon,
 {see below},
@@ -27,4 +27,5 @@ July, plus ongoing challenges at Intel’s foundry business which Synopsys suppo
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

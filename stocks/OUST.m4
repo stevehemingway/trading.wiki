@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(technology edge,
 citrini-research,
 {see below},
@@ -9,4 +9,5 @@ https://www.citriniresearch.com/p/in-conversation-ouster-oust-us)
 
 
 Basically, the main US manufacturer of Lidar sensors. Growing market.
-potential long
+
+#long

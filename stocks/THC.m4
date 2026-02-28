@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 fuzzy-panda-research,
 {see below},
@@ -13,4 +13,5 @@ Fuzzy Panda Research published on Tenet Healthcare (NYSE: THC — $15.3 billion)
 
 
 
-potential short
+
+#short

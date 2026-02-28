@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(commodity,
 analyst,
 {Natural gas - commodity play. Potentially undervalued energy source with supply/demand dynamics.},
@@ -11,4 +11,5 @@ nat gas!
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

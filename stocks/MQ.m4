@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(aml-failure,restrinct,{},Marqueta,fintech,{https://thebearcave.substack.com/p/problems-at-marqeta-mq?publication_id=26828&post_id=143262128&isFreemail=true&r=nmbt&triedRedirect=true})
 ---
 tags: [potential/short, source/bear-cave, analyst/restrinct]
@@ -28,4 +28,5 @@ Marqeta (NASDAQ: MQ — $3.09 billion) describes itself as “the world's first 
 Marqeta’s largest customer is Block (NYSE: SQ — $49.0 billion), the parent company of Cash App, which accounted for 68% of Marqeta’s revenue in 2023. Marqeta’s involvement with Cash App dates back to 2016 when Marqeta “entered into a master services agreement with Block” and “agreed to manage Block’s Cash App.” That agreement was recently renewed into 2027, although with more limited terms, and has helped propel Marqeta’s total payment processing volume to $222 billion in 2023, up from $111 billion in 2021.
 
 This is not the first. Spruce Point released an updated report on them in April 2024. No action from interested parites, although, maybe eventually the dam will burst!
-potential short
+
+#short

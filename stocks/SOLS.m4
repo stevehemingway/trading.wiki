@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(materials,
 analyst,
 {$SOLS -- Solstice Advanced Materials. Unique UF6 processing plant in the US. Honeywell spinoff. Nuclear fuel cycle play.},
@@ -11,4 +11,5 @@ $SOLS -- Solstice Advanced Materials. Unique UF6 processing plant in the US. Hon
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

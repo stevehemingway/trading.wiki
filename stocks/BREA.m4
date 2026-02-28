@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 fugazi-research,
 {see below},
@@ -21,4 +21,5 @@ Key findings include:
     Narrative Pivot: The company has abruptly transitioned from a social-justice soccer story to a Solana-based crypto treasury narrative, catalyzing extreme stock volatility.
 
     Minimal Operational Substance: Italian sports holdings (Brera Milano, Juve Stabia, UYBA Volley) provide publicity but contribute minimal revenue, functioning primarily as a narrative engine for capital market activities.
-potential short
+
+#short

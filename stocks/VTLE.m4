@@ -124,4 +124,5 @@ If Vital’s valuation does remain low, there is a reasonably high chance it get
 [![](https://substackcdn.com/image/fetch/w_2912,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf4224ab-f480-4444-9b92-4323ff1359fa_2667x1500.png)](https://substack.com/redirect/b0b02dc5-2e2a-4e72-bf86-bc0be2f417b8?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/b0b02dc5-2e2a-4e72-bf86-bc0be2f417b8?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98")
 
 As Vital’s valuation remains depressed, there is a window of opportunity to purchase an E&P with assets in one of the most economic areas of the US at a bargain price. Vital’s steep discount implies they are likely to outperform peers over time, even if commodity prices don’t rise. Considering Vital’s meaningful free cash flow, they are likely to continue buying back stock and debt to generate a return for shareholders. Vital shares are on sale for now, but perhaps not for long.
-potential long
+
+#long

@@ -15,4 +15,5 @@ Decent thesis, but probably other ways to get exposure.
 [ETF profile][1]
 
 [1]: <https://etfdb.com/etf/DVYE/#etf-ticker-profile> "profile from etfdb.com"
-potential long
+
+#long

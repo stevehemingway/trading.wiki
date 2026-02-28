@@ -1,10 +1,8 @@
-include(../setup.m4)
+include(setup.m4)dnl
 theworks(undervalued,tudor-invest-holdings,{see below},
----
-tags: [analyst/tudor-invest-holdings, thesis/undervalued, sector/tankers, potential/long]
----
+https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet)dnl
 
-https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet?mailingid=30365976&messageid=2850&serial=30365976.260&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=30365976.260
+?mailingid=30365976&messageid=2850&serial=30365976.260&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=30365976.260
 
 ## Investment thesis
 
@@ -137,4 +135,5 @@ We need to set some parameters and some assumptions. None of them are perfect bu
 Nevertheless, we have just seen above how long time it can take to absorb a large influx of tonnage capacity. It can take many years.
 
 [![SFL - stress test on revenues](https://static.seekingalpha.com/uploads/2023/1/25/1733851-16746643653833687.jpg)](https://static.seekingalpha.com/uploads/2023/1/25/1733851-16746643653833687_origin.jpg)
-potential long
+
+#long

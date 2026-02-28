@@ -22,4 +22,5 @@ Bear case:
 - crude crashes in price (not sure this is a problem, tho'),
 - with a beta of 2.6 if the broader market sinks, $MRO might crash.
 
-potential long
+
+#long

@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(turnaround,
 elmer-spud,
 {see below},
@@ -81,4 +81,5 @@ RESTACK
 548 Market Street PMB 72296, San Francisco, CA 94104
 Unsubscribe
 
-potential long
+
+#long

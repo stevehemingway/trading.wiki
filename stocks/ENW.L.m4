@@ -9,4 +9,5 @@ Enwell Energy plc is a United Kingdom-based gas, condensate and liquefied petrol
 ## Update: 17 Apr 23
 
 Highly volatile stock. Hasn't gone anywhere (net) in two or three years.
-potential long
+
+#long

@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 
 
 define({the_quote},{Nexstar is a U.S. television and radio company, owning nearly 200 nation-wide and local stations with associated digital platforms
@@ -41,4 +41,5 @@ grizzly-reports,
 Nextstar Media Group Inc,
 media,
 https://grizzlyreports.com/nexstar/)
-potential short
+
+#short

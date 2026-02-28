@@ -24,4 +24,5 @@ via @mineralstocks on Twitter.
 
 
 
-potential long
+
+#long

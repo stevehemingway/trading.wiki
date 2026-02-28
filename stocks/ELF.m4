@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 spruce-point,
 {Over the last several years,
@@ -12,4 +12,5 @@ cosmetics,
 
 Also Muddy Waters is short ELF
 https://muddywatersresearch.com/research/elf/mw-is-short-elf/
-potential short
+
+#short

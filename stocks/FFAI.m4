@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 wolfpack-research,
 {see below},
@@ -13,4 +13,5 @@ In response to Wolfpack’s report, Faraday Future said it “will promptly init
 
 “The company has recently observed unusual volatility in its stock price and the company intends to investigate whether malicious actors are engaged in improper manipulation of the stock including through naked short selling or other stock manipulation schemes.”
 
-potential short
+
+#short

@@ -12,4 +12,5 @@ Summary
     IBAT is  tempting a highly dilutive equity for debt transaction indicating a low-value technology reliant on usurious capital.
     IBAT’s two largest shareholders with 40% of outstanding shares have sold nearly 30% of their stakes this year in private transactions.
 
-potential short
+
+#short

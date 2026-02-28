@@ -14,4 +14,5 @@ I think this is worth a second look.
 [FT summary of $DLN.L](https://markets.ft.com/data/equities/tearsheet/summary?s=DLN:LSE)
 Yahoo is a bit crap, because of the crazy UK convention of quoting share prices in pence, but also does not have all the accounting numbers.
 
-potential long
+
+#long

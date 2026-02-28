@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 snowcap-research,
 {We are short Sterling Infrastructure (NASDAQ:STRL), a poster child for the AI bubble. Data center exposure appears exaggerated. Backlog growth is not supported by contract win data. Margins appear grossly inflated through abnormal accounting revisions. We see 60-80% downside.},

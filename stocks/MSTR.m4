@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(arbitrage,kerrisdale-capital,{see below},MicroStrategy,crypto,{https://www.kerrisdalecap.com/wp-content/uploads/2024/03/MicroStrategy-MSTR.pdf})
 
 Kerrisdale Capital published on MicroStrategy (NASDAQ: MSTR — $28.9 billion), a business software company better known for its large Bitcoin holdings. Kerrisdale suggested a pair trade of short MicroStrategy and long Bitcoin because MicroStrategy now trades at a 100%+ premium to its Bitcoin holdings. Kerrisdale argued,
@@ -8,4 +8,5 @@ Kerrisdale Capital published on MicroStrategy (NASDAQ: MSTR — $28.9 billion), 
 Kerrisdale suggested the pair trade could offer a ~50% return if MicroStrategy reverts to its historical average Bitcoin premium.
 
 The Diff wrote a piece about $MSTR which explains the nature of the beast and gives a few sensible warnings about how, although the stock is hugely overpriced, it could get hugely more overpriced before it settles down to its natural level.
-potential short
+
+#short

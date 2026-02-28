@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(growth,
 bristlemoon-capital,
 {Imagine a company that sells a mission-critical product into a durable customer base. Without that product, those customers can’t make sales. Now imagine that this mission-critical product comprises a miniscule part of the customer’s overall costs. And despite having a set of competitors that are lethargic and slow moving, the company has historically not pushed through material price increases, creating latent pricing power. },
@@ -8,4 +8,5 @@ software,
 
 
 reconsider PAR - added by openclaw on 2026-02-21
-potential long
+
+#long

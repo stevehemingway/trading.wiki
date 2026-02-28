@@ -6,4 +6,5 @@ tags: [potential/short, analyst/restrinct, thesis/moribund]
 A food-delivery app company in terminal decline. 
 Now trading at 12c.
 
-potential short
+
+#short

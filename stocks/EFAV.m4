@@ -3,4 +3,5 @@
 
 
 Ex-US stocks, generally big, low beta, option vol only 10%.
-potential long
+
+#long

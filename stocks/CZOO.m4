@@ -19,4 +19,6 @@ The following is from [Overlooked Alpha](https://www.overlookedalpha.com):
 > Fundamentally, there’s one huge problem, admittedly. Cazoo’s first-half gross profit dollars were £3 million, or ~0.5% of revenue. The same criticism of Carvana — that it’s easy to grow selling $1.00 in value for $0.95 — certainly applies here. The most likely outcome is that CZOO hits zero.
 > 
 > But in this market, the question isn’t necessarily when or even if CZOO hits zero. It’s what happens on the way there.
-> potential short
+> 
+
+#short

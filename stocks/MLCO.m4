@@ -11,4 +11,5 @@ tags:
 [Mule's thesis](https://mulesmusings.substack.com/p/china-reopening-follow-up).
 
 
-potential long
+
+#long

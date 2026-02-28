@@ -6,4 +6,5 @@ https://www.overlookedalpha.com/p/clearfield-confusing-sell-off-leaves?utm_sourc
 
 ---
 Update Mar 23. Price chart looks sick. Now trading at 44.
-potential long
+
+#long

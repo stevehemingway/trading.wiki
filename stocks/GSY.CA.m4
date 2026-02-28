@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 jehosaphat-research,
 {see below},
@@ -10,4 +10,5 @@ This seems to be a sub-prime lender, the stock price of which has cratered this 
 and whose CEO has departed.
 
 The share price may have stablised to a point where it's too dangerous to short.
-potential short
+
+#short

@@ -12,4 +12,5 @@ as mere “normal course” proceedings.
 Lending Tree, Inc.,
 finance,
 https://img1.wsimg.com/blobby/go/cc91fda7-4669-4d1b-81ce-a0b8d77f25ab/downloads/f0c5c035-9645-45de-9d97-1d0fab1c779d/Culper_TREE_12-5-2024.pdf?ver=1733419998258)
-potential short
+
+#short

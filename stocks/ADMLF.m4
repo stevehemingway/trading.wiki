@@ -1,1 +1,3 @@
-https://seekingalpha.com/symbol/ADMLF?hasComeFromMpArticle=falsepotential long
+https://seekingalpha.com/symbol/ADMLF?hasComeFromMpArticle=false
+
+#long

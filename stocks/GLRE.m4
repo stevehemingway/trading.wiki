@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(cheap,
 me,
 {quote},
@@ -10,4 +10,5 @@ insurance,
 This is the idea that Greenlight Capital is a spiffy hedge fund, and you can get 
 exposure to it by investing in the reinsurance offshoot.
 
-potential long
+
+#long

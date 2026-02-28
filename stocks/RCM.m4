@@ -1,5 +1,6 @@
-include(`../setup.m4')
+include(`setup.m4')
 theworks(fraud, jehoshaphat-research, {}, R1 RCM, health-admin, https://substack.com/redirect/ef11d8a0-0993-4ce3-a25c-016c57ffa8a0?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98)
 
 Lastly, we believe that RCM’s business model is dangerously reflexive and requires a high stock price for the business to work: the company continually issues stock to win/retain customers, but needs to win and retain customers to keep the stock price high.”
-potential short
+
+#short

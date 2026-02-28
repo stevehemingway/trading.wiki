@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 scorpion-capital,
 {see below},
@@ -32,4 +32,5 @@ We intend to shortly submit an emergency Citizen Petition asking the FDA to requ
 of VYKAT XR from the market. If you are a parent or physician aware of serious adverse events which we can include as
 supplementary evidence, please email contact@scorpioncapital.com or anonymously via the contact form on our site.
 
-potential short
+
+#short

@@ -20,4 +20,6 @@ Bull case:
 - seems to be well managed, with a fairly demanding schedule of debt repayment historically,
 - cost of interest seems modest ($425 mm pa on $13.5 mmm of total liabilities).
 
-I can see why people like this stock, and I understand that it's doing some work to extend its market leading paper archiving into the digital world, but a company with expertise in collecting boxes of papers and storing them in warehouses is not likely to be that good at creating world-beating software (just to show my biases).potential short
+I can see why people like this stock, and I understand that it's doing some work to extend its market leading paper archiving into the digital world, but a company with expertise in collecting boxes of papers and storing them in warehouses is not likely to be that good at creating world-beating software (just to show my biases).
+
+#short

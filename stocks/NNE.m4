@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 hunterbrook,
 {Nano Nuclear Energy (NASDAQ: $NNE) stock rose over 450% after going public in May, reaching a market cap of more than $850 million, even though the company has no revenue, products, or patents for its core technology.
@@ -17,4 +17,5 @@ Despite reportedly saying approvals were “pretty much complete” for a uraniu
 Nanu Nuclear,
 energy,
 {https://open.substack.com/pub/hntrbrk/p/fission-impossible-nano-nuclear-nne?r=nmbt&utm_campaign=post&utm_medium=email})
-potential short
+
+#short

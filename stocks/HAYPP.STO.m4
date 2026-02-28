@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(
 economics,
 rogue-funds,
@@ -6,4 +6,5 @@ rogue-funds,
 HAYPP Group (Stockholm),
 retailing,
 {https://www.rogue-funds.com/blog/haypp-group})
-potential long
+
+#long

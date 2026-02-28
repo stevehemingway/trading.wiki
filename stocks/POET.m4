@@ -5,4 +5,5 @@ edwin-dorsey,
 POET Technologies,
 electronics,
 {https://open.substack.com/pub/thebearcave/p/problems-at-poet-technologies-poet?r=nmbt&utm_campaign=post&utm_medium=email})
-potential short
+
+#short

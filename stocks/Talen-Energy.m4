@@ -8,4 +8,5 @@ Surprisingly, the company filed for bankruptcy during a period when electricity 
 The shareholders (incl. Rubric) put in place a new management team.
 The current value for the equity is $2.5bn but the company’s SOTP value is $4.5-6.5bn ($4-5.3bn without the non-generation assets).
 
-potential long
+
+#long

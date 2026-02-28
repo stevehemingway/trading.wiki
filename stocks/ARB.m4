@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 viceroy-research,
 {see below},
@@ -34,4 +34,5 @@ https://www.instagram.com/
 https://mailchimp.com
 2026-01-30 USD 29.05
 2026-01-30 USD 29.05
-potential short
+
+#short

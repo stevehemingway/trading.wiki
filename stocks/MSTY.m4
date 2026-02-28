@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 you,
 {see below},
@@ -11,4 +11,5 @@ This is a synthetic security that generates an income by writing calls on Micros
 What's not to like?
 
 
-potential short
+
+#short

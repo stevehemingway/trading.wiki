@@ -59,4 +59,5 @@ Copyright © 2022 *Hindenburg Research, All rights reserved.
 
 Want to change how you receive these emails?
 You can update your preferences or unsubscribe from this list.
-potential short
+
+#short

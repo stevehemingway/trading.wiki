@@ -10,4 +10,5 @@ tags: [potential/short, source/bear-cave, thesis/fraud, analyst/iceberg-research
 
 Bear Cave #129
 
-potential short
+
+#short

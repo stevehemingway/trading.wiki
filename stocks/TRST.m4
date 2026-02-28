@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 hithawk,
 {see below},
@@ -24,4 +24,5 @@ The stock’s surge after an unaudited, incomplete H1/25 report is, in our view,
  
  
 We are Short Trustpilot plc ($TRST)
-potential short
+
+#short

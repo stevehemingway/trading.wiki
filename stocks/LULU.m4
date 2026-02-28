@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 me,
 {see below},
@@ -22,4 +22,5 @@ Of course, the stock might get to the point when Amazon, or Walmart, decides the
 in which case shorting it will turn out to be a mistake.
 And, as we all know, shorting anything in a weak market is usually a mistake.
 
-potential short
+
+#short

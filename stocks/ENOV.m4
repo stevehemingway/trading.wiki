@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(economics,
 jehoshaphat-reesarch,
 {see below},
@@ -18,4 +18,5 @@ concerted effort for many years to inflate its organic revenue growth and profit
 aggressive M&A was the primary vector for most of this puffery. But a huge deal has loaded ENOV with
 massive debt,i and its long, fun decade of hyperactive M&A has ended. If this story were a movie, we’d call it
 Last of the Acquisitions, and we’d have seen it many times.
-potential short
+
+#short

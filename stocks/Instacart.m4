@@ -7,4 +7,5 @@ Not convinced.
 
 
 https://www.thediff.co/archive/instacart-is-the-best-and-worst-grocery-business-imaginable
-potential short
+
+#short

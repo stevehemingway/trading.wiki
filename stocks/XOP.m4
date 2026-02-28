@@ -5,4 +5,6 @@ tags: [potential/long, thesis/energy, sector/energy]
 
 Lots of short interest now (15 dec 2022). Short squeeze, maybe.
 
-https://seekingalpha.com/article/4564738-xop-hold-sentiment-at-depressed-levelspotential long
+https://seekingalpha.com/article/4564738-xop-hold-sentiment-at-depressed-levels
+
+#long

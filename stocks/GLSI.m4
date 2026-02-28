@@ -22,4 +22,5 @@ We assign a $3 price target on GLSI.
 
 2023-04-17 Mon 11:58 AM: 
 stockprice has gone down a bit, not cratered, with latest revelation. Maybe worth a punt.
-potential short
+
+#short

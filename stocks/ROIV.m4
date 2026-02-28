@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(value,greenlight-capital,{We
 established a small long position in Roivant Sciences (ROIV). ROIV is
 a biotech company focused primarily on inflammation and immunology
@@ -21,4 +21,5 @@ a $1.5 billion share repurchase program. We acquired our shares at an
 average price of $10.96. ROIV ended the quarter at $10.54.},
 Roivant Sciences,pharma,{https://report-url})
 
-potential long
+
+#long

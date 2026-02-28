@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(asymmetric,
 guasty-winds,
 {ProPetro is perhaps the most asymmetric opportunity I have found in public markets with serious trading liquidity. 2-year base case ~$35/share (3-4x upside), with potential 10x over 5-8 years if ProPwr executes flawlessly.},
@@ -36,4 +36,5 @@ Additional data center contract(s) expected in 2026.
 
 
 added by openclaw on 2026-02-21
-potential long
+
+#long

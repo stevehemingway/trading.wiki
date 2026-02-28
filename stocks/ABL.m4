@@ -1,4 +1,4 @@
-include(`../setup.m4')dnl
+include(`setup.m4')dnl
 theworks(fraud,
 morpheus-research,
 {see below},
@@ -16,4 +16,5 @@ In response, Abacus said the Morpheus article was “a copy and paste of fiction
 
 2023-07-28 USD 6.12
 2023-07-28 USD 6.12
-potential short
+
+#short
