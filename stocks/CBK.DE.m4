@@ -1,0 +1,21 @@
+---
+tags:
+  - thesis/buybacks
+  - thesis/value
+  - analyst/me
+...
+
+# Commerzbank
+
+Basically, it's cheap!
+
+- Market Cap (intraday) 	12.64B
+- Enterprise Value 	N/A
+- Trailing P/E 	8.34
+- Forward P/E 	6.72
+- PEG Ratio (5 yr expected) 	0.16
+- Price/Sales (ttm)	1.24
+- Price/Book (mrq)	0.41
+- 
+
+#long

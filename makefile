@@ -9,7 +9,9 @@ SUBDIRS = $(wildcard */)
 
 %.md : %.m4
 	m4 -D TODAY="`date +%Y-%m-%d`" $< >$@
+ifdef PUSH_TO_PROSE
 	scp $@ prose.sh:
+endif
 
 mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
 
