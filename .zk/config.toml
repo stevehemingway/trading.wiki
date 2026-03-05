@@ -22,5 +22,5 @@ colon-tags = true
 paths = ["."]
 
 [tool]
-# Default editor (optional)
-# editor = "nvim"
+# Default editor
+editor = "nvim"
