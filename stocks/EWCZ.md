@@ -2,7 +2,7 @@
 tags:
   - potential/short
   - analyst/vince-martin
-...
+---
 # European Wax Center: A Cyclical Short Even At The Lows
 
 TLDR:

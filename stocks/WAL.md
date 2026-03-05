@@ -2,8 +2,6 @@
 
 tags: potential/short
 ---
-
-
 Western Alliance Bancorporation
 
 Zatoichigo

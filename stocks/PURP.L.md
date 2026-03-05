@@ -1,8 +1,8 @@
 ---
 tags:
-  - - analyst/me
+  - analyst/me
   - potential/short
-    - analyst/me
-    - thesis/macro
-...
+  - thesis/macro
+
+---
 this is the actual post.

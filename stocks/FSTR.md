@@ -3,7 +3,7 @@ tags:
   - potential/long
   - thesis/undervalued
   - analyst/vince-martin
-...
+---
 # L B Foster Co.
 ## 📍 TLDR:
 

@@ -1,10 +1,9 @@
 ---
 tags:
-  - - potential/short
   - potential/short
-	- potential/short
-	- analyst/hindenberg
-...
+  - analyst/hindenberg
+
+---
 # Establishment Labs: A Financially Stretched Silicone Safety Charade
 
 **(NASDAQ:ESTA)**

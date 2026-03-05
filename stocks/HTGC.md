@@ -4,7 +4,7 @@ tags:
   - potential/short
   - analyst/edwin-dorsey
   - problem/unborrowable
-...
+---
 # Hercules Capital
 
 <https://thebearcave.substack.com/p/problems-at-hercules-capital-htgc>    

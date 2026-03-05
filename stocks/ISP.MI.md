@@ -4,7 +4,7 @@ tags:
   - thesis/macro
   - analyst/som-macro-strategies
   - potential/long
-...
+---
 # Intesa Sanpaolo SpA
 
 This is an Italian bank. 

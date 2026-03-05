@@ -3,7 +3,7 @@ tags:
   - potential/short
   - analyst/fiat-lux-partners
   - analyst/glasshouse-research
-...
+---
 # Catalent Inc.
 
 Something dubious about this: short seller vs anonymous rebuttal group.

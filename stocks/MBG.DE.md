@@ -5,7 +5,7 @@ tags:
   - thesis/ev-transition
   - analyst/ben-graham
   - date/2023-04-14
-...
+---
 # Mercedes Benz Group
 
 This is interesting. 

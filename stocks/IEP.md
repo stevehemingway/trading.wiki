@@ -5,7 +5,7 @@ tags:
     thesis/overextended
     analyst/hindenberg-research
     thesis/dilution
-...
+---
 # Icahn Enterprises
 
 [Hindenberg thinks $IEP is doomed.](https://hindenburgresearch.com/icahn/)

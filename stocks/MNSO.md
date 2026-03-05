@@ -3,7 +3,7 @@ tags:
   - potential/short
   - thesis/fraud
   - analyst/blue-orca-capital
-...
+---
 # Miniso Group
 
 ### _**New Activist Reports**_

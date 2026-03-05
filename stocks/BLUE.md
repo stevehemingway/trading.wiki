@@ -1,8 +1,8 @@
 ---
 tags:
-  - - thesis/fraud
+  - thesis/fraud
   - potential/short
-...
+---
 # Bluebird Bio
 
 Drug prospects dwindling, cash runway now drying up, abandoned by management, all while attempting to retain an investor base with false hopes driven by misleading statements

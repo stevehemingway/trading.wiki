@@ -1,8 +1,8 @@
 ---
 tags:
-  - - thesis/value
+  - thesis/value
   - potential/long
-...
+---
 # Nomad Foods
 
 -   Amid soaring energy prices and high inflation, European frozen food producer Nomad Foods posted a soft 2022, and expects profits to decline in 2023.

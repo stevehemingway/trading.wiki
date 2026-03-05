@@ -1,8 +1,8 @@
 ---
 tags:
-  - - thesis/undervalued
+  - thesis/undervalued
   - potential/long
-...
+---
 # Sony Corp
 
 Divya Nettimi – Avala Global

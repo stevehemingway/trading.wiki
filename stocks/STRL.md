@@ -3,7 +3,6 @@ thesis: fraud
 analyst: snowcap-research
 sector: construction
 ---
-
 # Sterling Infrastructure Inc (stocks/STRL), Sterling Infrastructure Inc
 
 Thesis: fraud, analyst: snowcap-research, sector: construction.

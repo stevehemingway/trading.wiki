@@ -1,10 +1,10 @@
 ---
 tags:
-  - - analyst/white-diamond-research
+  - analyst/white-diamond-research
   - potential/short
- - analyst/white-diamond-research
- - thesis/uncompetitive
- - problem/micro-cap
+  - thesis/uncompetitive
+  - problem/micro-cap
+
 ---
 # Rego Payment Architectures Inc
 

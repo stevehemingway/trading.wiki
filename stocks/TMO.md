@@ -1,12 +1,11 @@
 ---
 tags:
-  - - potential/long
   - potential/long
- - potential/long
- - thesis/undervalued
- - thesis/platform
- - sector/biotech
-...
+  - thesis/undervalued
+  - thesis/platform
+  - sector/biotech
+
+---
 # Thermo Fisher Scientific Inc.
 
 <https://scuttleblurb.substack.com/p/tmo-thermo-fisher>

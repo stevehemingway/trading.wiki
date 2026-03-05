@@ -1,8 +1,8 @@
 ---
 tags:
-  - - thesis/hype
+  - thesis/hype
   - potential/short
-...
+---
 # Palantir
 
 [Bear Cave](https://thebearcave.substack.com/p/problems-at-palantir-technologies).

@@ -1,8 +1,8 @@
 ---
 tags:
-  - - thesis/buybacks
+  - thesis/buybacks
   - potential/long
-...
+---
 # Commerzbank
 
 Basically, it's cheap!

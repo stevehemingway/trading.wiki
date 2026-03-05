@@ -3,7 +3,7 @@ tags:
   - potential/short
   - thesis/fraud
   - analyst/bonitas-research
-...
+---
 # FREYR Battery
 
 2022-12-09: 

@@ -1,8 +1,8 @@
 ---
 tags:
-  - - thesis/fraud
+  - thesis/fraud
   - potential/short
-...
+---
 # GreenPower Motors
 
 Hello WDR Subscriber,

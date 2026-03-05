@@ -2,7 +2,6 @@
 
 tags: potential/long
 ---
-
 - Boss Energy
 - Encore Energy
 - Paladin Energy

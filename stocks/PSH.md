@@ -2,7 +2,7 @@
 tags:
   - potential/long
   - thesis/sad-ackerman
-...
+---
 # Pershing Square Holdings
 
 2022-09-12

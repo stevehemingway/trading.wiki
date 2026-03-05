@@ -3,7 +3,7 @@ tags:
   - analyst/white-diamond
   - thesis/fraud
   - potential/short
-...
+---
 # Greenwich LifeSciences
 
 2023-04-11

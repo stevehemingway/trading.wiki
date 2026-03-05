@@ -3,7 +3,6 @@ thesis: fraud
 analyst: df-research
 sector: b-to-b
 ---
-
 # Willscot Inc. (stocks/WSC), Willscot Inc.
 
 Thesis: fraud, analyst: df-research, sector: b-to-b.

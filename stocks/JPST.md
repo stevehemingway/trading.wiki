@@ -1,9 +1,9 @@
 ---
 tags:
-  - - asset-class/fixed-income
+  - asset-class/fixed-income
   - potential/long
- - asset-class/fixed-income
-...
+
+---
 # JPM Short(Term) Bond fund
 
 Saw this mentioned on FT.com (in comments).

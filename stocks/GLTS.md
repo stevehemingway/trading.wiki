@@ -4,7 +4,7 @@ tags:
   - thesis/undervalued
   - thesis/energy-transition
   - potential/long
-...
+---
 # Chart Industries
 
 [Overlooked Alpha buy note.](https://www.overlookedalpha.com/p/chart-industries-massive-overreaction)

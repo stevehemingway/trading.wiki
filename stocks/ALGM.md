@@ -1,10 +1,10 @@
 ---
 tags:
-  - - thesis/fraud
+  - thesis/fraud
   - potential/short
- - thesis/fraud
- - analyst/edwin-dorsey
-...
+  - analyst/edwin-dorsey
+
+---
 # Allegro MicroSystems
 
 https://thebearcave.substack.com/p/problems-at-allegro-microsystems?publication_id=26828&post_id=122209303&isFreemail=true

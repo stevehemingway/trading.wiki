@@ -1,8 +1,8 @@
 ---
 tags:
-  - - analyst/boxer-capital
+  - analyst/boxer-capital
   - potential/long
-...
+---
 # Mirati Therapeutics
 
 Aaron Davis — Boxer Capital

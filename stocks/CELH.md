@@ -2,7 +2,7 @@
 tags:
   - potential/short
   - thesis/value
-...
+---
 # Celsius Holdings Inc
 
 Celsius is a maker of soft drinks.

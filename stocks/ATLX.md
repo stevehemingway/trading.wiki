@@ -2,8 +2,6 @@
 
 tags: potential/short
 ---
-
-
 # thecompany
 
 bleeker-street-research

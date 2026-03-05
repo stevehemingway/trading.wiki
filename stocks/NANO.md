@@ -3,7 +3,7 @@ tags:
   - thesis/ev-transition
   - analyst/blind-squirrel
   - potential/long
-...
+---
 # Nano One Materials Corp.
 
 Heard on the Market Huddle podcast 

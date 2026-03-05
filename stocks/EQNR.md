@@ -1,6 +1,6 @@
 ---
 tags:
-  - - thesis/nat-gas
+  - thesis/nat-gas
   - potential/long
-...
+---
 # Equinor

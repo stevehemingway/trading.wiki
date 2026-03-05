@@ -3,7 +3,7 @@ tags:
   - potential/long
   - thesis/growth
   - analyst/vince-martin
-...
+---
 # J. Jill
 
 Of the 29 apparel retail stocks (as defined by finviz.com) that are $10 billion or less, just [three are positive YTD](https://finviz.com/screener.ashx?v=141&f=cap_midunder,ind_apparelretail&o=-perfytd). The **mean decline is 43%**; the median 45%.

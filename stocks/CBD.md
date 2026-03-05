@@ -4,7 +4,7 @@ tags:
   - thesis/sum-of-parts
   - thesis/undervalued
   - potential/long
-...
+---
 # Companhia Brasileira De Distribuição
 
 <https://clarksquarecapital.substack.com/p/companhia-brasileira-de-distribuicao>

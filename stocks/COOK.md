@@ -3,7 +3,7 @@ tags:
   - potential/short
   - analyst/overlooked-alpha
   - analyst/vince-martin
-...
+---
 # Traeger
 
 Manufacturer of very expensive, high-tech BBQs which burn hardwood pellets, recent IPO.

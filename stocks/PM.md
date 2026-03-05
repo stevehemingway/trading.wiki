@@ -1,13 +1,13 @@
 ---
 tags:
-  - - thesis/value
+  - thesis/value
   - potential/long
- - thesis/value
- - analyst/you
- - sector/tobacco
- - risk/esg
- - start/2023-05
-...
+  - analyst/you
+  - sector/tobacco
+  - risk/esg
+  - start/2023-05
+
+---
 # Philip Morris International
 
 PM has been trying to force its way into the ESG indexes.

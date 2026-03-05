@@ -1,6 +1,6 @@
 ---
 tags: potential/short
-...
+---
 # Bausch Health Companies Inc.
 
 BHC:NYSE

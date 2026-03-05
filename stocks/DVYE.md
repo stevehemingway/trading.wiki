@@ -2,7 +2,7 @@
 tags:
   - class/etf, thesis/commodities, analyst/jared-dillian
   - potential/long
-...
+---
 # iShares Emerging Markets Dividend ETF
 
 This is a core holding for the Blind Squirrel. 
