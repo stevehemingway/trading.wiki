@@ -1,0 +1,18 @@
+---
+thesis: thesis
+analyst: analyst
+sector: sector
+tags: potential/short
+---
+# company_name (stocks/IREN), company_name
+
+Thesis: thesis, analyst: analyst, sector: sector.
+
+<blockquote>
+<pre>
+quote
+</pre>
+</blockquote>
+
+[More ...](https://report-url)
+latest change: 2026-02-28

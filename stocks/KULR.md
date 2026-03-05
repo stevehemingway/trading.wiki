@@ -1,0 +1,18 @@
+---
+thesis: accounting-fraud
+analyst: grizzly-research
+sector: batteries
+tags: potential/short
+---
+# KULR Technology Group (stocks/KULR), KULR Technology Group
+
+Thesis: accounting-fraud, analyst: grizzly-research, sector: batteries.
+
+<blockquote>
+<pre>
+We believe KULR is just a fancy PR machine trying to impress gullible investors
+</pre>
+</blockquote>
+
+[More ...](https://grizzlyreports.com/kulr/)
+latest change: 2026-02-28

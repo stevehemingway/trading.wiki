@@ -1,0 +1,20 @@
+---
+thesis: resignations
+analyst: bear-cave
+sector: electricity
+tags: potential/short
+---
+# Avangrid (stocks/AGR), Avangrid
+
+Thesis: resignations, analyst: bear-cave, sector: electricity.
+
+<blockquote>
+<pre>
+
+</pre>
+</blockquote>
+
+[More ...]()
+latest change: 2026-02-28
+2024-12-23 USD 36.02
+2024-12-23 USD 36.02

@@ -1,0 +1,16 @@
+---
+thesis: economics
+analyst: bristlemoon
+sector: IT
+---
+
+# Unity Software (U)
+
+<blockquote>
+<pre>
+Unity Software is a company that we have followed on and off since its IPO in September 2020. We have always thought that Unity as a business had tremendous potential, with the dominant engine for creating real-time 3D content and a highly complementary mobile ad network for monetizing said content. But from an all-time high of $201 to an all-time low of $14, Unity has been an unmitigated disaster for shareholders over the past three years.
+</pre>
+</blockquote>
+
+[More ...](https://www.bristlemoonresearch.com/p/unity-software-u-applovin-at-home)
+latest change: 2025-01-25
