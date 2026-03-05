@@ -1,6 +1,6 @@
 include(`setup.m4')dnl
 theworks(fraud,
-@unemon1,
+unemon1,
 {see below},
 Neonode,
 optical tech,
