@@ -1,10 +1,10 @@
 ---
 thesis: thesis
-analyst: kerrisdale-capital and fuzzy-panda
 sector: sector
 tags:
   - potential/short
-  - analyst/kerrisdale-capital and fuzzy-panda
+  - analyst/kerrisdale-capital
+  - analyst/fuzzy-panda
   - sector/sector
   - thesis/thesis
 ---

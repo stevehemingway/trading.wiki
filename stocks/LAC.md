@@ -4,7 +4,7 @@ analyst: bleeker-street
 sector: mining
 tags:
   - potential/short
-  - analyst/bleeker-street
+  - analyst/bleeker-street-research
   - sector/mining
   - thesis/economics
 ---

@@ -4,7 +4,8 @@ analyst: anonymous and hunterbrook
 sector: sector
 tags:
   - potential/short
-  - analyst/anonymous and hunterbrook
+  - analyst/anonymous
+  - hunterbrook
   - sector/sector
   - thesis/thesis
 ---

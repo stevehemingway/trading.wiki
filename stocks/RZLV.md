@@ -4,7 +4,8 @@ analyst: fuzzy-panda and grizzly-research
 sector: AI
 tags:
   - potential/short
-  - analyst/fuzzy-panda and grizzly-research
+  - analyst/fuzzy-panda
+  - analyst/grizzly-research
   - sector/AI
   - thesis/fraud
 ---

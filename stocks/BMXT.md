@@ -4,7 +4,7 @@ analyst: Old Time REITser
 sector: REIT
 tags:
   - potential/short
-  - analyst/Old Time REITser
+  - analyst/Old Time REITster
   - sector/REIT
   - thesis/economics
 ---

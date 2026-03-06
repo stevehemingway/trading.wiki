@@ -1,6 +1,6 @@
 ---
 thesis: competition
-analyst: bleeker-street
+analyst: bleeker-street-research
 sector: TMT
 tags:
   - potential/short

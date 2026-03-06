@@ -4,7 +4,8 @@ analyst: bleecker-street-research and hindenberg
 sector: industrial
 tags:
   - potential/short
-  - analyst/bleecker-street-research and hindenberg
+  - analyst/bleecker-street-research
+  - hindenberg
   - sector/industrial
   - thesis/fraud
 ---

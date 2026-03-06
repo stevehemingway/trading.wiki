@@ -4,7 +4,8 @@ analyst: edwin-dorsey and Hindenberg
 sector: health
 tags:
   - potential/short
-  - analyst/edwin-dorsey and Hindenberg
+  - analyst/edwin-dorsey
+  - analyst/Hindenberg
   - sector/health
   - thesis/fraud
 ---

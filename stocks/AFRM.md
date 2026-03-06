@@ -4,7 +4,8 @@ analyst: diogenes and kerrisdalecap
 sector: fintech
 tags:
   - potential/short
-  - analyst/diogenes and kerrisdalecap
+  - analyst/diogenes
+  - analyst/kerrisdale-cap
   - sector/fintech
   - thesis/unprofitable-tech
 ---

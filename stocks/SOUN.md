@@ -1,14 +1,16 @@
 ---
-thesis: thethesis
+thesis: 
 analyst: culper-research and capybara-research
-sector: Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition
 tags:
   - potential/short
-  - analyst/culper-research and capybara-research
-  - sector/Culper-raised-concerns-about-the-company’s-purported-drive-thru-voice-recognition-technology-and-noted-that-its-partnership-with-White-Castle-has-not-expanded-beyond-three-test-locations-after-a-three-year-partnership.-In-addition
-  - thesis/thethesis
+  - analyst/culper-research
+  - capybara-research
+  - sector/AI 
+  - thesis/fraud
 ---
-# an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically (stocks/SOUN), an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically
+# White Castle
+
+an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically (stocks/SOUN), an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically
 
 Thesis: thethesis, analyst: culper-research and capybara-research, sector: Culper raised concerns about the company’s purported drive-thru voice recognition technology and noted that its partnership with White Castle has not expanded beyond three test locations after a three-year partnership. In addition.
 

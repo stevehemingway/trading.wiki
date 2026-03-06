@@ -4,7 +4,8 @@ analyst: bleeker-street-research and kerrisdale-capital
 sector: aviation
 tags:
   - potential/short
-  - analyst/bleeker-street-research and kerrisdale-capital
+  - analyst/bleeker-street-research
+  - kerrisdale-capital
   - sector/aviation
   - thesis/optimism
 ---

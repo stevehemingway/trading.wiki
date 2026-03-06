@@ -4,7 +4,8 @@ analyst: bleeker-street-research and Night Market Research
 sector: tech
 tags:
   - potential/short
-  - analyst/bleeker-street-research and Night Market Research
+  - analyst/bleeker-street-research
+  - analyst/night-market-research
   - sector/tech
   - thesis/competition
 ---

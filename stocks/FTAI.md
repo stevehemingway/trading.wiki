@@ -4,7 +4,8 @@ analyst: muddy-waters and snowcap research
 sector: aviation
 tags:
   - potential/short
-  - analyst/muddy-waters and snowcap research
+  - analyst/muddy-waters
+  - analyst/snowcap-research
   - sector/aviation
   - thesis/fraud
 ---

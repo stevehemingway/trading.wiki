@@ -1,14 +1,14 @@
 ---
 thesis: fraud
 analyst: citron-research
-sector: https://twitter.com/CitronResearch/status/1714277628914569539
 tags:
   - potential/short
   - analyst/citron-research
-  - sector/https://twitter.com/CitronResearch/status/1714277628914569539
+  - sector/
   - thesis/fraud
+  - ticker/LOPE
 ---
-# education (stocks/LOPE), education
+# Grand Canyon Education Inc.
 
 Thesis: fraud, analyst: citron-research, sector: https://twitter.com/CitronResearch/status/1714277628914569539.
 
@@ -18,5 +18,5 @@ Citron said the company “receives more taxpayer student funding than any unive
 </pre>
 </blockquote>
 
-[More ...]()
+[More ...](https://twitter.com/CitronResearch/status/1714277628914569539)
 latest change: 2026-02-28
