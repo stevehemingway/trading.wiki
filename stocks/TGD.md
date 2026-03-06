@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: Byrne Hobart
 sector: aerospace
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/Byrne Hobart
+  - sector/aerospace
+  - thesis/thesis
 ---
 # Transdigm (stocks/TGD), Transdigm
 

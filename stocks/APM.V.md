@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: macro-ops
 sector: sector
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/macro-ops
+  - sector/sector
+  - thesis/thesis
 ---
 # company_name (stocks/APM.V), company_name
 

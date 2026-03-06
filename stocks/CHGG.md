@@ -2,7 +2,11 @@
 thesis: competition
 analyst: dorsey
 sector: tech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/tech
+  - thesis/competition
 ---
 # Chegg (stocks/CHGG), Chegg
 

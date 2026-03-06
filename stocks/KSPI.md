@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culpeper-research
 sector: payments
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culpeper-research
+  - sector/payments
+  - thesis/fraud
 ---
 # Kaspi (stocks/KSPI), Kaspi
 

@@ -2,7 +2,11 @@
 thesis: turnaround
 analyst: elmer-spud
 sector: retail
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/elmer-spud
+  - sector/retail
+  - thesis/turnaround
 ---
 # Car Parts (stocks/PRTS), Car Parts
 

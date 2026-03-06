@@ -2,7 +2,11 @@
 thesis: macro
 analyst: analyst
 sector: ETF
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/ETF
+  - thesis/macro
 ---
 # iShares China Large-Cap ETF (stocks/FXI), iShares China Large-Cap ETF
 

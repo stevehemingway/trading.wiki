@@ -2,7 +2,11 @@
 thesis: economics
 analyst: bleeker-street
 sector: mining
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bleeker-street
+  - sector/mining
+  - thesis/economics
 ---
 # Lithium Americas Corp (stocks/LAC), Lithium Americas Corp
 

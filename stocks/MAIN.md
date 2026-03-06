@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: jehosaphat-research
 sector: shadow-banking
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/jehosaphat-research
+  - sector/shadow-banking
+  - thesis/fraud
 ---
 # Main Street Capital (stocks/MAIN), Main Street Capital
 

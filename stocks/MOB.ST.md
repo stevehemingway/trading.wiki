@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: rogue-funds
 sector: pharma
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/rogue-funds
+  - sector/pharma
+  - thesis/thesis
 ---
 # Moberg Pharma (stocks/MOB.ST), Moberg Pharma
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hindenberg
 sector: IT hardware
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hindenberg
+  - sector/IT-hardware
+  - thesis/fraud
 ---
 # Super Micro (stocks/SMCI), Super Micro
 

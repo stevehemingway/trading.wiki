@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: kerrisdale-cap
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/kerrisdale-cap
+  - sector/sector
+  - thesis/thesis
 ---
 # company name (stocks/ALT), company name
 

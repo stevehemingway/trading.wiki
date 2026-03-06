@@ -2,7 +2,11 @@
 thesis: elliot
 analyst: ft
 sector: engineering
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/ft
+  - sector/engineering
+  - thesis/elliot
 ---
 # honeywell international (stocks/HON), honeywell international
 

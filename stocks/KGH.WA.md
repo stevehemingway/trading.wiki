@@ -2,7 +2,11 @@
 thesis: economics
 analyst: analyst
 sector: mining
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/mining
+  - thesis/economics
 ---
 # KGHM (stocks/KGH.WA), KGHM
 

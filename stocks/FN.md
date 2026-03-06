@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: Restrinct
 sector: tech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Restrinct
+  - sector/tech
+  - thesis/thesis
 ---
 # Fabrinet (stocks/FN), Fabrinet
 

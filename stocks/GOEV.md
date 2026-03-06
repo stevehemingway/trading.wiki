@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: dorsey
 sector: EV
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/EV
+  - thesis/fraud
 ---
 # Canoo (stocks/GOEV), Canoo
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: viceroy-research
 sector: REIT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/viceroy-research
+  - sector/REIT
+  - thesis/fraud
 ---
 # Medical Properties Trust (stocks/MPW), Medical Properties Trust
 

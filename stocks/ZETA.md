@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culper-research
 sector: tech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/tech
+  - thesis/fraud
 ---
 # Zeta Global Holdings Corp (stocks/ZETA), Zeta Global Holdings Corp
 

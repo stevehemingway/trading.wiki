@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: analyst
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/analyst
+  - sector/sector
+  - thesis/fraud
 ---
 # company_name (stocks/HFG), company_name
 

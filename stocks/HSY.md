@@ -2,7 +2,11 @@
 thesis: legal threat
 analyst: grizzly-research
 sector: food
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/grizzly-research
+  - sector/food
+  - thesis/legal-threat
 ---
 # Hershey (stocks/HSY), Hershey
 

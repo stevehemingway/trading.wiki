@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: Ningi-research
 sector: food manufacturing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Ningi-research
+  - sector/food-manufacturing
+  - thesis/thesis
 ---
 # Vita Coco Company (stocks/COCO), Vita Coco Company
 

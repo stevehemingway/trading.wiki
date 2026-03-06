@@ -2,7 +2,11 @@
 thesis: economics
 analyst: spruce-point
 sector: FMCG
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/FMCG
+  - thesis/economics
 ---
 # Monster Beverage Corp (stocks/MNST), Monster Beverage Corp
 

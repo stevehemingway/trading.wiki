@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: ningni-research
 sector: Arbor Realty Trust
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/ningni-research
+  - sector/Arbor-Realty-Trust
+  - thesis/fraud
 ---
 # Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside.  (stocks/ABR), Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside. 
 

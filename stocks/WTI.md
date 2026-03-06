@@ -2,7 +2,11 @@
 thesis: global supply
 analyst: pinecone macro
 sector: offshore-oil
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/pinecone macro
+  - sector/offshore-oil
+  - thesis/global-supply
 ---
 # W&T Offshore (stocks/WTI), W&T Offshore
 

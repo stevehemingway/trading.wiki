@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: snowcap-research
 sector: infrastructure
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/snowcap-research
+  - sector/infrastructure
+  - thesis/fraud
 ---
 # FTAI Infrastructure (stocks/FIP), FTAI Infrastructure
 

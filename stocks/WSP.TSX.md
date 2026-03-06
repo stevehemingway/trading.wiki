@@ -2,7 +2,11 @@
 thesis: accounting-fraud
 analyst: spruce-point-capital
 sector: consulting
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-capital
+  - sector/consulting
+  - thesis/accounting-fraud
 ---
 # WSP Global Inc. (stocks/WSP.TSX), WSP Global Inc.
 

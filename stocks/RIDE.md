@@ -2,7 +2,11 @@
 thesis: unprofitable
 analyst: mckenna
 sector: automotive
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/mckenna
+  - sector/automotive
+  - thesis/unprofitable
 ---
 # Lordstown Motors (stocks/RIDE), Lordstown Motors
 

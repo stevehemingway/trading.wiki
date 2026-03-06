@@ -2,7 +2,11 @@
 thesis: dubious practice
 analyst: lauren-balik
 sector: web marketing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/lauren-balik
+  - sector/web-marketing
+  - thesis/dubious-practice
 ---
 # Groupon Inc. (stocks/GRPN), Groupon Inc.
 

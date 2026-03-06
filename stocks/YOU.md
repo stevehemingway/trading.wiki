@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point
 sector: support services
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/support-services
+  - thesis/fraud
 ---
 # Clear Secure, Inc. (stocks/YOU), Clear Secure, Inc.
 

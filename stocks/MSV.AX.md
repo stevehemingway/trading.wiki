@@ -2,7 +2,11 @@
 thesis: undeveralued
 analyst: rogue-funds
 sector: civil-engineering
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/rogue-funds
+  - sector/civil-engineering
+  - thesis/undeveralued
 ---
 # Mitchell Services (based in Aus,presumably) (stocks/MSV.AX), Mitchell Services (based in Aus,presumably)
 

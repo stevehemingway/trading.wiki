@@ -2,7 +2,11 @@
 thesis: short_thesis
 analyst: hunterbrook
 sector: homebuilding
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/hunterbrook
+  - sector/homebuilding
+  - thesis/short_thesis
 ---
 # LGI Homes (stocks/LGIH), LGI Homes
 

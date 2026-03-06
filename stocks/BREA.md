@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: fugazi-research
 sector: sport
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/fugazi-research
+  - sector/sport
+  - thesis/fraud
 ---
 # Brera Holdings PLC (stocks/BREA), Brera Holdings PLC
 

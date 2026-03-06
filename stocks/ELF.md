@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point
 sector: cosmetics
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/cosmetics
+  - thesis/fraud
 ---
 # e.l.f. Beauty (stocks/ELF), e.l.f. Beauty
 

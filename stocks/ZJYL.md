@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culper-research
 sector: medical devices
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/medical-devices
+  - thesis/fraud
 ---
 # Jin Medical International (stocks/ZJYL), Jin Medical International
 

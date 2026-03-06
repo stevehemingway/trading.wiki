@@ -2,7 +2,11 @@
 thesis: resignation
 analyst: edwin-dorsey
 sector: unknown
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/edwin-dorsey
+  - sector/unknown
+  - thesis/resignation
 ---
 # Lanvin Group (stocks/LANV), Lanvin Group
 

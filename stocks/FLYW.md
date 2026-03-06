@@ -1,8 +1,10 @@
 ---
 thesis: valuation
 analyst: edwin-dorsey
-sector:
-tags: potential/short
+tags:
+  - potential/long
+  - analyst/edwin-dorsey
+  - thesis/valuation
 ---
 # Flywire (stocks/FLYW), Flywire
 

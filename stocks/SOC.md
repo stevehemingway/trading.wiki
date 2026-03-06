@@ -2,7 +2,11 @@
 thesis: economics
 analyst: Hunterbrook Media
 sector: oil-and-gas
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Hunterbrook Media
+  - sector/oil-and-gas
+  - thesis/economics
 ---
 # Sable Offshore (stocks/SOC), Sable Offshore
 

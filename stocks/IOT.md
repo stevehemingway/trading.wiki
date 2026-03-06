@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point-capital
 sector: IT-hardware
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-capital
+  - sector/IT-hardware
+  - thesis/fraud
 ---
 # Samsara Inc. (stocks/IOT), Samsara Inc.
 

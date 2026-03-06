@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: fuzzy-panda and grizzly-research
 sector: AI
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/fuzzy-panda and grizzly-research
+  - sector/AI
+  - thesis/fraud
 ---
 # Rezolve AI (stocks/RZLV), Rezolve AI
 

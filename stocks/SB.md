@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: analyst
 sector: shipping
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/shipping
+  - thesis/thesis
 ---
 # Safe Bulkers Ltd. (stocks/SB), Safe Bulkers Ltd.
 

@@ -2,7 +2,11 @@
 thesis: undervalued
 analyst: ed-fin
 sector: shipping
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/ed-fin
+  - sector/shipping
+  - thesis/undervalued
 ---
 # Seacore Marine (stocks/SMHI), Seacore Marine
 

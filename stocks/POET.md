@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: edwin-dorsey
 sector: https://open.substack.com/pub/thebearcave/p/problems-at-poet-technologies-poet?r=nmbt&utm_campaign=post&utm_medium=email
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/edwin-dorsey
+  - sector/https://open.substack.com/pub/thebearcave/p/problems-at-poet-technologies-poet?r=nmbt&utm_campaign=post&utm_medium=email
+  - thesis/fraud
 ---
 # electronics (stocks/POET), electronics
 

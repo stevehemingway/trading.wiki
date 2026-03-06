@@ -2,7 +2,11 @@
 thesis: economics
 analyst: left-field-investing
 sector: infrastructure
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/left-field-investing
+  - sector/infrastructure
+  - thesis/economics
 ---
 # Zedcor Inc (stocks/ZDC.TSXV), Zedcor Inc
 

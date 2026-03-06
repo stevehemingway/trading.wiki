@@ -2,7 +2,11 @@
 thesis: legal claims
 analyst: hunterbrook
 sector: manufacturing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook
+  - sector/manufacturing
+  - thesis/legal-claims
 ---
 # Universal Stainless (stocks/USAP), Universal Stainless
 

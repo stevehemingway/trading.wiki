@@ -2,7 +2,11 @@
 thesis: economics
 analyst: wasteland-capital
 sector: defence
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/wasteland-capital
+  - sector/defence
+  - thesis/economics
 ---
 # AVIO SPA (stocks/AVIO.BVME), AVIO SPA
 

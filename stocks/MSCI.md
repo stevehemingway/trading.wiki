@@ -2,7 +2,11 @@
 thesis: management
 analyst: spruce-point-research
 sector: financial services
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-research
+  - sector/financial-services
+  - thesis/management
 ---
 # MSCI Inc. (stocks/MSCI), MSCI Inc.
 

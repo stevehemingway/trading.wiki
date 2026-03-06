@@ -2,7 +2,11 @@
 thesis: cheap exposure
 analyst: comment in FT
 sector: mining
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/comment in FT
+  - sector/mining
+  - thesis/cheap-exposure
 ---
 # iShares Gold Producers (stocks/SPGP), iShares Gold Producers
 

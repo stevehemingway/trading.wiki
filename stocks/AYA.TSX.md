@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: blue orca
 sector: mining
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/blue orca
+  - sector/mining
+  - thesis/fraud
 ---
 # Aya Gold and Silver (stocks/AYA.TSX), Aya Gold and Silver
 

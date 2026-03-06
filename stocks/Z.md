@@ -2,7 +2,11 @@
 thesis: economics
 analyst: spruce-point
 sector: services
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/services
+  - thesis/economics
 ---
 # Zillow Group (stocks/Z), Zillow Group
 

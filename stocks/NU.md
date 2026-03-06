@@ -2,7 +2,11 @@
 thesis: value
 analyst: Ian Bezek
 sector: fintech
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/Ian Bezek
+  - sector/fintech
+  - thesis/value
 ---
 # Nu Holdings Inc. (stocks/NU), Nu Holdings Inc.
 

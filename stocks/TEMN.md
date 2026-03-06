@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hindeberg-research
 sector: software
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hindeberg-research
+  - sector/software
+  - thesis/fraud
 ---
 # Temenos (stocks/TEMN), Temenos
 

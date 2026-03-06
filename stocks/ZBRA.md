@@ -2,7 +2,11 @@
 thesis: competition
 analyst: spruce-point-capital
 sector: SaaS
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-capital
+  - sector/SaaS
+  - thesis/competition
 ---
 # Zebra Technologies Corp. (stocks/ZBRA), Zebra Technologies Corp.
 

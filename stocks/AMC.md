@@ -2,7 +2,11 @@
 thesis: everything
 analyst: dorsey
 sector: cinemas
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/cinemas
+  - thesis/everything
 ---
 # AMC Entertainment (stocks/AMC), AMC Entertainment
 

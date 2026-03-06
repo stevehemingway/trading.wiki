@@ -2,7 +2,11 @@
 thesis: value
 analyst: greenlight-capital
 sector: pharma
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/greenlight-capital
+  - sector/pharma
+  - thesis/value
 ---
 # Roivant Sciences (stocks/ROIV), Roivant Sciences
 

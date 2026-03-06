@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: bleeker-street-research
 sector: software
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bleeker-street-research
+  - sector/software
+  - thesis/fraud
 ---
 # Aurora Innovation (stocks/AUR), Aurora Innovation
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Hindenberg-research
 sector: REIT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Hindenberg-research
+  - sector/REIT
+  - thesis/fraud
 ---
 # Equinix (stocks/EQIX), Equinix
 

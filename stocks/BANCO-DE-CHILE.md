@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: analyst
 sector: sector
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/sector
+  - thesis/fraud
 ---
 # company_name (stocks/BANCO-DE-CHILE), company_name
 

@@ -2,7 +2,11 @@
 thesis: aml-failure
 analyst: restrinct
 sector: fintech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/restrinct
+  - sector/fintech
+  - thesis/aml-failure
 ---
 # Marqueta (stocks/MQ), Marqueta
 

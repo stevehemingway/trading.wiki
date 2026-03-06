@@ -2,7 +2,11 @@
 thesis: oversold
 analyst: hunterbrook
 sector: ai
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/hunterbrook
+  - sector/ai
+  - thesis/oversold
 ---
 # Evolv Technologies Inc. (stocks/EVLV), Evolv Technologies Inc.
 

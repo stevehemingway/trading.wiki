@@ -2,7 +2,11 @@
 thesis: pe-rollup
 analyst: spruce-point-capital
 sector: pest-control
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-capital
+  - sector/pest-control
+  - thesis/pe-rollup
 ---
 # Rollins Inc. (stocks/ROL), Rollins Inc.
 

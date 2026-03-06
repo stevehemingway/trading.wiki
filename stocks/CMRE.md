@@ -2,7 +2,11 @@
 thesis: value
 analyst: rogue-funds
 sector: bulk-shipping
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/rogue-funds
+  - sector/bulk-shipping
+  - thesis/value
 ---
 # Costamare Inc. (stocks/CMRE), Costamare Inc.
 

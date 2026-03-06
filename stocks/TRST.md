@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hithawk
 sector: media
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hithawk
+  - sector/media
+  - thesis/fraud
 ---
 # Trustpilot (stocks/TRST), Trustpilot
 

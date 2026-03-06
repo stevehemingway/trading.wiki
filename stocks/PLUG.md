@@ -2,7 +2,11 @@
 thesis: economics
 analyst: hunterbrook
 sector: green energy
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook
+  - sector/green-energy
+  - thesis/economics
 ---
 # Plug Power Inc (stocks/PLUG), Plug Power Inc
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: morpheus-research
 sector: asset management
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/morpheus-research
+  - sector/asset-management
+  - thesis/fraud
 ---
 # Abacus Global Management (NASDAQ: ABL) (stocks/ABL), Abacus Global Management (NASDAQ: ABL)
 

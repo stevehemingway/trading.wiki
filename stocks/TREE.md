@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culper-research
 sector: the court ruled to certify the Plaintiff class
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/the-court-ruled-to-certify-the-Plaintiff-class
+  - thesis/fraud
 ---
 # all the while never disclosing its existence to investors. We think the litigation
 has now grown into an existential risk. In August 2024 (stocks/TREE), all the while never disclosing its existence to investors. We think the litigation

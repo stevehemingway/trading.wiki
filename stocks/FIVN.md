@@ -2,7 +2,11 @@
 thesis: economics
 analyst: dorsey
 sector: IT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/IT
+  - thesis/economics
 ---
 # Five9 (stocks/FIVN), Five9
 

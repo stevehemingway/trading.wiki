@@ -1,6 +1,7 @@
 ---
 tags:
-  - analyst/spruce-point-capital, thesis/fraud
+  - analyst/spruce-point-capital
+  - thesis/fraud
   - potential/short
 ---
 # Nuvei Corp.

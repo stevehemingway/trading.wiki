@@ -2,7 +2,11 @@
 thesis: asymmetric
 analyst: guasty-winds
 sector: oilfield-services
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/guasty-winds
+  - sector/oilfield-services
+  - thesis/asymmetric
 ---
 # ProPetro Holding Corp (stocks/PUMP-US), ProPetro Holding Corp
 

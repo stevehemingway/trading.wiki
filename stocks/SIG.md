@@ -2,7 +2,11 @@
 thesis: market
 analyst: dorsey
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/retail
+  - thesis/market
 ---
 # Signet Jewellers (stocks/SIG), Signet Jewellers
 

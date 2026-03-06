@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: bleecker-street-research and hindenberg
 sector: industrial
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bleecker-street-research and hindenberg
+  - sector/industrial
+  - thesis/fraud
 ---
 # PureCycle Technologies (stocks/PCT), PureCycle Technologies
 

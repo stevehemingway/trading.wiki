@@ -1,8 +1,10 @@
 ---
 thesis: fraud
 analyst: muddy-waters
-sector:
-tags: potential/short
+tags:
+  - potential/long
+  - analyst/muddy-waters
+  - thesis/fraud
 ---
 # Sunrun (stocks/RUN), Sunrun
 

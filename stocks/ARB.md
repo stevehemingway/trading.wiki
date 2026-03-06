@@ -2,7 +2,11 @@
 thesis: economics
 analyst: viceroy-research
 sector: REIT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/viceroy-research
+  - sector/REIT
+  - thesis/economics
 ---
 # Arbor Realty Trust Inc. (stocks/ARB), Arbor Realty Trust Inc.
 

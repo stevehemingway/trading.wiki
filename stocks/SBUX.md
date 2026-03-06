@@ -2,7 +2,11 @@
 thesis: china
 analyst: me
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/me
+  - sector/retail
+  - thesis/china
 ---
 # Starbucks Corp (stocks/SBUX), Starbucks Corp
 

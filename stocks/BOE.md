@@ -2,7 +2,11 @@
 thesis: uranium
 analyst: me
 sector: miners
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/me
+  - sector/miners
+  - thesis/uranium
 ---
 # Boss Resources Ltd. (stocks/BOE), Boss Resources Ltd.
 

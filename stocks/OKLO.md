@@ -2,7 +2,11 @@
 thesis: regulator-approval
 analyst: kerrisdale-capital
 sector: energy
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/kerrisdale-capital
+  - sector/energy
+  - thesis/regulator-approval
 ---
 # Oklo Inc (stocks/OKLO), Oklo Inc
 

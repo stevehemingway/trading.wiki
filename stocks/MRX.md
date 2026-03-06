@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Ningni research
 sector: financial
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Ningni research
+  - sector/financial
+  - thesis/fraud
 ---
 # Marex Group plc (stocks/MRX), Marex Group plc
 

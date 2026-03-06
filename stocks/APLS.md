@@ -2,7 +2,11 @@
 thesis: product
 analyst: citron
 sector: drugs
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/citron
+  - sector/drugs
+  - thesis/product
 ---
 # Apellis Pharmaceuticals (stocks/APLS), Apellis Pharmaceuticals
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: dorsey
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/sector
+  - thesis/fraud
 ---
 # Better Collective (stocks/BETCO.SK), Better Collective
 

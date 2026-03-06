@@ -2,7 +2,11 @@
 thesis: economics
 analyst: culper-research
 sector: finance
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/finance
+  - thesis/economics
 ---
 # The Bancorp Inc. (stocks/TBBK), The Bancorp Inc.
 

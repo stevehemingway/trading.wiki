@@ -2,7 +2,11 @@
 thesis: economics
 analyst: edwin-dorsey
 sector: real-estate-brokerages
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/edwin-dorsey
+  - sector/real-estate-brokerages
+  - thesis/economics
 ---
 # eXp World Holdings (stocks/EXPI), eXp World Holdings
 

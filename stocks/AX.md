@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: dorsey
 sector: real estate
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/real-estate
+  - thesis/fraud
 ---
 # AXOS (stocks/AX), AXOS
 

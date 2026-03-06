@@ -2,7 +2,11 @@
 thesis: spyware
 analyst: grizzlyreports
 sector: Chinese listing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/grizzlyreports
+  - sector/Chinese-listing
+  - thesis/spyware
 ---
 # PDD Holdings (stocks/PDD), PDD Holdings
 

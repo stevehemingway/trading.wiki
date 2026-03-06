@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: spruce-point-management
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-management
+  - sector/sector
+  - thesis/thesis
 ---
 # Erie Indeminity Company (stocks/ERIE), Erie Indeminity Company
 

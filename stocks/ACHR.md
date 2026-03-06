@@ -2,7 +2,12 @@
 thesis: fraud
 analyst: grizzly-research, culper-research
 sector: vtol aviation
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/grizzly-research
+  - analyst/culper-research
+  - sector/vtol-aviation
+  - thesis/fraud
 ---
 # Archer Aviation Inc. (stocks/ACHR), Archer Aviation Inc.
 

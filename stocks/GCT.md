@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culper-research
 sector: IT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/IT
+  - thesis/fraud
 ---
 # GigaCloud Technology (stocks/GCT), GigaCloud Technology
 

@@ -2,7 +2,11 @@
 thesis: economics
 analyst: spruce-point
 sector: software
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/software
+  - thesis/economics
 ---
 # Intuit Inc. (stocks/INTU), Intuit Inc.
 

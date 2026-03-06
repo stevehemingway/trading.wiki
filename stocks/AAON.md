@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: jehoshaphat-research
 sector: building
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/jehoshaphat-research
+  - sector/building
+  - thesis/fraud
 ---
 # AAON (stocks/AAON), AAON
 

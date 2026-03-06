@@ -2,7 +2,11 @@
 thesis: cheap
 analyst: bristlemoon-capital
 sector: franchising
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon-capital
+  - sector/franchising
+  - thesis/cheap
 ---
 # xponential fitness (stocks/XPOF), xponential fitness
 

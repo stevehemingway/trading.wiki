@@ -2,7 +2,11 @@
 thesis: economics
 analyst: Jehospaphat-research
 sector: consumer-discretionary
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Jehospaphat-research
+  - sector/consumer-discretionary
+  - thesis/economics
 ---
 # The Toro Company (stocks/TTC), The Toro Company
 

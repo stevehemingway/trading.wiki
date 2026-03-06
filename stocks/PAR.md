@@ -2,7 +2,11 @@
 thesis: growth
 analyst: bristlemoon-capital
 sector: software
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon-capital
+  - sector/software
+  - thesis/growth
 ---
 # PAR Technology Corp. (stocks/PAR), PAR Technology Corp.
 

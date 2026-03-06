@@ -2,7 +2,11 @@
 thesis: economics
 analyst: ningi-research
 sector: dating
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/ningi-research
+  - sector/dating
+  - thesis/economics
 ---
 # Grindr Inc. (stocks/GRND), Grindr Inc.
 

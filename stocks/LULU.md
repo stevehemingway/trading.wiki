@@ -2,7 +2,11 @@
 thesis: economics
 analyst: me
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/me
+  - sector/retail
+  - thesis/economics
 ---
 # Lululemon Athletica (stocks/LULU), Lululemon Athletica
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: dorsey
 sector: leisure
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/leisure
+  - thesis/fraud
 ---
 # Planet Fitness (stocks/PLNT), Planet Fitness
 

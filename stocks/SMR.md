@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: iceberg-research
 sector: generation
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/iceberg-research
+  - sector/generation
+  - thesis/fraud
 ---
 # NuScale Power (stocks/SMR), NuScale Power
 

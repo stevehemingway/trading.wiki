@@ -1,8 +1,10 @@
 ---
 thesis: cashflow
 analyst: Ben Carlson
-sector:
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/Ben Carlson
+  - thesis/cashflow
 ---
 # etf (stocks/SYLD), etf
 

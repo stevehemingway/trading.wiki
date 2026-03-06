@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culper-research
 sector: clean-energy
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/clean-energy
+  - thesis/fraud
 ---
 # T1 Energy (stocks/TE), T1 Energy
 

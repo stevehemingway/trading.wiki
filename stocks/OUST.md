@@ -2,7 +2,11 @@
 thesis: technology edge
 analyst: citrini-research
 sector: technlogy
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/citrini-research
+  - sector/technlogy
+  - thesis/technology-edge
 ---
 # Ouster Lidar Sensors (stocks/OUST), Ouster Lidar Sensors
 

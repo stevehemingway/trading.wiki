@@ -2,7 +2,11 @@
 thesis: undervalued port assets
 analyst: macro-ops
 sector: mining and logistics
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/macro-ops
+  - sector/mining-and-logistics
+  - thesis/undervalued-port-assets
 ---
 # Fenix Resources (stocks/FEX.AX), Fenix Resources
 

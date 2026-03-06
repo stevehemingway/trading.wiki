@@ -2,7 +2,11 @@
 thesis: manipulation
 analyst: rob s pierre
 sector: cloud
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/rob s pierre
+  - sector/cloud
+  - thesis/manipulation
 ---
 # Oracle (stocks/ORCL), Oracle
 

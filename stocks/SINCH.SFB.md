@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: NINGNI
 sector: cloud computing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/NINGNI
+  - sector/cloud-computing
+  - thesis/fraud
 ---
 # SINCH AB (stocks/SINCH.SFB), SINCH AB
 

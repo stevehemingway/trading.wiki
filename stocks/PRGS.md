@@ -2,7 +2,11 @@
 thesis: product
 analyst: dorsey
 sector: IT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/IT
+  - thesis/product
 ---
 # Progress Software (stocks/PRGS), Progress Software
 

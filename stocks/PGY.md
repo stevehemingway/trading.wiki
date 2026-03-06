@@ -2,7 +2,11 @@
 thesis: economics
 analyst: convequity
 sector: AI
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/convequity
+  - sector/AI
+  - thesis/economics
 ---
 # Pagaya (stocks/PGY), Pagaya
 

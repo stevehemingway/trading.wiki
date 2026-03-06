@@ -2,7 +2,12 @@
 thesis: fraud
 analyst: bear-cave, herb-greenberg
 sector: pharma
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bear-cave
+  - analyst/herb-greenberg
+  - sector/pharma
+  - thesis/fraud
 ---
 # Hims and Hers (stocks/HIMS), Hims and Hers
 

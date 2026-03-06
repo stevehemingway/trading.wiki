@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: analyst
 sector: shipping
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/shipping
+  - thesis/thesis
 ---
 # Himalaya Shipping (stocks/HSHP), Himalaya Shipping
 

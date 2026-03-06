@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point-capital
 sector: not sure
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-capital
+  - sector/not-sure
+  - thesis/fraud
 ---
 # WSP Global Inc. (stocks/WSP), WSP Global Inc.
 

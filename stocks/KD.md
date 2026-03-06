@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: analyst
 sector: IT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/analyst
+  - sector/IT
+  - thesis/fraud
 ---
 # Kyndryl (stocks/KD), Kyndryl
 

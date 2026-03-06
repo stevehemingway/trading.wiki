@@ -2,7 +2,11 @@
 thesis: competition
 analyst: bleeker-street
 sector: TMT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bleeker-street
+  - sector/TMT
+  - thesis/competition
 ---
 # Gogo Inc. (stocks/GOGO), Gogo Inc.
 

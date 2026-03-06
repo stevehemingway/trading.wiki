@@ -2,7 +2,11 @@
 thesis: technology
 analyst: crash capital
 sector: defence
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/crash capital
+  - sector/defence
+  - thesis/technology
 ---
 # Electro-Optic Systems (stocks/EOS-ASX), Electro-Optic Systems
 

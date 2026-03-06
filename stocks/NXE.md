@@ -1,6 +1,8 @@
 ---
 analyst: culper-research
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
 ---
 # NextGen Energy 
 #

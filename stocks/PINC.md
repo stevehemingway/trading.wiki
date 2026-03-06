@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: Jehoshaphat
 sector: healthcare-purchasing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Jehoshaphat
+  - sector/healthcare-purchasing
+  - thesis/thesis
 ---
 # Premier Inc (stocks/PINC), Premier Inc
 

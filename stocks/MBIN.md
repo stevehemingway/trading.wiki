@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: ningi-research
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/ningi-research
+  - sector/sector
+  - thesis/thesis
 ---
 # company_name (stocks/MBIN), company_name
 

@@ -2,7 +2,11 @@
 thesis: economics
 analyst: bristlemoon-capital
 sector: aircraft leasing
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon-capital
+  - sector/aircraft-leasing
+  - thesis/economics
 ---
 # AerCap (stocks/AER), AerCap
 

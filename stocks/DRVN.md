@@ -2,7 +2,11 @@
 thesis: tariffs
 analyst: daily-shot
 sector: retail
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/daily-shot
+  - sector/retail
+  - thesis/tariffs
 ---
 # Driven Brands (stocks/DRVN), Driven Brands
 

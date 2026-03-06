@@ -2,7 +2,11 @@
 thesis: commodities
 analyst: citrini
 sector: ETF
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/citrini
+  - sector/ETF
+  - thesis/commodities
 ---
 # Vanguard Industrials ETF (stocks/VIS), Vanguard Industrials ETF
 

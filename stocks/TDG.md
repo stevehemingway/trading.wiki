@@ -2,7 +2,11 @@
 thesis: politics
 analyst: dorsey
 sector: manufacturing
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/manufacturing
+  - thesis/politics
 ---
 # TransDigm (stocks/TDG), TransDigm
 

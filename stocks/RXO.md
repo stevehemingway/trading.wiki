@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Keith Dalrymple
 sector: freight-forwarding
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Keith Dalrymple
+  - sector/freight-forwarding
+  - thesis/fraud
 ---
 # RXO Inc. (stocks/RXO), RXO Inc.
 

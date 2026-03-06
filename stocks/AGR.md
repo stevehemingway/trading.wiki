@@ -2,7 +2,11 @@
 thesis: resignations
 analyst: bear-cave
 sector: electricity
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bear-cave
+  - sector/electricity
+  - thesis/resignations
 ---
 # Avangrid (stocks/AGR), Avangrid
 

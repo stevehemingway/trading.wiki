@@ -2,7 +2,11 @@
 thesis: product
 analyst: bonitas-research
 sector: tech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bonitas-research
+  - sector/tech
+  - thesis/product
 ---
 # Serve Robotics (stocks/SERV), Serve Robotics
 

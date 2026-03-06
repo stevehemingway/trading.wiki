@@ -2,7 +2,11 @@
 thesis: poor product
 analyst: hunterbrook media
 sector: automotive
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook media
+  - sector/automotive
+  - thesis/poor-product
 ---
 # VinFast (stocks/VFS), VinFast
 

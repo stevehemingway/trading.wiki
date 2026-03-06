@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: citron-research
 sector: https://twitter.com/CitronResearch/status/1714277628914569539
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/citron-research
+  - sector/https://twitter.com/CitronResearch/status/1714277628914569539
+  - thesis/fraud
 ---
 # education (stocks/LOPE), education
 

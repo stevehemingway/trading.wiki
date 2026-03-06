@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: edmund-dorsey
 sector: AI
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/edmund-dorsey
+  - sector/AI
+  - thesis/fraud
 ---
 # Gorilla Technology Group (stocks/GRRR), Gorilla Technology Group
 

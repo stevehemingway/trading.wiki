@@ -2,7 +2,11 @@
 thesis: commodity
 analyst: analyst
 sector: commodity
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/commodity
+  - thesis/commodity
 ---
 # Natural Gas (stocks/NAT-GAS), Natural Gas
 

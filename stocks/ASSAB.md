@@ -2,7 +2,11 @@
 thesis: dominant position
 analyst: me
 sector: builing and security systems
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/me
+  - sector/builing-and-security-systems
+  - thesis/dominant-position
 ---
 # Assa Abloy (stocks/ASSAB), Assa Abloy
 

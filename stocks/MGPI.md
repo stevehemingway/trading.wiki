@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point
 sector: sector food and beverage
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/sector-food-and-beverage
+  - thesis/fraud
 ---
 # MGP Ingredients (stocks/MGPI), MGP Ingredients
 

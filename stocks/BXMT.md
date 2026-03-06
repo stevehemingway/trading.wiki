@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: muddy-waters-capital
 sector: mortgage reit
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/muddy-waters-capital
+  - sector/mortgage-reit
+  - thesis/fraud
 ---
 # Blackstone Mortgage Trust Inc. (stocks/BXMT), Blackstone Mortgage Trust Inc.
 

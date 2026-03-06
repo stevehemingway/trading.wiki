@@ -2,7 +2,11 @@
 thesis: value
 analyst: analyst
 sector: currency
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/currency
+  - thesis/value
 ---
 # Norweigen Kroner (stocks/NOK), Norweigen Kroner
 

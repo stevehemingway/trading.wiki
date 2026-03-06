@@ -2,7 +2,11 @@
 thesis: economics
 analyst: you
 sector: ponzi
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/you
+  - sector/ponzi
+  - thesis/economics
 ---
 # Microstrategy Treasury (stocks/MSTY), Microstrategy Treasury
 

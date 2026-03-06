@@ -2,7 +2,11 @@
 thesis: optimism
 analyst: bleeker-street-research and kerrisdale-capital
 sector: aviation
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bleeker-street-research and kerrisdale-capital
+  - sector/aviation
+  - thesis/optimism
 ---
 # Joby Aviation (stocks/JOBY), Joby Aviation
 

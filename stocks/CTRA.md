@@ -2,7 +2,11 @@
 thesis: cheap
 analyst: robert armstrong
 sector: drilling
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/robert armstrong
+  - sector/drilling
+  - thesis/cheap
 ---
 # Coterra Energy (stocks/CTRA), Coterra Energy
 

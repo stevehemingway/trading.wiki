@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hindenberg
 sector: aviation
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hindenberg
+  - sector/aviation
+  - thesis/fraud
 ---
 # EHang Holdings (stocks/EH), EHang Holdings
 

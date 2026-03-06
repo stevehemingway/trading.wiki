@@ -2,7 +2,11 @@
 thesis: economics and fraud
 analyst: hindenberg-research
 sector: https://hindenburgresearch.com/sezzle/
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hindenberg-research
+  - sector/https://hindenburgresearch.com/sezzle/
+  - thesis/economics-and-fraud
 ---
 # personal-finance (stocks/SEZL), personal-finance
 

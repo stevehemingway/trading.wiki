@@ -1,6 +1,8 @@
 ---
 tags:
-  - class/etf, thesis/commodities, analyst/jared-dillian
+  - class/etf
+  - thesis/commodities
+  - analyst/jared-dillian
   - potential/long
 ---
 # iShares Emerging Markets Dividend ETF

@@ -2,7 +2,11 @@
 thesis: economics
 analyst: Old Time REITster
 sector: REIT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Old Time REITster
+  - sector/REIT
+  - thesis/economics
 ---
 # Gladstone Commercial Corp. (stocks/GOOD), Gladstone Commercial Corp.
 

@@ -2,7 +2,11 @@
 thesis: preferreds
 analyst: analyst
 sector: preferred_stock
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/preferred_stock
+  - thesis/preferreds
 ---
 # Strategy Stretch Preferred (stocks/STRC), Strategy Stretch Preferred
 

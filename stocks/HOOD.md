@@ -2,7 +2,11 @@
 thesis: market
 analyst: me
 sector: fintech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/me
+  - sector/fintech
+  - thesis/market
 ---
 # Robin Hood Markets (stocks/HOOD), Robin Hood Markets
 

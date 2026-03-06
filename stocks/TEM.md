@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point-management
 sector: AI
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-management
+  - sector/AI
+  - thesis/fraud
 ---
 # Tempus AI Inc. (stocks/TEM), Tempus AI Inc.
 

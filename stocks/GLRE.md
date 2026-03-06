@@ -2,7 +2,11 @@
 thesis: cheap
 analyst: me
 sector: insurance
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/me
+  - sector/insurance
+  - thesis/cheap
 ---
 # Greenlight Re (stocks/GLRE), Greenlight Re
 

@@ -2,7 +2,11 @@
 thesis: underrated
 analyst: bristlemoon
 sector: AI
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon
+  - sector/AI
+  - thesis/underrated
 ---
 # Alphabet (stocks/GOOGL), Alphabet
 

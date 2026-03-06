@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: culper-research
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/sector
+  - thesis/thesis
 ---
 # company name (stocks/ACAD), company name
 

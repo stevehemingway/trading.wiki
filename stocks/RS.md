@@ -2,7 +2,11 @@
 thesis: legal-turnaround
 analyst: rogue funds
 sector: software
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/rogue funds
+  - sector/software
+  - thesis/legal-turnaround
 ---
 # Rimini Street (stocks/RS), Rimini Street
 

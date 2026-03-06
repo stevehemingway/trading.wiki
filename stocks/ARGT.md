@@ -2,7 +2,11 @@
 thesis: undervalued
 analyst: analyst
 sector: ETF
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/ETF
+  - thesis/undervalued
 ---
 # Global X MSCI Argentina ETF (stocks/ARGT), Global X MSCI Argentina ETF
 

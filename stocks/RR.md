@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: fugaziresearch
 sector: china-hype
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/fugaziresearch
+  - sector/china-hype
+  - thesis/fraud
 ---
 # Richtech Robotics (stocks/RR), Richtech Robotics
 

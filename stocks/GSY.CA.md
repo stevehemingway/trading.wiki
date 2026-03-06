@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: jehosaphat-research
 sector: finance
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/jehosaphat-research
+  - sector/finance
+  - thesis/fraud
 ---
 # Go Easy (stocks/GSY.CA), Go Easy
 

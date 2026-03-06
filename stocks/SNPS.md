@@ -2,7 +2,11 @@
 thesis: monopoly
 analyst: bristlemoon
 sector: chips
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon
+  - sector/chips
+  - thesis/monopoly
 ---
 # synopsys (stocks/SNPS), synopsys
 

@@ -2,7 +2,11 @@
 thesis: biggest companies:OK?
 analyst: analyst
 sector: etf
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/etf
+  - thesis/biggest-companies:OK?
 ---
 # SPX 50 (stocks/XDG), SPX 50
 

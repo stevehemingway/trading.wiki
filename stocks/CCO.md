@@ -2,7 +2,11 @@
 thesis: special_situation
 analyst: herb-greenberg
 sector: media
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/herb-greenberg
+  - sector/media
+  - thesis/special_situation
 ---
 # Clear Channel Outdoor Holdings (stocks/CCO), Clear Channel Outdoor Holdings
 

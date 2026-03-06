@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: fugazi-research
 sector: space
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/fugazi-research
+  - sector/space
+  - thesis/fraud
 ---
 # SIDU (stocks/SIDU), SIDU
 

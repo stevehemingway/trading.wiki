@@ -2,7 +2,13 @@
 thesis: fraud
 analyst: fuzzy-panda-research, friendly-bear, viceroy-research
 sector: insurance
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/fuzzy-panda-research
+  - analyst/friendly-bear
+  - analyst/viceroy-research
+  - sector/insurance
+  - thesis/fraud
 ---
 # Globe Life (stocks/GL), Globe Life
 

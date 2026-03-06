@@ -2,7 +2,11 @@
 thesis: quality
 analyst: spruce-point
 sector: Inc.
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point
+  - sector/Inc.
+  - thesis/quality
 ---
 # Enfusion (stocks/ENFN), Enfusion
 

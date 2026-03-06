@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Hindenberg
 sector: leisure
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Hindenberg
+  - sector/leisure
+  - thesis/fraud
 ---
 # Golden Heaven Group Holdings (stocks/GDHG), Golden Heaven Group Holdings
 

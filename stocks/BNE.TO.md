@@ -2,7 +2,11 @@
 thesis: energy
 analyst: <unsure>
 sector: energy
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/<unsure>
+  - sector/energy
+  - thesis/energy
 ---
 # quote (stocks/BNE.TO), quote
 

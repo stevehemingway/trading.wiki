@@ -2,7 +2,11 @@
 thesis: weak tech
 analyst: grizzly-research
 sector: AI
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/grizzly-research
+  - sector/AI
+  - thesis/weak-tech
 ---
 # Pony AI (stocks/PONY), Pony AI
 

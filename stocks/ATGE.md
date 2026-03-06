@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: safkhet-capital
 sector: universities
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/safkhet-capital
+  - sector/universities
+  - thesis/thesis
 ---
 # Adtalem Global Education (stocks/ATGE), Adtalem Global Education
 

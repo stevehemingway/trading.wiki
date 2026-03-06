@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: muddy-waters and snowcap research
 sector: aviation
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/muddy-waters and snowcap research
+  - sector/aviation
+  - thesis/fraud
 ---
 # FTAI Aviation (stocks/FTAI), FTAI Aviation
 

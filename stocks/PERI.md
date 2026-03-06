@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point-management
 sector: IT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-management
+  - sector/IT
+  - thesis/fraud
 ---
 # Perion Network Ltd. (stocks/PERI), Perion Network Ltd.
 

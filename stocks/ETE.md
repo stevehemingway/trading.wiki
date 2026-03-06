@@ -1,5 +1,8 @@
 ---
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/you
+  - sector/oil-transportation
 sector: oil-transportation
 analyst: you
 ---

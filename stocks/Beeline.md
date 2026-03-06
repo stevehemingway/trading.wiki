@@ -2,7 +2,11 @@
 thesis: fintech
 analyst: analyst
 sector: fintech
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/fintech
+  - thesis/fintech
 ---
 # Beeline (stocks/Beeline), Beeline
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: bristlemoon-capital
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/bristlemoon-capital
+  - sector/sector
+  - thesis/fraud
 ---
 # Fair-Isaac Corp. (stocks/FICO), Fair-Isaac Corp.
 

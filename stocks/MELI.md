@@ -1,7 +1,8 @@
 ---
 tags:
-  - potential/long, thesis/growth, source/JEVGENIJS-KAZANINS
   - potential/long
+  - thesis/growth
+  - source/JEVGENIJS-KAZANINS
 ---
 # MercardoLibre
 

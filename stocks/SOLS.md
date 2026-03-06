@@ -2,7 +2,11 @@
 thesis: materials
 analyst: analyst
 sector: materials
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/materials
+  - thesis/materials
 ---
 # Solstice Advanced Materials (stocks/SOLS), Solstice Advanced Materials
 

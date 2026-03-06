@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Fugazi Research
 sector: hydrogen fuel cells
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Fugazi Research
+  - sector/hydrogen-fuel-cells
+  - thesis/fraud
 ---
 # Advent Technologies (stocks/ADN), Advent Technologies
 

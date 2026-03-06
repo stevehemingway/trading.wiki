@@ -2,7 +2,11 @@
 thesis: management
 analyst: grizzly-reports
 sector: media
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/grizzly-reports
+  - sector/media
+  - thesis/management
 ---
 # Nextstar Media Group Inc (stocks/NXST), Nextstar Media Group Inc
 

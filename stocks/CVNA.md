@@ -2,7 +2,11 @@
 thesis: economics
 analyst: kerrisdale-capital
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/kerrisdale-capital
+  - sector/retail
+  - thesis/economics
 ---
 # Carvana (stocks/CVNA), Carvana
 

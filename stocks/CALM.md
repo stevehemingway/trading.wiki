@@ -2,7 +2,11 @@
 thesis: insider action
 analyst: hunterbrook
 sector: wholesale food
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook
+  - sector/wholesale-food
+  - thesis/insider-action
 ---
 # Cal-Maine (stocks/CALM), Cal-Maine
 

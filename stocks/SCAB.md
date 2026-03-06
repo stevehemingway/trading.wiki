@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: NINGI-research; viceroy-research
 sector: forestry
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/NINGI-research; viceroy-research
+  - sector/forestry
+  - thesis/fraud
 ---
 # Svenska Cellulosa (stocks/SCAB), Svenska Cellulosa
 

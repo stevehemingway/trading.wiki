@@ -2,7 +2,11 @@
 thesis: undervalued
 analyst: keith-dalrymple
 sector: pharma
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/keith-dalrymple
+  - sector/pharma
+  - thesis/undervalued
 ---
 # Achieve Life Sciences (stocks/ACHV), Achieve Life Sciences
 

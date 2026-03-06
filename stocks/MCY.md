@@ -2,7 +2,11 @@
 thesis: risks
 analyst: wolfpack-research
 sector: insurance
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/wolfpack-research
+  - sector/insurance
+  - thesis/risks
 ---
 # Mercury General (stocks/MCY), Mercury General
 

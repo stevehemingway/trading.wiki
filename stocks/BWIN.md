@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: blue-orca
 sector: insurance brokers
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/blue-orca
+  - sector/insurance-brokers
+  - thesis/fraud
 ---
 # Baldwin Insurance Group (stocks/BWIN), Baldwin Insurance Group
 

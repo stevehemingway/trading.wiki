@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: glasshouse-research
 sector: construction
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/glasshouse-research
+  - sector/construction
+  - thesis/fraud
 ---
 # Granite Construction (stocks/GVA), Granite Construction
 

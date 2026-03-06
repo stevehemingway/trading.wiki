@@ -2,7 +2,11 @@
 thesis: aggressive-accounting
 analyst: df-research
 sector: infrastructure
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/df-research
+  - sector/infrastructure
+  - thesis/aggressive-accounting
 ---
 # Brookfield Infrastructure Partners (stocks/BIP), Brookfield Infrastructure Partners
 

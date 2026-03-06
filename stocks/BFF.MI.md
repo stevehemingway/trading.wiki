@@ -1,7 +1,8 @@
 ---
 tags:
-  - potential/long, thesis/italian-bank, thesis/undervalued
   - potential/long
+  - thesis/italian-bank
+  - thesis/undervalued
 ---
 # BFF Bank SpA (Also called Banca Farmafactoring, confusingly)
 

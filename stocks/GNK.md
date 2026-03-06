@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: analyst
 sector: shipping
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/shipping
+  - thesis/thesis
 ---
 # Genco Shipping and Trading Co. Limited (stocks/GNK), Genco Shipping and Trading Co. Limited
 

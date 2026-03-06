@@ -2,7 +2,13 @@
 thesis: lack of investment, high yield, good capital allocation
 analyst: j-mintzmyer
 sector: shipping
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/j-mintzmyer
+  - sector/shipping
+  - thesis/lack-of-investment
+  - thesis/high-yield
+  - thesis/good-capital-allocation
 ---
 # Star Bulk Carriers (stocks/SBLK), Star Bulk Carriers
 

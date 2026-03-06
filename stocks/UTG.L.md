@@ -2,7 +2,11 @@
 thesis: macro
 analyst: me
 sector: REIT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/me
+  - sector/REIT
+  - thesis/macro
 ---
 # Unite Group PLC (stocks/UTG.L), Unite Group PLC
 

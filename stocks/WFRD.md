@@ -2,7 +2,11 @@
 thesis: offshore-oil-demand
 analyst: bison-energy
 sector: oil-services
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bison-energy
+  - sector/oil-services
+  - thesis/offshore-oil-demand
 ---
 # Weatherford Precision Energy (stocks/WFRD), Weatherford Precision Energy
 

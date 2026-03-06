@@ -2,7 +2,11 @@
 thesis: monopoly
 analyst: bristlemoon
 sector: IT
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon
+  - sector/IT
+  - thesis/monopoly
 ---
 # ASML (stocks/ASML), ASML
 

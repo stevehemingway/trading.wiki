@@ -1,8 +1,10 @@
 ---
 thesis: value
 analyst: me
-sector:
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/me
+  - thesis/value
 ---
 # Emerging Markets Ex-China (stocks/EMXC), Emerging Markets Ex-China
 

@@ -2,7 +2,13 @@
 thesis: fraud
 analyst: lauren-balik, culper-research, fuzzy-panda
 sector: internet
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/lauren-balik
+  - analyst/culper-research
+  - analyst/fuzzy-panda
+  - sector/internet
+  - thesis/fraud
 ---
 # AppLovin (stocks/APP), AppLovin
 

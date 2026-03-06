@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Massif Capital Partners
 sector: sector
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/Massif Capital Partners
+  - sector/sector
+  - thesis/fraud
 ---
 # Global Atomic (stocks/GLO.CA), Global Atomic
 

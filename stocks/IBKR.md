@@ -2,7 +2,11 @@
 thesis: economics
 analyst: bristlemoon-capital
 sector: finance
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon-capital
+  - sector/finance
+  - thesis/economics
 ---
 # Interactive Brokers (stocks/IBKR), Interactive Brokers
 

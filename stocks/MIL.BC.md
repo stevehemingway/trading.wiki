@@ -2,7 +2,11 @@
 thesis: illegal activity
 analyst: morpheus-research
 sector: unknown
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/morpheus-research
+  - sector/unknown
+  - thesis/illegal-activity
 ---
 # Brunello Cucinelli (stocks/MIL.BC), Brunello Cucinelli
 

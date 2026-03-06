@@ -2,7 +2,11 @@
 thesis: economics
 analyst: spruce-point-capital
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-capital
+  - sector/retail
+  - thesis/economics
 ---
 # Floor and Decor (stocks/FND), Floor and Decor
 

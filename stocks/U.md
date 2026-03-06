@@ -2,7 +2,11 @@
 thesis: economics
 analyst: bristlemoon
 sector: IT
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/bristlemoon
+  - sector/IT
+  - thesis/economics
 ---
 # Unity Software (stocks/U), Unity Software
 

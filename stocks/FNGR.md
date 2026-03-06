@@ -2,7 +2,11 @@
 thesis: stock-promotion
 analyst: capybara-research
 sector: phone-data
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/capybara-research
+  - sector/phone-data
+  - thesis/stock-promotion
 ---
 # FingerMotion (stocks/FNGR), FingerMotion
 

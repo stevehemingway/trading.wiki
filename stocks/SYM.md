@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: anonymous and hunterbrook
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/anonymous and hunterbrook
+  - sector/sector
+  - thesis/thesis
 ---
 # company_name (stocks/SYM), company_name
 

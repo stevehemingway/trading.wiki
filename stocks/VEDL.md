@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: viceroy-research
 sector: conglomerate
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/viceroy-research
+  - sector/conglomerate
+  - thesis/fraud
 ---
 # Vedanta (stocks/VEDL), Vedanta
 

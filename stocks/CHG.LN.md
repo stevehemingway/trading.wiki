@@ -2,7 +2,11 @@
 thesis: moat
 analyst: massif-capital
 sector: defence
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/massif-capital
+  - sector/defence
+  - thesis/moat
 ---
 # CHEMRING (stocks/CHG.LN), CHEMRING
 

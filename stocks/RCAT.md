@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: kerrisdale-capital and fuzzy-panda
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/kerrisdale-capital and fuzzy-panda
+  - sector/sector
+  - thesis/thesis
 ---
 # company_name (stocks/RCAT), company_name
 

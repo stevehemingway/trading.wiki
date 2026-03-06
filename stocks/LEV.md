@@ -2,7 +2,11 @@
 thesis: safety
 analyst: Sunshine Research
 sector: electric vehicles
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Sunshine Research
+  - sector/electric-vehicles
+  - thesis/safety
 ---
 # Lion Electric Inc (stocks/LEV), Lion Electric Inc
 

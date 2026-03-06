@@ -2,7 +2,11 @@
 thesis: competition
 analyst: black-mamba-research
 sector: pharma
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/black-mamba-research
+  - sector/pharma
+  - thesis/competition
 ---
 # Amphastar Pharma (stocks/AMPH), Amphastar Pharma
 

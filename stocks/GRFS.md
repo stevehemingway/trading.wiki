@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: gotham-city-research
 sector: pharma
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/gotham-city-research
+  - sector/pharma
+  - thesis/fraud
 ---
 # Grifols (stocks/GRFS), Grifols
 

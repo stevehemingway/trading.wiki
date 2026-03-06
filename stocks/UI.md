@@ -2,7 +2,11 @@
 thesis: moat
 analyst: hunterbrook
 sector: technology
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/hunterbrook
+  - sector/technology
+  - thesis/moat
 ---
 # Ubiquity Inc (stocks/UI), Ubiquity Inc
 

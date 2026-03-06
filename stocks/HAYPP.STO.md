@@ -2,7 +2,11 @@
 thesis: economics
 analyst: rogue-funds
 sector: retailing
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/rogue-funds
+  - sector/retailing
+  - thesis/economics
 ---
 # HAYPP Group (Stockholm) (stocks/HAYPP.STO), HAYPP Group (Stockholm)
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: Citron
 sector: resi-real-estate
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Citron
+  - sector/resi-real-estate
+  - thesis/fraud
 ---
 # Opendoor Technologies (stocks/OPEN), Opendoor Technologies
 

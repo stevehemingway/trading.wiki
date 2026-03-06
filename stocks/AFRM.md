@@ -2,7 +2,11 @@
 thesis: unprofitable-tech
 analyst: diogenes and kerrisdalecap
 sector: fintech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/diogenes and kerrisdalecap
+  - sector/fintech
+  - thesis/unprofitable-tech
 ---
 # Affirm (stocks/AFRM), Affirm
 

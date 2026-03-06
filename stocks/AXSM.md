@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: culper-research
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/culper-research
+  - sector/sector
+  - thesis/fraud
 ---
 # company_name (stocks/AXSM), company_name
 

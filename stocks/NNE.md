@@ -2,7 +2,11 @@
 thesis: economics
 analyst: hunterbrook
 sector: energy
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook
+  - sector/energy
+  - thesis/economics
 ---
 # Nanu Nuclear (stocks/NNE), Nanu Nuclear
 

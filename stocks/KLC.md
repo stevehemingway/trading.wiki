@@ -2,7 +2,11 @@
 thesis: badly run
 analyst: edwin dorsey
 sector: education
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/edwin dorsey
+  - sector/education
+  - thesis/badly-run
 ---
 # KinderCare Learning Companies (stocks/KLC), KinderCare Learning Companies
 

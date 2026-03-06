@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: dorsey
 sector: digital media
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/dorsey
+  - sector/digital-media
+  - thesis/fraud
 ---
 # QMMM Holdings (stocks/QMMM), QMMM Holdings
 

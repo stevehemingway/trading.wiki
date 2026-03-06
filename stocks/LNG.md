@@ -2,7 +2,11 @@
 thesis: commodity
 analyst: massif-capital
 sector: energy
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/massif-capital
+  - sector/energy
+  - thesis/commodity
 ---
 # LNG (stocks/LNG), LNG
 

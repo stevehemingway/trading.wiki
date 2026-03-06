@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hunterbrook-media
 sector: retail-finance
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook-media
+  - sector/retail-finance
+  - thesis/fraud
 ---
 # UWM Holdings (stocks/UWMC), UWM Holdings
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hunterbrook
 sector: furniture
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hunterbrook
+  - sector/furniture
+  - thesis/fraud
 ---
 # Restoration Hardware Holdings (stocks/RH), Restoration Hardware Holdings
 

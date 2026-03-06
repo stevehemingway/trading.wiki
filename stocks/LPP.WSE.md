@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hindenberg
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hindenberg
+  - sector/retail
+  - thesis/fraud
 ---
 # LPP (stocks/LPP.WSE), LPP
 

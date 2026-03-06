@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: fuzzy-panda-research
 sector: mining
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/fuzzy-panda-research
+  - sector/mining
+  - thesis/fraud
 ---
 # ASP Isotopes (stocks/ASPI), ASP Isotopes
 

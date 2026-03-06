@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: analyst
 sector: sector
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/analyst
+  - sector/sector
+  - thesis/thesis
 ---
 # company_name (stocks/IREN), company_name
 

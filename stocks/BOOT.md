@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: spruce-point-research
 sector: retail
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/spruce-point-research
+  - sector/retail
+  - thesis/fraud
 ---
 # Boot Barn Inc. (stocks/BOOT), Boot Barn Inc.
 

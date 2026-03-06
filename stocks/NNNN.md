@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: hithawk-research
 sector: medicine
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hithawk-research
+  - sector/medicine
+  - thesis/fraud
 ---
 # Anbio (stocks/NNNN), Anbio
 

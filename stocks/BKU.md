@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: analyst
 sector: sector
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/analyst
+  - sector/sector
+  - thesis/thesis
 ---
 # company name (stocks/BKU), company name
 

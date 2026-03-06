@@ -2,7 +2,11 @@
 thesis: economics
 analyst: jehoshaphat-reesarch
 sector: medical technology
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/jehoshaphat-reesarch
+  - sector/medical-technology
+  - thesis/economics
 ---
 # Enovis (stocks/ENOV), Enovis
 

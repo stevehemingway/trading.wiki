@@ -1,7 +1,9 @@
 ---
 tags:
-  - potential/short, analyst/hindenberg-research, thesis/fraud, thesis/insider-enrichment
   - potential/short
+  - analyst/hindenberg-research
+  - thesis/fraud
+  - thesis/insider-enrichment
 ---
 # Block Inc.
 

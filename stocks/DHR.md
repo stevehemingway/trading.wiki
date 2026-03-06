@@ -2,7 +2,11 @@
 thesis: thesis
 analyst: Byrne Hobart
 sector: sector
-tags: potential/long
+tags:
+  - potential/long
+  - analyst/Byrne Hobart
+  - sector/sector
+  - thesis/thesis
 ---
 # Danaher (stocks/DHR), Danaher
 

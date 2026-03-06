@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: edwin-dorsey and Hindenberg
 sector: health
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/edwin-dorsey and Hindenberg
+  - sector/health
+  - thesis/fraud
 ---
 # LifeStance Health (stocks/LFST), LifeStance Health
 

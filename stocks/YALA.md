@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: pelican-bay-research
 sector: gaming
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/pelican-bay-research
+  - sector/gaming
+  - thesis/fraud
 ---
 # Yala Group (stocks/YALA), Yala Group
 

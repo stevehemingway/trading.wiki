@@ -2,7 +2,11 @@
 thesis: reputation
 analyst: hindenberg
 sector: gaming
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/hindenberg
+  - sector/gaming
+  - thesis/reputation
 ---
 # Roblox (stocks/RBLX), Roblox
 

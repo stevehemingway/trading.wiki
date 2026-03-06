@@ -2,7 +2,11 @@
 thesis: competition
 analyst: white-diamond-research
 sector: pharma
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/white-diamond-research
+  - sector/pharma
+  - thesis/competition
 ---
 # Aytu Biopharma (stocks/AYTU), Aytu Biopharma
 

@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: ningi-research
 sector: pharmaceuticals and biotechnology
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/ningi-research
+  - sector/pharmaceuticals-and-biotechnology
+  - thesis/fraud
 ---
 # GRAIL Inc. (stocks/GRAL), GRAIL Inc.
 

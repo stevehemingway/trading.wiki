@@ -1,6 +1,7 @@
 ---
 tags:
-  - analyst/j-cap-research, thesis/fraud, potential/short
+  - analyst/j-cap-research
+  - thesis/fraud
   - potential/short
 ---
 # Marathon Digital Holdings

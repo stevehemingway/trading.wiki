@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: grizzly-research
 sector: biotech
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/grizzly-research
+  - sector/biotech
+  - thesis/fraud
 ---
 # GeneDx (stocks/WGS), GeneDx
 

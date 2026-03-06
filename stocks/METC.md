@@ -2,7 +2,11 @@
 thesis: fraud
 analyst: wolfpack-research
 sector: mining
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/wolfpack-research
+  - sector/mining
+  - thesis/fraud
 ---
 # Ramco Resources (stocks/METC), Ramco Resources
 

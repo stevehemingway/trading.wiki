@@ -2,7 +2,11 @@
 thesis: economics
 analyst: Old Time REITser
 sector: REIT
-tags: potential/short
+tags:
+  - potential/short
+  - analyst/Old Time REITser
+  - sector/REIT
+  - thesis/economics
 ---
 # Blackstone Mortgage Trust (stocks/BMXT), Blackstone Mortgage Trust
 
