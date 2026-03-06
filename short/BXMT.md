@@ -1,0 +1,24 @@
+---
+thesis: fraud
+analyst: muddy-waters-capital
+sector: mortgage reit
+---
+
+# Blackstone Mortgage Trust Inc. (BXMT)
+
+<blockquote>
+<pre>
+Muddy Waters is short BXMT. Interest rate swaps and manipulated risk ratings / loss provisions have obscured serious deterioration in BXMT's loan book. 
+</pre>
+</blockquote>
+
+[More ...](https://report-url)
+latest change: 2026-02-22
+
+## 2024-3-10 Old Time Reitser joins in
+
+Old Time REITster published a follow-up article on Blackstone Mortgage Trust (NYSE: BXMT — $3.51 billion), a mortgage REIT focused on commercial real estate in North America, Europe, and Australia. Old Time REITster alleged the company was likely to trip its debt covenants in the first half of this year and noted the percentage of performing loans in its portfolio has declined from 99% in September 2022 to 93% today, with more declines likely to follow.
+
+Note that Ariel Cohen has strongly rebutted the short sellers in his tweets (https://twitter.com/arielcohenteam). Maybe dangerous to short still.
+2026-01-30 USD 19.25
+2026-01-30 USD 19.25
