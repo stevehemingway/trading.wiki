@@ -1,16 +1,11 @@
 ---
-thesis: thesis
-analyst: analyst
-sector: shipping
 tags:
-  - potential/long
+  - thesis/thesis
   - analyst/analyst
   - sector/shipping
-  - thesis/thesis
 ---
-# BW LPG Limited (stocks/BWLPG.OS), BW LPG Limited
 
-Thesis: thesis, analyst: analyst, sector: shipping.
+# BW LPG Limited (BWLPG.OS)
 
 <blockquote>
 <pre>
@@ -19,4 +14,3 @@ oslo
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2026-02-28

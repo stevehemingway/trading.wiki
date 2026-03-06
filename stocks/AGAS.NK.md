@@ -1,16 +1,11 @@
 ---
-thesis: thesis
-analyst: analyst
-sector: shipping
 tags:
-  - potential/long
+  - thesis/thesis
   - analyst/analyst
   - sector/shipping
-  - thesis/thesis
 ---
-# Avance Gas Holdings Ltd. (stocks/AGAS.NK), Avance Gas Holdings Ltd.
 
-Thesis: thesis, analyst: analyst, sector: shipping.
+# Avance Gas Holdings Ltd. (AGAS.NK)
 
 <blockquote>
 <pre>
@@ -19,4 +14,3 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2026-02-28

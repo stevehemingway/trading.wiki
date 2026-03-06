@@ -1,16 +1,11 @@
 ---
-thesis: thesis
-analyst: analyst
-sector: shipping
 tags:
-  - potential/long
+  - thesis/thesis
   - analyst/analyst
   - sector/shipping
-  - thesis/thesis
 ---
-# company name (stocks/HLAG), company name
 
-Thesis: thesis, analyst: analyst, sector: shipping.
+# company name (HLAG)
 
 <blockquote>
 <pre>
@@ -19,4 +14,3 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2026-02-28
