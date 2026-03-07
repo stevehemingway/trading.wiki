@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Zeta Global Holdings Corp (stocks/ZETA), Zeta Global Holdings Corp
 
 Thesis: fraud, analyst: culper-research, sector: tech.

@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Grifols (stocks/GRFS), Grifols
 
 Thesis: fraud, analyst: gotham-city-research, sector: pharma.

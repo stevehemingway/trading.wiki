@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # KGHM (stocks/KGH.WA), KGHM
 
 Thesis: economics, analyst: analyst, sector: mining.

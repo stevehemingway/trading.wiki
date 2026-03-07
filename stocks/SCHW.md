@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Schwab
 > 
 > <https://dirtybubblemedia.substack.com/p/schwabs-shrinking-spread>

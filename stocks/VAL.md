@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # Valaris
 
 (Cf Transocean). Big drilling company. Geared to the price of oil.

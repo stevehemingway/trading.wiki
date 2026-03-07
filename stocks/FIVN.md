@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/edwin-dorsey
-- sector/IT
+- sector/it
 - thesis/economics
 ---
+
+
 
 
 # Five9 (stocks/FIVN), Five9

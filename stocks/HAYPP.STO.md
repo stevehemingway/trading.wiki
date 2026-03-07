@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # HAYPP Group (Stockholm) (stocks/HAYPP.STO), HAYPP Group (Stockholm)
 
 Thesis: economics, analyst: rogue-funds, sector: retailing.

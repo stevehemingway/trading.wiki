@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/wolfpack-research
-- sector/EV
+- sector/ev
 - thesis/fraud
 ---
+
+
 
 
 # Faraday Future (stocks/FFAI), Faraday Future

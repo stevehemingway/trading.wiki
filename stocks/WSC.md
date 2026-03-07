@@ -10,6 +10,8 @@ tags:
 ---
 
 
+
+
 # Willscot Inc. (stocks/WSC), Willscot Inc.
 
 Thesis: fraud, analyst: df-research, sector: b-to-b.

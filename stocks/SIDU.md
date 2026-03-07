@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # SIDU (stocks/SIDU), SIDU
 
 Thesis: fraud, analyst: fugazi-research, sector: space.

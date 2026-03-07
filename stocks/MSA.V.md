@@ -7,9 +7,11 @@ tags:
 - potential/long
 - analyst/brandon-at-micro ops
 - sector/gold-mining
-- thesis/good-FCF
+- thesis/good-fcf
 - market/canada
 ---
+
+
 
 
 # Mineros SA (stocks/MSA.V), Mineros SA

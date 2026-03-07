@@ -8,6 +8,8 @@ tags:
 ---
 
 
+
+
 # Tamarack Valley Energy
 
 [Michael Blair writes about a long shot.](https://seekingalpha.com/article/4548717-tamarack-valley-stock-big-gamble-may-pay-off-handsomely?mailingid=29480029&messageid=2850&serial=29480029.548&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=29480029.548)

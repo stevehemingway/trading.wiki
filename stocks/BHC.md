@@ -4,6 +4,8 @@ tags:
 ---
 
 
+
+
 # Bausch Health Companies Inc.
 
 BHC:NYSE

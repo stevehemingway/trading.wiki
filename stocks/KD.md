@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/me
-- sector/IT
+- sector/it
 - thesis/fraud
 ---
+
+
 
 
 # Kyndryl (stocks/KD), Kyndryl

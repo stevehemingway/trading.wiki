@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Lion Electric Inc (stocks/LEV), Lion Electric Inc
 
 Thesis: safety, analyst: Sunshine Research, sector: electric vehicles.

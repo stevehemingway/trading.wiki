@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # TransDigm (stocks/TDG), TransDigm
 
 Thesis: politics, analyst: dorsey, sector: manufacturing.

@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # company_name (stocks/MBIN), company_name
 
 Thesis: thesis, analyst: ningi-research, sector: sector.

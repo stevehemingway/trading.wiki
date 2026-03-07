@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/culper-research
-- sector/the-court-ruled-to-certify-the-Plaintiff-class
+- sector/the-court-ruled-to-certify-the-plaintiff-class
 - thesis/fraud
 ---
+
+
 
 
 # all the while never disclosing its existence to investors. We think the litigation

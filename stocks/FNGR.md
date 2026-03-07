@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # FingerMotion (stocks/FNGR), FingerMotion
 
 Thesis: stock-promotion, analyst: capybara-research, sector: phone-data.

@@ -7,8 +7,10 @@ tags:
 - potential/long
 - analyst/me
 - sector/etf
-- thesis/biggest-companies:OK?
+- thesis/biggest-companies:ok?
 ---
+
+
 
 
 # SPX 50 (stocks/XDG), SPX 50

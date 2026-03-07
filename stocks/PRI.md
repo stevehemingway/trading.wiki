@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Primerica Inc (stocks/PRI), Primerica Inc
 
 Thesis: ponzi, analyst: edwin-dorsey, sector: insurance.

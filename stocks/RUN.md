@@ -9,6 +9,8 @@ tags:
 ---
 
 
+
+
 # Sunrun (stocks/RUN), Sunrun
 
 Thesis: fraud, analyst: muddy-waters, sector: .

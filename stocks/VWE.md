@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Vintage Wine Estates
 Vintage Wine Estates has accounting problems, plunging margins, and an ugly balance sheet. Fundamental analysis suggests the stock is a
 +screaming sell.

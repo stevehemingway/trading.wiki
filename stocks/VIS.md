@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/citrini
-- sector/ETF
+- sector/etf
 - thesis/commodities
 ---
+
+
 
 
 # Vanguard Industrials ETF (stocks/VIS), Vanguard Industrials ETF

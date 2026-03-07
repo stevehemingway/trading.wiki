@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Evolv Technologies Inc. (stocks/EVLV), Evolv Technologies Inc.
 
 Thesis: oversold, analyst: hunterbrook, sector: ai.

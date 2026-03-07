@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/Inc.
+- sector/inc.
 - thesis/quality
 ---
+
+
 
 
 # Enfusion (stocks/ENFN), Enfusion

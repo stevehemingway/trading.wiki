@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/viceroy-research
-- sector/REIT
+- sector/reit
 - thesis/fraud
 ---
+
+
 
 
 # Medical Properties Trust (stocks/MPW), Medical Properties Trust

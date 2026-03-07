@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/bristlemoon-capital
-- sector/IT
+- sector/it
 - thesis/economics
 ---
+
+
 
 
 # Unity Software (stocks/U), Unity Software

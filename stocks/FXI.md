@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/me
-- sector/ETF
+- sector/etf
 - thesis/macro
 ---
+
+
 
 
 # iShares China Large-Cap ETF (stocks/FXI), iShares China Large-Cap ETF

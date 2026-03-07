@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # company_name (stocks/HFG), company_name
 
 Thesis: fraud, analyst: analyst, sector: sector.

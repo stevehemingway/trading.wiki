@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/old time reitster
-- sector/REIT
+- sector/reit
 - thesis/economics
 ---
+
+
 
 
 # Gladstone Commercial Corp. (stocks/GOOD), Gladstone Commercial Corp.

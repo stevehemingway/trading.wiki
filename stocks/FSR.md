@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Fisker
 [Fisker – Undisclosed Bank Guarantees Show the Cash is Pledged; Fisker’s History of Lies Revealed.](https://fuzzypandaresearch.com/fisker-inc/)
 

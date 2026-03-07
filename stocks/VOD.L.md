@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Vodafone
 
 Maybe it's finally got cheap enough to buy.

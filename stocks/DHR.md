@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Danaher (stocks/DHR), Danaher
 
 Thesis: thesis, analyst: Byrne Hobart, sector: sector.

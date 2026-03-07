@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # iShares Gold Producers (stocks/SPGP), iShares Gold Producers
 
 Thesis: cheap exposure, analyst: comment in FT, sector: mining.

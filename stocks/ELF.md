@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # e.l.f. Beauty (stocks/ELF), e.l.f. Beauty
 
 Thesis: fraud, analyst: spruce-point, sector: cosmetics.

@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # company_name (stocks/RCAT), company_name
 
 Thesis: thesis, analyst: kerrisdale-capital and fuzzy-panda, sector: sector.

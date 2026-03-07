@@ -4,6 +4,8 @@ tags:
 ---
 
 
+
+
 # CNX corp
 ---
 tags: [potential/long]

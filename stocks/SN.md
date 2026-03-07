@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/grizzly-research
-- sector/China-IT
+- sector/china-it
 - thesis/ramp
 ---
+
+
 
 
 # Shark Ninja (stocks/SN), Shark Ninja

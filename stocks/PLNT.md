@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Planet Fitness (stocks/PLNT), Planet Fitness
 
 Thesis: fraud, analyst: dorsey, sector: leisure.

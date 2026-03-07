@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/culper-research
-- sector/IT
+- sector/it
 - thesis/fraud
 ---
+
+
 
 
 # GigaCloud Technology (stocks/GCT), GigaCloud Technology

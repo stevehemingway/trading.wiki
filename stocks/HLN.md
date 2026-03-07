@@ -4,6 +4,8 @@ tags:
 ---
 
 
+
+
 # Haleon
 
 [Overlooked Alpha](https://www.overlookedalpha.com/p/haleon-busted-spin-off-looks-like?r=nmbt&s=r&utm_campaign=post&utm_medium=email) bull case.

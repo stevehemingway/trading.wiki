@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Collective Mining (stocks/CNL), Collective Mining
 
 Thesis: fraud, analyst: morpheus-research, sector: mining.

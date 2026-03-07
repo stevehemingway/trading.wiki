@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # PowerSchool Holdings (stocks/PWSC), PowerSchool Holdings
 
 Thesis: economics-fraud-legal, analyst: spruce-point-capital, sector: education.

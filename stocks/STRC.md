@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Strategy Stretch Preferred (stocks/STRC), Strategy Stretch Preferred
 
 Thesis: preferreds, analyst: analyst, sector: preferred_stock.

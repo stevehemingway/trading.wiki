@@ -8,6 +8,8 @@ tags:
 ---
 
 
+
+
 # Hercules Capital
 
 <https://thebearcave.substack.com/p/problems-at-hercules-capital-htgc>    

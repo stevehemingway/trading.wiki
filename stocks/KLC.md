@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # KinderCare Learning Companies (stocks/KLC), KinderCare Learning Companies
 
 Thesis: badly run, analyst: edwin dorsey, sector: education.

@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Biolase
 [Tweet](https://twitter.com/stockresearchhq/status/1598926771260473345?t=5TZSFBeeVgXF_qxabXfoiw&s=03)
 BIOLASE, Inc [$BIOL](https://twitter.com/search?q=%24BIOL&src=cashtag_click) quarterly revenue growth rate YoY of 26.00% ranked

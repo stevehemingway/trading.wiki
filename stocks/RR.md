@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Richtech Robotics (stocks/RR), Richtech Robotics
 
 Thesis: fraud, analyst: fugaziresearch, sector: china-hype.

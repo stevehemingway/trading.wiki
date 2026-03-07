@@ -1,15 +1,17 @@
 ---
 thesis: value
-analyst: ??
+analyst: unknown
 sector: energy
 tags:
 - focus/security
 - potential/long
-- analyst/??
+- analyst/unknown
 - sector/energy
 - thesis/value
 - market/canada
 ---
+
+
 
 
 # Pine Cliff Energy Ltd. (stocks/PNE.TO), Pine Cliff Energy Ltd.

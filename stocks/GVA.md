@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Granite Construction (stocks/GVA), Granite Construction
 
 Thesis: fraud, analyst: glasshouse-research, sector: construction.

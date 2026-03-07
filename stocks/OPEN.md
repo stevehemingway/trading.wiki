@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Opendoor Technologies (stocks/OPEN), Opendoor Technologies
 
 Thesis: fraud, analyst: Citron, sector: resi-real-estate.

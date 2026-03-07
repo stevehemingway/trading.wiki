@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # AG Mortage Investment Trust
 
 A mortgage REIT that is surely too small to survive. 

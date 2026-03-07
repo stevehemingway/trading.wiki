@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/guasty-winds
-- sector/Aurora-Acquisition-Corp
+- sector/aurora-acquisition-corp
 - thesis/dilution
 ---
+
+
 
 
 # the SPAC that will be bringing Better.com to market next week. I think the fair value of the company is ~81 cents - it is currently trading at . (stocks/AURC), the SPAC that will be bringing Better.com to market next week. I think the fair value of the company is ~81 cents - it is currently trading at .

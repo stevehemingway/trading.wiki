@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # VISA inc.
 
 ![](https://mailgun.substack.com/api/v1/email/open?token=eyJtIjoiPDIwMjMwMTI3MTcxMDUyLjMuNjAxNGY4ZmM4ZWI0NGUzN0BtZy1kMC5zdWJzdGFjay5jb20-IiwidSI6MTEwMjAyNSwiciI6InN0ZXZlQGFja3NhbS5jb20iLCJkIjoibWctZDAuc3Vic3RhY2suY29tIiwicCI6OTkyNzU0NDEsInQiOiJuZXdzbGV0dGVyIiwiYSI6Im9ubHlfZnJlZSIsInMiOjQzNTU5LCJjIjoicG9zdCIsImYiOnRydWUsInBvc2l0aW9uIjoidG9wIiwiaWF0IjoxNjc0ODM5NTE3LCJleHAiOjE2Nzc0MzE1MTcsImlzcyI6InB1Yi0wIiwic3ViIjoiZW8ifQ.6MNmWaH8AQk60HsmwgzvQmALpCrXZM7BRsc4qnAHHTM)

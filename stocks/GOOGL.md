@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/bristlemoon-capital
-- sector/AI
+- sector/ai
 - thesis/underrated
 ---
+
+
 
 
 # Alphabet (stocks/GOOGL), Alphabet

@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # xponential fitness (stocks/XPOF), xponential fitness
 
 Thesis: cheap, analyst: bristlemoon-capital, sector: franchising.

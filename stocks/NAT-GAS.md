@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Natural Gas (stocks/NAT-GAS), Natural Gas
 
 Thesis: commodity, analyst: analyst, sector: commodity.

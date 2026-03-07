@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/bleeker-street
-- sector/TMT
+- sector/tmt
 - thesis/competition
 ---
+
+
 
 
 # Gogo Inc. (stocks/GOGO), Gogo Inc.

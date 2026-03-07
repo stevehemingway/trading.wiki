@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # UWM Holdings (stocks/UWMC), UWM Holdings
 
 Thesis: fraud, analyst: hunterbrook-media, sector: retail-finance.

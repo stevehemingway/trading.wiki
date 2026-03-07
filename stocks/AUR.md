@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Aurora Innovation (stocks/AUR), Aurora Innovation
 
 Thesis: fraud, analyst: bleeker-street-research, sector: software.

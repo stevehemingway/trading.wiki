@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Marqueta (stocks/MQ), Marqueta
 
 Thesis: aml-failure, analyst: restrinct, sector: fintech.

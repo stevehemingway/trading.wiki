@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # KPIT Technologies
 
 Indian, self-driving, battery management etc. IT systems for EV cars.

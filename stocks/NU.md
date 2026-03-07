@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Nu Holdings Inc. (stocks/NU), Nu Holdings Inc.
 
 Thesis: value, analyst: Ian Bezek, sector: fintech.

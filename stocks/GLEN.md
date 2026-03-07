@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Glencore
 
 Heavy buy-backs, anti-ESG, energy and industrial metals.

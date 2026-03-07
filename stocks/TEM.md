@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/AI
+- sector/ai
 - thesis/fraud
 ---
+
+
 
 
 # Tempus AI Inc. (stocks/TEM), Tempus AI Inc.

@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Lithium Americas Corp (stocks/LAC), Lithium Americas Corp
 
 Thesis: economics, analyst: bleeker-street, sector: mining.

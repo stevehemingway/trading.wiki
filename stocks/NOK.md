@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Norweigen Kroner (stocks/NOK), Norweigen Kroner
 
 Thesis: value, analyst: analyst, sector: currency.

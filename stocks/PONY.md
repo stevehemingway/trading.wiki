@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/grizzly-research
-- sector/AI
+- sector/ai
 - thesis/weak-tech
 ---
+
+
 
 
 # Pony AI (stocks/PONY), Pony AI

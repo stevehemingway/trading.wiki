@@ -2,10 +2,12 @@
 tags:
 - focus/security
 - potential/short
-- source/Bear-Cave
+- source/bear-cave
 - analyst/culper-research
 - problem/unborrowable
 ---
+
+
 
 
 # Rumble Inc

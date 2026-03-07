@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Enel SpA
 
 [From Seeking Alpha](https://seekingalpha.com/article/4564268-enel-8-2-percent-dividend-yield-in-2023?mailingid=29973640&messageid=2850&serial=29973640.1580&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=29973640.1580)

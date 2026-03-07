@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # Mitchell Services (based in Aus,presumably) (stocks/MSV.AX), Mitchell Services (based in Aus,presumably)
 
 Thesis: undeveralued, analyst: rogue-funds, sector: civil-engineering.

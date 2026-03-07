@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Marex Group plc (stocks/MRX), Marex Group plc
 
 Thesis: fraud, analyst: Ningni research, sector: financial.

@@ -4,6 +4,8 @@ tags:
 ---
 
 
+
+
 # Big Lots Inc.
 
 Lossmaking, but has gone down a lot so may be too late to short.

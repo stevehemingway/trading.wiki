@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/bristlemoon-capital
-- sector/IT
+- sector/it
 - thesis/monopoly
 ---
+
+
 
 
 # ASML (stocks/ASML), ASML

@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/me
-- sector/ETF
+- sector/etf
 - thesis/undervalued
 ---
+
+
 
 
 # Global X MSCI Argentina ETF (stocks/ARGT), Global X MSCI Argentina ETF

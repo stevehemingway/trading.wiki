@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/IT
+- sector/it
 - thesis/fraud
 ---
+
+
 
 
 # Perion Network Ltd. (stocks/PERI), Perion Network Ltd.

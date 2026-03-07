@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/FMCG
+- sector/fmcg
 - thesis/economics
 ---
+
+
 
 
 # Monster Beverage Corp (stocks/MNST), Monster Beverage Corp

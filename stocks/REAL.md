@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # Real Estate Stocks
 
 Real Estate Stocks on the Move Thursday: $SOHO, $ASPS, $BHR, $BDN, $ORC, $GEO, $FBRT, $WE

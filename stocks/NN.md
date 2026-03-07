@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # NextNav (stocks/NN), NextNav
 
 Thesis: competition, analyst: bleeker-street-research and Night Market Research, sector: tech.

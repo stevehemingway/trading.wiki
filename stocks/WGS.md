@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # GeneDx (stocks/WGS), GeneDx
 
 Thesis: fraud, analyst: grizzly-research, sector: biotech.

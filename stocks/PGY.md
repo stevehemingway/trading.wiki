@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/long
 - analyst/convequity
-- sector/AI
+- sector/ai
 - thesis/economics
 ---
+
+
 
 
 # Pagaya (stocks/PGY), Pagaya

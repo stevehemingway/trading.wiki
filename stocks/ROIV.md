@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Roivant Sciences (stocks/ROIV), Roivant Sciences
 
 Thesis: value, analyst: greenlight-capital, sector: pharma.

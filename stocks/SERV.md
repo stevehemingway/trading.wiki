@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Serve Robotics (stocks/SERV), Serve Robotics
 
 Thesis: product, analyst: bonitas-research, sector: tech.

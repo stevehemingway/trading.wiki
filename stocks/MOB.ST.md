@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # Moberg Pharma (stocks/MOB.ST), Moberg Pharma
 
 Thesis: thesis, analyst: rogue-funds, sector: pharma.

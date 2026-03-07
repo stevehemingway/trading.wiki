@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Rimini Street (stocks/RS), Rimini Street
 
 Thesis: legal-turnaround, analyst: rogue funds, sector: software.

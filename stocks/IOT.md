@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/IT-hardware
+- sector/it-hardware
 - thesis/fraud
 ---
+
+
 
 
 # Samsara Inc. (stocks/IOT), Samsara Inc.

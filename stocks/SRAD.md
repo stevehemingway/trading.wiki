@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # Sportradar
 
 [Positive note from Overlooked Alpha](https://www.overlookedalpha.com/p/sportradar-busted-ipo-looks-attractive). Basically, this is a data provider to sports betting companies. 

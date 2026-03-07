@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # PAR Technology Corp. (stocks/PAR), PAR Technology Corp.
 
 Thesis: growth, analyst: bristlemoon-capital, sector: software.

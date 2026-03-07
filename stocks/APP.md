@@ -13,6 +13,8 @@ tags:
 ---
 
 
+
+
 # AppLovin (stocks/APP), AppLovin
 
 Thesis: fraud, analyst: lauren-balik, culper-research, fuzzy-panda, sector: internet.

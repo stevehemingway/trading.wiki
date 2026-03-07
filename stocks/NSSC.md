@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/fuzzy-panda
-- sector/IT
+- sector/it
 - thesis/fraud
 ---
+
+
 
 
 # Napco Security Technologies (stocks/NSSC), Napco Security Technologies

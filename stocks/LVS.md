@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # Las Vegas Sands
 
 No compelling thesis, really.

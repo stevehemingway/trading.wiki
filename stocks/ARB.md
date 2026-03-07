@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/viceroy-research
-- sector/REIT
+- sector/reit
 - thesis/economics
 ---
+
+
 
 
 # Arbor Realty Trust Inc. (stocks/ARB), Arbor Realty Trust Inc.

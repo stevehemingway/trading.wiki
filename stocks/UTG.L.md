@@ -6,10 +6,12 @@ tags:
 - focus/security
 - potential/short
 - analyst/me
-- sector/REIT
+- sector/reit
 - thesis/macro
 - market/uk
 ---
+
+
 
 
 # Unite Group PLC (stocks/UTG.L), Unite Group PLC

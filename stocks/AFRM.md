@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # Affirm (stocks/AFRM), Affirm
 
 Thesis: unprofitable-tech, analyst: diogenes and kerrisdalecap, sector: fintech.

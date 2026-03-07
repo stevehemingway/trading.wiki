@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Floor and Decor (stocks/FND), Floor and Decor
 
 Thesis: economics, analyst: spruce-point-capital, sector: retail.

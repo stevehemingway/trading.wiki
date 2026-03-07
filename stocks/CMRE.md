@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Costamare Inc. (stocks/CMRE), Costamare Inc.
 
 Thesis: value, analyst: rogue-funds, sector: bulk-shipping.

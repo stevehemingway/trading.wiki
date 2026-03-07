@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/edwin-dorsey
-- sector/IT
+- sector/it
 - thesis/product
 ---
+
+
 
 
 # Progress Software (stocks/PRGS), Progress Software

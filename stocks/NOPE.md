@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Noble Absolute Return ETF
 
 Active ETF tries to be market neutral.

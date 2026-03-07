@@ -7,9 +7,11 @@ tags:
 - potential/short
 - analyst/fuzzy-panda
 - analyst/grizzly-research
-- sector/AI
+- sector/ai
 - thesis/fraud
 ---
+
+
 
 
 # Rezolve AI (stocks/RZLV), Rezolve AI

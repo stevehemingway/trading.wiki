@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Lordstown Motors (stocks/RIDE), Lordstown Motors
 
 Thesis: unprofitable, analyst: mckenna, sector: automotive.

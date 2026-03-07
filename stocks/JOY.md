@@ -8,6 +8,8 @@ tags:
 ---
 
 
+
+
 # Journey Energy
 
 Strongly recommended by Kuppy on Market Huddle, listened to on 1 Mar 2023.

@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # Go Easy (stocks/GSY.CA), Go Easy
 
 Thesis: fraud, analyst: jehosaphat-research, sector: finance.

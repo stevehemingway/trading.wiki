@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # The Bancorp Inc. (stocks/TBBK), The Bancorp Inc.
 
 Thesis: economics, analyst: culper-research, sector: finance.

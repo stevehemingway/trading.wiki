@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # PacWest (and others)
 
 [This post][1] suggests that things are not in such good shape for some west coast banks

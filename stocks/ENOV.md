@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Enovis (stocks/ENOV), Enovis
 
 Thesis: economics, analyst: jehoshaphat-reesarch, sector: medical technology.

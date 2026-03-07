@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # JPM Short(Term) Bond fund
 
 Saw this mentioned on FT.com (in comments).

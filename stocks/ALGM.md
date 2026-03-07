@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 # Allegro MicroSystems
 
 https://thebearcave.substack.com/p/problems-at-allegro-microsystems?publication_id=26828&post_id=122209303&isFreemail=true

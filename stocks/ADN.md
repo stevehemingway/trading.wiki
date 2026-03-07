@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Advent Technologies (stocks/ADN), Advent Technologies
 
 Thesis: fraud, analyst: Fugazi Research, sector: hydrogen fuel cells.

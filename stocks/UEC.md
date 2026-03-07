@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/Uranium-Enrichment-Corporation
+- sector/uranium-enrichment-corporation
 - thesis/fraud
 ---
+
+
 
 
 # see below (stocks/UEC), see below

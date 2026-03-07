@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Tenet Healthcare (stocks/THC), Tenet Healthcare
 
 Thesis: fraud, analyst: fuzzy-panda-research, sector: healthcare.

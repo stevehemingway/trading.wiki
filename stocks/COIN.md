@@ -6,6 +6,8 @@ tags:
 ---
 
 
+
+
 # Coinbase
 The stats on this are irrelevant.
 It's a play on crypto.

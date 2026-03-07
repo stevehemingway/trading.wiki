@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Fair-Isaac Corp. (stocks/FICO), Fair-Isaac Corp.
 
 Thesis: fraud, analyst: bristlemoon-capital, sector: sector.

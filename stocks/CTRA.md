@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Coterra Energy (stocks/CTRA), Coterra Energy
 
 Thesis: cheap, analyst: robert armstrong, sector: drilling.

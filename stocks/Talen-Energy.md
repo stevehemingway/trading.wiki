@@ -4,6 +4,8 @@ tags:
 ---
 
 
+
+
 David Rosen — Rubric Capital
 
 Long Talen Energy (Private!)

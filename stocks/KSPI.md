@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Kaspi (stocks/KSPI), Kaspi
 
 Thesis: fraud, analyst: culpeper-research, sector: payments.

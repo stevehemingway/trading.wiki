@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/spruce-point-capital
-- sector/SaaS
+- sector/saas
 - thesis/competition
 ---
+
+
 
 
 # Zebra Technologies Corp. (stocks/ZBRA), Zebra Technologies Corp.

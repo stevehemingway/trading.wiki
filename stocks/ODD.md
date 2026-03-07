@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Oddity (stocks/ODD), Oddity
 
 Thesis: misrepresentation, analyst: edwin-dorsey, sector: advertising.

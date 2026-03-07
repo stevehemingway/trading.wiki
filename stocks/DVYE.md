@@ -8,6 +8,8 @@ tags:
 ---
 
 
+
+
 # iShares Emerging Markets Dividend ETF
 
 This is a core holding for the Blind Squirrel. 

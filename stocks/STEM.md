@@ -7,6 +7,8 @@ tags:
 ---
 
 
+
+
 ![](https://gallery.mailchimp.com/4c863a1e0ae8bd65774e07cc9/images/88cd29b5-a0ba-4db4-8cc2-b7d7cb25c97a.png)
 
 **Blue Orca is Short Stem Inc. (NYSE: STEM)**  

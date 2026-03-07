@@ -6,9 +6,11 @@ tags:
 - potential/short
 - analyst/culper-research
 - capybara-research
-- sector/AI
+- sector/ai
 - thesis/fraud
 ---
+
+
 
 
 # White Castle

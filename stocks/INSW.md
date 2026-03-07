@@ -8,6 +8,8 @@ tags:
 ---
 
 
+
+
 # International Seaways
 
 From [this newsletter](https://seekingalpha.com/instablog/839737-j-mintzmyer/5818903-new-shipping-models-and-top-picks-for-2023?mail_subject=j-mintzmyer-s-blog-new-shipping-models-and-top-picks-for-2023&utm_content=link-0&utm_medium=email&utm_source=seeking_alpha)

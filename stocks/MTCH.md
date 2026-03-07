@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # company name (stocks/MTCH), company name
 
 Thesis: declining revenue, analyst: bristle moon capital, sector: sector.

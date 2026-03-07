@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # SINCH AB (stocks/SINCH.SFB), SINCH AB
 
 Thesis: fraud, analyst: NINGNI, sector: cloud computing.

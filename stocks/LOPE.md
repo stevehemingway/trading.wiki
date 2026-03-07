@@ -7,8 +7,10 @@ tags:
 - analyst/citron-research
 - sector/
 - thesis/fraud
-- ticker/LOPE
+- ticker/lope
 ---
+
+
 
 
 # Grand Canyon Education Inc.

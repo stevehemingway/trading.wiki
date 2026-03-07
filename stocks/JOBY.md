@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # Joby Aviation (stocks/JOBY), Joby Aviation
 
 Thesis: optimism, analyst: bleeker-street-research and kerrisdale-capital, sector: aviation.

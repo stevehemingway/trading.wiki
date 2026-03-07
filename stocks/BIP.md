@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Brookfield Infrastructure Partners (stocks/BIP), Brookfield Infrastructure Partners
 
 Thesis: aggressive-accounting, analyst: df-research, sector: infrastructure.

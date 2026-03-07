@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # LifeStance Health (stocks/LFST), LifeStance Health
 
 Thesis: fraud, analyst: edwin-dorsey and Hindenberg, sector: health.

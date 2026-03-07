@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # T1 Energy (stocks/TE), T1 Energy
 
 Thesis: fraud, analyst: culper-research, sector: clean-energy.

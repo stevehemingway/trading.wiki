@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Zillow Group (stocks/Z), Zillow Group
 
 Thesis: economics, analyst: spruce-point, sector: services.

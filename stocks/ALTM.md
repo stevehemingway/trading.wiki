@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # company_name (stocks/ALTM), company_name
 
 Thesis: thesis, analyst: analyst, sector: sector.

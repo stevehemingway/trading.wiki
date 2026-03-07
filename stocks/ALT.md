@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # company name (stocks/ALT), company name
 
 Thesis: thesis, analyst: kerrisdale-cap, sector: sector.

@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/edwin-dorsey
-- sector/EV
+- sector/ev
 - thesis/fraud
 ---
+
+
 
 
 # Canoo (stocks/GOEV), Canoo

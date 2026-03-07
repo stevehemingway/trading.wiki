@@ -12,6 +12,8 @@ tags:
 ---
 
 
+
+
 # Zedcor Inc (stocks/ZDC.TSXV), Zedcor Inc
 
 Thesis: economics, analyst: left-field-investing, sector: infrastructure.

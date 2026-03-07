@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # ASP Isotopes (stocks/ASPI), ASP Isotopes
 
 Thesis: fraud, analyst: fuzzy-panda-research, sector: mining.

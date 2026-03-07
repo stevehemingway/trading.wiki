@@ -6,9 +6,11 @@ tags:
 - focus/security
 - potential/short
 - analyst/hindenburg-research
-- sector/IT-hardware
+- sector/it-hardware
 - thesis/fraud
 ---
+
+
 
 
 # Super Micro (stocks/SMCI), Super Micro

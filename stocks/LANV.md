@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Lanvin Group (stocks/LANV), Lanvin Group
 
 Thesis: resignation, analyst: edwin-dorsey, sector: unknown.

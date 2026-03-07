@@ -5,11 +5,13 @@ sector: energy
 tags:
 - focus/security
 - potential/long
-- analyst/<unsure>
+- analyst/unknown
 - sector/energy
 - thesis/energy
 - market/canada
 ---
+
+
 
 
 # quote (stocks/BNE.TO), quote

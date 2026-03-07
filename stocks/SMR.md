@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # NuScale Power (stocks/SMR), NuScale Power
 
 Thesis: fraud, analyst: iceberg-research, sector: generation.

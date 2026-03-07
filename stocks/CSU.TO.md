@@ -4,6 +4,8 @@ tags:
 - market/canada
 ---
 
+
+
 ## Constellation Software Inc. — Business Profile
 
 **Overview:**

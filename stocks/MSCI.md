@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # MSCI Inc. (stocks/MSCI), MSCI Inc.
 
 Thesis: management, analyst: spruce-point-research, sector: financial services.

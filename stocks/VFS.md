@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # VinFast (stocks/VFS), VinFast
 
 Thesis: poor product, analyst: hunterbrook media, sector: automotive.

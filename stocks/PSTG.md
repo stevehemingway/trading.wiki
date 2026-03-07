@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Pure Storage (stocks/PSTG), Pure Storage
 
 Thesis: technology, analyst: kerrisdale-capital, sector: tech-hardware.

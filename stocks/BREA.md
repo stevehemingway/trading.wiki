@@ -11,6 +11,8 @@ tags:
 ---
 
 
+
+
 # Brera Holdings PLC (stocks/BREA), Brera Holdings PLC
 
 Thesis: fraud, analyst: fugazi-research, sector: sport.

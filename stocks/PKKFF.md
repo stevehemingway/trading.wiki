@@ -3,8 +3,10 @@ tags:
 - focus/security
 - high-tech
 - potential/short
-- None
+- none
 ---
+
+
 
 
 # Tenet Fintech Group
