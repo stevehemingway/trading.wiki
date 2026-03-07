@@ -3,11 +3,14 @@ thesis: thesis
 analyst: wolfpack-research
 sector: sector
 tags:
-  - potential/short
-  - analyst/wolfpack-research
-  - sector/sector
-  - thesis/thesis
+- focus/security
+- potential/short
+- analyst/wolfpack-research
+- sector/sector
+- thesis/thesis
 ---
+
+
 # company name (stocks/INOD), company name
 
 Thesis: thesis, analyst: wolfpack-research, sector: sector.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://wolfpackresearch.com/research/inod/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

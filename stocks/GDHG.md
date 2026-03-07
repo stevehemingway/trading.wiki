@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: Hindenberg
+analyst: hindenburg-research
 sector: leisure
 tags:
-  - potential/short
-  - analyst/Hindenberg
-  - sector/leisure
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/leisure
+- thesis/fraud
 ---
+
+
 # Golden Heaven Group Holdings (stocks/GDHG), Golden Heaven Group Holdings
 
 Thesis: fraud, analyst: Hindenberg, sector: leisure.
@@ -20,3 +23,6 @@ another classic "China Hustle"
 
 [More ...](https://x.com/HindenburgRes/status/1724156604583415978?s=20)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,13 +1,16 @@
 ---
 thesis: macro
-analyst: analyst
+analyst: me
 sector: ETF
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/ETF
-  - thesis/macro
+- focus/security
+- potential/long
+- analyst/me
+- sector/ETF
+- thesis/macro
 ---
+
+
 # iShares China Large-Cap ETF (stocks/FXI), iShares China Large-Cap ETF
 
 Thesis: macro, analyst: analyst, sector: ETF.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 Think about FXI (China ETF). Up a lot this year, set to continue?
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

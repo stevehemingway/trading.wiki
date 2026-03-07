@@ -1,8 +1,11 @@
 ---
 tags:
-  - thesis/hype
-  - potential/short
+- focus/security
+- thesis/hype
+- potential/short
 ---
+
+
 # Palantir
 
 [Bear Cave](https://thebearcave.substack.com/p/problems-at-palantir-technologies).
@@ -14,3 +17,6 @@ tags:
 
 Palantir is picking up a lot of business from governments that are terminally hopeless at IT development, so I am not sure this is safe to short.
 I think that the political alignment of Thiel might compromise the ability of Palantir to get contracts with mainstream governments.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

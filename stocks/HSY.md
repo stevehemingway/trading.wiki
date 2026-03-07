@@ -3,11 +3,14 @@ thesis: legal threat
 analyst: grizzly-research
 sector: food
 tags:
-  - potential/short
-  - analyst/grizzly-research
-  - sector/food
-  - thesis/legal-threat
+- focus/security
+- potential/short
+- analyst/grizzly-research
+- sector/food
+- thesis/legal-threat
 ---
+
+
 # Hershey (stocks/HSY), Hershey
 
 Thesis: legal threat, analyst: grizzly-research, sector: food.
@@ -20,3 +23,6 @@ High Levels of Banned PFAS Detected in Hershey’s (NYSE: HSY) Packaging. Indepe
 
 [More ...](https://grizzlyreports.com/hsy)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

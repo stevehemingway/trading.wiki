@@ -1,13 +1,16 @@
 ---
 thesis: thesis
-analyst: analyst
+analyst: me
 sector: sector
 tags:
-  - potential/short
-  - analyst/analyst
-  - sector/sector
-  - thesis/thesis
+- focus/security
+- potential/short
+- analyst/me
+- sector/sector
+- thesis/thesis
 ---
+
+
 # company_name (stocks/ATX), company_name
 
 Thesis: thesis, analyst: analyst, sector: sector.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

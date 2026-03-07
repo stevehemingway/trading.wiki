@@ -3,11 +3,14 @@ thesis: economics
 analyst: bleeker-street
 sector: mining
 tags:
-  - potential/short
-  - analyst/bleeker-street-research
-  - sector/mining
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/bleeker-street-research
+- sector/mining
+- thesis/economics
 ---
+
+
 # Lithium Americas Corp (stocks/LAC), Lithium Americas Corp
 
 Thesis: economics, analyst: bleeker-street, sector: mining.
@@ -20,3 +23,6 @@ Bleecker Street Research published on Lithium Americas Corp (NYSE: LAC — $634 
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

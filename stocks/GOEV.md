@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: dorsey
+analyst: edwin-dorsey
 sector: EV
 tags:
-  - potential/short
-  - analyst/dorsey
-  - sector/EV
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/EV
+- thesis/fraud
 ---
+
+
 # Canoo (stocks/GOEV), Canoo
 
 Thesis: fraud, analyst: dorsey, sector: EV.
@@ -20,3 +23,6 @@ CFO will no longer serve after seven months
 
 [More ...]()
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

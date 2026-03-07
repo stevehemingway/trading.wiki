@@ -1,9 +1,12 @@
 ---
 tags:
-  - thesis/thesis
-  - analyst/analyst
-  - sector/shipping
+- focus/security
+- thesis/thesis
+- analyst/me
+- sector/shipping
 ---
+
+
 
 # company name (BDRY)
 
@@ -14,3 +17,6 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

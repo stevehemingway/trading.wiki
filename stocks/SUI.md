@@ -3,11 +3,14 @@ thesis: fraud
 analyst: blue-orca
 sector: RV and mobile home sites
 tags:
-  - potential/short
-  - analyst/blue-orca
-  - sector/RV-and-mobile-home-sites
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/blue-orca
+- sector/RV-and-mobile-home-sites
+- thesis/fraud
 ---
+
+
 # Sun Communities Inc. (stocks/SUI), Sun Communities Inc.
 
 Thesis: fraud, analyst: blue-orca, sector: RV and mobile home sites.
@@ -20,3 +23,6 @@ Our diligence reveals that SUI’s CEO received an undisclosed $4 million loan f
 
 [More ...](https://mailchi.mp/f342f1ff18bb/blue-orca-is-short-sy-nasdaq-5202764)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

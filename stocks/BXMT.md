@@ -3,11 +3,14 @@ thesis: fraud
 analyst: muddy-waters-capital
 sector: mortgage reit
 tags:
-  - potential/short
-  - analyst/muddy-waters-capital
-  - sector/mortgage-reit
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/muddy-waters-capital
+- sector/mortgage-reit
+- thesis/fraud
 ---
+
+
 # Blackstone Mortgage Trust Inc. (stocks/BXMT), Blackstone Mortgage Trust Inc.
 
 Thesis: fraud, analyst: muddy-waters-capital, sector: mortgage reit.
@@ -28,3 +31,6 @@ Old Time REITster published a follow-up article on Blackstone Mortgage Trust�
 Note that Ariel Cohen has strongly rebutted the short sellers in his tweets (https://twitter.com/arielcohenteam). Maybe dangerous to short still.
 2026-01-30 USD 19.25
 2026-01-30 USD 19.25
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

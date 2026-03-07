@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/short
-  - analyst/fiat-lux-partners
-  - analyst/glasshouse-research
+- focus/security
+- potential/short
+- analyst/fiat-lux-partners
+- analyst/glasshouse-research
 ---
+
+
 # Catalent Inc.
 
 Something dubious about this: short seller vs anonymous rebuttal group.
@@ -16,3 +19,6 @@ Fiat Lux Partners, an anonymous group that “calls out weak short activism,”�
 >
 2024-12-18 USD 63.48
 2024-12-18 USD 63.48
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

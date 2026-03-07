@@ -1,13 +1,16 @@
 ---
 thesis: commodity
-analyst: analyst
+analyst: me
 sector: commodity
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/commodity
-  - thesis/commodity
+- focus/theme
+- potential/long
+- analyst/me
+- sector/commodity
+- thesis/commodity
 ---
+
+
 # Natural Gas (stocks/NAT-GAS), Natural Gas
 
 Thesis: commodity, analyst: analyst, sector: commodity.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 nat gas!
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,13 +1,16 @@
 ---
 thesis: fraud
 analyst: edwin-dorsey
-sector: 
+sector: null
 tags:
-  - potential/short
-  - analyst/edwin-dorsey
-  - sector/electronics
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/electronics
+- thesis/fraud
 ---
+
+
 # POET Technologies
 
 electronics (stocks/POET), electronics
@@ -23,3 +26,6 @@ POET Technologies
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-poet-technologies-poet?r=nmbt&utm_campaign=post&utm_medium=email)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

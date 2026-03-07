@@ -3,11 +3,14 @@ thesis: asymmetric
 analyst: guasty-winds
 sector: oilfield-services
 tags:
-  - potential/long
-  - analyst/guasty-winds
-  - sector/oilfield-services
-  - thesis/asymmetric
+- focus/security
+- potential/long
+- analyst/guasty-winds
+- sector/oilfield-services
+- thesis/asymmetric
 ---
+
+
 # ProPetro Holding Corp (stocks/PUMP-US), ProPetro Holding Corp
 
 Thesis: asymmetric, analyst: guasty-winds, sector: oilfield-services.
@@ -49,3 +52,6 @@ Net cash balance sheet + 15% FCF yield from legacy business at trough conditions
 Additional data center contract(s) expected in 2026.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

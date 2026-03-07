@@ -1,13 +1,16 @@
 ---
 thesis: economics
-analyst: bristlemoon
+analyst: bristlemoon-capital
 sector: IT
 tags:
-  - potential/long
-  - analyst/bristlemoon
-  - sector/IT
-  - thesis/economics
+- focus/security
+- potential/long
+- analyst/bristlemoon-capital
+- sector/IT
+- thesis/economics
 ---
+
+
 # Unity Software (stocks/U), Unity Software
 
 Thesis: economics, analyst: bristlemoon, sector: IT.
@@ -20,3 +23,6 @@ Unity Software is a company that we have followed on and off since its IPO in Se
 
 [More ...](https://www.bristlemoonresearch.com/p/unity-software-u-applovin-at-home)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

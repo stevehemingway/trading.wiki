@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: Hindenberg-research
+analyst: hindenburg-research
 sector: REIT
 tags:
-  - potential/short
-  - analyst/Hindenberg-research
-  - sector/REIT
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/REIT
+- thesis/fraud
 ---
+
+
 # Equinix (stocks/EQIX), Equinix
 
 Thesis: fraud, analyst: Hindenberg-research, sector: REIT.
@@ -22,3 +25,6 @@ Our investigation, which included a review of financial and litigation records a
 
 [More ...](https://hindenburgresearch.com/equinix/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

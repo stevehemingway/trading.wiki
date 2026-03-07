@@ -1,13 +1,16 @@
 ---
 thesis: materials
-analyst: analyst
+analyst: me
 sector: materials
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/materials
-  - thesis/materials
+- focus/security
+- potential/long
+- analyst/me
+- sector/materials
+- thesis/materials
 ---
+
+
 # Solstice Advanced Materials (stocks/SOLS), Solstice Advanced Materials
 
 Thesis: materials, analyst: analyst, sector: materials.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 $SOLS -- Solstice Advanced Materials. Unique UF6 processing plant in the US. Honeywell spinoff.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

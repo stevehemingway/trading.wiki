@@ -3,11 +3,14 @@ thesis: economics
 analyst: me
 sector: retail
 tags:
-  - potential/short
-  - analyst/me
-  - sector/retail
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/me
+- sector/retail
+- thesis/economics
 ---
+
+
 # Lululemon Athletica (stocks/LULU), Lululemon Athletica
 
 Thesis: economics, analyst: me, sector: retail.
@@ -36,3 +39,6 @@ really designed to be worn by chunkier girls?
 Of course, the stock might get to the point when Amazon, or Walmart, decides they want to own it, 
 in which case shorting it will turn out to be a mistake.
 And, as we all know, shorting anything in a weak market is usually a mistake.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

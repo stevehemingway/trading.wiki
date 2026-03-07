@@ -3,11 +3,14 @@ thesis: declining revenue
 analyst: bristle moon capital
 sector: sector
 tags:
-  - potential/short
-  - analyst/bristle moon capital
-  - sector/sector
-  - thesis/declining-revenue
+- focus/security
+- potential/short
+- analyst/bristle moon capital
+- sector/sector
+- thesis/declining-revenue
 ---
+
+
 # company name (stocks/MTCH), company name
 
 Thesis: declining revenue, analyst: bristle moon capital, sector: sector.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

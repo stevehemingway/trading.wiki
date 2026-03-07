@@ -1,6 +1,9 @@
 ---
-tags: potential/short
+tags:
+- focus/security
 ---
+
+
 # Iron Mountain Inc
 
 Bear case:
@@ -21,3 +24,6 @@ Bull case:
 - cost of interest seems modest ($425 mm pa on $13.5 mmm of total liabilities).
 
 I can see why people like this stock, and I understand that it's doing some work to extend its market leading paper archiving into the digital world, but a company with expertise in collecting boxes of papers and storing them in warehouses is not likely to be that good at creating world-beating software (just to show my biases).
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

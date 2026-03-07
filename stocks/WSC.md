@@ -3,10 +3,13 @@ thesis: fraud
 analyst: df-research
 sector: b-to-b
 tags:
-  - analyst/df-research
-  - sector/b-to-b
-  - thesis/fraud
+- focus/security
+- analyst/df-research
+- sector/b-to-b
+- thesis/fraud
 ---
+
+
 # Willscot Inc. (stocks/WSC), Willscot Inc.
 
 Thesis: fraud, analyst: df-research, sector: b-to-b.
@@ -40,3 +43,6 @@ ABL lenders extended the due date 3 years to 2030 from 2027. Had the due date re
 Conclusion: The old "growth company" with "optional CapEx" narrative is dead. Financial erosion will continue, and equity value is increasingly at risk.
 
 #short
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

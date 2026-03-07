@@ -3,11 +3,14 @@ thesis: economics
 analyst: jehoshaphat-reesarch
 sector: medical technology
 tags:
-  - potential/short
-  - analyst/jehoshaphat-reesarch
-  - sector/medical-technology
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/jehoshaphat-reesarch
+- sector/medical-technology
+- thesis/economics
 ---
+
+
 # Enovis (stocks/ENOV), Enovis
 
 Thesis: economics, analyst: jehoshaphat-reesarch, sector: medical technology.
@@ -32,3 +35,6 @@ concerted effort for many years to inflate its organic revenue growth and profit
 aggressive M&A was the primary vector for most of this puffery. But a huge deal has loaded ENOV with
 massive debt,i and its long, fun decade of hyperactive M&A has ended. If this story were a movie, we’d call it
 Last of the Acquisitions, and we’d have seen it many times.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

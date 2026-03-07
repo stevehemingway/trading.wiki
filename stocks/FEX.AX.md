@@ -3,11 +3,15 @@ thesis: undervalued port assets
 analyst: macro-ops
 sector: mining and logistics
 tags:
-  - potential/long
-  - analyst/macro-ops
-  - sector/mining-and-logistics
-  - thesis/undervalued-port-assets
+- focus/security
+- potential/long
+- analyst/macro-ops
+- sector/mining-and-logistics
+- thesis/undervalued-port-assets
+- market/australia
 ---
+
+
 # Fenix Resources (stocks/FEX.AX), Fenix Resources
 
 Thesis: undervalued port assets, analyst: macro-ops, sector: mining and logistics.
@@ -240,3 +244,6 @@ latest change: 2026-02-28
 > We get this entire transformation for <$0. We currently have a starter position for 5% notional and will add on pullbacks. 
 > 
 > I’d love feedback on this idea … tell me where I’m wrong and what I’m missing.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

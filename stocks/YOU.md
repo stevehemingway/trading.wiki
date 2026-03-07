@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: spruce-point
+analyst: spruce-point-capital
 sector: support services
 tags:
-  - potential/short
-  - analyst/spruce-point
-  - sector/support-services
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/support-services
+- thesis/fraud
 ---
+
+
 # Clear Secure, Inc. (stocks/YOU), Clear Secure, Inc.
 
 Thesis: fraud, analyst: spruce-point, sector: support services.
@@ -25,3 +28,6 @@ Believes That CLEAR’s Valuation Is Miscalculated and Its Shares Trade at an Ir
 
 [More ...](https://www.sprucepointcap.com/research/clear-secure-inc)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

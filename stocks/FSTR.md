@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/long
-  - thesis/undervalued
-  - analyst/vince-martin
+- focus/security
+- potential/long
+- thesis/undervalued
+- analyst/vince-martin
 ---
+
+
 # L B Foster Co.
 ## 📍 TLDR:
 
@@ -14,3 +17,6 @@ tags:
 -   Valuation in fact is quite reasonable, while federal government spending suggests a tailwind in 2023 and beyond.
     
 -   Mid-term targets suggest enormous upside, though they don’t need to be hit for shareholders to win.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

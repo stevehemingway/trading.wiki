@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/short
-  - thesis/fraud
-  - analyst/bonitas-research
+- focus/security
+- potential/short
+- thesis/fraud
+- analyst/bonitas-research
 ---
+
+
 # FREYR Battery
 
 2022-12-09: 
@@ -15,3 +18,6 @@ Bonitas Research [published](https://twitter.com/BonitasResearch/status/16012161
 # 2023-04-17 Mon 11:53 AM
 
 Still probably a fraud, basically stock went right up after the report, but has come back down again.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

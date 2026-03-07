@@ -1,8 +1,12 @@
 ---
 tags:
-  - potential/long
-  - market-depth/shallow
+- focus/security
+- potential/long
+- market-depth/shallow
+- market/canada
 ---
+
+
 # Amerigo Resources (Toronto Listed) 
 ## Also trades as ARREF in the US
 ![candle chart](arg.to.png)
@@ -13,3 +17,6 @@ Similar stocks:  [[AN.V]] [[ARG.TO]], [[CNC.V]], [[DME.V]], [[ETG.TO]], [[GZZ.V]
 Only $TECK is liquid and researched.
 
 Amerigo Resources Ltd., through its subsidiary, Minera Valle Central S.A., produces and sells copper and molybdenum concentrates from Codelco's El Teniente underground mine in Chile. The company was formerly known as Golden Temple Mining Corp. and changed its name to Amerigo Resources Ltd. in March 2002. Amerigo Resources Ltd. was incorporated in 1984 and is headquartered in Vancouver, Canada.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

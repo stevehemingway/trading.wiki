@@ -1,13 +1,16 @@
 ---
 thesis: market
-analyst: dorsey
+analyst: edwin-dorsey
 sector: retail
 tags:
-  - potential/short
-  - analyst/dorsey
-  - sector/retail
-  - thesis/market
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/retail
+- thesis/market
 ---
+
+
 # Signet Jewellers (stocks/SIG), Signet Jewellers
 
 Thesis: market, analyst: dorsey, sector: retail.
@@ -20,3 +23,6 @@ Signet Jewelers (NYSE: SIG — $2.56 billion) is the world’s largest retailer 
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-signet-jewelers-sig?r=nmbt&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

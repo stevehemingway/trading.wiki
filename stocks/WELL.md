@@ -1,10 +1,13 @@
 ---
 tags:
-  - analyst/hindenberg-research
-  - thesis/fraud
-  - sector/reit
-  - potential/short
+- focus/security
+- analyst/hindenburg-research
+- thesis/fraud
+- sector/reit
+- potential/short
 ---
+
+
 # Welltower: Exposing The Shell Game
 ## (NYSE:WELL)
 Welltower Inc. (NYSE:WELL) is a healthcare REIT with a $32.1 billion market cap that is the largest owner of senior housing facilities in the U.S., with investments in 1,568 properties.
@@ -61,3 +64,6 @@ Copyright © 2022 *Hindenburg Research, All rights reserved.
 
 Want to change how you receive these emails?
 You can update your preferences or unsubscribe from this list.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

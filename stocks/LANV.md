@@ -3,11 +3,14 @@ thesis: resignation
 analyst: edwin-dorsey
 sector: unknown
 tags:
-  - potential/short
-  - analyst/edwin-dorsey
-  - sector/unknown
-  - thesis/resignation
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/unknown
+- thesis/resignation
 ---
+
+
 # Lanvin Group (stocks/LANV), Lanvin Group
 
 Thesis: resignation, analyst: edwin-dorsey, sector: unknown.
@@ -20,3 +23,6 @@ CEO of Lanvin Group Holdings (NYSE: LANV — $392 million) “decided to step d
 
 [More ...](bear-cave-199)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

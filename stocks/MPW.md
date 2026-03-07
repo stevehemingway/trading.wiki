@@ -3,11 +3,14 @@ thesis: fraud
 analyst: viceroy-research
 sector: REIT
 tags:
-  - potential/short
-  - analyst/viceroy-research
-  - sector/REIT
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/viceroy-research
+- sector/REIT
+- thesis/fraud
 ---
+
+
 # Medical Properties Trust (stocks/MPW), Medical Properties Trust
 
 Thesis: fraud, analyst: viceroy-research, sector: REIT.
@@ -60,3 +63,6 @@ Viceroy Research published an update on Medical Properties Trust (NYSE: MPW — 
 New research, April 2024: https://viceroyresearch.org/2024/04/02/mpw-cerberus-letter-to-congress/.
 
 Further research, 15 Oct 2024, https://viceroyresearch.org/2024/10/15/mpw-tacit-admission-of-securities-fraud/.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

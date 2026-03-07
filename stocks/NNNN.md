@@ -3,11 +3,14 @@ thesis: fraud
 analyst: hithawk-research
 sector: medicine
 tags:
-  - potential/short
-  - analyst/hithawk-research
-  - sector/medicine
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hithawk-research
+- sector/medicine
+- thesis/fraud
 ---
+
+
 # Anbio (stocks/NNNN), Anbio
 
 Thesis: fraud, analyst: hithawk-research, sector: medicine.
@@ -29,3 +32,6 @@ Investor Takeaways
 Anbio lacks real business substance—no facilities, no supply chain, and likely fabricated products.
 Insider-controlled structure and suspicious investors suggest the IPO enriched a small circle at public expense.
 Extreme price volatility is engineered, not market-driven, making the stock highly dangerous for retail investors.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

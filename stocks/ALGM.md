@@ -1,10 +1,12 @@
 ---
 tags:
-  - thesis/fraud
-  - potential/short
-  - analyst/edwin-dorsey
-
+- focus/security
+- thesis/fraud
+- potential/short
+- analyst/edwin-dorsey
 ---
+
+
 # Allegro MicroSystems
 
 https://thebearcave.substack.com/p/problems-at-allegro-microsystems?publication_id=26828&post_id=122209303&isFreemail=true
@@ -15,3 +17,6 @@ For a sense of the peculiarities surrounding Allegro MicroSystems, investors can
 2026-01-30 USD 36.91
 2026-01-30 USD 36.91
 2026-01-30 USD 36.91
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

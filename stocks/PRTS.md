@@ -3,11 +3,14 @@ thesis: turnaround
 analyst: elmer-spud
 sector: retail
 tags:
-  - potential/long
-  - analyst/elmer-spud
-  - sector/retail
-  - thesis/turnaround
+- focus/security
+- potential/long
+- analyst/elmer-spud
+- sector/retail
+- thesis/turnaround
 ---
+
+
 # Car Parts (stocks/PRTS), Car Parts
 
 Thesis: turnaround, analyst: elmer-spud, sector: retail.
@@ -89,3 +92,6 @@ RESTACK
 © 2025 Elmer Spud
 548 Market Street PMB 72296, San Francisco, CA 94104
 Unsubscribe
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

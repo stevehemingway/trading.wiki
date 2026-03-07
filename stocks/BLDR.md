@@ -1,7 +1,9 @@
 ---
-# Builders Firstsource Inc
-tags: potential/long
+tags:
+- focus/security
 ---
+
+
 tags: [potential/long]
 ---
 
@@ -10,3 +12,6 @@ tags: [potential/long]
 Return on equity 43%, P/E around 5 or 6 (going forward).
 
 A favourite of Kuppy's (which is not always a good sign).
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

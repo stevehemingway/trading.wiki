@@ -3,11 +3,14 @@ thesis: competition
 analyst: black-mamba-research
 sector: pharma
 tags:
-  - potential/short
-  - analyst/black-mamba-research
-  - sector/pharma
-  - thesis/competition
+- focus/security
+- potential/short
+- analyst/black-mamba-research
+- sector/pharma
+- thesis/competition
 ---
+
+
 # Amphastar Pharma (stocks/AMPH), Amphastar Pharma
 
 Thesis: competition, analyst: black-mamba-research, sector: pharma.
@@ -22,3 +25,6 @@ New activist Black Mamba Research published on Amphastar Pharmaceuticals (NASDAQ
 latest change: 2026-02-28
 2026-01-30 USD 26.49
 2026-01-30 USD 26.49
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

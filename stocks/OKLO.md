@@ -3,11 +3,14 @@ thesis: regulator-approval
 analyst: kerrisdale-capital
 sector: energy
 tags:
-  - potential/short
-  - analyst/kerrisdale-capital
-  - sector/energy
-  - thesis/regulator-approval
+- focus/security
+- potential/short
+- analyst/kerrisdale-capital
+- sector/energy
+- thesis/regulator-approval
 ---
+
+
 # Oklo Inc (stocks/OKLO), Oklo Inc
 
 Thesis: regulator-approval, analyst: kerrisdale-capital, sector: energy.
@@ -20,3 +23,6 @@ Kerrisdale Capital published on Oklo (NYSE: OKLO — $3.08 billion), a nuclear e
 
 [More ...](kerrisdale-capital)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

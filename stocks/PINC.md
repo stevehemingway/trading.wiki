@@ -1,13 +1,16 @@
 ---
 thesis: thesis
-analyst: Jehoshaphat
+analyst: jehoshaphat
 sector: healthcare-purchasing
 tags:
-  - potential/short
-  - analyst/Jehoshaphat
-  - sector/healthcare-purchasing
-  - thesis/thesis
+- focus/security
+- potential/short
+- analyst/jehoshaphat
+- sector/healthcare-purchasing
+- thesis/thesis
 ---
+
+
 # Premier Inc (stocks/PINC), Premier Inc
 
 Thesis: thesis, analyst: Jehoshaphat, sector: healthcare-purchasing.
@@ -20,3 +23,6 @@ Jehoshaphat Research published on Premier Inc (NASDAQ: PINC — $2.01 billion), 
 
 [More ...](https://jehoshaphatresearch.com/wp-content/uploads/2025/01/PINC-Research-Opinion-by-Jehoshaphat-Research-Jan-2025.pdf?)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

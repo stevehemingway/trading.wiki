@@ -1,8 +1,12 @@
 ---
 tags:
-  - thesis/buybacks
-  - potential/long
+- focus/security
+- thesis/buybacks
+- potential/long
+- market/germany
 ---
+
+
 # Commerzbank
 
 Basically, it's cheap!
@@ -15,3 +19,6 @@ Basically, it's cheap!
 - Price/Sales (ttm)	1.24
 - Price/Book (mrq)	0.41
 -
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

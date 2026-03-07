@@ -1,10 +1,14 @@
 ---
 tags:
-  - thesis/undervalued
-  - thesis/macro
-  - analyst/som-macro-strategies
-  - potential/long
+- focus/security
+- thesis/undervalued
+- thesis/macro
+- analyst/som-macro-strategies
+- potential/long
+- market/italy
 ---
+
+
 # Intesa Sanpaolo SpA
 
 This is an Italian bank. 
@@ -28,3 +32,6 @@ lies in Brussels, and the elite in the rich members will not let the project fai
 even if it means stitching up their own voters and taxpayers.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

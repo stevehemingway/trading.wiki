@@ -3,11 +3,14 @@ thesis: fraud
 analyst: morpheus-research
 sector: asset management
 tags:
-  - potential/short
-  - analyst/morpheus-research
-  - sector/asset-management
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/morpheus-research
+- sector/asset-management
+- thesis/fraud
 ---
+
+
 # Abacus Global Management (NASDAQ: ABL) (stocks/ABL), Abacus Global Management (NASDAQ: ABL)
 
 Thesis: fraud, analyst: morpheus-research, sector: asset management.
@@ -29,3 +32,6 @@ In response, Abacus said the Morpheus article was “a copy and paste of fiction
 
 2023-07-28 USD 6.12
 2023-07-28 USD 6.12
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: fraud
 analyst: hithawk
 sector: media
 tags:
-  - potential/short
-  - analyst/hithawk
-  - sector/media
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hithawk
+- sector/media
+- thesis/fraud
 ---
+
+
 # Trustpilot (stocks/TRST), Trustpilot
 
 Thesis: fraud, analyst: hithawk, sector: media.
@@ -39,3 +42,6 @@ The stock’s surge after an unaudited, incomplete H1/25 report is, in our view,
  
  
 We are Short Trustpilot plc ($TRST)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

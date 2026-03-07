@@ -3,11 +3,14 @@ thesis: badly run
 analyst: edwin dorsey
 sector: education
 tags:
-  - potential/short
-  - analyst/edwin dorsey
-  - sector/education
-  - thesis/badly-run
+- focus/security
+- potential/short
+- analyst/edwin dorsey
+- sector/education
+- thesis/badly-run
 ---
+
+
 # KinderCare Learning Companies (stocks/KLC), KinderCare Learning Companies
 
 Thesis: badly run, analyst: edwin dorsey, sector: education.
@@ -20,3 +23,6 @@ KinderCare Learning Companies (NYSE: KLC — $1.51 billion) operates ~1,500 dayc
 
 [More ...](https://thebearcave.substack.com/p/problems-at-kindercare-learning-companies)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

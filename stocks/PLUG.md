@@ -3,11 +3,14 @@ thesis: economics
 analyst: hunterbrook
 sector: green energy
 tags:
-  - potential/short
-  - analyst/hunterbrook
-  - sector/green-energy
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/hunterbrook
+- sector/green-energy
+- thesis/economics
 ---
+
+
 # Plug Power Inc (stocks/PLUG), Plug Power Inc
 
 Thesis: economics, analyst: hunterbrook, sector: green energy.
@@ -22,3 +25,6 @@ A Hunterbrook investigation finds potential major roadblocks to getting the loan
 
 [More ...](https://newsletter.hntrbrk.com/p/plug-power-failure-part-i-critical?r=nmbt&utm_campaign=post&utm_medium=web)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: fraud
 analyst: glasshouse-research
 sector: construction
 tags:
-  - potential/short
-  - analyst/glasshouse-research
-  - sector/construction
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/glasshouse-research
+- sector/construction
+- thesis/fraud
 ---
+
+
 # Granite Construction (stocks/GVA), Granite Construction
 
 Thesis: fraud, analyst: glasshouse-research, sector: construction.
@@ -26,3 +29,6 @@ recent statements.
 
 [More ...](https://www.glasshouseresearch.com/uploads/8/9/6/9/89690703/gva_final.pdf)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

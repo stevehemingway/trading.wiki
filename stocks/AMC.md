@@ -1,13 +1,16 @@
 ---
 thesis: everything
-analyst: dorsey
+analyst: edwin-dorsey
 sector: cinemas
 tags:
-  - potential/short
-  - analyst/dorsey
-  - sector/cinemas
-  - thesis/everything
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/cinemas
+- thesis/everything
 ---
+
+
 # AMC Entertainment (stocks/AMC), AMC Entertainment
 
 Thesis: everything, analyst: dorsey, sector: cinemas.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 
 2026-01-30 USD 1.39
 2026-01-30 USD 1.39
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,13 +1,16 @@
 ---
 thesis: monopoly
-analyst: bristlemoon
+analyst: bristlemoon-capital
 sector: chips
 tags:
-  - potential/long
-  - analyst/bristlemoon
-  - sector/chips
-  - thesis/monopoly
+- focus/security
+- potential/long
+- analyst/bristlemoon-capital
+- sector/chips
+- thesis/monopoly
 ---
+
+
 # synopsys (stocks/SNPS), synopsys
 
 Thesis: monopoly, analyst: bristlemoon, sector: chips.
@@ -41,3 +44,6 @@ July, plus ongoing challenges at Intel’s foundry business which Synopsys suppo
 (Intel is a common source of headaches for its suppliers…)
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

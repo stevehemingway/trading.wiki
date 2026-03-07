@@ -1,9 +1,13 @@
 ---
 tags:
-  - sector/oil
-  - potential/long
-  - comment/high-risk
+- focus/security
+- sector/oil
+- potential/long
+- comment/high-risk
+- market/canada
 ---
+
+
 # Tamarack Valley Energy
 
 [Michael Blair writes about a long shot.](https://seekingalpha.com/article/4548717-tamarack-valley-stock-big-gamble-may-pay-off-handsomely?mailingid=29480029&messageid=2850&serial=29480029.548&utm_campaign=rta-author-article&utm_medium=email&utm_source=seeking_alpha&utm_term=29480029.548)
@@ -12,3 +16,6 @@ If oil holds up at $75/barrel, the acquisition works and in 2025 the company bec
 It'd be interesting to know what happens if oil goes down to $40. If one is bullish on oil, the stock looks a bargain.
 
 2023-4-17: seems to be moribund now
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

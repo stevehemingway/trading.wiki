@@ -1,9 +1,12 @@
 ---
 tags:
-  - thesis/wars
-  - sector/defence
-  - potential/long
+- focus/security
+- thesis/wars
+- sector/defence
+- potential/long
 ---
+
+
 # Lockheed Martin
 This is a cashflow monster. It is a bit expensive tho.
 
@@ -21,3 +24,6 @@ This is a cashflow monster. It is a bit expensive tho.
 | 50 day moving average    | 479.59    |
 | Analyst target price     | 482.18    |
 | Beta                     | 0.746     |
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

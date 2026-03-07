@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/short
-  - analyst/kerrisdale-capital
-  - analyst/overlooked-alpha
+- focus/security
+- potential/short
+- analyst/kerrisdale-capital
+- analyst/overlooked-alpha
 ---
+
+
 # AST SpaceMobile
 The following is copied from Vince Martin (@overlookedalpha) dated 27 Oct 2022.
 ## Short AST SpaceMobile
@@ -54,3 +57,6 @@ It’s been nerve-wracking in recent years to bet against these kinds of stocks 
 
 But there are some potential opportunities in call spreads, and this is a stock that can give way in a hurry. This was a great short idea from Kerrisdale at $10, and it still looks like a good idea above $6.
 2026-01-30 USD 111.21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

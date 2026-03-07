@@ -1,13 +1,16 @@
 ---
 thesis: politics
-analyst: dorsey
+analyst: edwin-dorsey
 sector: manufacturing
 tags:
-  - potential/short
-  - analyst/dorsey
-  - sector/manufacturing
-  - thesis/politics
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/manufacturing
+- thesis/politics
 ---
+
+
 # TransDigm (stocks/TDG), TransDigm
 
 Thesis: politics, analyst: dorsey, sector: manufacturing.
@@ -20,3 +23,6 @@ TransDigm (NYSE: TDG — $72.7 billion) describes itself as “a leading global 
 
 [More ...](https://thebearcave.substack.com/p/problems-at-transdigm-tdg)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

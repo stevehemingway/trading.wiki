@@ -3,11 +3,14 @@ thesis: arbitrage
 analyst: kerrisdale-capital
 sector: crypto
 tags:
-  - potential/short
-  - analyst/kerrisdale-capital
-  - sector/crypto
-  - thesis/arbitrage
+- focus/security
+- potential/short
+- analyst/kerrisdale-capital
+- sector/crypto
+- thesis/arbitrage
 ---
+
+
 # MicroStrategy (stocks/MSTR), MicroStrategy
 
 Thesis: arbitrage, analyst: kerrisdale-capital, sector: crypto.
@@ -28,3 +31,6 @@ Kerrisdale Capital published on MicroStrategy (NASDAQ: MSTR — $28.9 billion), 
 Kerrisdale suggested the pair trade could offer a ~50% return if MicroStrategy reverts to its historical average Bitcoin premium.
 
 The Diff wrote a piece about $MSTR which explains the nature of the beast and gives a few sensible warnings about how, although the stock is hugely overpriced, it could get hugely more overpriced before it settles down to its natural level.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

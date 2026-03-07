@@ -1,8 +1,12 @@
 ---
 tags:
-  - analyst/mare-research
-  - potential/long
+- focus/security
+- analyst/mare-research
+- potential/long
+- market/netherlands
 ---
+
+
 # Exor N.V.
 
 From Mare Evidence:
@@ -25,3 +29,6 @@ Here at the Lab, we are particularly delighted with our analysis on Exor ([OTCPK
 > Exor is still worth 40% less than the sum of its jewels and we believe that this discount is not justified, Exor portfolio is safer and more resilient than in the past. Speaking of numbers, the NAV discount is above Exor's historical average (25% versus 40%); however, we continue to apply a 20% discount, reaffirming our target price at €96 per share.
 
 Source: [Supportive Track Record](https://seekingalpha.com/article/4559253-exor-supportive-track-record?source=content_type%3Areact%7Csection%3Amain_content%7Cbutton%3Abody_link "https://seekingalpha.com/article/4559253-exor-supportive-track-record")
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

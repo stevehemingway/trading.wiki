@@ -1,9 +1,12 @@
 ---
 tags:
-  - analyst/edwin-dorsey
-  - thesis/fraud
-  - potential/short
+- focus/security
+- analyst/edwin-dorsey
+- thesis/fraud
+- potential/short
 ---
+
+
 # Triplepoint Venture Growth
 
 > TriplePoint Venture Growth BDC (NYSE: TPVG — $421 million) describes itself as “a leading global financing provider devoted to serving venture capital-backed companies.” In reality, TriplePoint is encumbered by high fees, weak management, and a weaker loan book saddled by portfolio company bankruptcies and upside-down startups. The Bear Cave believes TriplePoint’s equity may be severely impaired, if it has any value at all.
@@ -13,3 +16,6 @@ tags:
 > TriplePoint charges investors 1.75% of the fund’s “average adjusted gross assets” and 20% of net investment income above an 8% hurdle rate.
 > 
 > The Bear Cave believes TriplePoint’s net asset value decline will accelerate in the coming quarters as TriplePoint may need to take significant write-downs in its loan book.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: insider action
 analyst: hunterbrook
 sector: wholesale food
 tags:
-  - potential/short
-  - analyst/hunterbrook
-  - sector/wholesale-food
-  - thesis/insider-action
+- focus/security
+- potential/short
+- analyst/hunterbrook
+- sector/wholesale-food
+- thesis/insider-action
 ---
+
+
 # Cal-Maine (stocks/CALM), Cal-Maine
 
 Thesis: insider action, analyst: hunterbrook, sector: wholesale food.
@@ -22,3 +25,6 @@ quote
 latest change: 2026-02-28
 
 2026-01-30 USD 83.53
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

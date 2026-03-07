@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/short
-  - thesis/fraud
-  - analyst/blue-orca-capital
+- focus/security
+- potential/short
+- thesis/fraud
+- analyst/blue-orca-capital
 ---
+
+
 # Miniso Group
 
 ### _**New Activist Reports**_
@@ -19,3 +22,6 @@ Blue Orca’s founder, Soren Aandahl, also did a [Zer0esTv interview](https://su
 2023-04-17 Mon 12:21 PM
 
 Stockprice has shot up recently, but has weakened in last week.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: cheap
 analyst: robert armstrong
 sector: drilling
 tags:
-  - potential/long
-  - analyst/robert armstrong
-  - sector/drilling
-  - thesis/cheap
+- focus/security
+- potential/long
+- analyst/robert armstrong
+- sector/drilling
+- thesis/cheap
 ---
+
+
 # Coterra Energy (stocks/CTRA), Coterra Energy
 
 Thesis: cheap, analyst: robert armstrong, sector: drilling.
@@ -23,3 +26,6 @@ latest change: 2026-02-28
 
 I came across this stock in an article by Robert Armstrong where he said that there
 really weren't any cheap stocks on sale any longer.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

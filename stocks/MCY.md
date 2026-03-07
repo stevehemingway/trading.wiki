@@ -3,11 +3,14 @@ thesis: risks
 analyst: wolfpack-research
 sector: insurance
 tags:
-  - potential/short
-  - analyst/wolfpack-research
-  - sector/insurance
-  - thesis/risks
+- focus/security
+- potential/short
+- analyst/wolfpack-research
+- sector/insurance
+- thesis/risks
 ---
+
+
 # Mercury General (stocks/MCY), Mercury General
 
 Thesis: risks, analyst: wolfpack-research, sector: insurance.
@@ -20,3 +23,6 @@ Wolfpack Research published on Mercury General (NYSE: MCY — $2.76 billion), a 
 
 [More ...](https://www.wolfpackresearch.com/items/california-wildfire-events-a-gamechanger-for-mercury-(mcy)-as-we-estimate-more-than-%242-billion-in-losses-using-zip-code-data)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

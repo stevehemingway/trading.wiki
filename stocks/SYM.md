@@ -3,12 +3,15 @@ thesis: thesis
 analyst: anonymous and hunterbrook
 sector: sector
 tags:
-  - potential/short
-  - analyst/anonymous
-  - hunterbrook
-  - sector/sector
-  - thesis/thesis
+- focus/security
+- potential/short
+- analyst/anonymous
+- hunterbrook
+- sector/sector
+- thesis/thesis
 ---
+
+
 # company_name (stocks/SYM), company_name
 
 Thesis: thesis, analyst: anonymous and hunterbrook, sector: sector.
@@ -26,3 +29,6 @@ latest change: 2026-02-28
 #
 #
 <https://newsletter.hntrbrk.com/p/breaking-symbotic-delayed-10-k-reveals?r=nmbt&utm_campaign=post&utm_medium=web>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/long
-  - thesis/oil
-  - thesis/undervalued
+- focus/security
+- potential/long
+- thesis/oil
+- thesis/undervalued
 ---
+
+
 # Whitecap
 
 https://wtirealist.substack.com/p/what-is-whitecap?utm_source=substack&utm_medium=email
@@ -15,3 +18,6 @@ Supposedly, great potential, but not a short-term bet.
 
 Basically, no clear momentum. Going up now,but not compelling.
 Analysts are surprisingly upbeat, with a good cluster of 'Buy' and 'Strong Buy' ratings.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

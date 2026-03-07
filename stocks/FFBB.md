@@ -3,11 +3,14 @@ thesis: thesis
 analyst: rogue-funds
 sector: banking
 tags:
-  - potential/long
-  - analyst/rogue-funds
-  - sector/banking
-  - thesis/thesis
+- focus/security
+- potential/long
+- analyst/rogue-funds
+- sector/banking
+- thesis/thesis
 ---
+
+
 # FFB Bancorp (stocks/FFBB), FFB Bancorp
 
 Thesis: thesis, analyst: rogue-funds, sector: banking.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

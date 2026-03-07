@@ -2,10 +2,13 @@
 thesis: undervalued
 analyst: tudor-invest-holdings
 tags:
-  - potential/long
-  - analyst/tudor-invest-holdings
-  - thesis/undervalued
+- focus/security
+- potential/long
+- analyst/tudor-invest-holdings
+- thesis/undervalued
 ---
+
+
 # https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet (stocks/SFL), https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet
 
 Thesis: undervalued, analyst: tudor-invest-holdings, sector: .
@@ -152,3 +155,6 @@ We need to set some parameters and some assumptions. None of them are perfect bu
 Nevertheless, we have just seen above how long time it can take to absorb a large influx of tonnage capacity. It can take many years.
 
 [![SFL - stress test on revenues](https://static.seekingalpha.com/uploads/2023/1/25/1733851-16746643653833687.jpg)](https://static.seekingalpha.com/uploads/2023/1/25/1733851-16746643653833687_origin.jpg)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

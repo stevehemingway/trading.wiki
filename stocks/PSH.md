@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/long
-  - thesis/sad-ackerman
+- focus/security
+- potential/long
+- thesis/sad-ackerman
 ---
+
+
 # Pershing Square Holdings
 
 2022-09-12
@@ -14,3 +17,6 @@ It's based on a theory that it's about to list in the USA and implode its discou
 Obviously, this is fundamentally a bet that Bill Ackman is a better investor than you are. There is evidence of this, but it's hard to accept at face value.
 
 2023-4-17: this stock really hasn't done anything. The SPX has been held up by a small number of overpriced named.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

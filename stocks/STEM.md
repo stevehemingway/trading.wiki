@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/short
-  - analyst/blue-orca-capital
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/blue-orca-capital
+- thesis/fraud
 ---
+
+
 ![](https://gallery.mailchimp.com/4c863a1e0ae8bd65774e07cc9/images/88cd29b5-a0ba-4db4-8cc2-b7d7cb25c97a.png)
 
 **Blue Orca is Short Stem Inc. (NYSE: STEM)**  
@@ -22,3 +25,6 @@ STEM has very little cushion.  We calculate that without STEM massively stretch
    
 Rather than trade as a burgeoning software business at 3x revenues, we believe that the market will come to value STEM as a low-margin hardware reseller and systems integrator which is uninvestable on account of undisclosed customer financing, accounting red flags, and misleading claims regarding its software revenues.  Ultimately, we think that STEM’s only real talent lies in raising money from the capital markets and selling stock.
 https://mailchi.mp/8d8522466bfd/blue-orca-is-short-sy-nasdaq-389249?e=a4ca2830bd
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

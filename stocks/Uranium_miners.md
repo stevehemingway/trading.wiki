@@ -1,7 +1,9 @@
 ---
-
-tags: potential/long
+tags:
+- focus/theme
 ---
+
+
 - Boss Energy
 - Encore Energy
 - Paladin Energy
@@ -24,3 +26,6 @@ tags: potential/long
 - NexGen
 
 via @mineralstocks on Twitter.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

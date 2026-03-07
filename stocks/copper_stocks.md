@@ -1,7 +1,9 @@
 ---
-
-tags: potential/long
+tags:
+- focus/theme
 ---
+
+
 # highly leveraged copper stocks
 
 SURG.V
@@ -23,3 +25,6 @@ GSPR (very very small)
 TM (Trigon)
 AMC
 TORQ (Chile)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

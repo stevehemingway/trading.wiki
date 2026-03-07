@@ -1,9 +1,12 @@
 ---
 tags:
-  - thesis/value
-  - analyst/individual-trader
-  - potential/long
+- focus/security
+- thesis/value
+- analyst/individual-trader
+- potential/long
 ---
+
+
 # Spok Holdings
 
 ## **Intro**
@@ -21,3 +24,6 @@ Spok Technical Chart (Stockcharts.com)
 ## **Dividend Growth**
 
 Management raised the quarterly dividend from $0.13 cent to $0.31 cent in March of this year. Therefore the trailing 12-month dividend growth rate tops 113% which is a testament to management really considering how shares have been under pressure for quite some time now. Dividend growth is important as it protects purchasing power and it enables shareholders earn a percentage of the company's earnings.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

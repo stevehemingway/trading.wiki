@@ -1,13 +1,16 @@
 ---
 thesis: economics
-analyst: spruce-point
+analyst: spruce-point-capital
 sector: FMCG
 tags:
-  - potential/short
-  - analyst/spruce-point
-  - sector/FMCG
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/FMCG
+- thesis/economics
 ---
+
+
 # Monster Beverage Corp (stocks/MNST), Monster Beverage Corp
 
 Thesis: economics, analyst: spruce-point, sector: FMCG.
@@ -20,3 +23,6 @@ competition from Bud
 
 [More ...](https://www.sprucepointcap.com/research/monster-beverage-corp)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

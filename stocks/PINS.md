@@ -3,11 +3,14 @@ thesis: economics
 analyst: grizzly-research
 sector: cmt
 tags:
-  - potential/short
-  - analyst/grizzly-research
-  - sector/cmt
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/grizzly-research
+- sector/cmt
+- thesis/economics
 ---
+
+
 # Pinterest (stocks/PINS), Pinterest
 
 Thesis: economics, analyst: grizzly-research, sector: cmt.
@@ -24,3 +27,6 @@ Pinterest even pays for search traffic to window-dress key performance indicator
 
 [More ...](https://grizzlyreports.com/we-believe-pinterest-inc-nyse-pins-is-in-a-death-spiral-but-misleadingly-doctors-its-terrible-performance-statistics/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

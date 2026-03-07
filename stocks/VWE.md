@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/long
-  - analyst/vince-martin
-  - thesis/growth-potential
+- focus/security
+- potential/long
+- analyst/vince-martin
+- thesis/growth-potential
 ---
+
+
 # Vintage Wine Estates
 Vintage Wine Estates has accounting problems, plunging margins, and an ugly balance sheet. Fundamental analysis suggests the stock is a
 +screaming sell.
@@ -29,3 +32,6 @@ Introducing Vintage Wine Estates
 Update April 2024
 
 Basically gone to zero.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

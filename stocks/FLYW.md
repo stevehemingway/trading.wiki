@@ -2,10 +2,13 @@
 thesis: valuation
 analyst: edwin-dorsey
 tags:
-  - potential/long
-  - analyst/edwin-dorsey
-  - thesis/valuation
+- focus/security
+- potential/long
+- analyst/edwin-dorsey
+- thesis/valuation
 ---
+
+
 # Flywire (stocks/FLYW), Flywire
 
 Thesis: valuation, analyst: edwin-dorsey, sector: .
@@ -18,3 +21,6 @@ Flywire (NASDAQ: FLYW — $2.76 billion) describes itself as a “global payment
 
 [More ...](https://thebearcave.substack.com/p/problems-at-flywire-flyw)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

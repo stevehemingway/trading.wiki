@@ -1,13 +1,16 @@
 ---
 thesis: economics
-analyst: spruce-point
+analyst: spruce-point-capital
 sector: services
 tags:
-  - potential/short
-  - analyst/spruce-point
-  - sector/services
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/services
+- thesis/economics
 ---
+
+
 # Zillow Group (stocks/Z), Zillow Group
 
 Thesis: economics, analyst: spruce-point, sector: services.
@@ -34,3 +37,6 @@ Thesis: house prices will collapse, because of rising rates, volumes will dry up
 ## 2024-3-10
 
 Spruce Point Capital published on Zillow (NASDAQ: Z — $13.4 billion), a leading online real estate platform. Spruce Point claimed that “new growth initiatives will come with significant near-term and long-term headwinds” and that the company’s “core business model is under pressure from declining web traffic and growing industry litigation poised to disrupt the real estate commission structure.”
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

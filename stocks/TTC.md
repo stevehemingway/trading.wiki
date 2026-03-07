@@ -1,13 +1,16 @@
 ---
 thesis: economics
-analyst: Jehospaphat-research
+analyst: jehospaphat-research
 sector: consumer-discretionary
 tags:
-  - potential/short
-  - analyst/Jehospaphat-research
-  - sector/consumer-discretionary
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/jehospaphat-research
+- sector/consumer-discretionary
+- thesis/economics
 ---
+
+
 # The Toro Company (stocks/TTC), The Toro Company
 
 Thesis: economics, analyst: Jehospaphat-research, sector: consumer-discretionary.
@@ -20,3 +23,6 @@ Jehoshaphat Research published on The Toro Company (NYSE: TTC — $8.69 billion)
 
 [More ...](https://x.com/JehoshaphatRsch/status/1792914581666349413)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

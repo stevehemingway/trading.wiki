@@ -1,8 +1,14 @@
 ---
 tags:
-  - potential/long
-  - sector/drilling
+- focus/security
+- potential/long
+- sector/drilling
 ---
+
+
 # Valaris
 
 (Cf Transocean). Big drilling company. Geared to the price of oil.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

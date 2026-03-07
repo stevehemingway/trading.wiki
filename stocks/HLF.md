@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/short
-  - thesis/fraud
+- focus/security
+- potential/short
+- thesis/fraud
 ---
+
+
 # Herbalife Nutrition Ltd.
 
 [Seeking Alpha](https://seekingalpha.com/article/4567245-herbalife-bleeding-may-not-stop-some-time-come?source=emailshare) had a piece on this co.
@@ -45,3 +48,6 @@ Definitely a short candidate, but it has a habit of defying short sellers.
 | Accumulated Other Comprehensive Income     | -211800000.0  | -182200000.0 | -212500000.0 |
 | Total Stockholders' Equity                 | -1391500000.0 | -856100000.0 | -390000000.0 |
 | Total Liabilities And Stockholders' Equity | 2819800000.0  | 3076100000.0 | 2678600000.0 |
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

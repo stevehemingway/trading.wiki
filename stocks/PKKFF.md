@@ -1,9 +1,15 @@
 ---
 tags:
-  - high-tech
-  - potential/short
-  -
+- focus/security
+- high-tech
+- potential/short
+- None
 ---
+
+
 # Tenet Fintech Group
 
 Basically a penny stock: $0.26
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

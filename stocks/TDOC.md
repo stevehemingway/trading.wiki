@@ -1,7 +1,9 @@
 ---
-
-tags: potential/short
+tags:
+- focus/security
 ---
+
+
 We are short Teladoc Health, Inc. ("Teladoc" or the "Company") because evidence shows that even though patients on the BetterHelp platform pay for mental health therapy from licensed therapists, with meaningful frequency, patients unknowingly receive "therapy" from AI.  We think this is rotten and potentially harmful.  BetterHelp knows this is wrong, because it warns on its website that therapy by AI dehumanizes patients and "may harm the mental health of clients who use it for therapy."  Yet, in our opinion, BetterHelp gives its therapists perverse incentives to cut corners by using AI. 
  
 We spoke with whistleblower patients who experienced this firsthand within just the last several weeks.  Incredibly, when these patients confronted their therapists, the therapists confessed to using AI!  These patients were understandably shocked, hurt and outraged.  We do not think these are isolated incidents.  Social media overflows with patients on Trustpilot, Reddit, the Better Business Bureau and other platforms alleging that instead of real therapy, their BetterHelp therapist instead used AI.  And when we asked a senior executive at a BetterHelp competitor about this practice, the executive did not mince words: "I'm absolutely sure that it's happening.  They [BetterHelp] don't care."
@@ -15,3 +17,6 @@ We believe Teladoc is engaging in questionable accounting maneuvers to inflate i
 Ultimately, we think that Teladoc is far less profitable and generates far less cash than investors are led to believe, and that accounting maneuvers have concealed that the business is failing to scale.  Against this backdrop, we expect the BetterHelp business to continue its downward trajectory as more patients come forward with evidence that their therapists secretly used AI.  After all, why would a patient who needs help keep paying $400 a month to talk to ChatGPT?
  
 A copy of the report can be downloaded here.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

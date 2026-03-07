@@ -3,11 +3,14 @@ thesis: misrepresentation
 analyst: edwin-dorsey
 sector: advertising
 tags:
-  - potential/short
-  - analyst/edwin-dorsey
-  - sector/advertising
-  - thesis/misrepresentation
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/advertising
+- thesis/misrepresentation
 ---
+
+
 # Oddity (stocks/ODD), Oddity
 
 Thesis: misrepresentation, analyst: edwin-dorsey, sector: advertising.
@@ -41,3 +44,6 @@ In reality, The Bear Cave believes Oddity is a glorified Instagram and Facebook 
 latest change: 2026-02-28
 
 [Update](https://ningiresearch.com/2024/05/21/research-report-oddity-tech-limited-nasdaq-odd/).
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: economics
 analyst: culper-research
 sector: finance
 tags:
-  - potential/short
-  - analyst/culper-research
-  - sector/finance
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/culper-research
+- sector/finance
+- thesis/economics
 ---
+
+
 # The Bancorp Inc. (stocks/TBBK), The Bancorp Inc.
 
 Thesis: economics, analyst: culper-research, sector: finance.
@@ -20,3 +23,6 @@ Culper Research published on The Bancorp Inc (NASDAQ: TBBK — $1.65 billion), a
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

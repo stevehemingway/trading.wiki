@@ -3,11 +3,14 @@ thesis: value
 analyst: greenlight-capital
 sector: pharma
 tags:
-  - potential/long
-  - analyst/greenlight-capital
-  - sector/pharma
-  - thesis/value
+- focus/security
+- potential/long
+- analyst/greenlight-capital
+- sector/pharma
+- thesis/value
 ---
+
+
 # Roivant Sciences (stocks/ROIV), Roivant Sciences
 
 Thesis: value, analyst: greenlight-capital, sector: pharma.
@@ -39,3 +42,6 @@ average price of $10.96. ROIV ended the quarter at $10.54.
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

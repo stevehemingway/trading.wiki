@@ -3,11 +3,14 @@ thesis: commodity
 analyst: massif-capital
 sector: energy
 tags:
-  - potential/long
-  - analyst/massif-capital
-  - sector/energy
-  - thesis/commodity
+- focus/security
+- potential/long
+- analyst/massif-capital
+- sector/energy
+- thesis/commodity
 ---
+
+
 # LNG (stocks/LNG), LNG
 
 Thesis: commodity, analyst: massif-capital, sector: energy.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 LNG stocks, see Massif Capital Q3 2025 letter.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

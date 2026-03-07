@@ -3,12 +3,15 @@ thesis: fraud
 analyst: bear-cave, herb-greenberg
 sector: pharma
 tags:
-  - potential/short
-  - analyst/bear-cave
-  - analyst/herb-greenberg
-  - sector/pharma
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/bear-cave
+- analyst/herb-greenberg
+- sector/pharma
+- thesis/fraud
 ---
+
+
 # Hims and Hers (stocks/HIMS), Hims and Hers
 
 Thesis: fraud, analyst: bear-cave, herb-greenberg, sector: pharma.
@@ -26,3 +29,6 @@ latest change: 2026-02-28
 
 From The Bear Cave
 > Spruce Point Capital published on Hims & Hers Health (NYSE: HIMS — $1.91 billion), a telehealth platform “focused on providing modern personalized health and wellness experiences to consumers.” Spruce Point called the company “a celebrity-filled stock promotion in men's health” and raised concerns about whether the company can maintain its growth amid “enormous competition.” In addition, Spruce Point said that the elimination of prescription requirements for some of the company’s top-selling drugs will pose an additional headwind for the company.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

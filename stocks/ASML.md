@@ -1,13 +1,16 @@
 ---
 thesis: monopoly
-analyst: bristlemoon
+analyst: bristlemoon-capital
 sector: IT
 tags:
-  - potential/long
-  - analyst/bristlemoon
-  - sector/IT
-  - thesis/monopoly
+- focus/security
+- potential/long
+- analyst/bristlemoon-capital
+- sector/IT
+- thesis/monopoly
 ---
+
+
 # ASML (stocks/ASML), ASML
 
 Thesis: monopoly, analyst: bristlemoon, sector: IT.
@@ -22,3 +25,6 @@ see below
 latest change: 2026-02-28
 
 Basically, ASML is the only manufacturer of extreme UV lithography.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

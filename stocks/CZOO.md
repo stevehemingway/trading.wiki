@@ -1,6 +1,9 @@
 ---
-tags: potential/short
+tags:
+- focus/security
 ---
+
+
 # Cazoo
 I was going to write about what a basket case this is, but it's not worth it. 
 $CZOO is not available for short sale, but I wish it were.
@@ -20,3 +23,6 @@ The following is from [Overlooked Alpha](https://www.overlookedalpha.com):
 > 
 > But in this market, the question isn’t necessarily when or even if CZOO hits zero. It’s what happens on the way there.
 >
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

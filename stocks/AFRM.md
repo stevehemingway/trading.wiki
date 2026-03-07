@@ -3,12 +3,15 @@ thesis: unprofitable-tech
 analyst: diogenes and kerrisdalecap
 sector: fintech
 tags:
-  - potential/short
-  - analyst/diogenes
-  - analyst/kerrisdale-cap
-  - sector/fintech
-  - thesis/unprofitable-tech
+- focus/security
+- potential/short
+- analyst/diogenes
+- analyst/kerrisdale-capital
+- sector/fintech
+- thesis/unprofitable-tech
 ---
+
+
 # Affirm (stocks/AFRM), Affirm
 
 Thesis: unprofitable-tech, analyst: diogenes and kerrisdalecap, sector: fintech.
@@ -43,3 +46,6 @@ credit now places Affirm’s model under direct political scrutiny.
 
 2026-01-30 USD 60.3
 2026-01-30 USD 60.3
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

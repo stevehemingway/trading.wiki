@@ -1,6 +1,9 @@
 ---
-tags: potential/short
+tags:
+- focus/security
 ---
+
+
 # Leatherback long/short Alternative Yield
 
 Shorts include (or recently included):
@@ -29,3 +32,6 @@ Shorts include (or recently included):
 - YETI Holdings Inc
 
 The sorts of stocks, well many, that you'd short if the market wasn't so cruel.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,15 @@ thesis: accounting-fraud
 analyst: spruce-point-capital
 sector: consulting
 tags:
-  - potential/short
-  - analyst/spruce-point-capital
-  - sector/consulting
-  - thesis/accounting-fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/consulting
+- thesis/accounting-fraud
+- market/canada
 ---
+
+
 # WSP Global Inc. (stocks/WSP.TSX), WSP Global Inc.
 
 Thesis: accounting-fraud, analyst: spruce-point-capital, sector: consulting.
@@ -20,3 +24,6 @@ Headquartered in Montreal, Quebec, Canada, WSP Global Inc. is an engineering and
 
 [More ...](https://www.sprucepointcap.com/research/wsp-global)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

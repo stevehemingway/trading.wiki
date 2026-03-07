@@ -1,6 +1,9 @@
 ---
-tags: potential/long
+tags:
+- focus/security
 ---
+
+
 # Marathon Oil
 
 [Key stats](https://finance.yahoo.com/quote/MRO/key-statistics?p=MRO)
@@ -21,3 +24,6 @@ Bear case:
 - $TSLA eats the world,
 - crude crashes in price (not sure this is a problem, tho'),
 - with a beta of 2.6 if the broader market sinks, $MRO might crash.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

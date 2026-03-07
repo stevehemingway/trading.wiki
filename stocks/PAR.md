@@ -3,11 +3,14 @@ thesis: growth
 analyst: bristlemoon-capital
 sector: software
 tags:
-  - potential/long
-  - analyst/bristlemoon-capital
-  - sector/software
-  - thesis/growth
+- focus/security
+- potential/long
+- analyst/bristlemoon-capital
+- sector/software
+- thesis/growth
 ---
+
+
 # PAR Technology Corp. (stocks/PAR), PAR Technology Corp.
 
 Thesis: growth, analyst: bristlemoon-capital, sector: software.
@@ -22,3 +25,6 @@ Imagine a company that sells a mission-critical product into a durable customer 
 latest change: 2026-02-28
 
 reconsider PAR - added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

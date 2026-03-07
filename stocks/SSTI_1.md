@@ -1,9 +1,12 @@
 ---
 tags:
-  - source/bear-cave
-  - potential/short
-  - analyst/edwin-dorsey
+- focus/security
+- source/bear-cave
+- potential/short
+- analyst/edwin-dorsey
 ---
+
+
 # Shotspotter Inc.
 
 Bear case:
@@ -25,3 +28,6 @@ Bull case:
 Conclusion:
 
 It's probably a crap company, but one that would be dangerous to short.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

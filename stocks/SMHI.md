@@ -3,11 +3,14 @@ thesis: undervalued
 analyst: ed-fin
 sector: shipping
 tags:
-  - potential/long
-  - analyst/ed-fin
-  - sector/shipping
-  - thesis/undervalued
+- focus/security
+- potential/long
+- analyst/ed-fin
+- sector/shipping
+- thesis/undervalued
 ---
+
+
 # Seacore Marine (stocks/SMHI), Seacore Marine
 
 Thesis: undervalued, analyst: ed-fin, sector: shipping.
@@ -20,3 +23,6 @@ SEACOR Marine (SMHI) is an Offshore Support Vessel (OSV) play, and considered an
 
 [More ...](https://edfin.substack.com/p/smhi-back-to-black?utm_source=post-email-title&publication_id=947755&post_id=142198537&utm_campaign=email-post-title&isFreemail=true&r=nmbt&triedRedirect=true&utm_medium=email)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

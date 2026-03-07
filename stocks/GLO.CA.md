@@ -1,13 +1,17 @@
 ---
 thesis: fraud
-analyst: Massif Capital Partners
+analyst: massif capital partners
 sector: sector
 tags:
-  - potential/long
-  - analyst/Massif Capital Partners
-  - sector/sector
-  - thesis/fraud
+- focus/security
+- potential/long
+- analyst/massif capital partners
+- sector/sector
+- thesis/fraud
+- market/canada
 ---
+
+
 # Global Atomic (stocks/GLO.CA), Global Atomic
 
 Thesis: fraud, analyst: Massif Capital Partners, sector: sector.
@@ -20,3 +24,6 @@ see below
 
 [More ...](seeking alpha)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

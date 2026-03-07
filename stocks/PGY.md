@@ -3,11 +3,14 @@ thesis: economics
 analyst: convequity
 sector: AI
 tags:
-  - potential/long
-  - analyst/convequity
-  - sector/AI
-  - thesis/economics
+- focus/security
+- potential/long
+- analyst/convequity
+- sector/AI
+- thesis/economics
 ---
+
+
 # Pagaya (stocks/PGY), Pagaya
 
 Thesis: economics, analyst: convequity, sector: AI.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
  12.PGY -- Pagaya: AI based declined-loan routing provider. Complicated.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

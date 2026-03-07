@@ -1,6 +1,9 @@
 ---
-tags: potential/long
+tags:
+- focus/security
 ---
+
+
 # Ranpack
 
 ## Ranpak Holdings: The Case For A Busted Pandemic Winner
@@ -24,3 +27,6 @@ _source: finviz.com_
 The return to 2019 lows on its own doesn’t make the stock a buying opportunity. Nor is the chart that outlandish in the context of pandemic winners.
 
 [Read more](https://www.overlookedalpha.com/p/ranpak-holdings-the-case-for-a-busted?utm_source=email)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

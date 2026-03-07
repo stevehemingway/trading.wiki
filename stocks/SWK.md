@@ -1,6 +1,9 @@
 ---
-tags: potential/long
+tags:
+- focus/security
 ---
+
+
 # Stanley Black & Decker (SWK)
 > 
 > One of these companies is not like the others, admittedly. But I’m truly a bit stunned at how little attention has been paid to Q2 earnings from Stanley Black & Decker.
@@ -30,3 +33,6 @@ tags: potential/long
 > ---
 
 -- [Overlooked Alpha](https://www.overlookedalpha.com/p/research-notes-earnings-season-so?utm_source=email)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/short
-  - thesis/crypto
+- focus/security
+- potential/short
+- thesis/crypto
 ---
+
+
 # Coinbase
 The stats on this are irrelevant.
 It's a play on crypto.
@@ -16,3 +19,6 @@ This creates added stress for crypto exchanges.
 This could be the time that $COIN finally falls to earth.
 2026-01-30 USD 194.74
 2026-01-30 USD 194.74
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

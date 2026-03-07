@@ -1,13 +1,16 @@
 ---
 thesis: management
-analyst: spruce-point-research
+analyst: spruce-point-capital
 sector: financial services
 tags:
-  - potential/short
-  - analyst/spruce-point-research
-  - sector/financial-services
-  - thesis/management
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/financial-services
+- thesis/management
 ---
+
+
 # MSCI Inc. (stocks/MSCI), MSCI Inc.
 
 Thesis: management, analyst: spruce-point-research, sector: financial services.
@@ -32,3 +35,6 @@ relative to any large cap global equity index. Our fair value target is 55% - 65
 latest change: 2026-02-28
 
 [Page at Spruce Point website.](https://www.sprucepointcap.com/research/msci)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

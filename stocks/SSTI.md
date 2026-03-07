@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/short
-  - thesis/fraud
+- focus/security
+- potential/short
+- thesis/fraud
 ---
+
+
 # Shotspotter Inc.
 
 Bear case:
@@ -24,3 +27,6 @@ Bull case:
 Conclusion:
 
 It's probably a crap company, but one that would be dangerous to short.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

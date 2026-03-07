@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: spruce-point-research
+analyst: spruce-point-capital
 sector: Uranium Enrichment Corporation
 tags:
-  - potential/short
-  - analyst/spruce-point-research
-  - sector/Uranium-Enrichment-Corporation
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/Uranium-Enrichment-Corporation
+- thesis/fraud
 ---
+
+
 # see below (stocks/UEC), see below
 
 Thesis: fraud, analyst: spruce-point-research, sector: Uranium Enrichment Corporation.
@@ -20,3 +23,6 @@ Thesis: fraud, analyst: spruce-point-research, sector: Uranium Enrichment Corpor
 
 [More ...](mining)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

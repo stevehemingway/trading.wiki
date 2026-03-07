@@ -1,10 +1,13 @@
 ---
 tags:
-  - potential/long
-  - analyst/rogue-funds
-  - thesis/undervalued
-  - thesis/misunderstood
+- focus/security
+- potential/long
+- analyst/rogue-funds
+- thesis/undervalued
+- thesis/misunderstood
 ---
+
+
 # Rimini Street
 
 [![Rogue Funds](https://images.squarespace-cdn.com/content/v1/63ea7c750528e32fcc1f1305/113603fa-525c-46ae-9ae5-9af1232f0bca/Rogue+Funds%2C+LLC+White+Background.png)](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.rogue-funds.com%2F%3Fss_source%3Dsscampaigns%26ss_campaign_id%3D6423091bbe7c913fff2b3fbc%26ss_email_id%3D642314058281cc45fdf75ddd%26ss_campaign_name%3DRimini%2BStreet%253A%2BA%2BRecession%2BHedge%2Bwith%2BIncredible%2BUpside%2B%2528Part%2B1%2529%26ss_campaign_sent_date%3D2023-03-28T16%253A21%253A56Z&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=vymfPLChK3JYSt2OTfYbtRHSn6A%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.rogue-funds.com%2F%3Fss_source%3Dsscampaigns%2…")
@@ -106,3 +109,6 @@ Powered by [Squarespace](https://a1e0.engage.squarespace-mail.com/r?m=642314058
 [Unsubscribe](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fcampaign-preferences.com%2Funsubscribe%2F_Ek9Drfz_YzF7OVRQ2bU1evt5yX5K-aVxzyLoL0ZsjAmg4vyU2M5LZ-K266Ji0tRtcLgnBolXLkimYOYXqohrVK-Qcw-ag54WDIgX4Q6ki-ojsVqmLjSJfpGLX4jVLYHgcZc9iW4AXfE-V797Yp4_aTkjLWjCBxOWYPMj9U1kAHDcwiG8m1O96J5IBQuUrsQcGrVYPmZ6QKg5c47gw-P9yU96fIK_10NiAcYCXGCn8gidQc0MlNbzLzWY6ii8XghZLfz127jkdKydrV1CzCGL8E_-8wXHgTw1T9sKfzoSJqsrEadfcdCcconEJmReR0BZ49_GPVo7wGBdRdxKSD3pCgFLZOloA9eIxf5EMjTEzwxGKvQOC3UJ5Q%3D&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=7c8mmT0ZhT7wsifQmo9PVGgN3dE%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fcampaign-preferences.com%2Funsubscribe%2F_Ek9Drfz_…")
 
 ![](https://a1e0.engage.squarespace-mail.com/v2/a.gif?m=642314058281cc45fdf75ddd&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&s=z09ne2cSd8PRURxVQkIK4w3v6qw%3D)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

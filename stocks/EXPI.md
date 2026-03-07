@@ -3,11 +3,14 @@ thesis: economics
 analyst: edwin-dorsey
 sector: real-estate-brokerages
 tags:
-  - potential/short
-  - analyst/edwin-dorsey
-  - sector/real-estate-brokerages
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/real-estate-brokerages
+- thesis/economics
 ---
+
+
 # eXp World Holdings (stocks/EXPI), eXp World Holdings
 
 Thesis: economics, analyst: edwin-dorsey, sector: real-estate-brokerages.
@@ -28,3 +31,6 @@ eXp World Holdings (NASDAQ: EXPI — $1.65 billion) is the world’s largest c
 eXp’s agent base is important because practically all of the company’s income comes from fees directly charged to its agents (e.g., an $85/month “cloud brokerage fee”) and commission splits on home sales (generally 80% for the agent and 20% for eXp).
 
 Since its founding in 2009, eXp has grown rapidly with fourteen straight years of agent growth, peaking at 89,156 agents in Q3 2023. Since then, eXp has posted its first-ever agent count declines. The company ended Q4 2023 with 87,515 agents, a decrease of 1,641 agents that quarter, and ended Q1 2024 with 85,780 agents, for a decrease of 1,735 agents in Q1 2024.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

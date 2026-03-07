@@ -3,11 +3,14 @@ thesis: fraud
 analyst: spruce-point-capital
 sector: IT-hardware
 tags:
-  - potential/short
-  - analyst/spruce-point-capital
-  - sector/IT-hardware
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/IT-hardware
+- thesis/fraud
 ---
+
+
 # Samsara Inc. (stocks/IOT), Samsara Inc.
 
 Thesis: fraud, analyst: spruce-point-capital, sector: IT-hardware.
@@ -20,3 +23,6 @@ Reveals That Samsara’s Aggressive Accounting Policies Defer Expenses into Futu
 
 [More ...](https://www.sprucepointcap.com/samsara-inc/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

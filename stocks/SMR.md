@@ -3,11 +3,14 @@ thesis: fraud
 analyst: iceberg-research
 sector: generation
 tags:
-  - potential/short
-  - analyst/iceberg-research
-  - sector/generation
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/iceberg-research
+- sector/generation
+- thesis/fraud
 ---
+
+
 # NuScale Power (stocks/SMR), NuScale Power
 
 Thesis: fraud, analyst: iceberg-research, sector: generation.
@@ -36,3 +39,6 @@ NuScale, however, has not yet commercialized any reactors. In its first quarter 
 ## IG situation
 
 SMR cannot be sold short on IG.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

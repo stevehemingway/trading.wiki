@@ -3,11 +3,14 @@ thesis: thesis
 analyst: culper-research
 sector: sector
 tags:
-  - potential/short
-  - analyst/culper-research
-  - sector/sector
-  - thesis/thesis
+- focus/security
+- potential/short
+- analyst/culper-research
+- sector/sector
+- thesis/thesis
 ---
+
+
 # company name (stocks/ACAD), company name
 
 Thesis: thesis, analyst: culper-research, sector: sector.
@@ -22,3 +25,6 @@ quote
 latest change: 2026-02-28
 2026-01-30 USD 25.13
 2026-01-30 USD 25.13
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

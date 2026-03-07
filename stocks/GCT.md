@@ -3,11 +3,14 @@ thesis: fraud
 analyst: culper-research
 sector: IT
 tags:
-  - potential/short
-  - analyst/culper-research
-  - sector/IT
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/culper-research
+- sector/IT
+- thesis/fraud
 ---
+
+
 # GigaCloud Technology (stocks/GCT), GigaCloud Technology
 
 Thesis: fraud, analyst: culper-research, sector: IT.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 ## Grizzly report
 
 [Grizzly Research thinks the same.](https://grizzlyreports.com/gigacloud-technology-inc-another-china-hustle-inflating-key-metrics-using-undisclosed-related-party-shell-companies/)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

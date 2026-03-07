@@ -1,9 +1,12 @@
 ---
 tags:
-  - analyst/Spruce-Point
-  - source/bear-cave
-  - potential/short
+- focus/security
+- analyst/spruce-point-capital
+- source/bear-cave
+- potential/short
 ---
+
+
 # Figs Inc
 
 From The Bear Cave:
@@ -21,3 +24,6 @@ Spruce Point Capital [published](https://substack.com/redirect/979c331f-51cd-40
 > “Understand that the founders will stop at nothing to succeed and that means lying to press, vendors, employees and Glassdoor.”
 > 
 > “I would say that if there is a number where there's an opportunity to kind of be aggressive with something, they probably will be.”
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

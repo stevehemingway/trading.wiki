@@ -3,11 +3,14 @@ thesis: fraud
 analyst: ningni-research
 sector: Arbor Realty Trust
 tags:
-  - potential/short
-  - analyst/ningni-research
-  - sector/Arbor-Realty-Trust
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/ningni-research
+- sector/Arbor-Realty-Trust
+- thesis/fraud
 ---
+
+
 # Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside.  (stocks/ABR), Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside. 
 
 Thesis: fraud, analyst: ningni-research, sector: Arbor Realty Trust.
@@ -37,3 +40,6 @@ https://viceroyresearch.org/2024/02/21/arbor-realty-trust-baloney-with-a-side-of
 
 <https://viceroyresearch.org/wp-content/uploads/2024/12/Arbor-December-2024-CLO-Update.pdf>
 2026-01-30 USD 7.7
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

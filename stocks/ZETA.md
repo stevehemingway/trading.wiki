@@ -3,11 +3,14 @@ thesis: fraud
 analyst: culper-research
 sector: tech
 tags:
-  - potential/short
-  - analyst/culper-research
-  - sector/tech
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/culper-research
+- sector/tech
+- thesis/fraud
 ---
+
+
 # Zeta Global Holdings Corp (stocks/ZETA), Zeta Global Holdings Corp
 
 Thesis: fraud, analyst: culper-research, sector: tech.
@@ -34,3 +37,6 @@ simply do not exist. We believe that these consent farms have driven almost the 
 past 2+ years and now represent 56% of reported Adj. EBITDA. We think the Company faces potentially
 devastating regulatory action, as these practices look to us nearly identical to the ones that landed both Fluent
 (FLNT) and MediaAlpha (MAX) in the FTC’s crosshairs.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

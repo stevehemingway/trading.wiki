@@ -3,11 +3,14 @@ thesis: dominant position
 analyst: me
 sector: builing and security systems
 tags:
-  - potential/long
-  - analyst/me
-  - sector/builing-and-security-systems
-  - thesis/dominant-position
+- focus/security
+- potential/long
+- analyst/me
+- sector/builing-and-security-systems
+- thesis/dominant-position
 ---
+
+
 # Assa Abloy (stocks/ASSAB), Assa Abloy
 
 Thesis: dominant position, analyst: me, sector: builing and security systems.
@@ -20,3 +23,6 @@ like $BLDR but less expensive
 
 [More ...]()
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

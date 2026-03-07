@@ -1,13 +1,16 @@
 ---
-thesis: 
+thesis: null
 analyst: culper-research and capybara-research
 tags:
-  - potential/short
-  - analyst/culper-research
-  - capybara-research
-  - sector/AI 
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/culper-research
+- capybara-research
+- sector/AI
+- thesis/fraud
 ---
+
+
 # White Castle
 
 an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically (stocks/SOUN), an audio and speech recognition company. Culper called the company “a flailing AI wannabe trading at 22x revenues that has misled investors.” Specifically
@@ -26,3 +29,6 @@ latest change: 2026-02-28
 Capybara Research published on SoundHound AI (NASDAQ: SOUN — $1.54 billion), an AI-powered speech recognition company. Capybara raised concerns about erroneous media reporting about a “recent” investment from Nvidia that was actually made in 2017 and noted that the company’s AI-powered music detection app ranks far below competitors. In addition, Capybara predicted the company had “a mere 15 months of operational cash left.”
 
 Also, in Dec 24, 'Anonymous tech' fingered the same firm.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

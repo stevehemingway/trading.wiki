@@ -1,3 +1,9 @@
+---
+tags:
+- focus/security
+- market/canada
+---
+
 ## Constellation Software Inc. — Business Profile
 
 **Overview:**
@@ -54,3 +60,6 @@ Constellation rarely makes large public company acquisitions — they prefer sma
 - Rarely dilutes shareholders; finances growth organically and through debt
 
 #long
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

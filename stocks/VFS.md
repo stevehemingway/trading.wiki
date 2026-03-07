@@ -3,11 +3,14 @@ thesis: poor product
 analyst: hunterbrook media
 sector: automotive
 tags:
-  - potential/short
-  - analyst/hunterbrook media
-  - sector/automotive
-  - thesis/poor-product
+- focus/security
+- potential/short
+- analyst/hunterbrook media
+- sector/automotive
+- thesis/poor-product
 ---
+
+
 # VinFast (stocks/VFS), VinFast
 
 Thesis: poor product, analyst: hunterbrook media, sector: automotive.
@@ -20,3 +23,6 @@ Hardly anyone is buying the company’s electric vehicles — at home or abroad 
 
 [More ...](https://newsletter.hntrbrk.com/p/whats-going-on-with-vinfast?publication_id=2442504&post_id=143814186&isFreemail=true&r=nmbt&triedRedirect=true)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

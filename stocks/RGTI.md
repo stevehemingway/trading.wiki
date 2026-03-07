@@ -1,7 +1,9 @@
 ---
-
-tags: potential/short
+tags:
+- focus/security
 ---
+
+
 Rigetti, Nasdaq, quantum computer maker.
 
 Suggested by Martin Shkreli.
@@ -19,3 +21,6 @@ RGTI Revenues:
 Okie dokie.
  
 I get it. Quantum computing is dope. The point is simply that pure momentum trades work in both directions. RGTI was off 15% yesterday on no news and looks tired, finally.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

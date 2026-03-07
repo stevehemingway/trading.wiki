@@ -3,11 +3,14 @@ thesis: demand and supply
 analyst: bristlemoon-capital
 sector: retail
 tags:
-  - potential/short
-  - analyst/bristlemoon-capital
-  - sector/retail
-  - thesis/demand-and-supply
+- focus/security
+- potential/short
+- analyst/bristlemoon-capital
+- sector/retail
+- thesis/demand-and-supply
 ---
+
+
 # National Vision Holdings (stocks/EYE), National Vision Holdings
 
 Thesis: demand and supply, analyst: bristlemoon-capital, sector: retail.
@@ -20,3 +23,6 @@ Bristlemoon Capital published on National Vision Holdings (NASDAQ: EYE — $1.62
 
 [More ...](https://www.bristlemoonresearch.com/p/a-short-we-like-edition-1)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

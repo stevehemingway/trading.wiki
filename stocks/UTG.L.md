@@ -3,11 +3,15 @@ thesis: macro
 analyst: me
 sector: REIT
 tags:
-  - potential/short
-  - analyst/me
-  - sector/REIT
-  - thesis/macro
+- focus/security
+- potential/short
+- analyst/me
+- sector/REIT
+- thesis/macro
+- market/uk
 ---
+
+
 # Unite Group PLC (stocks/UTG.L), Unite Group PLC
 
 Thesis: macro, analyst: me, sector: REIT.
@@ -36,3 +40,6 @@ My best guess is that it will eventually fail, but the price action is not too b
 ## comment 2023-11-28 (P: ~962p)
 
 Price action has been all over the place since May. Sawtooth price history, going up rather rapidly, followed by a slow, steady descent. Something to be avoided, I think.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -2,10 +2,13 @@
 thesis: value
 analyst: me
 tags:
-  - potential/long
-  - analyst/me
-  - thesis/value
+- focus/security
+- potential/long
+- analyst/me
+- thesis/value
 ---
+
+
 # Emerging Markets Ex-China (stocks/EMXC), Emerging Markets Ex-China
 
 Thesis: value, analyst: me, sector: .
@@ -18,3 +21,6 @@ Vietnam is hot
 
 [More ...]()
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

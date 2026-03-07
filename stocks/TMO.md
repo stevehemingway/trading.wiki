@@ -1,11 +1,13 @@
 ---
 tags:
-  - potential/long
-  - thesis/undervalued
-  - thesis/platform
-  - sector/biotech
-
+- focus/security
+- potential/long
+- thesis/undervalued
+- thesis/platform
+- sector/biotech
 ---
+
+
 # Thermo Fisher Scientific Inc.
 
 <https://scuttleblurb.substack.com/p/tmo-thermo-fisher>
@@ -18,3 +20,6 @@ Includes some nifty clever manufacturing techniques for biologics.
 
 No director has bought shares for 13 years.
 This is not encouraging.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

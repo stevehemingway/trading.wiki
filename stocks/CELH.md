@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/short
-  - thesis/value
+- focus/security
+- potential/short
+- thesis/value
 ---
+
+
 # Celsius Holdings Inc
 
 Celsius is a maker of soft drinks.
@@ -22,3 +25,6 @@ Still loss making.
 Worth watching for a catalyst.
 2026-01-30 USD 52.48
 2026-01-30 USD 52.48
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

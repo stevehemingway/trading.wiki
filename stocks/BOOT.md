@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: spruce-point-research
+analyst: spruce-point-capital
 sector: retail
 tags:
-  - potential/short
-  - analyst/spruce-point-research
-  - sector/retail
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/retail
+- thesis/fraud
 ---
+
+
 # Boot Barn Inc. (stocks/BOOT), Boot Barn Inc.
 
 Thesis: fraud, analyst: spruce-point-research, sector: retail.
@@ -24,3 +27,6 @@ Questions if Management Has Misportrayed its New Store Appearances with Evidence
 
 [More ...](https://www.sprucepointcap.com/research/boot-barn-holdings-inc)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

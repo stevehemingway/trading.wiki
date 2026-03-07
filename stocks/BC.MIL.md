@@ -3,11 +3,15 @@ thesis: sanctions busting
 analyst: morpheus-research
 sector: luxury fashion
 tags:
-  - potential/short
-  - analyst/morpheus-research
-  - sector/luxury-fashion
-  - thesis/sanctions-busting
+- focus/security
+- potential/short
+- analyst/morpheus-research
+- sector/luxury-fashion
+- thesis/sanctions-busting
+- market/italy
 ---
+
+
 # Brunello Cucinelli (stocks/BC.MIL), Brunello Cucinelli
 
 Thesis: sanctions busting, analyst: morpheus-research, sector: luxury fashion.
@@ -36,3 +40,6 @@ Hardly possible to keep a complete secret, so insiders probably well aware
 of what is going on.
 
 I am sceptical of fashion as a sector, but this is probably looking cheap.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

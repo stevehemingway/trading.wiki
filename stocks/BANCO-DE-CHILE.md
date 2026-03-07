@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: analyst
+analyst: me
 sector: sector
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/sector
-  - thesis/fraud
+- focus/security
+- potential/long
+- analyst/me
+- sector/sector
+- thesis/fraud
 ---
+
+
 # company_name (stocks/BANCO-DE-CHILE), company_name
 
 Thesis: fraud, analyst: analyst, sector: sector.
@@ -22,3 +25,6 @@ see below
 latest change: 2026-02-28
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

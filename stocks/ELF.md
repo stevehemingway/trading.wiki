@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: spruce-point
+analyst: spruce-point-capital
 sector: cosmetics
 tags:
-  - potential/short
-  - analyst/spruce-point
-  - sector/cosmetics
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/cosmetics
+- thesis/fraud
 ---
+
+
 # e.l.f. Beauty (stocks/ELF), e.l.f. Beauty
 
 Thesis: fraud, analyst: spruce-point, sector: cosmetics.
@@ -26,3 +29,6 @@ latest change: 2026-02-28
 
 Also Muddy Waters is short ELF
 https://muddywatersresearch.com/research/elf/mw-is-short-elf/
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

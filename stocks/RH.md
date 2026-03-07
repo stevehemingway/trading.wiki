@@ -3,11 +3,14 @@ thesis: fraud
 analyst: hunterbrook
 sector: furniture
 tags:
-  - potential/short
-  - analyst/hunterbrook
-  - sector/furniture
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hunterbrook
+- sector/furniture
+- thesis/fraud
 ---
+
+
 # Restoration Hardware Holdings (stocks/RH), Restoration Hardware Holdings
 
 Thesis: fraud, analyst: hunterbrook, sector: furniture.
@@ -20,3 +23,6 @@ The luxury brand has seen its cash position fall from $2.3 billion to just $42 m
 
 [More ...](https://hntrbrk.com/rh/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

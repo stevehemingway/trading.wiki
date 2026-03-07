@@ -1,11 +1,11 @@
 ---
 tags:
-  - thesis/overextended
-  - potential/short
-    thesis/overextended
-    analyst/hindenberg-research
-    thesis/dilution
+- focus/security
+- thesis/overextended
+- potential/short thesis/overextended analyst/hindenberg-research thesis/dilution
 ---
+
+
 # Icahn Enterprises
 
 [Hindenberg thinks $IEP is doomed.](https://hindenburgresearch.com/icahn/)
@@ -250,3 +250,6 @@ on too much leverage in the face of sustained
 losses: a combination that rarely ends well.
 
 [Read More](https://hindenburgresearch.com/icahn/)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

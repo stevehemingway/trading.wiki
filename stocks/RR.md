@@ -3,11 +3,14 @@ thesis: fraud
 analyst: fugaziresearch
 sector: china-hype
 tags:
-  - potential/short
-  - analyst/fugaziresearch
-  - sector/china-hype
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/fugaziresearch
+- sector/china-hype
+- thesis/fraud
 ---
+
+
 # Richtech Robotics (stocks/RR), Richtech Robotics
 
 Thesis: fraud, analyst: fugaziresearch, sector: china-hype.
@@ -33,3 +36,6 @@ Reliability problems limit scale. Mechanical failures, support burdens, and laws
 Cash from stock, not sales. Revenue stagnates while losses widen and share count climbs.
 Insiders win, holders dilute. Super-voting stock and low-cost insider awards transfer value upward.
 Reality check. RR operates as a reseller of imported systems—a financial instrument masquerading as robotics innovation.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

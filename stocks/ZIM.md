@@ -1,9 +1,12 @@
 ---
 tags:
-  - potential/long
-  - technicals
-  - thesis/growth
+- focus/security
+- potential/long
+- technicals
+- thesis/growth
 ---
+
+
 | **Metric**             |**Values**                               |
 |-------------------|-------------------------------------|
 |Company            |ZIM Integrated Shipping Services Ltd.|
@@ -81,3 +84,6 @@ tags:
 
 ZIM has done nothing but disappoint over two years. 
 2024-4-8
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,13 +1,17 @@
 ---
 thesis: fraud
-analyst: jehosaphat-research
+analyst: jehoshaphat-research
 sector: finance
 tags:
-  - potential/short
-  - analyst/jehosaphat-research
-  - sector/finance
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/jehoshaphat-research
+- sector/finance
+- thesis/fraud
+- market/canada
 ---
+
+
 # Go Easy (stocks/GSY.CA), Go Easy
 
 Thesis: fraud, analyst: jehosaphat-research, sector: finance.
@@ -25,3 +29,6 @@ This seems to be a sub-prime lender, the stock price of which has cratered this 
 and whose CEO has departed.
 
 The share price may have stablised to a point where it's too dangerous to short.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

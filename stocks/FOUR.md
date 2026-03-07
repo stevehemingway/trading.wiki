@@ -1,8 +1,11 @@
 ---
 tags:
-  - analyst/blue-orca-capital
-  - potential/short
+- focus/security
+- analyst/blue-orca-capital
+- potential/short
 ---
+
+
 > Blue Orca is Short Shift4 Payments, Inc. (NYSE: FOUR)
 > 
 > Shift4 Payments, Inc. (“Shift4” or “the Company”) pitches itself as a fast-growing, profitable fintech company at the forefront of new technology in payment processing.
@@ -15,3 +18,6 @@ tags:
 > 
 > A copy of the report can be downloaded here.
 >
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

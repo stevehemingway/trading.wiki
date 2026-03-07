@@ -3,11 +3,15 @@ thesis: economics
 analyst: left-field-investing
 sector: infrastructure
 tags:
-  - potential/long
-  - analyst/left-field-investing
-  - sector/infrastructure
-  - thesis/economics
+- focus/security
+- potential/long
+- analyst/left-field-investing
+- sector/infrastructure
+- thesis/economics
+- market/canada
 ---
+
+
 # Zedcor Inc (stocks/ZDC.TSXV), Zedcor Inc
 
 Thesis: economics, analyst: left-field-investing, sector: infrastructure.
@@ -20,3 +24,6 @@ Zedcor is a company I’ve looked at for around 2 years and have unfortunately o
 
 [More ...](https://leftfieldinvesting.substack.com/p/zedcor-inc-oil-field-rental-company)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

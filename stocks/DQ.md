@@ -3,11 +3,14 @@ thesis: solar
 analyst: wasteland-capital
 sector: solar
 tags:
-  - potential/long
-  - analyst/wasteland-capital
-  - sector/solar
-  - thesis/solar
+- focus/security
+- potential/long
+- analyst/wasteland-capital
+- sector/solar
+- thesis/solar
 ---
+
+
 # Daqo New Energy Corp (stocks/DQ), Daqo New Energy Corp
 
 Thesis: solar, analyst: wasteland-capital, sector: solar.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 DQ Daqo New Energy -- in Wasteland Capital's portfolio.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,13 +1,16 @@
 ---
 thesis: underrated
-analyst: bristlemoon
+analyst: bristlemoon-capital
 sector: AI
 tags:
-  - potential/long
-  - analyst/bristlemoon
-  - sector/AI
-  - thesis/underrated
+- focus/security
+- potential/long
+- analyst/bristlemoon-capital
+- sector/AI
+- thesis/underrated
 ---
+
+
 # Alphabet (stocks/GOOGL), Alphabet
 
 Thesis: underrated, analyst: bristlemoon, sector: AI.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 Highly rated by Bristlemoon.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

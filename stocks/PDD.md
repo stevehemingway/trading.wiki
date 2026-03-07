@@ -3,11 +3,14 @@ thesis: spyware
 analyst: grizzlyreports
 sector: Chinese listing
 tags:
-  - potential/short
-  - analyst/grizzlyreports
-  - sector/Chinese-listing
-  - thesis/spyware
+- focus/security
+- potential/short
+- analyst/grizzlyreports
+- sector/Chinese-listing
+- thesis/spyware
 ---
+
+
 # PDD Holdings (stocks/PDD), PDD Holdings
 
 Thesis: spyware, analyst: grizzlyreports, sector: Chinese listing.
@@ -53,3 +56,6 @@ A large number of shares are unaccounted for. Billions of USD worth of stock rep
 
 [More ...](https://grizzlyreports.com/we-believe-pdd-is-a-dying-fraudulent-company-and-its-shopping-app-temu-is-cleverly-hidden-spyware-that-poses-an-urgent-security-threat-to-u-s-national-interests/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

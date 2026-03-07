@@ -3,11 +3,15 @@ thesis: fraud
 analyst: muddy-waters
 sector: drug testing
 tags:
-  - potential/short
-  - analyst/muddy-waters
-  - sector/drug-testing
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/muddy-waters
+- sector/drug-testing
+- thesis/fraud
+- market/france
 ---
+
+
 # Eurofins (stocks/ERF.FP), Eurofins
 
 Thesis: fraud, analyst: muddy-waters, sector: drug testing.
@@ -26,3 +30,6 @@ latest change: 2026-02-28
 ## Part II
 
 <https://muddywatersresearch.com/research/erf-fp/nothing-but-net/>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

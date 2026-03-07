@@ -3,11 +3,15 @@ thesis: fraud
 analyst: blue orca
 sector: mining
 tags:
-  - potential/short
-  - analyst/blue orca
-  - sector/mining
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/blue orca
+- sector/mining
+- thesis/fraud
+- market/canada
 ---
+
+
 # Aya Gold and Silver (stocks/AYA.TSX), Aya Gold and Silver
 
 Thesis: fraud, analyst: blue orca, sector: mining.
@@ -20,3 +24,6 @@ see below
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

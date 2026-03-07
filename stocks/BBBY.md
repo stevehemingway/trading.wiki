@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/long
-  - potential/short
+- focus/security
+- potential/long
+- potential/short
 ---
+
+
 # Bed, Bath & Beyond Inc
 
 [https://finance.yahoo.com/quote/BBBY/key-statistics?p=BBBY](https://finance.yahoo.com/quote/BBBY/key-statistics?p=BBBY)
@@ -22,3 +25,6 @@ Bear case:
 
 I am not convinced about the bull case.  Not all 'lockdown losers' are ever going to bounce back.
 There are plenty of formerly huge retail bricks and mortar names that have bled turnover relentlessly.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,9 +1,12 @@
 ---
 tags:
-  - analyst/citron
-  - thesis/fraud
-  - potential/short
+- focus/security
+- analyst/citron
+- thesis/fraud
+- potential/short
 ---
+
+
 ## _**New Activist Reports**_
 
 Citron Research tweeted critically on **Luminar Technologies** (NASDAQ: LAZR — $1.43 billion), a vision-based lidar company for self-driving cars. Citron criticized the leadership’s use of jargon and lack of tangible results.
@@ -39,3 +42,6 @@ Fiat Lux Partners is a new group that describes themselves as “short activists
 In the aftermath of this report, which seems to have disappeared from Twitter, the stock shot up to $10.5, from about 4.
 It has now come down to around $5.5. This was not a good call.
 To be fair, it's way down from it's high of $41 after the SPAC closed.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

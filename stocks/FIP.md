@@ -3,11 +3,14 @@ thesis: fraud
 analyst: snowcap-research
 sector: infrastructure
 tags:
-  - potential/short
-  - analyst/snowcap-research
-  - sector/infrastructure
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/snowcap-research
+- sector/infrastructure
+- thesis/fraud
 ---
+
+
 # FTAI Infrastructure (stocks/FIP), FTAI Infrastructure
 
 Thesis: fraud, analyst: snowcap-research, sector: infrastructure.
@@ -22,3 +25,6 @@ see below
 latest change: 2026-02-28
 
 The URL is generic, via [a mailchip link](https://snowcapresearch.us22.list-manage.com/track/click?u=915fa501799e55f4127580ec8&id=27c98fa756&e=881b188b80)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

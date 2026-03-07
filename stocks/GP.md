@@ -1,8 +1,11 @@
 ---
 tags:
-  - thesis/fraud
-  - potential/short
+- focus/security
+- thesis/fraud
+- potential/short
 ---
+
+
 # GreenPower Motors
 
 Hello WDR Subscriber,
@@ -15,3 +18,6 @@ GP also could be in hot water with California’s HVIP (Hybrid and Zero-Emission
 Furthermore, GP is currently broke and needs to raise money to keep the lights on.
 
 See full lawsuit here.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

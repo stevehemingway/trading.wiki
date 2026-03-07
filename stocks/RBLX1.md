@@ -1,13 +1,16 @@
 ---
 thesis: reputation
-analyst: hindenberg
+analyst: hindenburg-research
 sector: gaming
 tags:
-  - potential/short
-  - analyst/hindenberg
-  - sector/gaming
-  - thesis/reputation
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/gaming
+- thesis/reputation
 ---
+
+
 # Roblox (RBLX1)
 
 <blockquote>
@@ -26,3 +29,6 @@ In April of this year, FOX2Detroit reported that 21-year-old Danil Baker met a 1
 Ultimately, the 14-year-old girl was “found crying alone in the bathroom of a Kroger.”
 
 <https://open.substack.com/pub/thebearcave/p/problems-at-roblox-rblx-4?r=nmbt&utm_campaign=post&utm_medium=email>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -2,10 +2,13 @@
 thesis: fraud
 analyst: muddy-waters
 tags:
-  - potential/long
-  - analyst/muddy-waters
-  - thesis/fraud
+- focus/security
+- potential/long
+- analyst/muddy-waters
+- thesis/fraud
 ---
+
+
 # Sunrun (stocks/RUN), Sunrun
 
 Thesis: fraud, analyst: muddy-waters, sector: .
@@ -28,3 +31,6 @@ latest change: 2026-02-28
 Sunrun: The Case of the Phantom Subscribers (RUN US)
 
 MW is again short Sunrun. We weren't cynical enough when we first published our initial short thesis on Sunrun in July 2022. We now believe that Sunrun has greatly exaggerated its (non-GAAP) Subscriber numbers for years, with the current overstatement seemingly close to five quarters of reported deployments. It appears that Sunrun has been claiming and selling tax credits on these inflated numbers as well. The amount of possible excess tax credits for 2022 alone could be ~$200 million.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

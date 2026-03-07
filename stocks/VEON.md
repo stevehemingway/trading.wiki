@@ -1,10 +1,13 @@
 ---
 tags:
-  - potential/long
-  - analyst/nutstuff
-  - thesis/value
+- focus/security
+- potential/long
+- analyst/nutstuff
+- thesis/value
 ---
-# VEOM
+
+
+# VEON Ltd. (VEON)
 
 Not easy to trade. A pick of William Nutt (Nutstuff).
 
@@ -72,3 +75,6 @@ Not easy to trade. A pick of William Nutt (Nutstuff).
 > In February 2015, the government of Algeria acquired a 51% stake in Djezzy for US$2.6 billion.[10]
 > 
 > :
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

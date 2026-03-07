@@ -1,6 +1,9 @@
 ---
-tags: potential/short, analyst/vince-martin, thesis/value
+tags:
+- focus/security
 ---
+
+
 <<<<<<< HEAD:stocks/MAX.md
 =======
 
@@ -25,3 +28,6 @@ FEB 26
 (overlooked alpha)[https://www.overlookedalpha.com/p/mediaalpha-stock-is-absurdly-expensive]
 
 #short
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

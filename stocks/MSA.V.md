@@ -1,13 +1,17 @@
 ---
 thesis: good FCF
-analyst: brandon-at-Micro Ops
+analyst: brandon-at-micro ops
 sector: gold mining
 tags:
-  - potential/long
-  - analyst/brandon-at-Micro Ops
-  - sector/gold-mining
-  - thesis/good-FCF
+- focus/security
+- potential/long
+- analyst/brandon-at-micro ops
+- sector/gold-mining
+- thesis/good-FCF
+- market/canada
 ---
+
+
 # Mineros SA (stocks/MSA.V), Mineros SA
 
 Thesis: good FCF, analyst: brandon-at-Micro Ops, sector: gold mining.
@@ -24,3 +28,6 @@ We bought the stock for three main reasons: 
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

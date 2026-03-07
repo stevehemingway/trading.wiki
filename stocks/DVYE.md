@@ -1,10 +1,13 @@
 ---
 tags:
-  - class/etf
-  - thesis/commodities
-  - analyst/jared-dillian
-  - potential/long
+- focus/security
+- class/etf
+- thesis/commodities
+- analyst/jared-dillian
+- potential/long
 ---
+
+
 # iShares Emerging Markets Dividend ETF
 
 This is a core holding for the Blind Squirrel. 
@@ -16,3 +19,6 @@ Decent thesis, but probably other ways to get exposure.
 [ETF profile][1]
 
 [1]: <https://etfdb.com/etf/DVYE/#etf-ticker-profile> "profile from etfdb.com"
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

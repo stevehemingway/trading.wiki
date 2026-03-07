@@ -3,11 +3,14 @@ thesis: legal-threats
 analyst: bleeker-street-research
 sector: finance
 tags:
-  - potential/short
-  - analyst/bleeker-street-research
-  - sector/finance
-  - thesis/legal-threats
+- focus/security
+- potential/short
+- analyst/bleeker-street-research
+- sector/finance
+- thesis/legal-threats
 ---
+
+
 # Upstart Holdings (stocks/UPST), Upstart Holdings
 
 Thesis: legal-threats, analyst: bleeker-street-research, sector: finance.
@@ -20,3 +23,6 @@ an “AI-powered” consumer lending platform. Bleecker Street Research said tha
 
 [More ...](https://twitter.com/Bleecker__St/status/1707395821837128085)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

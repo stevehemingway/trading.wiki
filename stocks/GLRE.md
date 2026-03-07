@@ -3,11 +3,14 @@ thesis: cheap
 analyst: me
 sector: insurance
 tags:
-  - potential/long
-  - analyst/me
-  - sector/insurance
-  - thesis/cheap
+- focus/security
+- potential/long
+- analyst/me
+- sector/insurance
+- thesis/cheap
 ---
+
+
 # Greenlight Re (stocks/GLRE), Greenlight Re
 
 Thesis: cheap, analyst: me, sector: insurance.
@@ -23,3 +26,6 @@ latest change: 2026-02-28
 
 This is the idea that Greenlight Capital is a spiffy hedge fund, and you can get 
 exposure to it by investing in the reinsurance offshoot.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

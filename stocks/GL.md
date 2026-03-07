@@ -3,13 +3,16 @@ thesis: fraud
 analyst: fuzzy-panda-research, friendly-bear, viceroy-research
 sector: insurance
 tags:
-  - potential/short
-  - analyst/fuzzy-panda-research
-  - analyst/friendly-bear
-  - analyst/viceroy-research
-  - sector/insurance
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/fuzzy-panda-research
+- analyst/friendly-bear
+- analyst/viceroy-research
+- sector/insurance
+- thesis/fraud
 ---
+
+
 # Globe Life (stocks/GL), Globe Life
 
 Thesis: fraud, analyst: fuzzy-panda-research, friendly-bear, viceroy-research, sector: insurance.
@@ -40,3 +43,6 @@ Viceroy Research:
 ## Update 2024-08-04
 
 Dorsey mentioned them again. Viceroy is still short. The chart looks ripe for another fall, but the stock did recover from 40 to 90, so it's a treacherous trade.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

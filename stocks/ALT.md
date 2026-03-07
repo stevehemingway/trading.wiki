@@ -1,13 +1,16 @@
 ---
 thesis: thesis
-analyst: kerrisdale-cap
+analyst: kerrisdale-capital
 sector: sector
 tags:
-  - potential/short
-  - analyst/kerrisdale-cap
-  - sector/sector
-  - thesis/thesis
+- focus/security
+- potential/short
+- analyst/kerrisdale-capital
+- sector/sector
+- thesis/thesis
 ---
+
+
 # company name (stocks/ALT), company name
 
 Thesis: thesis, analyst: kerrisdale-cap, sector: sector.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 2026-01-30 USD 5.6
 2026-01-30 USD 5.6
 2026-01-30 USD 5.6
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

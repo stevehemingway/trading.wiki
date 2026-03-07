@@ -3,11 +3,14 @@ thesis: fraud
 analyst: blue-orca-capita
 sector: energy
 tags:
-  - potential/short
-  - analyst/blue-orca-capita
-  - sector/energy
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/blue-orca-capita
+- sector/energy
+- thesis/fraud
 ---
+
+
 # Fluence Energy Inc. (stocks/FLNC), Fluence Energy Inc.
 
 Thesis: fraud, analyst: blue-orca-capita, sector: energy.
@@ -22,3 +25,6 @@ Incredibly, Fluence has yet to disclose this ongoing lawsuit to investors.  News
 
 [More ...](https://mailchi.mp/8178314ae4ab/blue-orca-is-short-sy-nasdaq-389289?e=a4ca2830bd)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

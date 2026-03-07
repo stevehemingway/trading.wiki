@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/short
-  - analyst/vince-martin
+- focus/security
+- potential/short
+- analyst/vince-martin
 ---
+
+
 # European Wax Center: A Cyclical Short Even At The Lows
 
 TLDR:
@@ -16,3 +19,6 @@ TLDR:
     A real path exists to a sub-$10 share price and 30%-plus downside. Investors willing to short should be loo…
 
 <https://www.overlookedalpha.com/p/european-wax-center-a-cyclical-short>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

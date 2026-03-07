@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/long
-  - thesis/civil-unrest
+- focus/security
+- potential/long
+- thesis/civil-unrest
 ---
+
+
 # Ammo Inc.
 This is a Kuppy story stock.
 The theory is that US society and policing is going through some sort of existential crisis, which will result in every man and his dog buying a gun an a lot of ammo.
@@ -15,3 +18,6 @@ It has recently had some corporate activity, and some large odd moments on the P
 
 The stock is wholly non-ESG, and as such a Kuppy favourite.
 Not sure it's that compelling.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

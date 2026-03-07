@@ -3,11 +3,14 @@ thesis: fraud
 analyst: spruce-point-capital
 sector: not sure
 tags:
-  - potential/short
-  - analyst/spruce-point-capital
-  - sector/not-sure
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/not-sure
+- thesis/fraud
 ---
+
+
 # WSP Global Inc. (stocks/WSP), WSP Global Inc.
 
 Thesis: fraud, analyst: spruce-point-capital, sector: not sure.
@@ -22,3 +25,6 @@ Also, on the day we issued our report, WSP filed its Management Information Circ
 
 [More ...](https://www.sprucepointcap.com/research/wsp-global)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

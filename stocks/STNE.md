@@ -1,11 +1,17 @@
 ---
 tags:
-  - potential/long
-  - thesis/growth
-  - analyst/Jevgenijs-Kazanins
+- focus/security
+- potential/long
+- thesis/growth
+- analyst/jevgenijs-kazanins
 ---
+
+
 # Stone
 
 Brazilian fintech, detailed analysis here. Thesis: growth (I think!).
 
 https://www.popularfintech.com/p/stone-q3-2022-earnings-review-returning?utm_source=substack&utm_medium=email
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

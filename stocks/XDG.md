@@ -1,13 +1,16 @@
 ---
 thesis: biggest companies:OK?
-analyst: analyst
+analyst: me
 sector: etf
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/etf
-  - thesis/biggest-companies:OK?
+- focus/security
+- potential/long
+- analyst/me
+- sector/etf
+- thesis/biggest-companies:OK?
 ---
+
+
 # SPX 50 (stocks/XDG), SPX 50
 
 Thesis: biggest companies:OK?, analyst: analyst, sector: etf.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

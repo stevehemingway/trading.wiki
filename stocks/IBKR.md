@@ -3,11 +3,14 @@ thesis: economics
 analyst: bristlemoon-capital
 sector: finance
 tags:
-  - potential/long
-  - analyst/bristlemoon-capital
-  - sector/finance
-  - thesis/economics
+- focus/security
+- potential/long
+- analyst/bristlemoon-capital
+- sector/finance
+- thesis/economics
 ---
+
+
 # Interactive Brokers (stocks/IBKR), Interactive Brokers
 
 Thesis: economics, analyst: bristlemoon-capital, sector: finance.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://www.bristlemoonresearch.com/p/interactive-brokers-ibkr-hoovering?r=nmbt&utm_campaign=post&utm_medium=web)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

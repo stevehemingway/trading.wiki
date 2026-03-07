@@ -1,13 +1,16 @@
 ---
 thesis: reputation
-analyst: hindenberg
+analyst: hindenburg-research
 sector: gaming
 tags:
-  - potential/short
-  - analyst/hindenberg
-  - sector/gaming
-  - thesis/reputation
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/gaming
+- thesis/reputation
 ---
+
+
 # Roblox (stocks/RBLX), Roblox
 
 Thesis: reputation, analyst: hindenberg, sector: gaming.
@@ -30,3 +33,6 @@ Ultimately, the 14-year-old girl was “found crying alone in the bathroom of a 
 <https://open.substack.com/pub/thebearcave/p/problems-at-roblox-rblx-4?r=nmbt&utm_campaign=post&utm_medium=email>
 
 <https://newsletter.hntrbrk.com/p/breaking-roblox-faces-undisclosed?r=nmbt&utm_campaign=post&utm_medium=web>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: dorsey
+analyst: edwin-dorsey
 sector: real estate
 tags:
-  - potential/short
-  - analyst/dorsey
-  - sector/real-estate
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/real-estate
+- thesis/fraud
 ---
+
+
 # AXOS (stocks/AX), AXOS
 
 Thesis: fraud, analyst: dorsey, sector: real estate.
@@ -22,3 +25,6 @@ Our research, including industry analysis, interviews with 21 former employees, 
 latest change: 2026-02-28
 
 2026-01-30 USD 98.99
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

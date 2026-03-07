@@ -3,11 +3,14 @@ thesis: legal
 analyst: blue-orca-capital
 sector: medical devices
 tags:
-  - potential/short
-  - analyst/blue-orca-capital
-  - sector/medical-devices
-  - thesis/legal
+- focus/security
+- potential/short
+- analyst/blue-orca-capital
+- sector/medical-devices
+- thesis/legal
 ---
+
+
 # Insulet Corp. (stocks/PODD), Insulet Corp.
 
 Thesis: legal, analyst: blue-orca-capital, sector: medical devices.
@@ -27,3 +30,6 @@ This presents a massive asymmetric opportunity for investors.  As to Insulet, we
 
 [More ...](https://www.blueorcacapital.com/report/blue-orca-is-short-insulet-corporation-and-long-eoflow-co-ltd/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

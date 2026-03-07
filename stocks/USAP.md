@@ -3,11 +3,14 @@ thesis: legal claims
 analyst: hunterbrook
 sector: manufacturing
 tags:
-  - potential/short
-  - analyst/hunterbrook
-  - sector/manufacturing
-  - thesis/legal-claims
+- focus/security
+- potential/short
+- analyst/hunterbrook
+- sector/manufacturing
+- thesis/legal-claims
 ---
+
+
 # Universal Stainless (stocks/USAP), Universal Stainless
 
 Thesis: legal claims, analyst: hunterbrook, sector: manufacturing.
@@ -20,3 +23,6 @@ terrible work conditions and quality assurance, especially on work for Boeing
 
 [More ...](https://newsletter.hntrbrk.com/p/universal-stainless-set-to-be-acquired)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: stock-promotion
 analyst: capybara-research
 sector: phone-data
 tags:
-  - potential/short
-  - analyst/capybara-research
-  - sector/phone-data
-  - thesis/stock-promotion
+- focus/security
+- potential/short
+- analyst/capybara-research
+- sector/phone-data
+- thesis/stock-promotion
 ---
+
+
 # FingerMotion (stocks/FNGR), FingerMotion
 
 Thesis: stock-promotion, analyst: capybara-research, sector: phone-data.
@@ -20,3 +23,6 @@ For example, the company appears to use its copyright registration numbers as "P
 
 [More ...](https://twitter.com/CapybaraShort/status/1716946652475593121)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

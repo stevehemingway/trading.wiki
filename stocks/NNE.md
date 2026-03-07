@@ -3,11 +3,14 @@ thesis: economics
 analyst: hunterbrook
 sector: energy
 tags:
-  - potential/short
-  - analyst/hunterbrook
-  - sector/energy
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/hunterbrook
+- sector/energy
+- thesis/economics
 ---
+
+
 # Nanu Nuclear (stocks/NNE), Nanu Nuclear
 
 Thesis: economics, analyst: hunterbrook, sector: energy.
@@ -32,3 +35,6 @@ Despite reportedly saying approvals were “pretty much complete” for a uraniu
 
 [More ...](https://open.substack.com/pub/hntrbrk/p/fission-impossible-nano-nuclear-nne?r=nmbt&utm_campaign=post&utm_medium=email)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

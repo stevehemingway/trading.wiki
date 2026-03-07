@@ -3,11 +3,14 @@ thesis: fairly_valued
 analyst: me
 sector: real-estate
 tags:
-  - potential/long
-  - analyst/me
-  - sector/real-estate
-  - thesis/fairly_valued
+- focus/security
+- potential/long
+- analyst/me
+- sector/real-estate
+- thesis/fairly_valued
 ---
+
+
 # Vornado Reality Trust (stocks/VNO), Vornado Reality Trust
 
 Thesis: fairly_valued, analyst: me, sector: real-estate.
@@ -20,3 +23,6 @@ The reports of New York commercial real estate’s death have… not been exagge
 
 [More ...](theurl)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

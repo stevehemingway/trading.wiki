@@ -1,9 +1,13 @@
 ---
 tags:
-  - analyst/mare-labs
-  - thesis/defence
-  - potential/long
+- focus/security
+- analyst/mare-labs
+- thesis/defence
+- potential/long
+- market/italy
 ---
+
+
 # Leonardo
 
 ## Summary
@@ -48,3 +52,6 @@ Leonardo recovered quite a bit
 but is only now back to where it was five years ago.
 
 ![tradingview, five years](https://www.tradingview.com/x/OBIBdbJN/)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

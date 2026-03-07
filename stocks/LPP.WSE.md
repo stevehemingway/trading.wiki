@@ -1,13 +1,17 @@
 ---
 thesis: fraud
-analyst: hindenberg
+analyst: hindenburg-research
 sector: retail
 tags:
-  - potential/short
-  - analyst/hindenberg
-  - sector/retail
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/retail
+- thesis/fraud
+- market/poland
 ---
+
+
 # LPP (stocks/LPP.WSE), LPP
 
 Thesis: fraud, analyst: hindenberg, sector: retail.
@@ -24,3 +28,6 @@ Russia’s invasion of Ukraine in February 2022 triggered a mass exodus of forei
 
 [More ...](https://hindenburgresearch.com/lpp/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

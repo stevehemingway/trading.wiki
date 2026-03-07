@@ -1,13 +1,16 @@
 ---
 thesis: economics
-analyst: Old Time REITster
+analyst: old time reitster
 sector: REIT
 tags:
-  - potential/short
-  - analyst/Old Time REITster
-  - sector/REIT
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/old time reitster
+- sector/REIT
+- thesis/economics
 ---
+
+
 # Gladstone Commercial Corp. (stocks/GOOD), Gladstone Commercial Corp.
 
 Thesis: economics, analyst: Old Time REITster, sector: REIT.
@@ -20,3 +23,6 @@ Old Time REITster published on Gladstone Commercial Corporation (NASDAQ: GOOD â€
 
 [More ...](https://x.com/muddywatersre/status/1770498426179928355?s=20)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

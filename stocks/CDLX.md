@@ -1,10 +1,13 @@
 ---
 tags:
-  - potential/long
-  - analyst/overlooked-alpha
-  - further-work-required
-  - sector/fintech
+- focus/security
+- potential/long
+- analyst/overlooked-alpha
+- further-work-required
+- sector/fintech
 ---
+
+
 # Interesting?
 
 On a few occasions this year, we’ve taken a close look at Cardlytics $CDLX , a marketing firm that powers offers on financial institution websites. We fortunately passed each time: the stock is down 92% (!) year-to-date following a 53% (!!) decline on Wednesday.
@@ -26,3 +29,6 @@ It still doesn’t. But the stock is cheap enough to be a bet on the business wo
 It’s so difficult to step into a stock like this in a market like this. But it’s understandable why some investors took the plunge on Thursday. And for a lower-risk play on Cardlytics, it’s worth noting the company’s busted (I mean, really busted³) 2025 converts have a yield-to-maturity of 31%.
 
 Update, Mar 2023. Almost zeroed.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

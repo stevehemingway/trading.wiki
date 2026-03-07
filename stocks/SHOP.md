@@ -1,8 +1,10 @@
 ---
 tags:
-  - potential/short
-
+- focus/security
+- potential/short
 ---
+
+
 # Shopify Inc.
 
 This is a loss-making company, in competition with Amazon, that is loss-making.
@@ -11,3 +13,6 @@ To my mind, it is very unlikely to ever be profitable, but I am not an analyst a
 practically unchanged from last quarter, when the company at least cleared a profit.
 
 The stock has had a good year, more than doubling from six months ago. What is not to like?
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

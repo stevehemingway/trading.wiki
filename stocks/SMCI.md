@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: hindenberg
+analyst: hindenburg-research
 sector: IT hardware
 tags:
-  - potential/short
-  - analyst/hindenberg
-  - sector/IT-hardware
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/IT-hardware
+- thesis/fraud
 ---
+
+
 # Super Micro (stocks/SMCI), Super Micro
 
 Thesis: fraud, analyst: hindenberg, sector: IT hardware.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://hindenburgresearch.com/smci/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

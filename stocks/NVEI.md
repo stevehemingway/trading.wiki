@@ -1,7 +1,10 @@
 ---
-tags: 
+tags:
+- focus/security
 - todo
 ---
+
+
 
 # Spruce Point Capital Management Will Release A Unique And Special New Investigative Report Tomorrow
 
@@ -33,3 +36,6 @@ Preferences
 {emailLinkGroup=manage_subscription_26751747_1 emailLinkId=562} https://go.madmimi.com/subscription/edit?pact=462705-181145087-13184480810-b4304ff9c290c8d271940dde2f15a8d63a2ddf24
 
 | Spruce Point Capital Management | New York
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

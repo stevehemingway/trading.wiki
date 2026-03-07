@@ -1,11 +1,14 @@
 ---
 thesis: cashflow
-analyst: Ben Carlson
+analyst: ben carlson
 tags:
-  - potential/long
-  - analyst/Ben Carlson
-  - thesis/cashflow
+- focus/security
+- potential/long
+- analyst/ben carlson
+- thesis/cashflow
 ---
+
+
 # etf (stocks/SYLD), etf
 
 Thesis: cashflow, analyst: Ben Carlson, sector: .
@@ -18,3 +21,6 @@ Cambria’s Shareholder Yield ETF, SYLD goes beyond dividends to include buyback
 
 [More ...]()
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

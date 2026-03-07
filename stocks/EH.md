@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: hindenberg
+analyst: hindenburg-research
 sector: aviation
 tags:
-  - potential/short
-  - analyst/hindenberg
-  - sector/aviation
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hindenburg-research
+- sector/aviation
+- thesis/fraud
 ---
+
+
 # EHang Holdings (stocks/EH), EHang Holdings
 
 Thesis: fraud, analyst: hindenberg, sector: aviation.
@@ -32,3 +35,6 @@ latest change: 2026-02-28
     EHang’s much-touted, recently granted certification comes with numerous flight restrictions that it has failed to fully disclose to investors. The restrictions invalidate the bulk of its potential commercial use cases, including restrictions against flying in densely populated areas, in shared airspace, and out of sight of a ground crew.
     EHang claims restrictions will be progressively lifted, but according to China-based eVTOL experts, EHang’s flagship aircraft would need a billion-dollar redesign and an entirely different class of certification to avoid the limitations.
 </pre>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

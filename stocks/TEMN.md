@@ -3,11 +3,14 @@ thesis: fraud
 analyst: hindeberg-research
 sector: software
 tags:
-  - potential/short
-  - analyst/hindeberg-research
-  - sector/software
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/hindeberg-research
+- sector/software
+- thesis/fraud
 ---
+
+
 # Temenos (stocks/TEMN), Temenos
 
 Thesis: fraud, analyst: hindeberg-research, sector: software.
@@ -29,3 +32,6 @@ Note: not tradeable on IG.
 ## Update 2024-4-19
 #
 <https://hindenburgresearch.com/temenos-response/>
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

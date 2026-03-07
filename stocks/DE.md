@@ -1,8 +1,11 @@
 ---
 tags:
-  - potential/long
-  - thesis/softs
+- focus/security
+- potential/long
+- thesis/softs
 ---
+
+
 # John Deere and Company
 
 |                     | Values                              |
@@ -85,3 +88,6 @@ tags:
 | Change              | 1.18%                               |
 
 A bit expensive. Big jump in profits in Q3 2022 is bullish for the sector.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

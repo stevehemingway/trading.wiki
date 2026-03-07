@@ -1,13 +1,16 @@
 ---
 thesis: thesis
-analyst: analyst
+analyst: me
 sector: sector
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/sector
-  - thesis/thesis
+- focus/security
+- potential/long
+- analyst/me
+- sector/sector
+- thesis/thesis
 ---
+
+
 # company name (stocks/BKU), company name
 
 Thesis: thesis, analyst: analyst, sector: sector.
@@ -20,3 +23,6 @@ quote
 
 [More ...](https://www.yetanothervalueblog.com/p/bank-opportunity-costs-forgoing-buybacks?r=nmbt&utm_campaign=post&utm_medium=web)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

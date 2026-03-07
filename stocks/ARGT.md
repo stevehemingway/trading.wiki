@@ -1,13 +1,16 @@
 ---
 thesis: undervalued
-analyst: analyst
+analyst: me
 sector: ETF
 tags:
-  - potential/long
-  - analyst/analyst
-  - sector/ETF
-  - thesis/undervalued
+- focus/security
+- potential/long
+- analyst/me
+- sector/ETF
+- thesis/undervalued
 ---
+
+
 # Global X MSCI Argentina ETF (stocks/ARGT), Global X MSCI Argentina ETF
 
 Thesis: undervalued, analyst: analyst, sector: ETF.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 ARGT (Argentina ETF). It has had a torrid time recently, but the country has a lot going for it.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

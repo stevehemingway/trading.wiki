@@ -1,13 +1,16 @@
 ---
 thesis: economics
-analyst: dorsey
+analyst: edwin-dorsey
 sector: IT
 tags:
-  - potential/short
-  - analyst/dorsey
-  - sector/IT
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/edwin-dorsey
+- sector/IT
+- thesis/economics
 ---
+
+
 # Five9 (stocks/FIVN), Five9
 
 Thesis: economics, analyst: dorsey, sector: IT.
@@ -20,3 +23,6 @@ Founded in 2001, San Ramon-based Five9 is one of many “Contact Center as a Ser
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-five9-fivn)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

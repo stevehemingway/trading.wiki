@@ -3,11 +3,14 @@ thesis: economics
 analyst: viceroy-research
 sector: REIT
 tags:
-  - potential/short
-  - analyst/viceroy-research
-  - sector/REIT
-  - thesis/economics
+- focus/security
+- potential/short
+- analyst/viceroy-research
+- sector/REIT
+- thesis/economics
 ---
+
+
 # Arbor Realty Trust Inc. (stocks/ARB), Arbor Realty Trust Inc.
 
 Thesis: economics, analyst: viceroy-research, sector: REIT.
@@ -49,3 +52,6 @@ https://www.instagram.com/
 https://mailchimp.com
 2026-01-30 USD 29.05
 2026-01-30 USD 29.05
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

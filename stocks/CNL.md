@@ -3,11 +3,14 @@ thesis: fraud
 analyst: morpheus-research
 sector: mining
 tags:
-  - potential/short
-  - analyst/morpheus-research
-  - sector/mining
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/morpheus-research
+- sector/mining
+- thesis/fraud
 ---
+
+
 # Collective Mining (stocks/CNL), Collective Mining
 
 Thesis: fraud, analyst: morpheus-research, sector: mining.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 Morpheus Research published on Collective Mining (NYSE: CNL — $809 million), a Canadian mining company drilling for gold in Colombia. Morpheus largely alleged that “a significant portion of the company’s activities are occurring on untitled land” and that the company could face “significant penalties.”
 2026-01-30 USD 16.37
 2026-01-30 USD 16.37
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

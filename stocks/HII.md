@@ -1,9 +1,12 @@
 ---
 tags:
-  - thesis/defence
-  - analyst/me
-  - potential/long
+- focus/security
+- thesis/defence
+- analyst/me
+- potential/long
 ---
+
+
 # Huntingdon-Ingalls
 
 This is a boat builder. OK, so not many boats have been deployed in Ukraine, but they may be in Taiwan.
@@ -20,3 +23,6 @@ Most have already taken off (check out Bombardier!), but HII seems to be a lagga
 I did think about [[BA]] and [[LDO.BVME]] and [[RR]] but I decided on HII as more of a pure play.
 I think it does more actual manufacturing than $RTX, and is less a financial engineering play, 
 but it seems to have a pretty decent return on equity.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

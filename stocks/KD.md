@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: analyst
+analyst: me
 sector: IT
 tags:
-  - potential/short
-  - analyst/analyst
-  - sector/IT
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/me
+- sector/IT
+- thesis/fraud
 ---
+
+
 # Kyndryl (stocks/KD), Kyndryl
 
 Thesis: fraud, analyst: analyst, sector: IT.
@@ -27,3 +30,6 @@ quote
 
 [More ...](https://www.gothamcityresearch.com/post/kyndryl-like-the-old-ibm-except-with-an-undisclosed-cost-problem-part-i)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

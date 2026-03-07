@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: spruce-point-management
+analyst: spruce-point-capital
 sector: IT
 tags:
-  - potential/short
-  - analyst/spruce-point-management
-  - sector/IT
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/spruce-point-capital
+- sector/IT
+- thesis/fraud
 ---
+
+
 # Perion Network Ltd. (stocks/PERI), Perion Network Ltd.
 
 Thesis: fraud, analyst: spruce-point-management, sector: IT.
@@ -44,3 +47,6 @@ time. Warning: Despite $436m of │ cash on hand and no debt, PERI is
 asking shareholders at its annual meeting next month to authorize │ an
 additional 20m of shares and cited, “in order to preserve and increase
 our market │ competitiveness and expand our business.”
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

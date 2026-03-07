@@ -1,13 +1,17 @@
 ---
 thesis: fraud
-analyst: NINGNI
+analyst: ningni
 sector: cloud computing
 tags:
-  - potential/short
-  - analyst/NINGNI
-  - sector/cloud-computing
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/ningni
+- sector/cloud-computing
+- thesis/fraud
+- market/sweden
 ---
+
+
 # SINCH AB (stocks/SINCH.SFB), SINCH AB
 
 Thesis: fraud, analyst: NINGNI, sector: cloud computing.
@@ -20,3 +24,6 @@ NINGI Research is short Sinch AB (Ticker: SINCH.ST) because, in our opinion, the
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

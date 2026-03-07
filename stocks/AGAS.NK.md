@@ -1,9 +1,13 @@
 ---
 tags:
-  - thesis/thesis
-  - analyst/analyst
-  - sector/shipping
+- focus/theme
+- thesis/thesis
+- analyst/me
+- sector/shipping
+- market/norway
 ---
+
+
 
 # Avance Gas Holdings Ltd. (AGAS.NK)
 
@@ -14,3 +18,6 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,11 +3,14 @@ thesis: value
 analyst: rogue-funds
 sector: bulk-shipping
 tags:
-  - potential/long
-  - analyst/rogue-funds
-  - sector/bulk-shipping
-  - thesis/value
+- focus/security
+- potential/long
+- analyst/rogue-funds
+- sector/bulk-shipping
+- thesis/value
 ---
+
+
 # Costamare Inc. (stocks/CMRE), Costamare Inc.
 
 Thesis: value, analyst: rogue-funds, sector: bulk-shipping.
@@ -58,3 +61,6 @@ latest change: 2026-02-28
 | Debt growth                                  | -0.184  | 0.519   | 0.068  | 0.024  | 0.742  |
 | Rdexpense growth                             | 0       | 0       | 0      | 0      | 0      |
 | Sgaexpenses growth                           | -0.154  | 0.017   | 0.072  | 0.061  | 0.423  |
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -3,12 +3,15 @@ thesis: optimism
 analyst: bleeker-street-research and kerrisdale-capital
 sector: aviation
 tags:
-  - potential/short
-  - analyst/bleeker-street-research
-  - kerrisdale-capital
-  - sector/aviation
-  - thesis/optimism
+- focus/security
+- potential/short
+- analyst/bleeker-street-research
+- kerrisdale-capital
+- sector/aviation
+- thesis/optimism
 ---
+
+
 # Joby Aviation (stocks/JOBY), Joby Aviation
 
 Thesis: optimism, analyst: bleeker-street-research and kerrisdale-capital, sector: aviation.
@@ -27,3 +30,6 @@ But what about [this]("https://open.substack.com/pub/hntrbrk/p/exclusive-joby-hy
 
 Basically, JOBY might be a great investment, or a shit one. 
 Probably safest to stand well back, or buy a straddle.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

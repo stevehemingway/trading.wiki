@@ -3,13 +3,16 @@ thesis: fraud
 analyst: lauren-balik, culper-research, fuzzy-panda
 sector: internet
 tags:
-  - potential/short
-  - analyst/lauren-balik
-  - analyst/culper-research
-  - analyst/fuzzy-panda
-  - sector/internet
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/lauren-balik
+- analyst/culper-research
+- analyst/fuzzy-panda
+- sector/internet
+- thesis/fraud
 ---
+
+
 # AppLovin (stocks/APP), AppLovin
 
 Thesis: fraud, analyst: lauren-balik, culper-research, fuzzy-panda, sector: internet.
@@ -24,3 +27,6 @@ Independent researcher Lauren Balik published on AppLovin (NASDAQ: APP — $107 
 latest change: 2026-02-28
 2026-01-30 USD 473.11
 2026-01-30 USD 473.11
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

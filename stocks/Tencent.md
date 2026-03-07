@@ -3,11 +3,14 @@ thesis: tech_giant
 analyst: howard-yu
 sector: technology
 tags:
-  - potential/long
-  - analyst/howard-yu
-  - sector/technology
-  - thesis/tech_giant
+- focus/security
+- potential/long
+- analyst/howard-yu
+- sector/technology
+- thesis/tech_giant
 ---
+
+
 # Tencent Holdings Ltd (stocks/Tencent), Tencent Holdings Ltd
 
 Thesis: tech_giant, analyst: howard-yu, sector: technology.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 Tencent: amazing business, https://open.substack.com/pub/howardyu/p/the-panic-that-built-wechats-700
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

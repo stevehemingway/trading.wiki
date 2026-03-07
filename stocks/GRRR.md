@@ -3,11 +3,14 @@ thesis: fraud
 analyst: edmund-dorsey
 sector: AI
 tags:
-  - potential/short
-  - analyst/edmund-dorsey
-  - sector/AI
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/edmund-dorsey
+- sector/AI
+- thesis/fraud
 ---
+
+
 # Gorilla Technology Group (stocks/GRRR), Gorilla Technology Group
 
 Thesis: fraud, analyst: edmund-dorsey, sector: AI.
@@ -26,3 +29,6 @@ Gorilla Technology Group (NASDAQ: GRRR — $774 million) describes itself as “
 Originally founded in 2001 as a video analytics company, today Gorilla has pivoted aggressively to AI-powered technology under its CEO and Chairman, Mr. Jay Chandan, who led the SPAC that took Gorilla public in July 2022.
 
 Mr. Chandan, pictured below, spoke at Intel’s 2024 AI summit in Bangkok. Gorilla uploaded a copy of Mr. Chandan’s speech to YouTube and wrote,
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

@@ -1,10 +1,13 @@
 ---
 tags:
-  - analyst/overlooked-alpha
-  - thesis/undervalued
-  - thesis/energy-transition
-  - potential/long
+- focus/security
+- analyst/overlooked-alpha
+- thesis/undervalued
+- thesis/energy-transition
+- potential/long
 ---
+
+
 # Chart Industries
 
 [Overlooked Alpha buy note.](https://www.overlookedalpha.com/p/chart-industries-massive-overreaction)
@@ -91,3 +94,6 @@ Summary of company as of 23 Nov 2022:
 | Volume              | 1,191,753                       |
 | Change              | 2.66%                           |
 |
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

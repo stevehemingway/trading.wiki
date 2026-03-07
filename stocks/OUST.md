@@ -3,11 +3,14 @@ thesis: technology edge
 analyst: citrini-research
 sector: technlogy
 tags:
-  - potential/long
-  - analyst/citrini-research
-  - sector/technlogy
-  - thesis/technology-edge
+- focus/security
+- potential/long
+- analyst/citrini-research
+- sector/technlogy
+- thesis/technology-edge
 ---
+
+
 # Ouster Lidar Sensors (stocks/OUST), Ouster Lidar Sensors
 
 Thesis: technology edge, analyst: citrini-research, sector: technlogy.
@@ -22,3 +25,6 @@ see below
 latest change: 2026-02-28
 
 Basically, the main US manufacturer of Lidar sensors. Growing market.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

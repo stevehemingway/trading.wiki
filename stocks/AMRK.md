@@ -3,11 +3,14 @@ thesis: gold-play
 analyst: kuppy
 sector: mints
 tags:
-  - potential/long
-  - analyst/kuppy
-  - sector/mints
-  - thesis/gold-play
+- focus/security
+- potential/long
+- analyst/kuppy
+- sector/mints
+- thesis/gold-play
 ---
+
+
 # A-Mark Precious Metas (stocks/AMRK), A-Mark Precious Metas
 
 Thesis: gold-play, analyst: kuppy, sector: mints.
@@ -20,3 +23,6 @@ Royalty companies have become the instrument of choice, but Franco Nevada’s (F
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

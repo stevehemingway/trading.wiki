@@ -1,13 +1,16 @@
 ---
 thesis: thesis
-analyst: Byrne Hobart
+analyst: byrne hobart
 sector: aerospace
 tags:
-  - potential/long
-  - analyst/Byrne Hobart
-  - sector/aerospace
-  - thesis/thesis
+- focus/security
+- potential/long
+- analyst/byrne hobart
+- sector/aerospace
+- thesis/thesis
 ---
+
+
 # Transdigm (stocks/TGD), Transdigm
 
 Thesis: thesis, analyst: Byrne Hobart, sector: aerospace.
@@ -22,3 +25,6 @@ quote
 latest change: 2026-02-28
 
 Mentioned in passing as able to sustain supranormal returns, like BRK.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

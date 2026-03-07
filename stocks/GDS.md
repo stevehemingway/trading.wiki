@@ -3,11 +3,14 @@ thesis: fraud
 analyst: grizzly-research
 sector: pharma
 tags:
-  - potential/short
-  - analyst/grizzly-research
-  - sector/pharma
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/grizzly-research
+- sector/pharma
+- thesis/fraud
 ---
+
+
 # GeneDx (stocks/GDS), GeneDx
 
 Thesis: fraud, analyst: grizzly-research, sector: pharma.
@@ -22,3 +25,6 @@ We believe the company’s growth is largely an illusion, driven by fraudulent s
 
 [More ...](https://grizzlyreports.com/genedx-20250205/)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

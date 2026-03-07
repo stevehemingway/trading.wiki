@@ -3,11 +3,14 @@ thesis: product
 analyst: citron
 sector: drugs
 tags:
-  - potential/short
-  - analyst/citron
-  - sector/drugs
-  - thesis/product
+- focus/security
+- potential/short
+- analyst/citron
+- sector/drugs
+- thesis/product
 ---
+
+
 # Apellis Pharmaceuticals (stocks/APLS), Apellis Pharmaceuticals
 
 Thesis: product, analyst: citron, sector: drugs.
@@ -21,3 +24,6 @@ Citron Research published on Apellis Pharmaceuticals (NASDAQ: APLS — $5.57 bil
 [More ...](https://citronresearch.com/wp-content/uploads/2023/11/Citron-Reports-on-Apellis-Pharmaceuticals.pdf)
 latest change: 2026-02-28
 2026-01-30 USD 22.58
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

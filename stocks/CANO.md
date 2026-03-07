@@ -1,8 +1,11 @@
 ---
 tags:
-  - analyst/overlooked-alpha
-  - potential/long
+- focus/security
+- analyst/overlooked-alpha
+- potential/long
 ---
+
+
 # Cano Health
 ## via Overlooked Alpha
 
@@ -22,3 +25,6 @@ CANO, however, is off 88%. Institutional investors — including Daniel Loeb’s
 
 ## Update 28 Mar 2023
 The stock has gone to 1.3. You don't know enough about the US health care system to plunge in here.
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

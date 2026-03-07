@@ -1,6 +1,12 @@
 ---
-tags: [potential/short, analyst/grizzly-reports, thesis/fraud]
+tags:
+- focus/security
+- potential/short
+- analyst/grizzly-reports
+- thesis/fraud
 ---
+
+
 # Sigma Lithium Corp
 [The report](https://grizzlyreports.com/sigma-lithium-corp-nasdaq-sgml-bogus-feasibility-studies-production-delays-will-leave-investors-praying-for-a-buyout/)
 
@@ -53,3 +59,6 @@ NOT AVAILABLE FOR SHORT SALE
 
 #short
 >>>>>>> b13a364 (few m4 files.):stocks/SGML.m4
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

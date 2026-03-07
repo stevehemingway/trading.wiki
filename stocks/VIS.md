@@ -3,11 +3,14 @@ thesis: commodities
 analyst: citrini
 sector: ETF
 tags:
-  - potential/long
-  - analyst/citrini
-  - sector/ETF
-  - thesis/commodities
+- focus/security
+- potential/long
+- analyst/citrini
+- sector/ETF
+- thesis/commodities
 ---
+
+
 # Vanguard Industrials ETF (stocks/VIS), Vanguard Industrials ETF
 
 Thesis: commodities, analyst: citrini, sector: ETF.
@@ -24,3 +27,6 @@ latest change: 2026-02-28
 Vanguard Industrials ETF (or similar physical assets type ETF). Citrini note.
 
 added by openclaw on 2026-02-21
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

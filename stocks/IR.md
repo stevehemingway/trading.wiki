@@ -1,13 +1,16 @@
 ---
 thesis: fraud
-analyst: analyst
+analyst: me
 sector: sector
 tags:
-  - potential/short
-  - analyst/analyst
-  - sector/sector
-  - thesis/fraud
+- focus/security
+- potential/short
+- analyst/me
+- sector/sector
+- thesis/fraud
 ---
+
+
 # company_name (stocks/IR), company_name
 
 Thesis: fraud, analyst: analyst, sector: sector.
@@ -20,3 +23,6 @@ see below
 
 [More ...](https://report-url)
 latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*
