@@ -1,11 +1,11 @@
 ---
 thesis: legal
-analyst: blue-orca-capital
+analyst: blue-orca
 sector: medical devices
 tags:
 - focus/security
 - potential/short
-- analyst/blue-orca-capital
+- analyst/blue-orca
 - sector/medical-devices
 - thesis/legal
 ---
@@ -15,7 +15,7 @@ tags:
 
 # Insulet Corp. (stocks/PODD), Insulet Corp.
 
-Thesis: legal, analyst: blue-orca-capital, sector: medical devices.
+Thesis: legal, analyst: blue-orca, sector: medical devices.
 
 <blockquote>
 <pre>

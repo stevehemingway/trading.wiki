@@ -2,7 +2,7 @@
 tags:
 - focus/security
 - potential/short
-- analyst/blue-orca-capital
+- analyst/blue-orca
 - thesis/fraud
 ---
 

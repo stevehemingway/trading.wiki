@@ -1,7 +1,7 @@
 ---
 tags:
 - focus/security
-- analyst/blue-orca-capital
+- analyst/blue-orca
 - potential/short
 ---
 

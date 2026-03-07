@@ -3,7 +3,7 @@ tags:
 - focus/security
 - potential/short
 - source/bear-cave
-- analyst/blue-orca-capital
+- analyst/blue-orca
 ---
 
 

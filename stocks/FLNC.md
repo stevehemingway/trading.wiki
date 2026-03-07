@@ -1,11 +1,11 @@
 ---
 thesis: fraud
-analyst: blue-orca-capita
+analyst: blue-orca
 sector: energy
 tags:
 - focus/security
 - potential/short
-- analyst/blue-orca-capita
+- analyst/blue-orca
 - sector/energy
 - thesis/fraud
 ---
@@ -15,7 +15,7 @@ tags:
 
 # Fluence Energy Inc. (stocks/FLNC), Fluence Energy Inc.
 
-Thesis: fraud, analyst: blue-orca-capita, sector: energy.
+Thesis: fraud, analyst: blue-orca, sector: energy.
 
 <blockquote>
 <pre>
