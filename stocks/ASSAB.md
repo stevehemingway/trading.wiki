@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Assa Abloy (stocks/ASSAB), Assa Abloy
 
 Thesis: dominant position, analyst: me, sector: builing and security systems.

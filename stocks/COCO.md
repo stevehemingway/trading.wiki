@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Vita Coco Company (stocks/COCO), Vita Coco Company
 
 Thesis: thesis, analyst: Ningi-research, sector: food manufacturing.

@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Equinix (stocks/EQIX), Equinix
 
 Thesis: fraud, analyst: Hindenberg-research, sector: REIT.

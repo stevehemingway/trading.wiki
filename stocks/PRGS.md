@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Progress Software (stocks/PRGS), Progress Software
 
 Thesis: product, analyst: dorsey, sector: IT.

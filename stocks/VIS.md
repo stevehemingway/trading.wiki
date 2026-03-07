@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Vanguard Industrials ETF (stocks/VIS), Vanguard Industrials ETF
 
 Thesis: commodities, analyst: citrini, sector: ETF.

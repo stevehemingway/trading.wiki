@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # Global Atomic (stocks/GLO.CA), Global Atomic
 
 Thesis: fraud, analyst: Massif Capital Partners, sector: sector.

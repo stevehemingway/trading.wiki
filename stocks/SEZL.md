@@ -12,6 +12,7 @@ tags:
 
 
 
+
 # personal-finance (stocks/SEZL), personal-finance
 
 Thesis: economics and fraud, analyst: hindenberg-research, sector: https://hindenburgresearch.com/sezzle/.

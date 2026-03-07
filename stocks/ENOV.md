@@ -1,14 +1,15 @@
 ---
 thesis: economics
-analyst: jehoshaphat-reesarch
+analyst: jehoshaphat-research
 sector: medical technology
 tags:
 - focus/security
 - potential/short
-- analyst/jehoshaphat-reesarch
+- analyst/jehoshaphat-research
 - sector/medical-technology
 - thesis/economics
 ---
+
 
 
 

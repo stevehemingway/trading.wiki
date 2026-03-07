@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Electro-Optic Systems (stocks/EOS-ASX), Electro-Optic Systems
 
 Thesis: technology, analyst: crash capital, sector: defence.

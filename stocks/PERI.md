@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Perion Network Ltd. (stocks/PERI), Perion Network Ltd.
 
 Thesis: fraud, analyst: spruce-point-management, sector: IT.

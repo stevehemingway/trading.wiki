@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # The Wendy's Company
 [Yahoo Finance stats](https://finance.yahoo.com/quote/WEN/cash-flow?p=WEN)
 Basically, a solid, steady 24/25 P/E company.

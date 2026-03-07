@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Temenos (stocks/TEMN), Temenos
 
 Thesis: fraud, analyst: hindeberg-research, sector: software.

@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Quadratic Interest Rate Volatility and Inflation Hedge ETF 
 
 This is a steepener trade wrapped up in an ETF.

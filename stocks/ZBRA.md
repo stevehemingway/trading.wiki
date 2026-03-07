@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Zebra Technologies Corp. (stocks/ZBRA), Zebra Technologies Corp.
 
 Thesis: competition, analyst: spruce-point-capital, sector: SaaS.

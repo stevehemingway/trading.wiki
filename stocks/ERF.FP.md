@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # Eurofins (stocks/ERF.FP), Eurofins
 
 Thesis: fraud, analyst: muddy-waters, sector: drug testing.

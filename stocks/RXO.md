@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # RXO Inc. (stocks/RXO), RXO Inc.
 
 Thesis: fraud, analyst: Keith Dalrymple, sector: freight-forwarding.

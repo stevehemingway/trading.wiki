@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # VEON Ltd. (VEON)
 
 Not easy to trade. A pick of William Nutt (Nutstuff).

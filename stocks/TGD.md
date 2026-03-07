@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Transdigm (stocks/TGD), Transdigm
 
 Thesis: thesis, analyst: Byrne Hobart, sector: aerospace.

@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # Spruce Point Capital Management Will Release A Unique And Special New Investigative Report Tomorrow
 
 We are pleased to announce the release of a new and unique forensic investigative short-selling report tomorrow, May 8th on our website www.sprucepointcap.com ( {emailLinkId=556} https://www.sprucepointcap.com/ ).

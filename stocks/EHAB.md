@@ -6,6 +6,7 @@ tags:
 
 
 
+
 # Encompass Health Corporation
 [Background.](https://www.prnewswire.com/news-releases/encompass-health-corporation-completes-spin-off-of-enhabit-home-health--hospice-301579167.html?mc_cid=d7698c973f&mc_eid=2acb0e81b4)
 Kuppy has spotted a lot of insider buying of this stock. 

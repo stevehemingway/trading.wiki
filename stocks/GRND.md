@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Grindr Inc. (stocks/GRND), Grindr Inc.
 
 Thesis: economics, analyst: ningi-research, sector: dating.

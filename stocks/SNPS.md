@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # synopsys (stocks/SNPS), synopsys
 
 Thesis: monopoly, analyst: bristlemoon, sector: chips.

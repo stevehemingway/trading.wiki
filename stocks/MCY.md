@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Mercury General (stocks/MCY), Mercury General
 
 Thesis: risks, analyst: wolfpack-research, sector: insurance.

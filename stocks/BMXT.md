@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Blackstone Mortgage Trust (stocks/BMXT), Blackstone Mortgage Trust
 
 Thesis: economics, analyst: Old Time REITser, sector: REIT.

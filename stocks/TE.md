@@ -1,14 +1,15 @@
 ---
 thesis: fraud
-analyst: culper-research
+analyst: culpeper-research
 sector: clean-energy
 tags:
 - focus/security
 - potential/short
-- analyst/culper-research
+- analyst/culpeper-research
 - sector/clean-energy
 - thesis/fraud
 ---
+
 
 
 

@@ -7,6 +7,7 @@ tags:
 
 
 
+
 # Lynas Rare Earths
 
 Return on equity ~= 40%.

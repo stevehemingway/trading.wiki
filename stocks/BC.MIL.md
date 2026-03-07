@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # Brunello Cucinelli (stocks/BC.MIL), Brunello Cucinelli
 
 Thesis: sanctions busting, analyst: morpheus-research, sector: luxury fashion.

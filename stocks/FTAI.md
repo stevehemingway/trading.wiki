@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # FTAI Aviation (stocks/FTAI), FTAI Aviation
 
 Thesis: fraud, analyst: muddy-waters and snowcap research, sector: aviation.

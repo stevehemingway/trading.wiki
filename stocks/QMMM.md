@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # QMMM Holdings (stocks/QMMM), QMMM Holdings
 
 Thesis: fraud, analyst: dorsey, sector: digital media.

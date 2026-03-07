@@ -1,14 +1,15 @@
 ---
 thesis: management
-analyst: grizzly-reports
+analyst: grizzly-research
 sector: media
 tags:
 - focus/security
 - potential/short
-- analyst/grizzly-reports
+- analyst/grizzly-research
 - sector/media
 - thesis/management
 ---
+
 
 
 

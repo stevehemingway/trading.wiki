@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Brookfield Asset Management
 [Maybe worth it.](https://www.netinterest.co/p/the-new-conglomerates-1da)
 2026-01-30 USD 49.71

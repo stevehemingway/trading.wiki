@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Boot Barn Inc. (stocks/BOOT), Boot Barn Inc.
 
 Thesis: fraud, analyst: spruce-point-research, sector: retail.

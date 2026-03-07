@@ -1,14 +1,15 @@
 ---
 thesis: badly run
-analyst: edwin dorsey
+analyst: edwin-dorsey
 sector: education
 tags:
 - focus/security
 - potential/short
-- analyst/edwin dorsey
+- analyst/edwin-dorsey
 - sector/education
 - thesis/badly-run
 ---
+
 
 
 

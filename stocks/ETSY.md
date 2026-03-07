@@ -2,9 +2,10 @@
 tags:
 - focus/security
 - potential/short
-- analyst/citron-research
+- analyst/citron
 - thesis/regulatory
 ---
+
 
 
 

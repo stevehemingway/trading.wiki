@@ -1,14 +1,15 @@
 ---
 thesis: fraud
-analyst: culper-research
+analyst: culpeper-research
 sector: tech
 tags:
 - focus/security
 - potential/short
-- analyst/culper-research
+- analyst/culpeper-research
 - sector/tech
 - thesis/fraud
 ---
+
 
 
 

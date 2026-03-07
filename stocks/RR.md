@@ -1,14 +1,15 @@
 ---
 thesis: fraud
-analyst: fugaziresearch
+analyst: fugazi-research
 sector: china-hype
 tags:
 - focus/security
 - potential/short
-- analyst/fugaziresearch
+- analyst/fugazi-research
 - sector/china-hype
 - thesis/fraud
 ---
+
 
 
 

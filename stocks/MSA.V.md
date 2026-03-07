@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # Mineros SA (stocks/MSA.V), Mineros SA
 
 Thesis: good FCF, analyst: brandon-at-Micro Ops, sector: gold mining.

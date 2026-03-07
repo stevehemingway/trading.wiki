@@ -6,11 +6,12 @@ tags:
 - focus/security
 - potential/short
 - analyst/lauren-balik
-- analyst/culper-research
+- analyst/culpeper-research
 - analyst/fuzzy-panda
 - sector/internet
 - thesis/fraud
 ---
+
 
 
 

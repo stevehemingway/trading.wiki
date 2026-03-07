@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Ramco Resources (stocks/METC), Ramco Resources
 
 Thesis: fraud, analyst: wolfpack-research, sector: mining.

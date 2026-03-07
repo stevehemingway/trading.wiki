@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Pagaya (stocks/PGY), Pagaya
 
 Thesis: economics, analyst: convequity, sector: AI.

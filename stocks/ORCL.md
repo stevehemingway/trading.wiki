@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Oracle (stocks/ORCL), Oracle
 
 Thesis: manipulation, analyst: rob s pierre, sector: cloud.

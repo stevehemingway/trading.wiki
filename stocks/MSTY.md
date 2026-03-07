@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Microstrategy Treasury (stocks/MSTY), Microstrategy Treasury
 
 Thesis: economics, analyst: you, sector: ponzi.

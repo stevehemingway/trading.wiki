@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Welltower: Exposing The Shell Game
 ## (NYSE:WELL)
 Welltower Inc. (NYSE:WELL) is a healthcare REIT with a $32.1 billion market cap that is the largest owner of senior housing facilities in the U.S., with investments in 1,568 properties.

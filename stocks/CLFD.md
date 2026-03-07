@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Clearfield
 https://www.overlookedalpha.com/p/clearfield-confusing-sell-off-leaves?utm_source=post-email-title&publication_id=97545&post_id=100705997&isFreemail=true&utm_medium=email
 

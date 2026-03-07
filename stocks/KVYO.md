@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # company_name (stocks/KVYO), company_name
 
 Thesis: thesis, analyst: analyst, sector: sector.

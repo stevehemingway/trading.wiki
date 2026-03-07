@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # Ammo Inc.
 This is a Kuppy story stock.
 The theory is that US society and policing is going through some sort of existential crisis, which will result in every man and his dog buying a gun an a lot of ammo.

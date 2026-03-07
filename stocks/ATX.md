@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # company_name (stocks/ATX), company_name
 
 Thesis: thesis, analyst: analyst, sector: sector.

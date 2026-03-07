@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # eXp World Holdings (stocks/EXPI), eXp World Holdings
 
 Thesis: economics, analyst: edwin-dorsey, sector: real-estate-brokerages.

@@ -6,6 +6,7 @@ tags:
 
 
 
+
 # QuidelOrtho Corporation
 
 [Data](https://finance.yahoo.com/quote/QDEL/financials?p=QDEL)

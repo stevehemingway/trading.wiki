@@ -7,6 +7,7 @@ tags:
 
 
 
+
 # Cardinal Energy Ltd (Toronto)
 
 Update (2023-04-17): hasn't gone anywhere, but is profit making and seems OK.

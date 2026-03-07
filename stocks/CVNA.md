@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Carvana (stocks/CVNA), Carvana
 
 Thesis: economics, analyst: kerrisdale-capital, sector: retail.

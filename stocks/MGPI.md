@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # MGP Ingredients (stocks/MGPI), MGP Ingredients
 
 Thesis: fraud, analyst: spruce-point, sector: sector food and beverage.

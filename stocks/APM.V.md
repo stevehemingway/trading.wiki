@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # company_name (stocks/APM.V), company_name
 
 Thesis: thesis, analyst: macro-ops, sector: sector.

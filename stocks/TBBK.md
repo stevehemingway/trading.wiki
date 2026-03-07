@@ -1,14 +1,15 @@
 ---
 thesis: economics
-analyst: culper-research
+analyst: culpeper-research
 sector: finance
 tags:
 - focus/security
 - potential/short
-- analyst/culper-research
+- analyst/culpeper-research
 - sector/finance
 - thesis/economics
 ---
+
 
 
 

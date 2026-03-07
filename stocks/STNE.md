@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Stone
 
 Brazilian fintech, detailed analysis here. Thesis: growth (I think!).

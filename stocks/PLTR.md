@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # Palantir
 
 [Bear Cave](https://thebearcave.substack.com/p/problems-at-palantir-technologies).

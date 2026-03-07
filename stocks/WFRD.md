@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Weatherford Precision Energy (stocks/WFRD), Weatherford Precision Energy
 
 Thesis: offshore-oil-demand, analyst: bison-energy, sector: oil-services.

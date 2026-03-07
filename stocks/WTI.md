@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # W&T Offshore (stocks/WTI), W&T Offshore
 
 Thesis: global supply, analyst: pinecone macro, sector: offshore-oil.

@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Kyndryl (stocks/KD), Kyndryl
 
 Thesis: fraud, analyst: analyst, sector: IT.

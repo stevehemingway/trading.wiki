@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # Establishment Labs: A Financially Stretched Silicone Safety Charade
 
 **(NASDAQ:ESTA)**

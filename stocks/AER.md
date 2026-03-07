@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # AerCap (stocks/AER), AerCap
 
 Thesis: economics, analyst: bristlemoon-capital, sector: aircraft leasing.

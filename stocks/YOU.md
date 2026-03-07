@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Clear Secure, Inc. (stocks/YOU), Clear Secure, Inc.
 
 Thesis: fraud, analyst: spruce-point, sector: support services.

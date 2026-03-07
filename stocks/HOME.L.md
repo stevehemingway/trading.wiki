@@ -12,6 +12,7 @@ tags:
 
 
 
+
 See [this](https://theboatmancapital.com/wp-content/uploads/2022/12/Home-REIT-Letter-05Dec22.pdf).
 
 Seems to be a developer renting to small charities. 

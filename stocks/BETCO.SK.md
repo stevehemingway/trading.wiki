@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # Better Collective (stocks/BETCO.SK), Better Collective
 
 Thesis: fraud, analyst: dorsey, sector: sector.

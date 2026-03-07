@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # WSP Global Inc. (stocks/WSP.TSX), WSP Global Inc.
 
 Thesis: accounting-fraud, analyst: spruce-point-capital, sector: consulting.

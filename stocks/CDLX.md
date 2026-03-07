@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Interesting?
 
 On a few occasions this year, we’ve taken a close look at Cardlytics $CDLX , a marketing firm that powers offers on financial institution websites. We fortunately passed each time: the stock is down 92% (!) year-to-date following a 53% (!!) decline on Wednesday.

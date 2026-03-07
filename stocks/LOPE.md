@@ -1,14 +1,15 @@
 ---
 thesis: fraud
-analyst: citron-research
+analyst: citron
 tags:
 - focus/security
 - potential/short
-- analyst/citron-research
+- analyst/citron
 - sector/
 - thesis/fraud
 - ticker/lope
 ---
+
 
 
 

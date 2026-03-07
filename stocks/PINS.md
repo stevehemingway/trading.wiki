@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Pinterest (stocks/PINS), Pinterest
 
 Thesis: economics, analyst: grizzly-research, sector: cmt.

@@ -9,6 +9,7 @@ tags:
 
 
 
+
 ## Enviva Inc. -- biomass Ponzi
 
 > Short seller Blue Orca Capital [took a shot at Enviva](https://KEDM.us1.list-manage.com/track/click?u=11e6bf3f8ad8aded7045d2af0&id=7e28a1205a&e=2acb0e81b4) (EVA), a $3.5b market-cap, utility-grade wood pellet producer, claiming that the company is a dangeriously levered serial capital raiser having trouble to support its dividend payment and is greenwashing its wood procurement practices. Bottomline, an “ESG” company that is greenwashing...shocker...  

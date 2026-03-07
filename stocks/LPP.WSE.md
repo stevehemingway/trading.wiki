@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # LPP (stocks/LPP.WSE), LPP
 
 Thesis: fraud, analyst: hindenberg, sector: retail.

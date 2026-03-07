@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # National Vision Holdings (stocks/EYE), National Vision Holdings
 
 Thesis: demand and supply, analyst: bristlemoon-capital, sector: retail.

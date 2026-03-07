@@ -6,6 +6,7 @@ tags:
 
 
 
+
 STRF: (strife) 10% cum. fixed div, senior to common,
 STRC: (strategy): preferred common
 STRK: (structured bitcoin): convertible to MSTR common

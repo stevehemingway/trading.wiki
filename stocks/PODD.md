@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Insulet Corp. (stocks/PODD), Insulet Corp.
 
 Thesis: legal, analyst: blue-orca, sector: medical devices.

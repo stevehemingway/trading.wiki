@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Tempus AI Inc. (stocks/TEM), Tempus AI Inc.
 
 Thesis: fraud, analyst: spruce-point-management, sector: AI.

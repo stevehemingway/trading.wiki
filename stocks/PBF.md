@@ -10,6 +10,7 @@ tags:
 
 
 
+
 <https://twitter.com/stockresearchhq/status/1598931290245439489?t=3ElGHfqy5eLIYjO8fB7Zpg&s=03>
 
 ---

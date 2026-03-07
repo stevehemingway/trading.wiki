@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Main Street Capital (stocks/MAIN), Main Street Capital
 
 Thesis: fraud, analyst: jehosaphat-research, sector: shadow-banking.

@@ -8,6 +8,7 @@ tags:
 
 
 
+
 **Blue Orca is Short Piedmont Lithium Inc. (NASDAQ: PLL)**  
   
 Piedmont Lithium Inc. (“Piedmont” or the “Company”) is a pre-production lithium stock promotion that boasts a $1.1 billion market capitalization on the promise that its newly announced Tennessee conversion facility will produce battery grade lithium under a sweetheart supply deal from a Ghana lithium mine.  Piedmont claims that revenues and profits will flow from Tennessee in 2025, but we believe that is a fantasy.  

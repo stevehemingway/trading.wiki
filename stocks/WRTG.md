@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # $WRTG
 
 Believes That the Company is at the Declining Phase of its Aggressive Roll-Up Growth Strategy After Completing the Levered Acquisition of Peoples Natural Gas in March 2020 and That it is Highly Likely to Fail in Meeting its 2023 Earnings Targets

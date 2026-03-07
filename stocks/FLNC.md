@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Fluence Energy Inc. (stocks/FLNC), Fluence Energy Inc.
 
 Thesis: fraud, analyst: blue-orca, sector: energy.

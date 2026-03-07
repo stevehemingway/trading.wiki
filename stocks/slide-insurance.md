@@ -6,6 +6,7 @@ tags:
 
 
 
+
 Slide Insurance: A House of Cards In Hurricane Alley
 
 Business: Slide is a $1.9 billion property and casualty insurer based in Tampa, Florida. The company mainly writes single family homeowners’ insurance in coastal areas of Florida. It was founded in 2021 by husband-wife duo Bruce and Shannon Lucas, who serve as CEO and COO, respectively.

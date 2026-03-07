@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Chegg (stocks/CHGG), Chegg
 
 Thesis: competition, analyst: dorsey, sector: tech.

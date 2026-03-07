@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Nuvei Corp.
 
 [Spruce Point][1] writes:

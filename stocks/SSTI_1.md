@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Shotspotter Inc.
 
 Bear case:

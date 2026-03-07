@@ -4,11 +4,12 @@ analyst: culper-research and capybara-research
 tags:
 - focus/security
 - potential/short
-- analyst/culper-research
+- analyst/culpeper-research
 - capybara-research
 - sector/ai
 - thesis/fraud
 ---
+
 
 
 

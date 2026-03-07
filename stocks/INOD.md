@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # company name (stocks/INOD), company name
 
 Thesis: thesis, analyst: wolfpack-research, sector: sector.

@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Intuit Inc. (stocks/INTU), Intuit Inc.
 
 Thesis: economics, analyst: spruce-point, sector: software.

@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # AMC Entertainment (stocks/AMC), AMC Entertainment
 
 Thesis: everything, analyst: dorsey, sector: cinemas.

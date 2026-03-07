@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Groupon Inc. (stocks/GRPN), Groupon Inc.
 
 Thesis: dubious practice, analyst: lauren-balik, sector: web marketing.

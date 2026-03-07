@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # FTAI Infrastructure (stocks/FIP), FTAI Infrastructure
 
 Thesis: fraud, analyst: snowcap-research, sector: infrastructure.

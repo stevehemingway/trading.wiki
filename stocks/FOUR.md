@@ -8,6 +8,7 @@ tags:
 
 
 
+
 > Blue Orca is Short Shift4 Payments, Inc. (NYSE: FOUR)
 > 
 > Shift4 Payments, Inc. (“Shift4” or “the Company”) pitches itself as a fast-growing, profitable fintech company at the forefront of new technology in payment processing.

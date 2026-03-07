@@ -1,14 +1,15 @@
 ---
 thesis: economics
-analyst: hunterbrook media
+analyst: hunterbrook-media
 sector: oil-and-gas
 tags:
 - focus/security
 - potential/short
-- analyst/hunterbrook media
+- analyst/hunterbrook-media
 - sector/oil-and-gas
 - thesis/economics
 ---
+
 
 
 

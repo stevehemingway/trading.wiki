@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # sound group (stocks/SOGP), sound group
 
 Thesis: fraud, analyst: fugazi-research, sector: chinese scam.

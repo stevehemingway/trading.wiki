@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Enfusion (stocks/ENFN), Enfusion
 
 Thesis: quality, analyst: spruce-point, sector: Inc..

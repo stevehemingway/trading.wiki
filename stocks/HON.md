@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # honeywell international (stocks/HON), honeywell international
 
 Thesis: elliot, analyst: ft, sector: engineering.

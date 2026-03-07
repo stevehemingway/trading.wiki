@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Rego Payment Architectures Inc
 
 This seems interesting, but the stock trades at about $1 and has very low volume, no options. 

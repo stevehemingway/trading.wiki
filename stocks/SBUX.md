@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Starbucks Corp (stocks/SBUX), Starbucks Corp
 
 Thesis: china, analyst: me, sector: retail.

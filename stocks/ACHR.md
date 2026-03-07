@@ -1,15 +1,16 @@
 ---
 thesis: fraud
-analyst: grizzly-research, culper-research
+analyst: grizzly-research
 sector: vtol aviation
 tags:
 - focus/security
 - potential/short
 - analyst/grizzly-research
-- analyst/culper-research
+- analyst/culpeper-research
 - sector/vtol-aviation
 - thesis/fraud
 ---
+
 
 
 

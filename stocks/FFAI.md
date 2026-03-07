@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Faraday Future (stocks/FFAI), Faraday Future
 
 Thesis: fraud, analyst: wolfpack-research, sector: EV.

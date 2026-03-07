@@ -1,14 +1,15 @@
 ---
 thesis: spyware
-analyst: grizzlyreports
+analyst: grizzly-research
 sector: Chinese listing
 tags:
 - focus/security
 - potential/short
-- analyst/grizzlyreports
+- analyst/grizzly-research
 - sector/chinese-listing
 - thesis/spyware
 ---
+
 
 
 

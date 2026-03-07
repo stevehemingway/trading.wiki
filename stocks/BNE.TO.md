@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # quote (stocks/BNE.TO), quote
 
 Thesis: energy, analyst: <unsure>, sector: energy.

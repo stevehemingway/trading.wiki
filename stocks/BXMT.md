@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Blackstone Mortgage Trust Inc. (stocks/BXMT), Blackstone Mortgage Trust Inc.
 
 Thesis: fraud, analyst: muddy-waters-capital, sector: mortgage reit.

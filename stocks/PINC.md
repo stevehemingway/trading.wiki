@@ -1,14 +1,15 @@
 ---
 thesis: thesis
-analyst: jehoshaphat
+analyst: jehoshaphat-research
 sector: healthcare-purchasing
 tags:
 - focus/security
 - potential/short
-- analyst/jehoshaphat
+- analyst/jehoshaphat-research
 - sector/healthcare-purchasing
 - thesis/thesis
 ---
+
 
 
 

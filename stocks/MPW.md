@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Medical Properties Trust (stocks/MPW), Medical Properties Trust
 
 Thesis: fraud, analyst: viceroy-research, sector: REIT.

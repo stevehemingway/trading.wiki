@@ -1,6 +1,6 @@
 ---
 thesis: fraud
-analyst: fuzzy-panda and grizzly-research
+analyst: grizzly-research
 sector: AI
 tags:
 - focus/security
@@ -10,6 +10,7 @@ tags:
 - sector/ai
 - thesis/fraud
 ---
+
 
 
 

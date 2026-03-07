@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # company_name (stocks/IREN), company_name
 
 Thesis: thesis, analyst: analyst, sector: sector.

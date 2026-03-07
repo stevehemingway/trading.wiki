@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Bitdeer Technologies (stocks/BTDR), Bitdeer Technologies
 
 Thesis: thesis, analyst: callisto-research, sector: crypto.

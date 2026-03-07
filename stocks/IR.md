@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # company_name (stocks/IR), company_name
 
 Thesis: fraud, analyst: analyst, sector: sector.

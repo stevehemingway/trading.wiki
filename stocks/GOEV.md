@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Canoo (stocks/GOEV), Canoo
 
 Thesis: fraud, analyst: dorsey, sector: EV.

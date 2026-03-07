@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Shark Ninja (stocks/SN), Shark Ninja
 
 Thesis: ramp, analyst: grizzly-research, sector: China IT.

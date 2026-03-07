@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Rollins Inc. (stocks/ROL), Rollins Inc.
 
 Thesis: pe-rollup, analyst: spruce-point-capital, sector: pest-control.

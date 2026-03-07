@@ -7,6 +7,7 @@ tags:
 
 
 
+
 # Shopify Inc.
 
 This is a loss-making company, in competition with Amazon, that is loss-making.

@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # LGI Homes (stocks/LGIH), LGI Homes
 
 Thesis: short_thesis, analyst: hunterbrook, sector: homebuilding.

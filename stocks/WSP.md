@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # WSP Global Inc. (stocks/WSP), WSP Global Inc.
 
 Thesis: fraud, analyst: spruce-point-capital, sector: not sure.

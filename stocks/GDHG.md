@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Golden Heaven Group Holdings (stocks/GDHG), Golden Heaven Group Holdings
 
 Thesis: fraud, analyst: Hindenberg, sector: leisure.

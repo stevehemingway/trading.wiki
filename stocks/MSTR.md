@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # MicroStrategy (stocks/MSTR), MicroStrategy
 
 Thesis: arbitrage, analyst: kerrisdale-capital, sector: crypto.

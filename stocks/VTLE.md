@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Vital Energy
 
 Permian play:

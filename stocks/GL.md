@@ -15,6 +15,7 @@ tags:
 
 
 
+
 # Globe Life (stocks/GL), Globe Life
 
 Thesis: fraud, analyst: fuzzy-panda-research, friendly-bear, viceroy-research, sector: insurance.

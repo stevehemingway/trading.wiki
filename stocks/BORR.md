@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Borr Drilling (stocks/BORR), Borr Drilling
 
 Thesis: value, analyst: macro-ops, sector: oil and gas exploration.

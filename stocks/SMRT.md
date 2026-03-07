@@ -9,6 +9,7 @@ tags:
 
 
 
+
 https://guastywinds.substack.com/p/smartrent-smrt-us-how-charlie-munger
 
 Gusty Winds Musing, an anonymous Substack, [published](https://substack.com/redirect/bc15f2fe-8b92-4d0f-be95-eac8ca5bc264?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/bc15f2fe-8b92-4d0f-be95-eac8ca5bc264?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98") on **SmartRent Inc**(NYSE: SMRT — $575 million), an enterprise smart home software platform. Gusty Winds Musing highlighted that the company’s largest customers appear to be LPs in one of the company’s largest VC shareholders – and those customers have dramatically lowered their SmartRent deals following stock sales by their VC fund. Gusty Winds Musing concluded,

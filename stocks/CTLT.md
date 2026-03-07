@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Catalent Inc.
 
 Something dubious about this: short seller vs anonymous rebuttal group.

@@ -6,6 +6,7 @@ tags:
 
 
 
+
 # Hercules Capital
 
 Hunterbrook Media [published](https://substack.com/redirect/4fb7a86d-6cd0-4e86-aa70-dfc6ce608069?j=eyJ1IjoiNTdhMjUyIn0.6HEc9X7_jF_D_ry8Tk55BNFlE04ZvrUPXnqijat5cr8) on **Hercules Capital** (NYSE: HTCG — $2.61 billion), a technology-focused BDC. Hunterbrook said that Hercules “is among the most software-exposed business development companies (BDCs),” marks its software investment loans around 100 cents on the dollar, and trades at a premium valuation. Hunterbrook also noted that Hercules historically grew by issuing stock at a premium to NAV and appears to misclassify some software investments to lower its reported software exposure. Hunterbrook summarized:

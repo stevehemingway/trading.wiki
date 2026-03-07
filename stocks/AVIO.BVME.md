@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # AVIO SPA (stocks/AVIO.BVME), AVIO SPA
 
 Thesis: economics, analyst: wasteland-capital, sector: defence.

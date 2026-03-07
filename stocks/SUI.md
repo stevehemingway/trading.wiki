@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Sun Communities Inc. (stocks/SUI), Sun Communities Inc.
 
 Thesis: fraud, analyst: blue-orca, sector: RV and mobile home sites.

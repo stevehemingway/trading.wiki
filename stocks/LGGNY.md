@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Legal and General
 
 It's rare to see a US-focussed analyst recommending a UK stock.

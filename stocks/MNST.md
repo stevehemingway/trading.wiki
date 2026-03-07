@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Monster Beverage Corp (stocks/MNST), Monster Beverage Corp
 
 Thesis: economics, analyst: spruce-point, sector: FMCG.

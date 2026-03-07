@@ -6,6 +6,7 @@ tags:
 
 
 
+
 # Lyft
 [This](https://www.fullstackeconomics.com/p/i-drove-for-lyft-for-a-week-and-learned?utm_source=substack&utm_medium=email) is incredible. 
 It shows that Lyft's model simply does not make any sense for drivers.

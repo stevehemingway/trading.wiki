@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Baldwin Insurance Group (stocks/BWIN), Baldwin Insurance Group
 
 Thesis: fraud, analyst: blue-orca, sector: insurance brokers.

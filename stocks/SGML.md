@@ -2,9 +2,10 @@
 tags:
 - focus/security
 - potential/short
-- analyst/grizzly-reports
+- analyst/grizzly-research
 - thesis/fraud
 ---
+
 
 
 

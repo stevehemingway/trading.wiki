@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # European Wax Center: A Cyclical Short Even At The Lows
 
 TLDR:

@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # EVgo Inc.
 
 Incredibly volatile. Probably a LT zero but too hard to trade. (2023-04-17).

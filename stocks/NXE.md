@@ -1,10 +1,11 @@
 ---
-analyst: culper-research
+analyst: culpeper-research
 tags:
 - focus/security
 - potential/short
-- analyst/culper-research
+- analyst/culpeper-research
 ---
+
 
 
 

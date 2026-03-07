@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Block Inc.
 
 [Hindenberg Report](https://hindenburgresearch.com/block/)

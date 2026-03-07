@@ -9,6 +9,7 @@ tags:
 
 
 
+
 ## _**New Activist Reports**_
 
 Citron Research tweeted critically on **Luminar Technologies** (NASDAQ: LAZR — $1.43 billion), a vision-based lidar company for self-driving cars. Citron criticized the leadership’s use of jargon and lack of tangible results.

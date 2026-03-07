@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Robin Hood Markets (stocks/HOOD), Robin Hood Markets
 
 Thesis: market, analyst: me, sector: fintech.

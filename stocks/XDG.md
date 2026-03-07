@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # SPX 50 (stocks/XDG), SPX 50
 
 Thesis: biggest companies:OK?, analyst: analyst, sector: etf.

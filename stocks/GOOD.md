@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Gladstone Commercial Corp. (stocks/GOOD), Gladstone Commercial Corp.
 
 Thesis: economics, analyst: Old Time REITster, sector: REIT.

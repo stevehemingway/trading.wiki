@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Oklo Inc (stocks/OKLO), Oklo Inc
 
 Thesis: regulator-approval, analyst: kerrisdale-capital, sector: energy.

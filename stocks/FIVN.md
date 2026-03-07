@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Five9 (stocks/FIVN), Five9
 
 Thesis: economics, analyst: dorsey, sector: IT.

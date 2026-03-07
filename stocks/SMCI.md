@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Super Micro (stocks/SMCI), Super Micro
 
 Thesis: fraud, analyst: hindenberg, sector: IT hardware.

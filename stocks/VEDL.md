@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Vedanta (stocks/VEDL), Vedanta
 
 Thesis: fraud, analyst: viceroy-research, sector: conglomerate.

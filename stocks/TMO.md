@@ -10,6 +10,7 @@ tags:
 
 
 
+
 # Thermo Fisher Scientific Inc.
 
 <https://scuttleblurb.substack.com/p/tmo-thermo-fisher>

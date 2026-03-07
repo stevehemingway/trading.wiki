@@ -8,6 +8,7 @@ tags:
 
 
 
+
 # Icahn Enterprises
 
 [Hindenberg thinks $IEP is doomed.](https://hindenburgresearch.com/icahn/)

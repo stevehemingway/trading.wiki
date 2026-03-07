@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Adtalem Global Education (stocks/ATGE), Adtalem Global Education
 
 Thesis: thesis, analyst: safkhet-capital, sector: universities.

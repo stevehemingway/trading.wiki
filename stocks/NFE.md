@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # New Fortress Energy (stocks/NFE), New Fortress Energy
 
 Thesis: thesis, analyst: analyst, sector: sector.

@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Whitecap
 
 https://wtirealist.substack.com/p/what-is-whitecap?utm_source=substack&utm_medium=email

@@ -9,6 +9,7 @@ tags:
 
 
 
+
 # Triplepoint Venture Growth
 
 > TriplePoint Venture Growth BDC (NYSE: TPVG — $421 million) describes itself as “a leading global financing provider devoted to serving venture capital-backed companies.” In reality, TriplePoint is encumbered by high fees, weak management, and a weaker loan book saddled by portfolio company bankruptcies and upside-down startups. The Bear Cave believes TriplePoint’s equity may be severely impaired, if it has any value at all.

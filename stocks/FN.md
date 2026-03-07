@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Fabrinet (stocks/FN), Fabrinet
 
 Thesis: thesis, analyst: Restrinct, sector: tech.

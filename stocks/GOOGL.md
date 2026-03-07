@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Alphabet (stocks/GOOGL), Alphabet
 
 Thesis: underrated, analyst: bristlemoon, sector: AI.

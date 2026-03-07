@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # ASML (stocks/ASML), ASML
 
 Thesis: monopoly, analyst: bristlemoon, sector: IT.

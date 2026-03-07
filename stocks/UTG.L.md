@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # Unite Group PLC (stocks/UTG.L), Unite Group PLC
 
 Thesis: macro, analyst: me, sector: REIT.

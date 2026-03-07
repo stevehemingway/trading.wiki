@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # CHEMRING (stocks/CHG.LN), CHEMRING
 
 Thesis: moat, analyst: massif-capital, sector: defence.

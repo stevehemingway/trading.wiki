@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # Avangrid (stocks/AGR), Avangrid
 
 Thesis: resignations, analyst: bear-cave, sector: electricity.

@@ -13,6 +13,7 @@ tags:
 
 
 
+
 # The Toro Company (stocks/TTC), The Toro Company
 
 Thesis: economics, analyst: Jehospaphat-research, sector: consumer-discretionary.

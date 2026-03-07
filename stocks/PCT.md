@@ -14,6 +14,7 @@ tags:
 
 
 
+
 # PureCycle Technologies (stocks/PCT), PureCycle Technologies
 
 Thesis: fraud, analyst: bleecker-street-research and hindenberg, sector: industrial.

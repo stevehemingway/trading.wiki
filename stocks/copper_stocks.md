@@ -6,6 +6,7 @@ tags:
 
 
 
+
 # highly leveraged copper stocks
 
 SURG.V
