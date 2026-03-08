@@ -1,0 +1,20 @@
+---
+thesis: fraud
+analyst: muddy-waters and snowcap research
+sector: aviation
+---
+
+# FTAI Aviation (FTAI)
+
+<blockquote>
+<pre>
+optimistic income projection
+</pre>
+</blockquote>
+
+[More ...](https://muddywatersresearch.com/research/2025/mw-short-01152025/)
+latest change: 2025-10-30
+
+
+Also, Snowcap Research has produced a note: 
+https://static1.squarespace.com/static/5fb304fb74a5527435ec0d68/t/679a5150818e7f63a08a46eb/1738166610809/Short+FTAI+Aviation+Final+v1+29012025.pdf

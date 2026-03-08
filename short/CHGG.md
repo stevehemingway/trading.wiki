@@ -1,0 +1,16 @@
+---
+thesis: competition
+analyst: dorsey
+sector: tech
+---
+
+# Chegg (CHGG)
+
+<blockquote>
+<pre>
+Chegg’s primary business is selling students monthly subscriptions for homework help. The Bear Cave believes that rapidly growing new competition powered by AI is destroying Chegg’s key student market and the company is playing increasingly desperate games to stem a student exodus. In short, The Bear Cave concludes that Chegg is a billion-dollar company headed to zero.
+</pre>
+</blockquote>
+
+[More ...](https://open.substack.com/pub/thebearcave/p/problems-at-chegg-chgg?r=nmbt&utm_campaign=post&utm_medium=email)
+latest change: 2025-10-30
