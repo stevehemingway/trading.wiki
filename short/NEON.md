@@ -1,6 +1,6 @@
 ---
 thesis: fraud
-analyst: @unemon1
+analyst: \@unemon1
 sector: optical tech
 ---
 

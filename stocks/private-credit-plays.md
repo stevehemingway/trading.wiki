@@ -9,13 +9,12 @@ tags:
 - potential/short
 - analyst/me
 - thesis/private-credit-is-toast
+- theme 
 ---
 
 
+# Private Credit.
 
-
-
-Not sure of the names, but these players fund the insane datacentre expansion: 
 
 - Eagle Point Credit
 - Oxford Lane Capital
@@ -24,3 +23,4 @@ Not sure of the names, but these players fund the insane datacentre expansion:
 
 ---
 *Last updated: 2026-03-07 by automated standardization process*
+Lots of exposed names: Ares, Blue Owl, Blackrock, BAM.
