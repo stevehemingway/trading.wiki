@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: fugazi-research
 sector: hydrogen fuel cells
+thesis: fraud
 tags:
+- analyst/fugazi-research
 - focus/security
 - potential/short
-- analyst/fugazi-research
+- sector/hydrogen-fuel-cells
 - sector/hydrogen-fuel-cells
 - thesis/fraud
 ---
+
 
 
 

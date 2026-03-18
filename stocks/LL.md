@@ -1,14 +1,16 @@
 ---
-thesis: stock pump via fake offer
 analyst: bleeker-street-research
 sector: flooring
+thesis: stock pump via fake offer
 tags:
+- analyst/bleeker-street-research
 - focus/security
 - potential/short
-- analyst/bleeker-street-research
 - sector/flooring
 - thesis/stock-pump-via-fake-offer
+- thesis/stock-pump-via-fake-offer
 ---
+
 
 
 

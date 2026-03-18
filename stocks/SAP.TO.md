@@ -1,11 +1,14 @@
 ---
+analyst: spruce-point
 tags:
-- focus/security
-- potential/short
+- analyst/spruce-point
 - analyst/spruce-point-capital
-- thesis/pension-liabilities
+- focus/security
 - market/canada
+- potential/short
+- thesis/pension-liabilities
 ---
+
 
 
 

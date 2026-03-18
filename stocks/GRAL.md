@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: ningi-research
 sector: pharmaceuticals and biotechnology
+thesis: fraud
 tags:
+- analyst/ningi-research
 - focus/security
 - potential/short
-- analyst/ningi-research
+- sector/pharmaceuticals-and-biotechnology
 - sector/pharmaceuticals-and-biotechnology
 - thesis/fraud
 ---
+
 
 
 

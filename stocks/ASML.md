@@ -1,14 +1,16 @@
 ---
-thesis: monopoly
 analyst: bristlemoon-capital
 sector: IT
+thesis: monopoly
 tags:
+- analyst/bristlemoon-capital
 - focus/security
 - potential/long
-- analyst/bristlemoon-capital
+- sector/IT
 - sector/it
 - thesis/monopoly
 ---
+
 
 
 

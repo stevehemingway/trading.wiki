@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
 - focus/security
-- thesis/fraud
-- potential/short
 - market/france
+- potential/short
+- sector/retail
+- thesis/fraud
 ---
+
 
 
 

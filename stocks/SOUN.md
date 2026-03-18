@@ -1,14 +1,18 @@
 ---
-thesis: null
 analyst: culper-research and capybara-research
+sector: technology
+thesis: None
 tags:
+- analyst/culpeper-research
+- analyst/culper-research
+- analyst/capybara-research
 - focus/security
 - potential/short
-- analyst/culpeper-research
-- capybara-research
 - sector/ai
+- sector/technology
 - thesis/fraud
 ---
+
 
 
 

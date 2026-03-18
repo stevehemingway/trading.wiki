@@ -1,10 +1,15 @@
 ---
+analyst: spruce-point
+sector: finance
 tags:
-- focus/security
 - analyst/citron
-- thesis/fraud
+- analyst/spruce-point
+- focus/security
 - potential/short
+- sector/finance
+- thesis/fraud
 ---
+
 
 
 

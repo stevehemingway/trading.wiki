@@ -1,7 +1,11 @@
 ---
+sector: retail
 tags:
+- focus/security
 - focus/theme
+- sector/retail
 ---
+
 
 
 

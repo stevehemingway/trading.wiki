@@ -1,14 +1,16 @@
 ---
-thesis: quality
 analyst: spruce-point-capital
 sector: Inc.
+thesis: quality
 tags:
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
-- analyst/spruce-point-capital
+- sector/Inc.
 - sector/inc.
 - thesis/quality
 ---
+
 
 
 

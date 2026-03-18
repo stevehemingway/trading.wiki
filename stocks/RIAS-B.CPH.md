@@ -1,12 +1,15 @@
 ---
+sector: industrial
 tags:
 - focus/security
-- thesis/cheap
+- market/denmark
+- potential/long
+- sector/industrial
 - sector/industrials
 - source/self
-- potential/long
-- market/denmark
+- thesis/cheap
 ---
+
 
 
 

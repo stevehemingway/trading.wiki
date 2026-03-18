@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: wolfpack-research
 sector: EV
+thesis: fraud
 tags:
+- analyst/wolfpack-research
 - focus/security
 - potential/short
-- analyst/wolfpack-research
+- sector/EV
 - sector/ev
 - thesis/fraud
 ---
+
 
 
 

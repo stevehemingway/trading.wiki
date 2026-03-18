@@ -1,9 +1,12 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/peek-behind-the-numbers
+- focus/security
 - potential/short
+- sector/retail
 ---
+
 
 
 

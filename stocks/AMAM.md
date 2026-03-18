@@ -1,10 +1,13 @@
 ---
+sector: healthcare
 tags:
+- analyst/kryptonite-value
 - focus/security
 - potential/short
-- analyst/kryptonite-value
+- sector/healthcare
 - thesis/fraud
 ---
+
 
 
 

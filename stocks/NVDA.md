@@ -1,10 +1,13 @@
 ---
+sector: crypto
 tags:
+- analyst/me
 - focus/security
 - potential/short
+- sector/crypto
 - thesis/over-owned
-- analyst/me
 ---
+
 
 
 

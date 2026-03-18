@@ -1,14 +1,16 @@
 ---
-thesis: macro
 analyst: me
 sector: ETF
+thesis: macro
 tags:
+- analyst/me
 - focus/security
 - potential/long
-- analyst/me
+- sector/ETF
 - sector/etf
 - thesis/macro
 ---
+
 
 
 

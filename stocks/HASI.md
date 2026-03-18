@@ -1,9 +1,13 @@
 ---
+analyst: muddy-waters
+sector: finance
 tags:
+- analyst/muddy-waters
 - focus/security
 - potential/short
-- analyst/muddy-waters
+- sector/finance
 ---
+
 
 
 

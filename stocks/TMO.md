@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
 - focus/security
 - potential/long
-- thesis/undervalued
-- thesis/platform
 - sector/biotech
+- sector/technology
+- thesis/platform
+- thesis/undervalued
 ---
+
 
 
 

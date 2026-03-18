@@ -5,7 +5,7 @@ sector: freight-forwarding
 tags:
 - focus/security
 - potential/short
-- analyst/keith dalrymple
+- analyst/keith-dalrymple
 - sector/freight-forwarding
 - thesis/fraud
 ---

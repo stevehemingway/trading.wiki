@@ -1,9 +1,12 @@
 ---
+sector: finance
 tags:
 - focus/security
-- thesis/fraud
 - potential/short
+- sector/finance
+- thesis/fraud
 ---
+
 
 
 

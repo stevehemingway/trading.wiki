@@ -1,7 +1,11 @@
 ---
+sector: mining
 tags:
+- focus/security
 - focus/theme
+- sector/mining
 ---
+
 
 
 

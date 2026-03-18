@@ -1,9 +1,12 @@
 ---
+sector: energy
 tags:
 - focus/security
-- thesis/legal-crackdown
 - potential/short
+- sector/energy
+- thesis/legal-crackdown
 ---
+
 
 
 

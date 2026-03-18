@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: culpeper-research
 sector: the court ruled to certify the Plaintiff class
+thesis: fraud
 tags:
+- analyst/culpeper-research
 - focus/security
 - potential/short
-- analyst/culpeper-research
+- sector/the-court-ruled-to-certify-the-Plaintiff-class
 - sector/the-court-ruled-to-certify-the-plaintiff-class
 - thesis/fraud
 ---
+
 
 
 

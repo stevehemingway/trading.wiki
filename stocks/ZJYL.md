@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: culpeper-research
 sector: medical devices
+thesis: fraud
 tags:
+- analyst/culpeper-research
 - focus/security
 - potential/short
-- analyst/culpeper-research
+- sector/medical-devices
 - sector/medical-devices
 - thesis/fraud
 ---
+
 
 
 

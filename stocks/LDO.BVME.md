@@ -1,11 +1,14 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/mare-labs
-- thesis/defence
-- potential/long
+- focus/security
 - market/italy
+- potential/long
+- sector/retail
+- thesis/defence
 ---
+
 
 
 

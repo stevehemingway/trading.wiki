@@ -1,12 +1,15 @@
 ---
-thesis: fraud
 analyst: terawulf
+sector: retail
+thesis: fraud
 tags:
+- analyst/terawulf
 - focus/security
 - potential/long
-- analyst/terawulf
+- sector/retail
 - thesis/fraud
 ---
+
 
 
 

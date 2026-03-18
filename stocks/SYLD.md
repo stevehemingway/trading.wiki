@@ -1,12 +1,15 @@
 ---
-thesis: cashflow
 analyst: ben carlson
+sector: mining
+thesis: cashflow
 tags:
+- analyst/ben-carlson
 - focus/security
 - potential/long
-- analyst/ben carlson
+- sector/mining
 - thesis/cashflow
 ---
+
 
 
 

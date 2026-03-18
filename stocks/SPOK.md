@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
-- focus/security
-- thesis/value
 - analyst/individual-trader
+- focus/security
 - potential/long
+- sector/retail
+- thesis/value
 ---
+
 
 
 

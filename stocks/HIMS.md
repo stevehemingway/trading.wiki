@@ -1,15 +1,17 @@
 ---
-thesis: fraud
 analyst: bear-cave, herb-greenberg
 sector: pharma
+thesis: fraud
 tags:
+- analyst/bear-cave
+- analyst/bear-cave,-herb-greenberg
+- analyst/herb-greenberg
 - focus/security
 - potential/short
-- analyst/bear-cave
-- analyst/herb-greenberg
 - sector/pharma
 - thesis/fraud
 ---
+
 
 
 

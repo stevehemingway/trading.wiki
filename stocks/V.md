@@ -1,9 +1,12 @@
 ---
+sector: technology
 tags:
 - focus/security
 - potential/long
+- sector/technology
 - todo
 ---
+
 
 
 

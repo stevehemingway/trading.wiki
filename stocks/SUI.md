@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: blue-orca
 sector: RV and mobile home sites
+thesis: fraud
 tags:
+- analyst/blue-orca
 - focus/security
 - potential/short
-- analyst/blue-orca
+- sector/RV-and-mobile-home-sites
 - sector/rv-and-mobile-home-sites
 - thesis/fraud
 ---
+
 
 
 

@@ -1,9 +1,12 @@
 ---
+sector: mining
 tags:
+- analyst/overlooked-alpha
 - focus/security
 - potential/short
-- analyst/overlooked-alpha
+- sector/mining
 ---
+
 
 
 

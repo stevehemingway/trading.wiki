@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
 - focus/security
 - potential/long
-- thesis/growth
+- sector/retail
 - source/jevgenijs-kazanins
+- thesis/growth
 ---
+
 
 
 

@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: edwin-dorsey
 sector: digital media
+thesis: fraud
 tags:
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
+- sector/digital-media
 - sector/digital-media
 - thesis/fraud
 ---
+
 
 
 

@@ -5,7 +5,7 @@ sector: aerospace
 tags:
 - focus/security
 - potential/long
-- analyst/byrne hobart
+- analyst/byrne-hobart
 - sector/aerospace
 - thesis/thesis
 ---

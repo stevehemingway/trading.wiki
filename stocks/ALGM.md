@@ -1,10 +1,15 @@
 ---
+analyst: bear-cave
+sector: energy
 tags:
-- focus/security
-- thesis/fraud
-- potential/short
+- analyst/bear-cave
 - analyst/edwin-dorsey
+- focus/security
+- potential/short
+- sector/energy
+- thesis/fraud
 ---
+
 
 
 

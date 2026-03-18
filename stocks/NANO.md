@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
-- thesis/ev-transition
 - analyst/blind-squirrel
+- focus/security
 - potential/long
+- sector/technology
+- thesis/ev-transition
 ---
+
 
 
 

@@ -1,9 +1,14 @@
 ---
+analyst: hindenburg
+sector: technology
 tags:
+- analyst/hindenburg
 - focus/security
+- potential/short-thesis/overextended-analyst/hindenberg-research-thesis/dilution
+- sector/technology
 - thesis/overextended
-- potential/short thesis/overextended analyst/hindenberg-research thesis/dilution
 ---
+
 
 
 

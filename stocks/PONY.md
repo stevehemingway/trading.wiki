@@ -1,14 +1,17 @@
 ---
-thesis: weak tech
 analyst: grizzly-research
 sector: AI
+thesis: weak tech
 tags:
+- analyst/grizzly-research
 - focus/security
 - potential/short
-- analyst/grizzly-research
+- sector/AI
 - sector/ai
 - thesis/weak-tech
+- thesis/weak-tech
 ---
+
 
 
 

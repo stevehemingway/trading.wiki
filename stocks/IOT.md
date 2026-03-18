@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: spruce-point-capital
 sector: IT-hardware
+thesis: fraud
 tags:
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
-- analyst/spruce-point-capital
+- sector/IT-hardware
 - sector/it-hardware
 - thesis/fraud
 ---
+
 
 
 

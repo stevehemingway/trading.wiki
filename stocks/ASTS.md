@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
-- potential/short
 - analyst/kerrisdale-capital
 - analyst/overlooked-alpha
+- focus/security
+- potential/short
+- sector/technology
 ---
+
 
 
 

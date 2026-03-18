@@ -1,14 +1,17 @@
 ---
-thesis: dubious practice
 analyst: lauren-balik
 sector: web marketing
+thesis: dubious practice
 tags:
+- analyst/lauren-balik
 - focus/security
 - potential/short
-- analyst/lauren-balik
+- sector/web-marketing
 - sector/web-marketing
 - thesis/dubious-practice
+- thesis/dubious-practice
 ---
+
 
 
 

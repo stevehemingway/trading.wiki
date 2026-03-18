@@ -1,14 +1,16 @@
 ---
-thesis: economics
 analyst: convequity
 sector: AI
+thesis: economics
 tags:
+- analyst/convequity
 - focus/security
 - potential/long
-- analyst/convequity
+- sector/AI
 - sector/ai
 - thesis/economics
 ---
+
 
 
 

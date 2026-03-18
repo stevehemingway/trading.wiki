@@ -5,7 +5,7 @@ sector: financial
 tags:
 - focus/security
 - potential/short
-- analyst/ningni research
+- analyst/ningni-research
 - sector/financial
 - thesis/fraud
 ---

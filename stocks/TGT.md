@@ -1,9 +1,12 @@
 ---
+sector: retail
 tags:
 - focus/security
 - potential/short
+- sector/retail
 - thesis/overvalued
 ---
+
 
 
 

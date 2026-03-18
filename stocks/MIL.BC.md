@@ -1,15 +1,17 @@
 ---
-thesis: illegal activity
 analyst: morpheus-research
 sector: unknown
+thesis: illegal activity
 tags:
-- focus/security
-- potential/short
 - analyst/morpheus-research
+- focus/security
+- market/spain
+- potential/short
 - sector/unknown
 - thesis/illegal-activity
-- market/spain
+- thesis/illegal-activity
 ---
+
 
 
 

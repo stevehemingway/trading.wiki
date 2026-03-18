@@ -5,7 +5,7 @@ sector: cloud
 tags:
 - focus/security
 - potential/short
-- analyst/rob s pierre
+- analyst/rob-s-pierre
 - sector/cloud
 - thesis/manipulation
 ---

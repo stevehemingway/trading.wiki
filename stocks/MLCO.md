@@ -1,12 +1,15 @@
 ---
+sector: retail
 tags:
+- analyst/mule
 - focus/security
-- thesis/re-opening
+- geography/china
 - potential/long
 - sector/consumer-discretionary
-- geography/china
-- analyst/mule
+- sector/retail
+- thesis/re-opening
 ---
+
 
 
 

@@ -1,14 +1,16 @@
 ---
-thesis: undervalued
 analyst: me
 sector: ETF
+thesis: undervalued
 tags:
+- analyst/me
 - focus/security
 - potential/long
-- analyst/me
+- sector/ETF
 - sector/etf
 - thesis/undervalued
 ---
+
 
 
 

@@ -1,9 +1,14 @@
 ---
+analyst: citron
+sector: finance
 tags:
+- analyst/citron
 - focus/security
 - potential/short
+- sector/finance
 - thesis/legal
 ---
+
 
 
 

@@ -1,11 +1,14 @@
 ---
+sector: energy
 tags:
+- analyst/hfir-energy-income
 - focus/security
+- potential/long
+- sector/energy
 - sector/energy/oil/midstream
 - thesis/growth
-- analyst/hfir-energy-income
-- potential/long
 ---
+
 
 
 

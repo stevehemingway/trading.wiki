@@ -1,14 +1,16 @@
 ---
-thesis: economics
 analyst: edwin-dorsey
 sector: IT
+thesis: economics
 tags:
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
+- sector/IT
 - sector/it
 - thesis/economics
 ---
+
 
 
 

@@ -1,11 +1,16 @@
 ---
+analyst: wolfpack
+sector: finance
 tags:
-- focus/security
-- analyst/wolfpack-research
-- potential/short
-- thesis/bad-lending
 - analyst/friendly-bear
+- analyst/wolfpack
+- analyst/wolfpack-research
+- focus/security
+- potential/short
+- sector/finance
+- thesis/bad-lending
 ---
+
 
 
 

@@ -1,11 +1,14 @@
 ---
+sector: retail
 tags:
+- analyst/cohodes
 - focus/security
+- potential/short
+- sector/retail
 - thesis/fraud
 - thesis/roll-up
-- potential/short
-- analyst/cohodes
 ---
+
 
 
 

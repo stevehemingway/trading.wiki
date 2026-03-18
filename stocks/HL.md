@@ -1,9 +1,12 @@
 ---
+sector: mining
 tags:
 - focus/security
-- thesis/silver
 - potential/long
+- sector/mining
+- thesis/silver
 ---
+
 
 
 

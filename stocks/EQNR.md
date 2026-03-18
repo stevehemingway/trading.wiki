@@ -1,9 +1,12 @@
 ---
+sector: energy
 tags:
 - focus/security
-- thesis/nat-gas
 - potential/long
+- sector/energy
+- thesis/nat-gas
 ---
+
 
 
 

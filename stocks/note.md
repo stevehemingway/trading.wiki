@@ -1,7 +1,13 @@
 ---
+analyst: wolfpack
+sector: finance
 tags:
+- analyst/wolfpack
+- focus/security
 - focus/theme
+- sector/finance
 ---
+
 
 
 

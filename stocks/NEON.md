@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: unemon1
 sector: optical tech
+thesis: fraud
 tags:
+- analyst/unemon1
 - focus/security
 - potential/short
-- analyst/unemon1
+- sector/optical-tech
 - sector/optical-tech
 - thesis/fraud
 ---
+
 
 
 

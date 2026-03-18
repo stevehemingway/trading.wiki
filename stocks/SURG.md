@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/bird-dog-research
+- focus/security
 - potential/short
+- sector/retail
 - thesis/fraud
 ---
+
 
 
 

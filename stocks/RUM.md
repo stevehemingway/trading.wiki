@@ -1,11 +1,16 @@
 ---
+analyst: bear-cave
+sector: technology
 tags:
+- analyst/bear-cave
+- analyst/culpeper-research
 - focus/security
 - potential/short
-- source/bear-cave
-- analyst/culpeper-research
 - problem/unborrowable
+- sector/technology
+- source/bear-cave
 ---
+
 
 
 

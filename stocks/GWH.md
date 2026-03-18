@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
 - analyst/grizzly-research
-- thesis/fraud
+- focus/security
 - potential/short
+- sector/technology
+- thesis/fraud
 ---
+
 
 
 

@@ -1,9 +1,12 @@
 ---
+sector: retail
 tags:
 - focus/security
-- sector/consumer-cyclical
 - potential/long
+- sector/consumer-cyclical
+- sector/retail
 ---
+
 
 
 

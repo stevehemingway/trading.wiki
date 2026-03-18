@@ -1,9 +1,14 @@
 ---
+analyst: bear-cave
+sector: healthcare
 tags:
+- analyst/bear-cave
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
+- sector/healthcare
 ---
+
 
 
 

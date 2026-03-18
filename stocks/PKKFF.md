@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
 - focus/security
 - high-tech
-- potential/short
 - none
+- potential/short
+- sector/finance
 ---
+
 
 
 

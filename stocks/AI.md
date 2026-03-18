@@ -1,11 +1,16 @@
 ---
+analyst: spruce-point
+sector: technology
 tags:
+- analyst/kerrisdale-capital
+- analyst/spruce-point
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
+- sector/technology
 - thesis/fraud
-- analyst/spruce-point-capital
-- analyst/kerrisdale-capital
 ---
+
 
 
 

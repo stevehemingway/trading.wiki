@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
-- sector/pharma
-- potential/long
-- thesis/blockbuster-drug
 - analyst/@negdiscountrt
+- focus/security
+- potential/long
+- sector/pharma
+- sector/technology
+- thesis/blockbuster-drug
 ---
+
 
 
 

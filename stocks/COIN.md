@@ -1,9 +1,12 @@
 ---
+sector: finance
 tags:
 - focus/security
 - potential/short
+- sector/finance
 - thesis/crypto
 ---
+
 
 
 

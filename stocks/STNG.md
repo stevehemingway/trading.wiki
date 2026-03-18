@@ -1,10 +1,13 @@
 ---
+sector: energy
 tags:
 - focus/security
-- thesis/sanctions
 - potential/long
+- sector/energy
 - sector/energy/oil
+- thesis/sanctions
 ---
+
 
 
 

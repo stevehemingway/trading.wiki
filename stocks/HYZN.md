@@ -1,9 +1,12 @@
 ---
+analyst: bear-cave
 tags:
+- analyst/bear-cave
 - focus/security
 - potential/short
 - source/bear-cave
 ---
+
 
 
 

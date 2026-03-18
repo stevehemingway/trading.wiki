@@ -5,7 +5,7 @@ sector: drilling
 tags:
 - focus/security
 - potential/long
-- analyst/robert armstrong
+- analyst/robert-armstrong
 - sector/drilling
 - thesis/cheap
 ---

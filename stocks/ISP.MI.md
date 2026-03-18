@@ -1,12 +1,15 @@
 ---
+sector: finance
 tags:
-- focus/security
-- thesis/undervalued
-- thesis/macro
 - analyst/som-macro-strategies
-- potential/long
+- focus/security
 - market/italy
+- potential/long
+- sector/finance
+- thesis/macro
+- thesis/undervalued
 ---
+
 
 
 

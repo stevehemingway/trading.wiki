@@ -1,11 +1,14 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/overlooked-alpha
-- thesis/undervalued
-- thesis/energy-transition
+- focus/security
 - potential/long
+- sector/retail
+- thesis/energy-transition
+- thesis/undervalued
 ---
+
 
 
 

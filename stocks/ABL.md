@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: morpheus-research
 sector: asset management
+thesis: fraud
 tags:
+- analyst/morpheus-research
 - focus/security
 - potential/short
-- analyst/morpheus-research
+- sector/asset-management
 - sector/asset-management
 - thesis/fraud
 ---
+
 
 
 

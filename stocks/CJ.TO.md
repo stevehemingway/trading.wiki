@@ -1,8 +1,11 @@
 ---
+sector: technology
 tags:
 - focus/security
 - market/canada
+- sector/technology
 ---
+
 
 
 

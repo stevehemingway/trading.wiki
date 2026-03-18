@@ -1,10 +1,15 @@
 ---
+analyst: bear-cave
+sector: technology
 tags:
+- analyst/bear-cave
 - focus/security
 - potential/short
-- thesis/optimism
+- sector/technology
 - thesis/fraud
+- thesis/optimism
 ---
+
 
 
 

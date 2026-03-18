@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
 - focus/security
-- thesis/wars
-- sector/defence
 - potential/long
+- sector/defence
+- sector/retail
+- thesis/wars
 ---
+
 
 
 

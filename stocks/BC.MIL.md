@@ -1,15 +1,18 @@
 ---
-thesis: sanctions busting
 analyst: morpheus-research
 sector: luxury fashion
+thesis: sanctions busting
 tags:
-- focus/security
-- potential/short
 - analyst/morpheus-research
+- focus/security
+- market/italy
+- potential/short
+- sector/luxury-fashion
 - sector/luxury-fashion
 - thesis/sanctions-busting
-- market/italy
+- thesis/sanctions-busting
 ---
+
 
 
 

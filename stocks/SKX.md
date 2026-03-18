@@ -1,9 +1,12 @@
 ---
+sector: retail
 tags:
 - focus/security
-- potential/short
 - potential/long
+- potential/short
+- sector/retail
 ---
+
 
 
 

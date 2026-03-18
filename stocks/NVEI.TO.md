@@ -1,11 +1,16 @@
 ---
+analyst: spruce-point
+sector: finance
 tags:
-- focus/security
+- analyst/spruce-point
 - analyst/spruce-point-capital
-- thesis/fraud
-- potential/short
+- focus/security
 - market/canada
+- potential/short
+- sector/finance
+- thesis/fraud
 ---
+
 
 
 

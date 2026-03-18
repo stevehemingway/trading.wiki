@@ -1,9 +1,12 @@
 ---
+sector: finance
 tags:
+- analyst/blue-orca
 - focus/security
 - potential/short
-- analyst/blue-orca
+- sector/finance
 ---
+
 
 
 

@@ -5,7 +5,7 @@ sector: defence
 tags:
 - focus/security
 - potential/long
-- analyst/crash capital
+- analyst/crash-capital
 - sector/defence
 - thesis/technology
 ---

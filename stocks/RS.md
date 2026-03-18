@@ -5,7 +5,7 @@ sector: software
 tags:
 - focus/security
 - potential/long
-- analyst/rogue funds
+- analyst/rogue-funds
 - sector/software
 - thesis/legal-turnaround
 ---

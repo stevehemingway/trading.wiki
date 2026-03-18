@@ -1,11 +1,14 @@
 ---
+analyst: hindenburg
 tags:
+- analyst/hindenburg
+- analyst/hindenburg-research
 - focus/security
 - potential/short
-- analyst/hindenburg-research
 - thesis/fraud
 - thesis/insider-enrichment
 ---
+
 
 
 

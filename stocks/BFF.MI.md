@@ -1,11 +1,14 @@
 ---
+sector: finance
 tags:
 - focus/security
+- market/italy
 - potential/long
+- sector/finance
 - thesis/italian-bank
 - thesis/undervalued
-- market/italy
 ---
+
 
 
 

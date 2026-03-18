@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
-- potential/long
 - analyst/overlooked-alpha
+- focus/security
 - further-work-required
+- potential/long
 - sector/fintech
+- sector/technology
 ---
+
 
 
 

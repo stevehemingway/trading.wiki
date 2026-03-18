@@ -1,9 +1,14 @@
 ---
+analyst: bear-cave
+sector: healthcare
 tags:
+- analyst/bear-cave
 - focus/security
 - potential/short
+- sector/healthcare
 - source/bear-cave
 ---
+
 
 
 

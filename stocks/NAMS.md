@@ -1,7 +1,10 @@
 ---
+sector: healthcare
 tags:
 - focus/security
+- sector/healthcare
 ---
+
 
 
 

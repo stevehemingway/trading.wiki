@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: citron
+sector: mining
+thesis: fraud
 tags:
+- analyst/citron
 - focus/security
 - potential/short
-- analyst/citron
 - sector/
+- sector/mining
 - thesis/fraud
 - ticker/lope
 ---
+
 
 
 

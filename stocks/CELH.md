@@ -1,9 +1,12 @@
 ---
+sector: technology
 tags:
 - focus/security
 - potential/short
+- sector/technology
 - thesis/value
 ---
+
 
 
 

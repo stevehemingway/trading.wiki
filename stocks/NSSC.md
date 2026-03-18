@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: fuzzy-panda
 sector: IT
+thesis: fraud
 tags:
+- analyst/fuzzy-panda
 - focus/security
 - potential/short
-- analyst/fuzzy-panda
+- sector/IT
 - sector/it
 - thesis/fraud
 ---
+
 
 
 

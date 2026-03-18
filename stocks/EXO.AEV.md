@@ -1,10 +1,13 @@
 ---
+sector: energy
 tags:
-- focus/security
 - analyst/mare-research
-- potential/long
+- focus/security
 - market/netherlands
+- potential/long
+- sector/energy
 ---
+
 
 
 

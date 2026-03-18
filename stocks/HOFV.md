@@ -1,11 +1,16 @@
 ---
+analyst: bear-cave
+sector: finance
 tags:
+- analyst/bear-cave
+- analyst/bleeker-street-research
 - focus/security
 - potential/short
-- thesis/economics
-- analyst/bleeker-street-research
+- sector/finance
 - source/bear-cave
+- thesis/economics
 ---
+
 
 
 

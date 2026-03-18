@@ -1,10 +1,15 @@
 ---
+analyst: spruce-point
+sector: technology
 tags:
+- analyst/spruce-point
+- analyst/sprucepoint-capital
 - focus/security
 - potential/short
-- analyst/sprucepoint-capital
+- sector/technology
 - thesis/fraud
 ---
+
 
 
 

@@ -1,10 +1,13 @@
 ---
+sector: mining
 tags:
-- focus/security
 - analyst/oss-research
-- potential/short
+- focus/security
 - market/canada
+- potential/short
+- sector/mining
 ---
+
 
 
 

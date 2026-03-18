@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
+- analyst/jehoshaphat-research
 - focus/security
 - potential/short
-- analyst/jehoshaphat-research
+- sector/finance
 - thesis/fraud
 ---
+
 
 
 

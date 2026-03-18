@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: edwin-dorsey
-sector: null
+sector: technology
+thesis: fraud
 tags:
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
 - sector/electronics
+- sector/technology
 - thesis/fraud
 ---
+
 
 
 

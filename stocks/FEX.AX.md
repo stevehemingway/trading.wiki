@@ -1,15 +1,18 @@
 ---
-thesis: undervalued port assets
 analyst: macro-ops
 sector: mining and logistics
+thesis: undervalued port assets
 tags:
-- focus/security
-- potential/long
 - analyst/macro-ops
+- focus/security
+- market/australia
+- potential/long
+- sector/mining-and-logistics
 - sector/mining-and-logistics
 - thesis/undervalued-port-assets
-- market/australia
+- thesis/undervalued-port-assets
 ---
+
 
 
 

@@ -1,9 +1,12 @@
 ---
+sector: defense
 tags:
 - focus/security
 - potential/long
+- sector/defense
 - thesis/guns-over-butter
 ---
+
 
 
 

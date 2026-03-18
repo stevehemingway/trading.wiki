@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: edwin-dorsey
 sector: AI
+thesis: fraud
 tags:
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
+- sector/AI
 - sector/ai
 - thesis/fraud
 ---
+
 
 
 

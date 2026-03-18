@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
 - analyst/viceroy_research
-- potential/short
-- thesis/fraud
+- focus/security
 - market/sweden
+- potential/short
+- sector/technology
+- thesis/fraud
 ---
+
 
 
 

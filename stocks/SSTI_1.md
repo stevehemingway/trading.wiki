@@ -1,10 +1,15 @@
 ---
+analyst: bear-cave
+sector: mining
 tags:
-- focus/security
-- source/bear-cave
-- potential/short
+- analyst/bear-cave
 - analyst/edwin-dorsey
+- focus/security
+- potential/short
+- sector/mining
+- source/bear-cave
 ---
+
 
 
 

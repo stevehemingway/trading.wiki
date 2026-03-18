@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
 - focus/security
-- potential/long
 - market-depth/shallow
 - market/canada
+- potential/long
+- sector/finance
 ---
+
 
 
 

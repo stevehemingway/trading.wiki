@@ -1,9 +1,12 @@
 ---
+sector: mining
 tags:
-- focus/security
 - analyst/praetorian-capital
+- focus/security
 - potential/long
+- sector/mining
 ---
+
 
 
 

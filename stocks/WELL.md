@@ -1,11 +1,16 @@
 ---
+analyst: hindenburg
+sector: technology
 tags:
-- focus/security
+- analyst/hindenburg
 - analyst/hindenburg-research
-- thesis/fraud
-- sector/reit
+- focus/security
 - potential/short
+- sector/reit
+- sector/technology
+- thesis/fraud
 ---
+
 
 
 

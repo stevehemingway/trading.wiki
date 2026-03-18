@@ -5,7 +5,7 @@ sector: sector
 tags:
 - focus/security
 - potential/long
-- analyst/massif capital partners
+- analyst/massif-capital-partners
 - sector/sector
 - thesis/fraud
 - market/canada

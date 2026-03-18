@@ -1,14 +1,16 @@
 ---
-thesis: declining revenue
 analyst: bristlemoon-capital
 sector: sector
+thesis: declining revenue
 tags:
+- analyst/bristlemoon-capital
 - focus/security
 - potential/short
-- analyst/bristlemoon-capital
 - sector/sector
 - thesis/declining-revenue
+- thesis/declining-revenue
 ---
+
 
 
 

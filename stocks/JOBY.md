@@ -1,15 +1,16 @@
 ---
-thesis: optimism
 analyst: bleeker-street-research and kerrisdale-capital
 sector: aviation
+thesis: optimism
 tags:
+- analyst/bleeker-street-research
+- analyst/kerrisdale-capital
 - focus/security
 - potential/short
-- analyst/bleeker-street-research
-- kerrisdale-capital
 - sector/aviation
 - thesis/optimism
 ---
+
 
 
 

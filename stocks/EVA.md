@@ -1,10 +1,15 @@
 ---
+analyst: bear-cave
+sector: finance
 tags:
+- analyst/bear-cave
+- analyst/blue-orca
 - focus/security
 - potential/short
+- sector/finance
 - source/bear-cave
-- analyst/blue-orca
 ---
+
 
 
 

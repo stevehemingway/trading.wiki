@@ -1,14 +1,16 @@
 ---
-thesis: economics
 analyst: spruce-point-capital
 sector: FMCG
+thesis: economics
 tags:
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
-- analyst/spruce-point-capital
+- sector/FMCG
 - sector/fmcg
 - thesis/economics
 ---
+
 
 
 

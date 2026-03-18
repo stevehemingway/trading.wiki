@@ -1,12 +1,15 @@
 ---
-thesis: fraud
 analyst: muddy-waters
+sector: finance
+thesis: fraud
 tags:
+- analyst/muddy-waters
 - focus/security
 - potential/long
-- analyst/muddy-waters
+- sector/finance
 - thesis/fraud
 ---
+
 
 
 

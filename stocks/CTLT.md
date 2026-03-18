@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
-- focus/security
-- potential/short
 - analyst/fiat-lux-partners
 - analyst/glasshouse-research
+- focus/security
+- potential/short
+- sector/retail
 ---
+
 
 
 

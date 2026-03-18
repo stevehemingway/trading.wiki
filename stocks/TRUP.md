@@ -1,7 +1,10 @@
 ---
+sector: finance
 tags:
 - focus/security
+- sector/finance
 ---
+
 
 
 

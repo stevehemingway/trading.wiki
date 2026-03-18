@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
 - analyst/gusty-winds-musings
+- focus/security
 - potential/short
+- sector/technology
 - thesis/fraud
 ---
+
 
 
 

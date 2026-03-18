@@ -1,9 +1,14 @@
 ---
+analyst: spruce-point
+sector: finance
 tags:
-- focus/security
+- analyst/spruce-point
 - analyst/spruce-point-capital
+- focus/security
 - potential/long
+- sector/finance
 ---
+
 
 
 

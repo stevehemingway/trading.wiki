@@ -5,7 +5,7 @@ sector: sector
 tags:
 - focus/security
 - potential/long
-- analyst/byrne hobart
+- analyst/byrne-hobart
 - sector/sector
 - thesis/thesis
 ---

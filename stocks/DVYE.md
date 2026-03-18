@@ -1,11 +1,14 @@
 ---
+sector: mining
 tags:
-- focus/security
-- class/etf
-- thesis/commodities
 - analyst/jared-dillian
+- class/etf
+- focus/security
 - potential/long
+- sector/mining
+- thesis/commodities
 ---
+
 
 
 

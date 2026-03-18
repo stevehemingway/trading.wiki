@@ -1,15 +1,17 @@
 ---
-thesis: energy
 analyst: <unsure>
 sector: energy
+thesis: energy
 tags:
-- focus/security
-- potential/long
+- analyst/<unsure>
 - analyst/unknown
+- focus/security
+- market/canada
+- potential/long
 - sector/energy
 - thesis/energy
-- market/canada
 ---
+
 
 
 

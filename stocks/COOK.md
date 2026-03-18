@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
-- potential/short
 - analyst/overlooked-alpha
 - analyst/vince-martin
+- focus/security
+- potential/short
+- sector/technology
 ---
+
 
 
 

@@ -1,11 +1,14 @@
 ---
+sector: mining
 tags:
+- analyst/mintzmeyer
 - focus/security
 - potential/long
-- analyst/mintzmeyer
+- sector/mining
 - sector/shipping
 - thesis/cheap
 ---
+
 
 
 

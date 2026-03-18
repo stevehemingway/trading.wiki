@@ -1,14 +1,16 @@
 ---
-thesis: global supply
 analyst: pinecone macro
 sector: offshore-oil
+thesis: global supply
 tags:
+- analyst/pinecone-macro
 - focus/security
 - potential/long
-- analyst/pinecone macro
 - sector/offshore-oil
 - thesis/global-supply
+- thesis/global-supply
 ---
+
 
 
 

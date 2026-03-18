@@ -1,12 +1,17 @@
 ---
+analyst: bear-cave
+sector: retail
 tags:
+- analyst/bear-cave
+- analyst/iceberg-research
 - focus/security
+- market/uk
 - potential/short
+- sector/retail
 - source/bear-cave
 - thesis/fraud
-- analyst/iceberg-research
-- market/uk
 ---
+
 
 
 

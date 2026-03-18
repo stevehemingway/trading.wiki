@@ -1,15 +1,16 @@
 ---
-thesis: fraud
 analyst: bleecker-street-research and hindenberg
 sector: industrial
+thesis: fraud
 tags:
+- analyst/bleecker-street-research
+- analyst/hindenberg
 - focus/security
 - potential/short
-- analyst/bleecker-street-research
-- hindenberg
 - sector/industrial
 - thesis/fraud
 ---
+
 
 
 

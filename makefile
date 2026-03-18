@@ -1,6 +1,4 @@
-# include ~/development/scripts/implicit.makefile
 
-# PANDOC_ARGS=--standalone $(EXTRA_ARGS) -f gfm
 # e.g. EXTRA_ARGS=-toc to produce a TOC
 
 # PANDOC=pandoc $(PANDOC_ARGS)
@@ -13,7 +11,9 @@ ifdef PUSH_TO_PROSE
 	scp $@ prose.sh:
 endif
 
-mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
+# mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
+
+mds = $(wildcard *.md)
 
 SUBM4 = $(foreach dir,$(SUBDIRS),$(wildcard $(dir)*.m4))
 SUBMD = $(patsubst %.m4,%.md,$(SUBM4))

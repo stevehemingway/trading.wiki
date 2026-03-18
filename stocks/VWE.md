@@ -1,10 +1,13 @@
 ---
+sector: food-beverage
 tags:
+- analyst/vince-martin
 - focus/security
 - potential/long
-- analyst/vince-martin
+- sector/food-beverage
 - thesis/growth-potential
 ---
+
 
 
 

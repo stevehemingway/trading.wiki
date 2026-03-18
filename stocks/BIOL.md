@@ -1,10 +1,13 @@
 ---
+sector: healthcare
 tags:
-- focus/security
-- thesis/growth
 - analyst/stock-research-bot
+- focus/security
 - potential/long
+- sector/healthcare
+- thesis/growth
 ---
+
 
 
 

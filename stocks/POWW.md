@@ -1,9 +1,12 @@
 ---
+sector: healthcare
 tags:
 - focus/security
 - potential/long
+- sector/healthcare
 - thesis/civil-unrest
 ---
+
 
 
 

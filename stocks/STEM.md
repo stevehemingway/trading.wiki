@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
+- analyst/blue-orca
 - focus/security
 - potential/short
-- analyst/blue-orca
+- sector/technology
 - thesis/fraud
 ---
+
 
 
 

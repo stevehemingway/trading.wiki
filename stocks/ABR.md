@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: ningni-research
 sector: Arbor Realty Trust
+thesis: fraud
 tags:
+- analyst/ningni-research
 - focus/security
 - potential/short
-- analyst/ningni-research
+- sector/Arbor-Realty-Trust
 - sector/arbor-realty-trust
 - thesis/fraud
 ---
+
 
 
 

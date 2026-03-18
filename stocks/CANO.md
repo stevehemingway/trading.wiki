@@ -1,9 +1,12 @@
 ---
+sector: healthcare
 tags:
-- focus/security
 - analyst/overlooked-alpha
+- focus/security
 - potential/long
+- sector/healthcare
 ---
+
 
 
 

@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
-- thesis/economics
 - analyst/j-mintzmyer
+- focus/security
 - sector/shipping
+- sector/technology
+- thesis/economics
 ---
+
 
 
 

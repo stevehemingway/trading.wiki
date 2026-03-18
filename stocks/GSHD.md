@@ -1,10 +1,13 @@
 ---
+analyst: wolfpack
 tags:
-- focus/security
+- analyst/wolfpack
 - analyst/wolfpack-research
-- thesis/fraud
+- focus/security
 - potential/short
+- thesis/fraud
 ---
+
 
 
 

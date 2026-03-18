@@ -1,11 +1,14 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/overlooked-alpha
-- thesis/value
-- sector/consumer-cyclical
+- focus/security
 - potential/long
+- sector/consumer-cyclical
+- sector/retail
+- thesis/value
 ---
+
 
 
 

@@ -1,14 +1,16 @@
 ---
-thesis: fraud
 analyst: hindenburg-research
 sector: IT hardware
+thesis: fraud
 tags:
+- analyst/hindenburg-research
 - focus/security
 - potential/short
-- analyst/hindenburg-research
+- sector/IT-hardware
 - sector/it-hardware
 - thesis/fraud
 ---
+
 
 
 

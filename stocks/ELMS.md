@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
+- analyst/fuzzy-panda
 - focus/security
 - potential/short
+- sector/finance
 - thesis/fraud
-- analyst/fuzzy-panda
 ---
+
 
 
 

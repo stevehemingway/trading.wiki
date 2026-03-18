@@ -1,11 +1,16 @@
 ---
+analyst: bear-cave
+sector: finance
 tags:
-- focus/security
-- thesis/fraud
-- potential/short
+- analyst/bear-cave
 - analyst/edwin-dorsey
+- focus/security
+- potential/short
 - problem/unborrowable
+- sector/finance
+- thesis/fraud
 ---
+
 
 
 

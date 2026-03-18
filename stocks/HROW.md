@@ -1,9 +1,12 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/bonitas-research
+- focus/security
 - potential/short
+- sector/retail
 ---
+
 
 
 

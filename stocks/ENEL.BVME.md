@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
 - focus/security
-- sector/energy
-- potential/long
 - market/italy
+- potential/long
+- sector/energy
+- sector/finance
 ---
+
 
 
 

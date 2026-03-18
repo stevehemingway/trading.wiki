@@ -1,11 +1,14 @@
 ---
+sector: finance
 tags:
-- focus/security
-- sector/oil
-- potential/long
 - comment/high-risk
+- focus/security
 - market/canada
+- potential/long
+- sector/finance
+- sector/oil
 ---
+
 
 
 

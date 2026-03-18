@@ -1,10 +1,13 @@
 ---
+sector: energy
 tags:
+- analyst/vince-martin
 - focus/security
 - potential/long
+- sector/energy
 - thesis/undervalued
-- analyst/vince-martin
 ---
+
 
 
 
