@@ -5,15 +5,11 @@ tags:
 - focus/security
 - potential/long
 - sector/food-beverage
-- thesis/growth-potential
+- thesis/growth
 ---
 
-
-
-
-
-
 # Vintage Wine Estates
+
 Vintage Wine Estates has accounting problems, plunging margins, and an ugly balance sheet. Fundamental analysis suggests the stock is a
 +screaming sell.
 But the company and the stock have one enormously valuable attribute: time.

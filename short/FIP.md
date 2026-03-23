@@ -1,0 +1,18 @@
+---
+thesis: fraud
+analyst: snowcap-research
+sector: infrastructure
+---
+
+# FTAI Infrastructure (FIP)
+
+<blockquote>
+<pre>
+see below
+</pre>
+</blockquote>
+
+[More ...](https://www.snowcapresearch.com/)
+latest change: 2025-09-22
+
+The URL is generic, via [a mailchip link](https://snowcapresearch.us22.list-manage.com/track/click?u=915fa501799e55f4127580ec8&id=27c98fa756&e=881b188b80)
