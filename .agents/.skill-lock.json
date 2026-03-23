@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "skills": {
+    "api-gateway": {
+      "source": "openclaw/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclaw/skills.git",
+      "skillPath": "skills/makforce/api-gateway-1-0-7/SKILL.md",
+      "skillFolderHash": "",
+      "installedAt": "2026-02-28T21:15:37.141Z",
+      "updatedAt": "2026-02-28T21:33:04.096Z"
+    }
+  },
+  "dismissed": {}
+}
