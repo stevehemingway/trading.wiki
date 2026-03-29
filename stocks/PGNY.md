@@ -1,6 +1,7 @@
 ---
 sector: finance
 tags:
+- short
 - analyst/jehoshaphat-research
 - focus/security
 - potential/short

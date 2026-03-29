@@ -1,6 +1,7 @@
 ---
 sector: retail
 tags:
+- short
 - focus/security
 - market/france
 - potential/short

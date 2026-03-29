@@ -2,6 +2,7 @@
 analyst: bear-cave
 sector: retail
 tags:
+- short
 - analyst/bear-cave
 - analyst/iceberg-research
 - focus/security

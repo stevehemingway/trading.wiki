@@ -3,6 +3,7 @@ analyst: edwin-dorsey
 sector: IT
 thesis: economics
 tags:
+- short
 - analyst/edwin-dorsey
 - focus/security
 - potential/short

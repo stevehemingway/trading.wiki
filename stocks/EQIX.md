@@ -3,6 +3,7 @@ analyst: hindenburg-research
 sector: REIT
 thesis: fraud
 tags:
+- short
 - analyst/hindenburg-research
 - focus/security
 - potential/short

@@ -3,6 +3,7 @@ analyst: bleeker-street-research
 sector: flooring
 thesis: stock pump via fake offer
 tags:
+- short
 - analyst/bleeker-street-research
 - focus/security
 - potential/short

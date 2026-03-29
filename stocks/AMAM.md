@@ -1,6 +1,7 @@
 ---
 sector: healthcare
 tags:
+- short
 - analyst/kryptonite-value
 - focus/security
 - potential/short

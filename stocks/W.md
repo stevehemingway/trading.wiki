@@ -1,6 +1,7 @@
 ---
 sector: food-beverage
 tags:
+- short
 - focus/security
 - sector/food-beverage
 ---

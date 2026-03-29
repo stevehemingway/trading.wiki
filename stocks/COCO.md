@@ -3,6 +3,7 @@ analyst: ningi-research
 sector: food manufacturing
 thesis: thesis
 tags:
+- short
 - analyst/ningi-research
 - focus/security
 - potential/short

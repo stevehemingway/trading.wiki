@@ -2,6 +2,7 @@
 thesis: thesis
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

@@ -3,6 +3,7 @@ thesis: fraud
 analyst: blue-orca
 sector: energy
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/blue-orca

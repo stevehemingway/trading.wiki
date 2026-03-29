@@ -3,6 +3,7 @@ thesis: fraud
 analyst: culpeper-research
 sector: clean-energy
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/culpeper-research

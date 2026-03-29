@@ -1,6 +1,7 @@
 ---
 analyst: hindenburg
 tags:
+- short
 - analyst/hindenburg
 - analyst/hindenburg-research
 - focus/security

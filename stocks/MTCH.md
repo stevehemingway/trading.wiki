@@ -3,6 +3,7 @@ analyst: bristlemoon-capital
 sector: sector
 thesis: declining revenue
 tags:
+- short
 - analyst/bristlemoon-capital
 - focus/security
 - potential/short

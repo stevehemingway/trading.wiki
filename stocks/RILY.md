@@ -2,6 +2,7 @@
 analyst: wolfpack
 sector: finance
 tags:
+- short
 - analyst/friendly-bear
 - analyst/wolfpack
 - analyst/wolfpack-research

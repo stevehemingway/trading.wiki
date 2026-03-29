@@ -3,6 +3,7 @@ thesis: economics
 analyst: ningi-research
 sector: dating
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/ningi-research

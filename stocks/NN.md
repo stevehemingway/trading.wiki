@@ -3,6 +3,7 @@ analyst: bleeker-street-research and night market research
 sector: tech
 thesis: competition
 tags:
+- short
 - analyst/bleeker-street-research
 - analyst/night-market-research
 - focus/security

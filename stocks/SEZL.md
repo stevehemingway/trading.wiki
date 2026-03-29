@@ -3,6 +3,7 @@ analyst: hindenburg-research
 sector: finance
 thesis: economics and fraud
 tags:
+- short
 - analyst/hindenburg-research
 - focus/security
 - potential/short

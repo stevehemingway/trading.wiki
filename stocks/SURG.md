@@ -1,6 +1,7 @@
 ---
 sector: retail
 tags:
+- short
 - analyst/bird-dog-research
 - focus/security
 - potential/short

@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- long
 - analyst/j-mintzmyer
 - focus/security
 - sector/shipping

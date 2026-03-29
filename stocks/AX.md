@@ -3,6 +3,7 @@ analyst: edwin-dorsey
 sector: real estate
 thesis: fraud
 tags:
+- short
 - analyst/edwin-dorsey
 - focus/security
 - potential/short

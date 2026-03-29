@@ -3,6 +3,7 @@ thesis: economics
 analyst: spruce-point-capital
 sector: software
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/spruce-point-capital

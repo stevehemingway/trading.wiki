@@ -3,6 +3,7 @@ thesis: pe-rollup
 analyst: spruce-point-capital
 sector: pest-control
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/spruce-point-capital

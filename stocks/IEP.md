@@ -2,6 +2,7 @@
 analyst: hindenburg
 sector: technology
 tags:
+- short
 - analyst/hindenburg
 - focus/security
 - potential/short-thesis/overextended-analyst/hindenberg-research-thesis/dilution

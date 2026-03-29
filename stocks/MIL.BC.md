@@ -3,6 +3,7 @@ analyst: morpheus-research
 sector: unknown
 thesis: illegal activity
 tags:
+- short
 - analyst/morpheus-research
 - focus/security
 - market/spain

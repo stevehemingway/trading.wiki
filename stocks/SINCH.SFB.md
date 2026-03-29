@@ -3,6 +3,7 @@ analyst: ningni
 sector: cloud computing
 thesis: fraud
 tags:
+- short
 - analyst/ningni
 - focus/security
 - market/sweden

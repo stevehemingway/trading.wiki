@@ -3,6 +3,7 @@ thesis: fraud
 analyst: ningni research
 sector: financial
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/ningni-research

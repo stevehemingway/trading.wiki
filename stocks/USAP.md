@@ -3,6 +3,7 @@ analyst: hunterbrook
 sector: manufacturing
 thesis: legal claims
 tags:
+- short
 - analyst/hunterbrook
 - focus/security
 - potential/short

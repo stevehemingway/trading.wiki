@@ -3,6 +3,7 @@ thesis: economics
 analyst: jehospaphat-research
 sector: consumer-discretionary
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/jehospaphat-research

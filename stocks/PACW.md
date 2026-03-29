@@ -1,6 +1,7 @@
 ---
 sector: finance
 tags:
+- short
 - analyst/marc-rubenstein
 - focus/security
 - potential/short

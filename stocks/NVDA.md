@@ -1,6 +1,7 @@
 ---
 sector: crypto
 tags:
+- short
 - analyst/me
 - focus/security
 - potential/short

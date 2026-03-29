@@ -1,6 +1,7 @@
 ---
 analyst: bear-cave
 tags:
+- short
 - analyst/bear-cave
 - analyst/edwin-dorsey
 - focus/security

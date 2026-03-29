@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - analyst/gusty-winds-musings
 - focus/security
 - potential/short

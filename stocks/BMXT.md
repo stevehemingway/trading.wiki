@@ -3,6 +3,7 @@ analyst: old time reitser
 sector: REIT
 thesis: economics
 tags:
+- short
 - analyst/old-time-reitser
 - analyst/old-time-reitster
 - focus/security

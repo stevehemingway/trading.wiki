@@ -1,5 +1,6 @@
 ---
 tags:
+- short
 - focus/security
 - potential/short
 - thesis/overleveraged

@@ -1,6 +1,7 @@
 ---
 sector: finance
 tags:
+- short
 - focus/security
 - high-tech
 - none

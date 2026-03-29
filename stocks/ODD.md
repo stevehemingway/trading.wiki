@@ -3,6 +3,7 @@ thesis: misrepresentation
 analyst: edwin-dorsey
 sector: advertising
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

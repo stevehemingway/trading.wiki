@@ -3,6 +3,7 @@ thesis: resignation
 analyst: edwin-dorsey
 sector: unknown
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

@@ -3,6 +3,7 @@ thesis: fraud
 analyst: culpeper-research
 sector: payments
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/culpeper-research

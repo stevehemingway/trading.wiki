@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - analyst/white-diamond
 - focus/security
 - potential/short

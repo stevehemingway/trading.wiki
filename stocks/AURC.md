@@ -3,6 +3,7 @@ analyst: guasty-winds
 sector: Aurora Acquisition Corp
 thesis: dilution
 tags:
+- short
 - analyst/guasty-winds
 - focus/security
 - potential/short

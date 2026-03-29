@@ -3,6 +3,7 @@ thesis: management
 analyst: grizzly-research
 sector: media
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/grizzly-research

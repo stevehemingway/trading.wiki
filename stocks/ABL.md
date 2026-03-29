@@ -3,6 +3,7 @@ analyst: morpheus-research
 sector: asset management
 thesis: fraud
 tags:
+- short
 - analyst/morpheus-research
 - focus/security
 - potential/short

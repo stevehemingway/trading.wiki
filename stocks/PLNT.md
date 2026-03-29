@@ -3,6 +3,7 @@ thesis: fraud
 analyst: edwin-dorsey
 sector: leisure
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey
@@ -29,6 +30,7 @@ latest change: 2026-02-28
 
 ---
 tags: [potential/short]
+- short
 ...
 # Planet Fitness
 

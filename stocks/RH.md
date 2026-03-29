@@ -3,6 +3,7 @@ thesis: fraud
 analyst: hunterbrook
 sector: furniture
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hunterbrook

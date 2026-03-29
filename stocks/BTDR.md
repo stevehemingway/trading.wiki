@@ -3,6 +3,7 @@ thesis: thesis
 analyst: callisto-research
 sector: crypto
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/callisto-research

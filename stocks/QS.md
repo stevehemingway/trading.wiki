@@ -2,6 +2,7 @@
 analyst: scorpion
 sector: spac
 tags:
+- short
 - analyst/scorpion
 - focus/security
 - sector/spac

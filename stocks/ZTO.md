@@ -2,6 +2,7 @@
 analyst: bear-cave
 sector: finance
 tags:
+- short
 - analyst/bear-cave
 - analyst/grizzly-research
 - focus/security

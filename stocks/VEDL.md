@@ -3,6 +3,7 @@ thesis: fraud
 analyst: viceroy-research
 sector: conglomerate
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/viceroy-research

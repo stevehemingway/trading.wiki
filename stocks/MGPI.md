@@ -3,6 +3,7 @@ analyst: spruce-point-capital
 sector: sector food and beverage
 thesis: fraud
 tags:
+- short
 - analyst/spruce-point-capital
 - focus/security
 - potential/short

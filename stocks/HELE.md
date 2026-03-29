@@ -1,6 +1,7 @@
 ---
 sector: retail
 tags:
+- short
 - analyst/cohodes
 - focus/security
 - potential/short

@@ -1,6 +1,7 @@
 ---
 sector: mining
 tags:
+- long
 - analyst/me
 - focus/security
 - sector/mining

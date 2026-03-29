@@ -2,6 +2,7 @@
 analyst: spruce-point
 sector: technology
 tags:
+- short
 - analyst/kerrisdale-capital
 - analyst/spruce-point
 - analyst/spruce-point-capital

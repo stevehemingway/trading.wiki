@@ -1,6 +1,7 @@
 ---
 sector: energy
 tags:
+- short
 - focus/security
 - potential/short
 - sector/energy

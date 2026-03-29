@@ -1,6 +1,7 @@
 ---
 sector: mining
 tags:
+- short
 - analyst/night-market-research
 - country/canada
 - focus/security

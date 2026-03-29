@@ -3,6 +3,7 @@ thesis: competition
 analyst: edwin-dorsey
 sector: tech
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

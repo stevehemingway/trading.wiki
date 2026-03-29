@@ -3,6 +3,7 @@ analyst: culper-research and capybara-research
 sector: technology
 thesis: None
 tags:
+- short
 - analyst/culpeper-research
 - analyst/culper-research
 - analyst/capybara-research

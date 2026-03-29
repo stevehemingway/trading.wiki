@@ -3,6 +3,7 @@ thesis: thesis
 analyst: wolfpack-research
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/wolfpack-research

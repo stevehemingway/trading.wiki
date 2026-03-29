@@ -3,6 +3,7 @@ thesis: fraud
 analyst: hithawk
 sector: media
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hithawk

@@ -2,6 +2,7 @@
 analyst: bear-cave
 sector: technology
 tags:
+- short
 - analyst/bear-cave
 - analyst/culpeper-research
 - focus/security

@@ -3,6 +3,7 @@ analyst: muddy-waters
 sector: finance
 thesis: fraud
 tags:
+- short
 - analyst/muddy-waters
 - focus/security
 - potential/long

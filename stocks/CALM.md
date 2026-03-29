@@ -3,6 +3,7 @@ analyst: hunterbrook
 sector: wholesale food
 thesis: insider action
 tags:
+- short
 - analyst/hunterbrook
 - focus/security
 - potential/short

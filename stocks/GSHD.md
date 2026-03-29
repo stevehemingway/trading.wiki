@@ -1,6 +1,7 @@
 ---
 analyst: wolfpack
 tags:
+- short
 - analyst/wolfpack
 - analyst/wolfpack-research
 - focus/security

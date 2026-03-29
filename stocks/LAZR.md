@@ -2,6 +2,7 @@
 analyst: spruce-point
 sector: finance
 tags:
+- short
 - analyst/citron
 - analyst/spruce-point
 - focus/security

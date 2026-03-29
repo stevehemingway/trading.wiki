@@ -3,6 +3,7 @@ analyst: hunterbrook-media
 sector: automotive
 thesis: poor product
 tags:
+- short
 - analyst/hunterbrook-media
 - focus/security
 - potential/short

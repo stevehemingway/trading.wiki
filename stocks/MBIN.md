@@ -3,6 +3,7 @@ thesis: thesis
 analyst: ningi-research
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/ningi-research

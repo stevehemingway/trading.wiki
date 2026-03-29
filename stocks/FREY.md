@@ -1,6 +1,7 @@
 ---
 sector: spac
 tags:
+- short
 - analyst/bonitas-research
 - focus/security
 - potential/short

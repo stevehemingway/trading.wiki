@@ -3,6 +3,7 @@ thesis: arbitrage
 analyst: kerrisdale-capital
 sector: crypto
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

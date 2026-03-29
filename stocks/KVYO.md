@@ -3,6 +3,7 @@ thesis: thesis
 analyst: me
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/me

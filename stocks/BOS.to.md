@@ -1,6 +1,7 @@
 ---
 sector: mining
 tags:
+- short
 - analyst/oss-research
 - focus/security
 - market/canada

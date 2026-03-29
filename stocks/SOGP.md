@@ -3,6 +3,7 @@ analyst: fugazi-research
 sector: chinese scam
 thesis: fraud
 tags:
+- short
 - analyst/fugazi-research
 - focus/security
 - potential/short

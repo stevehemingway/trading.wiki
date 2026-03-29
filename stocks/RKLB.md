@@ -3,6 +3,7 @@ thesis: fraud
 analyst: bleekr-street-research
 sector: space
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bleekr-street-research

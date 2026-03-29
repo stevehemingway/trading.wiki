@@ -3,6 +3,7 @@ analyst: me
 sector: REIT
 thesis: macro
 tags:
+- short
 - analyst/me
 - focus/security
 - market/uk

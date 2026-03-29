@@ -3,6 +3,7 @@ thesis: accounting-fraud
 analyst: spruce-point-capital
 sector: consulting
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/spruce-point-capital

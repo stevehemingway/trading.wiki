@@ -2,6 +2,7 @@
 analyst: spruce-point
 sector: healthcare
 tags:
+- short
 - analyst/spruce-point
 - analyst/spruce-point-capital
 - focus/security

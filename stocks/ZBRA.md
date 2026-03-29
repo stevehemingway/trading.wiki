@@ -3,6 +3,7 @@ analyst: spruce-point-capital
 sector: SaaS
 thesis: competition
 tags:
+- short
 - analyst/spruce-point-capital
 - focus/security
 - potential/short

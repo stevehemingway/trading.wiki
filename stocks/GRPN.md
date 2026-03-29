@@ -3,6 +3,7 @@ analyst: lauren-balik
 sector: web marketing
 thesis: dubious practice
 tags:
+- short
 - analyst/lauren-balik
 - focus/security
 - potential/short

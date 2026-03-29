@@ -3,6 +3,7 @@ analyst: sunshine research
 sector: electric vehicles
 thesis: safety
 tags:
+- short
 - analyst/sunshine-research
 - focus/security
 - potential/short

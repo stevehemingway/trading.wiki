@@ -1,6 +1,7 @@
 ---
 sector: retail
 tags:
+- short
 - analyst/white-diamond-research
 - focus/security
 - potential/short

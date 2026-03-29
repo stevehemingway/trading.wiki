@@ -3,6 +3,7 @@ analyst: spruce-point-capital
 sector: FMCG
 thesis: economics
 tags:
+- short
 - analyst/spruce-point-capital
 - focus/security
 - potential/short

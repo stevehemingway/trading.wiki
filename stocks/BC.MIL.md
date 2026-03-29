@@ -3,6 +3,7 @@ analyst: morpheus-research
 sector: luxury fashion
 thesis: sanctions busting
 tags:
+- short
 - analyst/morpheus-research
 - focus/security
 - market/italy

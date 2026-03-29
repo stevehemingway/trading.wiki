@@ -3,6 +3,7 @@ analyst: culpeper-research
 sector: the court ruled to certify the Plaintiff class
 thesis: fraud
 tags:
+- short
 - analyst/culpeper-research
 - focus/security
 - potential/short

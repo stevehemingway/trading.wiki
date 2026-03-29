@@ -1,6 +1,7 @@
 ---
 sector: finance
 tags:
+- short
 - analyst/grizzly-research
 - focus/security
 - potential/short

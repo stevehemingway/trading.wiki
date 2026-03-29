@@ -3,6 +3,7 @@ thesis: fraud
 analyst: gotham-city-research
 sector: pharma
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/gotham-city-research

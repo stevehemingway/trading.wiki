@@ -3,6 +3,7 @@ analyst: grizzly-research
 sector: AI
 thesis: weak tech
 tags:
+- short
 - analyst/grizzly-research
 - focus/security
 - potential/short

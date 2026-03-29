@@ -3,6 +3,7 @@ analyst: fugazi-research
 sector: hydrogen fuel cells
 thesis: fraud
 tags:
+- short
 - analyst/fugazi-research
 - focus/security
 - potential/short

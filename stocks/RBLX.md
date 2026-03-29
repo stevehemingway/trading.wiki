@@ -3,6 +3,7 @@ thesis: reputation
 analyst: hindenburg-research
 sector: gaming
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hindenburg-research

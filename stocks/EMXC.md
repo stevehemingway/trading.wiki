@@ -3,6 +3,7 @@ analyst: me
 sector: mining
 thesis: value
 tags:
+- long
 - analyst/me
 - focus/security
 - potential/long

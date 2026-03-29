@@ -3,6 +3,7 @@ thesis: fraud
 analyst: keith dalrymple
 sector: freight-forwarding
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/keith-dalrymple

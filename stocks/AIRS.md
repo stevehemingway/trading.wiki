@@ -3,6 +3,7 @@ thesis: thesis
 analyst: fuzzy-panda-research
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/fuzzy-panda-research

@@ -3,6 +3,7 @@ analyst: anonymous and hunterbrook
 sector: sector
 thesis: thesis
 tags:
+- short
 - analyst/anonymous
 - analyst/hunterbrook
 - focus/security

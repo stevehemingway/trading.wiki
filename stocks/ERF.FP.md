@@ -3,6 +3,7 @@ analyst: muddy-waters
 sector: drug testing
 thesis: fraud
 tags:
+- short
 - analyst/muddy-waters
 - focus/security
 - market/france

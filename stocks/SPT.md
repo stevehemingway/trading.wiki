@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - analyst/ackrams-razor
 - focus/security
 - potential/short

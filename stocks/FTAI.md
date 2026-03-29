@@ -3,6 +3,7 @@ analyst: muddy-waters and snowcap research
 sector: aviation
 thesis: fraud
 tags:
+- short
 - analyst/muddy-waters
 - analyst/snowcap-research
 - focus/security

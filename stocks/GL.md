@@ -3,6 +3,7 @@ analyst: fuzzy-panda-research, friendly-bear, viceroy-research
 sector: insurance
 thesis: fraud
 tags:
+- short
 - analyst/friendly-bear
 - analyst/fuzzy-panda-research
 - analyst/fuzzy-panda-research,-friendly-bear,-viceroy-research

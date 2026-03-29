@@ -1,5 +1,6 @@
 ---
 tags:
+- short
 - focus/security
 - sector/healthcare
 - thesis/value

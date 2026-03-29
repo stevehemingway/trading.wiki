@@ -3,6 +3,7 @@ analyst: citron
 sector: mining
 thesis: fraud
 tags:
+- short
 - analyst/citron
 - focus/security
 - potential/short

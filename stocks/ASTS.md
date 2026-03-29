@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - analyst/kerrisdale-capital
 - analyst/overlooked-alpha
 - focus/security
@@ -37,7 +38,9 @@ But there are some potential opportunities in call spreads, and this is a stock 
 =======
 ---
 tags:
+- short
 tags:
+- short
  - potential/short
  - kerrisdale-capital
  - overlooked-alpha

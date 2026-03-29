@@ -1,6 +1,7 @@
 ---
 sector: energy
 tags:
+- long
 - analyst/me
 - focus/security
 - focus/theme

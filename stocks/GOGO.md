@@ -3,6 +3,7 @@ analyst: bleeker-street-research
 sector: TMT
 thesis: competition
 tags:
+- short
 - analyst/bleeker-street
 - analyst/bleeker-street-research
 - focus/security

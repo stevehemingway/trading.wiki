@@ -2,6 +2,7 @@
 analyst: scorpion
 sector: healthcare
 tags:
+- short
 - analyst/scorpion
 - analyst/scorpion-capital
 - focus/security

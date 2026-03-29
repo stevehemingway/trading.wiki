@@ -2,6 +2,7 @@
 analyst: wolfpack
 sector: finance
 tags:
+- short
 - analyst/wolfpack
 - focus/security
 - focus/theme

@@ -3,6 +3,7 @@ analyst: grizzly-research
 sector: Chinese listing
 thesis: spyware
 tags:
+- short
 - analyst/grizzly-research
 - focus/security
 - potential/short

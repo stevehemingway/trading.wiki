@@ -2,6 +2,7 @@
 analyst: scorpion
 sector: technology
 tags:
+- short
 - analyst/scorpion
 - focus/security
 - sector/technology

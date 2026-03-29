@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - analyst/iceberg-research
 - focus/security
 - potential/short

@@ -2,6 +2,7 @@
 analyst: citron
 sector: finance
 tags:
+- short
 - analyst/citron
 - focus/security
 - potential/short

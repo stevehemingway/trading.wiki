@@ -3,6 +3,7 @@ thesis: thesis
 analyst: grizzly-research
 sector: china
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/grizzly-research

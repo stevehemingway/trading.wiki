@@ -1,6 +1,7 @@
 ---
 sector: transportation
 tags:
+- short
 - analyst/restrinct
 - focus/security
 - potential/short

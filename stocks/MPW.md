@@ -3,6 +3,7 @@ analyst: viceroy-research
 sector: REIT
 thesis: fraud
 tags:
+- short
 - analyst/viceroy-research
 - focus/security
 - potential/short

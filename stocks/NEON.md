@@ -3,6 +3,7 @@ analyst: unemon1
 sector: optical tech
 thesis: fraud
 tags:
+- short
 - analyst/unemon1
 - focus/security
 - potential/short

@@ -3,6 +3,7 @@ analyst: blue-orca
 sector: medical devices
 thesis: legal
 tags:
+- short
 - analyst/blue-orca
 - focus/security
 - potential/short

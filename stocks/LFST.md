@@ -3,6 +3,7 @@ analyst: edwin-dorsey and hindenberg
 sector: health
 thesis: fraud
 tags:
+- short
 - analyst/edwin-dorsey
 - analyst/hindenberg
 - analyst/hindenburg-research

@@ -2,6 +2,7 @@
 analyst: bear-cave
 sector: transportation
 tags:
+- short
 - analyst/bear-cave
 - analyst/night-market-research
 - focus/security

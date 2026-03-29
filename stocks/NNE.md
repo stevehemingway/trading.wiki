@@ -3,6 +3,7 @@ thesis: economics
 analyst: hunterbrook
 sector: energy
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hunterbrook

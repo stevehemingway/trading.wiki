@@ -2,6 +2,7 @@
 analyst: spruce-point
 sector: retail
 tags:
+- short
 - analyst/spruce-point
 - focus/security
 - potential/long

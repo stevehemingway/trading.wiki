@@ -1,6 +1,7 @@
 ---
 sector: finance
 tags:
+- short
 - analyst/fuzzy-panda
 - focus/security
 - potential/short

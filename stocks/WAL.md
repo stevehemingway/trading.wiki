@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - focus/security
 - sector/technology
 ---

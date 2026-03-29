@@ -3,6 +3,7 @@ thesis: product
 analyst: bonitas-research
 sector: tech
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bonitas-research

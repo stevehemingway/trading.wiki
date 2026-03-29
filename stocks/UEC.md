@@ -3,6 +3,7 @@ analyst: spruce-point-capital
 sector: Uranium Enrichment Corporation
 thesis: fraud
 tags:
+- short
 - analyst/spruce-point-capital
 - focus/security
 - potential/short

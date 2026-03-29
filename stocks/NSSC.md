@@ -3,6 +3,7 @@ analyst: fuzzy-panda
 sector: IT
 thesis: fraud
 tags:
+- short
 - analyst/fuzzy-panda
 - focus/security
 - potential/short

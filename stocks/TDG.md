@@ -3,6 +3,7 @@ thesis: politics
 analyst: edwin-dorsey
 sector: manufacturing
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

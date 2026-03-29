@@ -3,6 +3,7 @@ analyst: wolfpack-research
 sector: EV
 thesis: fraud
 tags:
+- short
 - analyst/wolfpack-research
 - focus/security
 - potential/short

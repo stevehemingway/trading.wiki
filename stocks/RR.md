@@ -3,6 +3,7 @@ thesis: fraud
 analyst: fugazi-research
 sector: china-hype
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/fugazi-research

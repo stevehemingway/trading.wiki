@@ -3,6 +3,7 @@ analyst: jehoshaphat-research
 sector: medical technology
 thesis: economics
 tags:
+- short
 - analyst/jehoshaphat-research
 - focus/security
 - potential/short

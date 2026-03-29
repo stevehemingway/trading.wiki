@@ -2,6 +2,7 @@
 analyst: jcap
 sector: finance
 tags:
+- short
 - analyst/j-cap-research
 - analyst/jcap
 - focus/security

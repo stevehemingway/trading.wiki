@@ -2,6 +2,7 @@
 analyst: muddy-waters
 sector: healthcare
 tags:
+- short
 - analyst/muddy-waters
 - focus/security
 - potential/short

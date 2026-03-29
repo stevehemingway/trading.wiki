@@ -3,6 +3,7 @@ analyst: me
 sector: IT
 thesis: fraud
 tags:
+- short
 - analyst/me
 - focus/security
 - potential/short

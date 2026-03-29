@@ -3,6 +3,7 @@ analyst: terawulf
 sector: retail
 thesis: fraud
 tags:
+- short
 - analyst/terawulf
 - focus/security
 - potential/long

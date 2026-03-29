@@ -1,6 +1,7 @@
 ---
 sector: crypto
 tags:
+- short
 - focus/security
 - sector/crypto
 ---

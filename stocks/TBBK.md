@@ -3,6 +3,7 @@ thesis: economics
 analyst: culpeper-research
 sector: finance
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/culpeper-research

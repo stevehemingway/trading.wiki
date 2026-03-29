@@ -1,6 +1,7 @@
 ---
 sector: finance
 tags:
+- short
 - focus/security
 - potential/short
 - sector/finance

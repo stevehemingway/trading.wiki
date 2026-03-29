@@ -3,6 +3,7 @@ thesis: fraud
 analyst: kerrisdale-capital
 sector: bitmining
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

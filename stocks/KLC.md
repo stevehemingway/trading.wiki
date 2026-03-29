@@ -3,6 +3,7 @@ analyst: edwin-dorsey
 sector: education
 thesis: badly run
 tags:
+- short
 - analyst/edwin-dorsey
 - focus/security
 - potential/short

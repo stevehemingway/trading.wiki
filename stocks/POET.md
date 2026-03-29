@@ -3,6 +3,7 @@ analyst: edwin-dorsey
 sector: technology
 thesis: fraud
 tags:
+- short
 - analyst/edwin-dorsey
 - focus/security
 - potential/short

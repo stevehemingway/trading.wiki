@@ -3,6 +3,7 @@ analyst: blue-orca
 sector: RV and mobile home sites
 thesis: fraud
 tags:
+- short
 - analyst/blue-orca
 - focus/security
 - potential/short

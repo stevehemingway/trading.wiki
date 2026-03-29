@@ -3,6 +3,7 @@ analyst: bear-cave, herb-greenberg
 sector: pharma
 thesis: fraud
 tags:
+- short
 - analyst/bear-cave
 - analyst/bear-cave,-herb-greenberg
 - analyst/herb-greenberg

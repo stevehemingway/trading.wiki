@@ -1,6 +1,7 @@
 ---
 sector: technology
 tags:
+- short
 - analyst/viceroy_research
 - focus/security
 - market/sweden

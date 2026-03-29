@@ -3,6 +3,7 @@ analyst: spruce-point-capital
 sector: IT
 thesis: fraud
 tags:
+- short
 - analyst/spruce-point-capital
 - focus/security
 - potential/short

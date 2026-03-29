@@ -3,6 +3,7 @@ analyst: lauren-balik, culper-research, fuzzy-panda
 sector: internet
 thesis: fraud
 tags:
+- short
 - analyst/culpeper-research
 - analyst/fuzzy-panda
 - analyst/lauren-balik
