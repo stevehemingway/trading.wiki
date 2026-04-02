@@ -1,35 +1,11 @@
----
-tags:
-- analyst/muddy-waters
-- short 
-- fraud
----
-
-```markdown
-**From:** Muddy Waters Research <info@muddywatersresearch.com>
-**To:** Steve Hemingway <steve@acksam.com>
-**CC:** None
-**Subject:** MW is Short SoFi Technologies Inc. (SOFI US)
-```
-
----
-
-MW is Short SoFi Technologies Inc. (SOFI US)
+How SOFI’s Borrowing Money and Booking it as a Sale Enriched Management (SOFI US)
 ==========
 
-**SOFI: A Financial Engineering Treadmill Leaving Management Fat, Shareholders the Biggest Loser**
-
-SOFI is a financial engineering treadmill, not a healthily growing origination business. SOFI shareholders are incessantly diluted so management can hit bonus targets through GE Capital-style loan marks and Enron-esque off-balance-sheet structures that disguise borrowings as revenue.
-
-SOFI also appears to have a material misstatement of at least $312 million of unrecorded debt. If we are correct, it raises the possibility that there are more extensive misstatements we have not detected.
-
-We calculate SOFI’s Personal Loan charge-off rate as really being approximately 6.1%, versus the 2.89% it reports. SOFI’s Student Loan business appears to exist primarily to generate Fair Value gains for management bonuses; not for strategic or economic reasons. SOFI’s “Secured Loan” business, seemingly unbeknownst to the market, is a seller-financed whole loan sales program. SOFI’s Loan Platform Business (“LPB”) is not a capital-lite “tollbooth” generating fee income. It appears to be a wet-funded forward flow transaction—a disguised form of borrowing whose loan proceeds SOFI books as fee income.
-
-Management effectively gets paid for diluting shareholders. We suspect that failure to engage in any one of the abuses we have identified would have a material impact on management performance bonuses, possibly eliminating them entirely. These abuses, in our view, drive SOFI’s serial equity issuances.
+Muddy Waters is short SOFI. SOFI's management appears to have booked a $312 million loan from JPMorgan as if it were a sale—inflating reported profits and their own bonuses while shareholders bear ~15% annual dilution. In our first report, we highlighted unrecorded borrowings of $312 million. SOFI has apparently confirmed that i) the $312 million is not on the balance sheet as debt, and ii) SOFI booked it as a loan sale in Q3 2024. Utah UCC filings contradict this accounting, leading us to believe that SOFI needs to restate this transaction. However, the restatement should be much larger than just this $312 million. We believe that when SOFI restates this borrowing, it will also restate ~$1 billion of previously reported EBITDA; and, its capital ratios will be restated materially lower.
 
 To download the Report (PDF format), go to our website at:
 
-MW is Short SoFi (SOFI US) ( https://email.cloud2.secureclick.net/c/5334?id=438422.144.1.7a49ddfeee102b4a2cfb6f749fc6ed43 )
+How SOFI’s Borrowing Money and Booking it as a Sale Enriched Management (SOFI US) ( https://email.cloud2.secureclick.net/c/5334?id=494620.234.1.fd87f5db80d91a918ef57eecd76d934f )
 ==========
 
 _Use of Muddy Waters Research reports is limited by the Terms of Use on its website. These Terms of Use govern current reports published by Muddy Waters Research and supersede any prior Terms of Use for older reports of Muddy Waters Research, which you may download from the Muddy Waters Research’s website._
@@ -70,18 +46,18 @@ By downloading from, or viewing material on this website, you agree to the follo
 
 -You further agree that you will not communicate the contents of reports and other materials on this site to any other person unless that person has agreed to be bound by these Terms of Use. If you access this website, download or receive the contents of reports or other materials on this website on your own behalf, you agree to and shall be bound by these Terms of Use. If you access this website, download or receive the contents of reports or other materials on this website as an agent for any other person, you are binding your principal to these same Terms of Use.
 
--You agree that the information on this website is copyrighted, and you therefore agree not to distribute this information (whether the downloaded file, copies / images / reproductions, or the link to these files) in any manner other than by providing the following link: https://email.cloud2.secureclick.net/c/5334?id=438422.148.1.575b9fe5229769b0b0cc26cfcbf7aba7 If you have obtained research published by Muddy Waters in any manner other than by download from that link, you may not use that research without agreeing to the Terms of Use.
+-You agree that the information on this website is copyrighted, and you therefore agree not to distribute this information (whether the downloaded file, copies / images / reproductions, or the link to these files) in any manner other than by providing the following link: https://email.cloud2.secureclick.net/c/5334?id=494620.238.1.b5ea5d750173bd99d21a3ec1b33807f2 If you have obtained research published by Muddy Waters in any manner other than by download from that link, you may not use that research without agreeing to the Terms of Use.
 
 -If any provision of these Terms of Use is found by a court of competent jurisdiction to be invalid, the parties nevertheless agree that the court should endeavor to give effect to the parties’ intentions as reflected in the other provisions set forth herein, in particular as to this governing law and jurisdiction provision. You agree that regardless of any statute or law to the contrary, any claim or cause of action arising out of or related to this presentation must be filed within one (1) year after the occurrence of the alleged harm that gave rise to such claim or cause of action, or such claim or cause of action be forever barred.
 
 Muddy Waters, LLC
 
-March 17, 2026
+March 30, 2026
 
 Web Version
-https://email.cloud2.secureclick.net/c/5334?id=438422.146-32.1.355352514e0a6f0256803fbcb41979ab&p=eyIlN0IlN0JtaW1pLXNpZ25hdHVyZSU3RCU3RCI6IjE5MDYxNDE1OC0xMjY3NTEyODcyNy1kMWE3OTdkZTQzMjQzNjQzN2JlNGZjYTJkMjNlMWNkMzEyYzg4ZWZjIiwiJTdCJTdCZW1haWxJZCU3RCU3RCI6IjQzODQyMiJ9
+https://email.cloud2.secureclick.net/c/5334?id=494620.236-47.1.42cb0b70ccce78bb24848a675f6414e9&p=eyIlN0IlN0JtaW1pLXNpZ25hdHVyZSU3RCU3RCI6IjE5MDczMTQ3NC0xMjY3NTEyODcyNy03YTU5MmRhNmZlYzFhODRiNmFiMDY0YmQyMmIxNzFjODFhNTU4NTU4IiwiJTdCJTdCZW1haWxJZCU3RCU3RCI6IjQ5NDYyMCJ9
 
 Unsubscribe
-https://gem.godaddy.com/opt_out?pact=438422-190614158-12675128727-d1a797de432436437be4fca2d23e1cd312c88efc
+https://gem.godaddy.com/opt_out?pact=494620-190731474-12675128727-7a592da6fec1a84b6ab064bd22b171c81a558558
 
 Muddy Waters, LLC | 714 Congress Avenue, Austin TX 78701
