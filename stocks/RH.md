@@ -7,13 +7,10 @@ tags:
 - focus/security
 - potential/short
 - analyst/hunterbrook
+- analyst/herb-greenberg
 - sector/furniture
 - thesis/fraud
 ---
-
-
-
-
 
 # Restoration Hardware Holdings (stocks/RH), Restoration Hardware Holdings
 
@@ -25,8 +22,9 @@ The luxury brand has seen its cash position fall from $2.3 billion to just $42 m
 </pre>
 </blockquote>
 
+Also, [Herb](https://open.substack.com/pub/herbgreenberg/p/the-wrap-jump-the-shark-moment-for?utm_campaign=post-expanded-share&utm_medium=web)
+
 [More ...](https://hntrbrk.com/rh/)
-latest change: 2026-02-28
 
 ---
 *Last updated: 2026-03-07 by automated standardization process*

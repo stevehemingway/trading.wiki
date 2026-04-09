@@ -1,4 +1,11 @@
-# WATT: 
+---
+tags: 
+- short
+- sector/
+---
+
+# WATT: diluting share to extinction.
+
 View this post on the web at https://www.fugaziresearch.com/p/watt-part-2
 
 Executive Summary
