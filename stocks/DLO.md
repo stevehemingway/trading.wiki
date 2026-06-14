@@ -1,7 +1,8 @@
 ---
 tags: 
-- analyst/muddy-waters
 - short
+- analyst/muddy-waters
+- thesis/fraud
 ---
 # DLong
 

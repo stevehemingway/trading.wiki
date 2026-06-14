@@ -3,7 +3,6 @@ tags:
 - potential/short
 - short
 ---
-
 # Data Dog
 
 Data Dog makes it easier to run applications in the cloud.
