@@ -26,7 +26,7 @@ tags: potential/long
 - [[SB]]
 - [[SBLK]]
 - [[STNG]]
-- [[$stnp]]
+- [[STNP]
 - [[TGP]]
 - [[TK]]
 - [[TNK]]

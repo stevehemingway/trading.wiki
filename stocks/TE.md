@@ -7,15 +7,19 @@ tags:
 - focus/security
 - potential/short
 - analyst/culpeper-research
+- analyst/fuzzy-panda
 - sector/clean-energy
 - thesis/fraud
 ---
 
-
-
-
-
 # T1 Energy (stocks/TE), T1 Energy
+
+
+
+## update 25 May 26 
+
+Fuzzy Panda Research published on T1 Energy (NYSE: TE — $2.25 billion), a clean battery solutions company formerly known as FREYR Battery. Fuzzy Panda called the company “another China Hustle” and said the company “is further doomed to be non-FEOC compliant” given its extensive China ties.
+<https://fuzzypandaresearch.com/short-te-us-china-solar-feoc-restatements/>
 
 Thesis: fraud, analyst: culper-research, sector: clean-energy.
 
@@ -48,4 +52,12 @@ disclosed either the termination or the lawsuit. For months, T1 touted RWE, all 
 T1 then replaced RWE with Trina Solar, and called it a “new” offtake agreemen
 
 ---
-*Last updated: 2026-03-07 by automated standardization process*
+
+### Change log 
+
+2026-05-30: tidied up, new report from Fuzzy P. damning. 
+
+*updated: 2026-03-07 by automated standardization process*
+
+
+

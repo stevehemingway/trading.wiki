@@ -9,3 +9,6 @@ The Bear Cave believes Kinsale is not a business with a durable moat and instead
 #analyst/edwin-dorsey
 #short 
 #thesis/economics 
+
+date: 2026-06-02
+

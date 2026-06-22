@@ -1,6 +1,4 @@
 ---
-analyst: spruce-point
-sector: retail
 tags:
 - short
 - analyst/spruce-point
@@ -10,28 +8,11 @@ tags:
 - sector/retail
 ---
 
-
-
-
-
-
----
-thesis: thesis
-analyst: analyst
-sector: sector
----
-
 # company_name (stocks/RELY), company_name
 
 Thesis: thesis, analyst: analyst, sector: sector.
 
-<blockquote>
-<pre>
-quote
-</pre>
-</blockquote>
 
-[More ...](https://report-url)
 latest change: 2026-02-28
 
 NEW YORK, March 11, 2025 /BusinessWire/ -- Spruce Point Capital Management, LLC (“Spruce Point” or “we” or “us”), a New York-based investment management firm that focuses on forensic research and short-selling, today issued a detailed report entitled, “Why We Mistrust Remitly”, that outlines why we believe and estimate that shares of Remitly Global, Inc. (Nasdaq: RELY) ("RELY" or the "Company") face approximately 40% – 55% 
@@ -42,4 +23,5 @@ Remitly Global, Inc. is a Seattle, WA-based provider of cross-border remittance 
 The concerns we analyze in our report include:
 
 ---
+date: 2026-06-02
 *Last updated: 2026-03-07 by automated standardization process*

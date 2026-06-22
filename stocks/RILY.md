@@ -12,11 +12,6 @@ tags:
 - thesis/bad-lending
 ---
 
-
-
-
-
-
 # Riley Financial
 > "B. Riley is overleveraged to low quality assets and staring down the
       barrel of several negative catalysts. Yet on a price to book value
@@ -30,4 +25,6 @@ Follow-up 22 Aug 23: Friendly Bear puts out a sell note: https://friendlybearres
 [Follow-up](https://friendlybearresearch.com/2024/05/22/it-appears-b-riley-needs-to-consolidate-franchise-group-under-gaap/)
 
 ---
+updated: 2026-06-02 (tidying)
 *Last updated: 2026-03-07 by automated standardization process*
+
