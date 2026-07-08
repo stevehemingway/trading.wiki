@@ -1,0 +1,32 @@
+---
+thesis: unprofitable
+analyst: mckenna
+sector: automotive
+tags:
+- short
+- focus/security
+- potential/short
+- analyst/mckenna
+- sector/automotive
+- thesis/unprofitable
+---
+
+
+
+
+
+# Lordstown Motors (stocks/RIDE), Lordstown Motors
+
+Thesis: unprofitable, analyst: mckenna, sector: automotive.
+
+<blockquote>
+<pre>
+
+</pre>
+</blockquote>
+
+[More ...](https://twitter.com/WallStCynic/status/1404059445060059143)
+latest change: 2026-02-28
+
+---
+*Last updated: 2026-03-07 by automated standardization process*

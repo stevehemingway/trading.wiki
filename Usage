@@ -1,0 +1,2 @@
+pip install chardet          # just once
+python convert_to_utf8.py  /your/dir

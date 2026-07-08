@@ -67,8 +67,10 @@ Thumbs.db
 .aider*
 
 # markdown: now generated from mp4
-*.md
+# *.md
 
 # odd typescript file
 long/typescript
 
+# ZB database (index)
+.zk/notebook.db

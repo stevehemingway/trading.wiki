@@ -18,6 +18,7 @@
             gone
         </comment>
     </note>
+<<<<<<< HEAD
     <note priority="medium" time="1760350431" done="1768945291">
         notes.txt has some new shorts.
         <comment>
@@ -39,17 +40,39 @@
             starbucks!
         </comment>
     </note>
+=======
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     <note priority="medium" time="1762593075" done="1763652653">
         $DTCK looks an absolute basket case. May be too late to short. Pivot to bitcoin treasury stock is surely a signal that it's going down.
         <comment>
             stock has cratered
         </comment>
     </note>
+<<<<<<< HEAD
     <note priority="medium" time="1759084151">
         BMF Reports published on US Gold Corp (NASDAQ: USAU —  million), a Nevada-based gold miner that BMF alleged is engaged in paid stock promotion and has “heavy dilution risk ahead.”
     </note>
     <note priority="medium" time="1759219988">
         SBUX
+=======
+<<<<<<<< HEAD:short/.todo
+========
+    <note priority="medium" time="1765882767" done="1769786534">
+        9992.HK: Pop Mart, manufacturer of the Labubu plush toy.
+        <comment>
+            now closed. Good call!
+        </comment>
+    </note>
+>>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec:short/.todo.orig
+    <note priority="medium" time="1759084151">
+        BMF Reports published on US Gold Corp (NASDAQ: USAU —  million), a Nevada-based gold miner that BMF alleged is engaged in paid stock promotion and has “heavy dilution risk ahead.”
+    </note>
+    <note priority="medium" time="1759219988" done="1769720117">
+        SBUX
+        <comment>
+            too easy
+        </comment>
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     </note>
     <note priority="medium" time="1759919176">
         read https://open.substack.com/pub/montanaskeptic/p/musks-plan-to-raid-teslas-piggy-bank?utm_campaign=post&amp;utm_medium=email
@@ -57,6 +80,12 @@
     <note priority="medium" time="1760350286">
         RCAT has two strikes
     </note>
+<<<<<<< HEAD
+=======
+    <note priority="medium" time="1760350431">
+        notes.txt has some new shorts.
+    </note>
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     <note priority="medium" time="1760458783">
         viscofan: https://newsletter.hntrbrk.com/p/how-the-sausage-is-made-literally?r=57a252&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=false
     </note>
@@ -66,6 +95,12 @@
     <note priority="medium" time="1760626183">
         betco -- see log.txt
     </note>
+<<<<<<< HEAD
+=======
+    <note priority="medium" time="1760814832">
+        checkout MSTX, may be an ETF, 'worst financial product ever sold', according to Brent Donnelly
+    </note>
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     <note priority="medium" time="1761209226">
         OKLO: fast-breeder reactor, zero revenue, $20bln, closely linked to Trump administration.
     </note>
@@ -73,10 +108,13 @@
         checkout performance of Fugazi picks. About four. Should show signs of success by now.
     </note>
 <<<<<<< HEAD
+<<<<<<< HEAD
     <note priority="medium" time="1761598262">
         BXSL -- quoted BDC, Blackston secured lending
     </note>
 =======
+=======
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     <note priority="medium" time="1761499556">
         DASH has two strikes
     </note>
@@ -86,7 +124,10 @@
     <note priority="medium" time="1761940358">
         $CMG -- Chipotle Mexican Grill. This is a very expensive stock with no growth.
     </note>
+<<<<<<< HEAD
 >>>>>>> d4c1dd787625b7dd94266ad0060cf7bb707c34cd
+=======
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     <note priority="medium" time="1762422837">
         HFG.FSE, collapsing economics via Grizzly Reports. Basically, collapse after COVID, no way back. Frankfurt stock.
     </note>
@@ -96,6 +137,7 @@
     <note priority="medium" time="1763142401">
         Sable Oil Company, SOC (Exxon spinoff), Hunterbrook is a bear.
     </note>
+<<<<<<< HEAD
     <note priority="medium" time="1763153312">
         NBIS: mentioned in Brent Donnelly's SpectraMarkets as like CRWV
     </note>
@@ -111,6 +153,11 @@
     <note priority="medium" time="1764537846">
         CAPR, NUTX, PRAX: all mentioned in report by Edwin Dorsey as frauds.
     </note>
+=======
+    <note priority="medium" time="1763479424">
+        CRML (NASDAQ) Critical Metals Corp. NINGI Research. Economics.
+    </note>
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     <note priority="medium" time="1764702555">
         Cust2Mate(AZ), from Pelican Way Research
     </note>
@@ -126,11 +173,21 @@
     <note priority="medium" time="1765450567">
         Ceres Power Holdings: never delivers. Grizzly, https://grizzlyreports.com/ceres/
     </note>
+<<<<<<< HEAD
     <note priority="medium" time="1765882767">
         9992.HK: Pop Mart, manufacturer of the Labubu plush toy.
     </note>
     <note priority="medium" time="1765897722">
         https://newsletter.hntrbrk.com/p/radnet-the-ai-story-that-doesnt-add?utm_source=post-email-title&amp;publication_id=2442504&amp;post_id=181760687&amp;utm_campaign=email-post-title&amp;isFreemail=true&amp;r=57a252&amp;triedRedirect=true&amp;utm_medium=email Radnet, Hunterbrook.
+=======
+<<<<<<<< HEAD:short/.todo
+    <note priority="medium" time="1765882767">
+        9992.HK: Pop Mart, manufacturer of the Labubu plush toy.
+========
+    <note priority="medium" time="1765897722">
+        https://newsletter.hntrbrk.com/p/radnet-the-ai-story-that-doesnt-add?utm_source=post-email-title&amp;publication_id=2442504&amp;post_id=181760687&amp;utm_campaign=email-post-title&amp;isFreemail=true&amp;r=57a252&amp;triedRedirect=true&amp;utm_medium=email Radnet, Hunterbrook.
+>>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec:short/.todo.orig
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
     </note>
     <note priority="medium" time="1766483069">
         bear-cave-305.md: write it up!
@@ -139,6 +196,7 @@
         SMX -- security matters. See press release. Complete fantasy. Traceability for metallic gold, 'that 'refinining and downstream processing'. What crap!
     </note>
 <<<<<<< HEAD
+<<<<<<< HEAD
     <note priority="low" time="1762451080">
         WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
 =======
@@ -146,4 +204,45 @@
         Aduro: https://open.substack.com/pub/thebearcave/p/problems-at-aduro-clean-technologies: a fake recycling company
 >>>>>>> d4c1dd787625b7dd94266ad0060cf7bb707c34cd
     </note>
+=======
+    <note priority="medium" time="1768574590">
+        Aduro: https://open.substack.com/pub/thebearcave/p/problems-at-aduro-clean-technologies: a fake recycling company
+    </note>
+<<<<<<<< HEAD:short/.todo
+    <note priority="low" time="1762451080">
+        WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
+    </note>
+========
+    <note priority="medium" time="1769438023">
+        Beeline: crypto + home equity withdrawal
+    </note>
+    <note priority="medium" time="1769625657">
+        REZI, note put out by Spruce Point on 28 Jan 2026
+    </note>
+    <note priority="medium" time="1770304916">
+        ETF,software, IGV, going down!
+    </note>
+    <note priority="medium" time="1770304980">
+        Gaming: ESPO, Cybersecurity: BUG,
+    </note>
+    <note priority="medium" time="1770305027">
+        Cloud computing: SKY.
+    </note>
+    <note priority="medium" time="1770398106">
+        https://grizzlyreports.com/eos/ Grizzly, EOS.ASX
+    </note>
+    <note priority="medium" time="1770706493">
+        nittobo: glassmaker which makes critical type for nvidia chips
+    </note>
+    <note priority="medium" time="1771397343">
+          .AX   software
+    </note>
+    <note priority="low" time="1762451080">
+        WSC: https://open.substack.com/pub/dfresearch/p/wsc-2026-estimates-likely-need-to. Dalrymple
+    </note>
+    <note priority="medium" time="1770401879">
+        $ADBE, obviously, https://open.substack.com/pub/bristlemoon/p/adobe-inc-adbe-slowly-then-all-at.
+    </note>
+>>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec:short/.todo.orig
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
 </todo>

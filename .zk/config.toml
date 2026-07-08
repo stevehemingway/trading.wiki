@@ -1,0 +1,26 @@
+[note]
+# Use [[WikiLinks]] syntax
+link-format = "wiki"
+# Use .md extension
+filename = "{{title}}.md"
+
+[note.date]
+# Date format used in frontmatter
+format = "2006-01-02"
+
+[extra]
+# You can add custom variables here
+
+[format.markdown]
+# Enable hashtags as tags
+hashtags = true
+# Enable colons as tags (e.g., #sector/energy)
+colon-tags = true
+
+[group.default]
+# Index all markdown files in root and subdirectories
+paths = ["."]
+
+[tool]
+# Default editor
+editor = "nvim"

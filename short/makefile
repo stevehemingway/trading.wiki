@@ -5,15 +5,26 @@
 
 # PANDOC=pandoc $(PANDOC_ARGS)
 
+SUBDIRS = $(wildcard */)
+
 %.md : %.m4
-	m4 $< >$@
+	m4 -D TODAY="`date +%Y-%m-%d`" $< >$@
+	scp $@ prose.sh:
 
 mds = $(patsubst %.m4,%.md,$(wildcard *.m4))
 
-chks := $(patsubst %.md,.%.chk,$(mds))
+SUBM4 = $(foreach dir,$(SUBDIRS),$(wildcard $(dir)*.m4))
+SUBMD = $(patsubst %.m4,%.md,$(SUBM4))
 
-all : $(mds)
+chks := $(patsubst %.md,.%.chk,$(mds) $(SUBMD))
 
-.PHONY : all
+all : $(mds) $(SUBMD)
 
-.PRECIOUS: $(mds) 
+.PHONY : all recurse $(SUBDIRS)
+
+recurse: $(SUBDIRS)
+
+$(SUBDIRS):
+	$(MAKE) -C $@
+
+.PRECIOUS: $(mds) $(SUBMD)
