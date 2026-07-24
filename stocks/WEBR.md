@@ -1,10 +1,14 @@
 ---
+analyst: bear-cave
 tags:
-- focus/security
-- source/bear-cave
-- potential/short
+- short
+- analyst/bear-cave
 - analyst/edwin-dorsey
+- focus/security
+- potential/short
+- source/bear-cave
 ---
+
 
 
 

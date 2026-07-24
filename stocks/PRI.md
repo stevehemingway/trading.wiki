@@ -3,6 +3,7 @@ thesis: ponzi
 analyst: edwin-dorsey
 sector: insurance
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

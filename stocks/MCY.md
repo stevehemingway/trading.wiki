@@ -3,6 +3,7 @@ thesis: risks
 analyst: wolfpack-research
 sector: insurance
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/wolfpack-research

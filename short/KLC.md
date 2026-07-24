@@ -13,4 +13,4 @@ KinderCare Learning Companies (NYSE: KLC — $1.51 billion) operates ~1,500 dayc
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-kindercare-learning-companies)
-latest change: 2025-10-30
+latest change: 2025-10-29

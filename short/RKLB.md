@@ -13,7 +13,7 @@ quote
 </blockquote>
 
 [More ...](https://www.bleeckerstreetresearch.com/research/rklb)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 Bleecker Street Research published on Rocket Lab (NASDAQ: RKLB — $10.2 billion), a rocket launch and aerospace engineering company. Bleecker Street alleged the company “materially misled investors about the likelihood that its Neutron rocket will launch in mid-2025” and suggested the launch would likely occur in “mid-2026 to mid-2027.” Bleecker Street based its research on “thousands of pages of technical docs and interviews with 23 experts” and concluded,
 

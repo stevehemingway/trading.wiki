@@ -13,4 +13,4 @@ quote
 </blockquote>
 
 [More ...](https://operators.macro-ops.com/wp-content/uploads/2023/12/The-Long-Pull_-Borr-Drilling-BORR-1.pdf)
-latest change: 2025-11-04
+latest change: 2025-09-26

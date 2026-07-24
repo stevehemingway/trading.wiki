@@ -13,4 +13,4 @@ Reveals That Samsara’s Aggressive Accounting Policies Defer Expenses into Futu
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/samsara-inc/)
-latest change: 2025-10-30
+latest change: 2025-10-29

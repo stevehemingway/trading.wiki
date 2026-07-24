@@ -13,4 +13,4 @@ NINGI Research is short Sinch AB (Ticker: SINCH.ST) because, in our opinion, the
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2025-10-30
+latest change: 2025-10-29

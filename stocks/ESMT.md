@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
 - analyst/vince-martin
-- thesis/value
-- sector/cloud
+- focus/security
 - potential/long
+- sector/cloud
+- sector/technology
+- thesis/value
 ---
+
 
 
 

@@ -1,14 +1,16 @@
 ---
-thesis: cheap exposure
 analyst: comment in ft
 sector: mining
+thesis: cheap exposure
 tags:
+- analyst/comment-in-ft
 - focus/security
 - potential/long
-- analyst/comment in ft
 - sector/mining
 - thesis/cheap-exposure
+- thesis/cheap-exposure
 ---
+
 
 
 

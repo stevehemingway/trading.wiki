@@ -1,11 +1,15 @@
 ---
+sector: food-beverage
 tags:
-- focus/security
-- thesis/fraud
+- short
 - analyst/white-diamond-research
-- problem/unborrowable
+- focus/security
 - potential/short
+- problem/unborrowable
+- sector/food-beverage
+- thesis/fraud
 ---
+
 
 
 

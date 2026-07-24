@@ -1,10 +1,16 @@
 ---
+analyst: scorpion
+sector: healthcare
 tags:
+- short
+- analyst/scorpion
+- analyst/scorpion-capital
 - focus/security
 - potential/short
+- sector/healthcare
 - thesis/fraud
-- analyst/scorpion-capital
 ---
+
 
 
 

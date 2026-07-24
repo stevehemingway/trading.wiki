@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
+- analyst/nutstuff
 - focus/security
 - potential/long
-- analyst/nutstuff
+- sector/retail
 - thesis/value
 ---
+
 
 
 

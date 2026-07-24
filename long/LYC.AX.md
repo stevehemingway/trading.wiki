@@ -1,4 +1,6 @@
-
+---
+tags: [potential/long , thesis/rare-earths , analyst/]
+...
 
 # Lynas Rare Earths
 
@@ -7,5 +9,3 @@ It mines rare earths.
 It is not in China.
 Trailing P/E of 13. 
 Bull case made.
-
-Mentioned in: https://www.asiancenturystocks.com/hidden-champions-of-australia/?ref=asian-century-stocks-newsletter

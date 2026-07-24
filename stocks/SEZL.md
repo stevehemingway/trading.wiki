@@ -1,13 +1,18 @@
 ---
-thesis: economics and fraud
 analyst: hindenburg-research
+sector: finance
+thesis: economics and fraud
 tags:
+- short
+- analyst/hindenburg-research
 - focus/security
 - potential/short
-- analyst/hindenburg-research
+- sector/finance
 - sector/personal-finance
 - thesis/economics-and-fraud
+- thesis/economics-and-fraud
 ---
+
 
 
 

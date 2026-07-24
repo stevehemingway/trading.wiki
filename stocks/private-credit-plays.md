@@ -7,20 +7,35 @@ date: 2026-02-28
 tags:
 - focus/theme
 - potential/short
-- analyst/me
+- sector/technology
 - thesis/private-credit-is-toast
+- theme 
 ---
 
+# Private Credit & AI Infrastructure Plays
 
+## Core Private Credit Names
 
-
-
-Not sure of the names, but these players fund the insane datacentre expansion: 
+**Direct Private Credit Plays:**
+- **Eagle Point Credit (ECC)** - NYSE
+- **Oxford Lane Capital (OXLC)** - NASDAQ
+- **Sound Point Meridian Capital (SPMC)** - NYSE
+- **Carlyle Credit Income Fund (CCIF)** - NYSE
+- **$NBIS** - NASDAQ
+- **$CRWV** - OTC Markets
 
 - Eagle Point Credit
 - Oxford Lane Capital
 - Sound Point Meridian Capital
 - Carlyle Credit Income Fund
+- Blue Owl
+- Ares Capital.
+- Blackstone.
+
+I'm sure there are a lot more.
+
+There are a lot of BDCs, which are implicated.
 
 ---
-*Last updated: 2026-03-07 by automated standardization process*
+*Last updated: 2026-03-15 by Mycroft2*
+*Sources: Company filings, industry reports, financial media*

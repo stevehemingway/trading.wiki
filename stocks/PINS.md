@@ -3,6 +3,7 @@ thesis: economics
 analyst: grizzly-research
 sector: cmt
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/grizzly-research

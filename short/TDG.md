@@ -13,4 +13,4 @@ TransDigm (NYSE: TDG — $72.7 billion) describes itself as “a leading global 
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-transdigm-tdg)
-latest change: 2025-10-30
+latest change: 2025-10-29

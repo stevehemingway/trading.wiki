@@ -1,9 +1,13 @@
 ---
+sector: technology
 tags:
-- focus/security
+- short
 - analyst/guasty-winds
+- focus/security
 - potential/short
+- sector/technology
 ---
+
 
 
 

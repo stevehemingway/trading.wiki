@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
+- analyst/vince-martin
 - focus/security
 - potential/long
+- sector/retail
 - thesis/growth
-- analyst/vince-martin
 ---
+
 
 
 

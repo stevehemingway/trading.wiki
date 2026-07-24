@@ -21,6 +21,6 @@ This presents a massive asymmetric opportunity for investors.  As to Insulet, we
 </blockquote>
 
 [More ...](https://www.blueorcacapital.com/report/blue-orca-is-short-insulet-corporation-and-long-eoflow-co-ltd/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 

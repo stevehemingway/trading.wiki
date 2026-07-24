@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.fugaziresearch.com/p/richtech-robotics-nasdaq-rr-the-illusion)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 Richtech Robotics markets itself as a U.S. AI-robotics innovator. Public filings and third-party evidence tell a different story: an import-distribution chain routed through Shenzhen, wrapped in patriotic branding, and sustained by continuous publicity and equity issuance.

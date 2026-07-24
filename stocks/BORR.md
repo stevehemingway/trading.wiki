@@ -1,14 +1,16 @@
 ---
-thesis: value
 analyst: macro-ops
 sector: oil and gas exploration
+thesis: value
 tags:
+- analyst/macro-ops
 - focus/security
 - potential/long
-- analyst/macro-ops
+- sector/oil-and-gas-exploration
 - sector/oil-and-gas-exploration
 - thesis/value
 ---
+
 
 
 

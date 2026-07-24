@@ -1,15 +1,16 @@
 ---
+analyst: wolfpack
+sector: finance
 tags:
-- focus/security
-- analyst/wolfpack-research
-- potential/short
-- thesis/bad-lending
+- short
 - analyst/friendly-bear
+- analyst/wolfpack
+- analyst/wolfpack-research
+- focus/security
+- potential/short
+- sector/finance
+- thesis/bad-lending
 ---
-
-
-
-
 
 # Riley Financial
 > "B. Riley is overleveraged to low quality assets and staring down the
@@ -24,4 +25,6 @@ Follow-up 22 Aug 23: Friendly Bear puts out a sell note: https://friendlybearres
 [Follow-up](https://friendlybearresearch.com/2024/05/22/it-appears-b-riley-needs-to-consolidate-franchise-group-under-gaap/)
 
 ---
+updated: 2026-06-02 (tidying)
 *Last updated: 2026-03-07 by automated standardization process*
+

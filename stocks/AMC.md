@@ -3,6 +3,7 @@ thesis: everything
 analyst: edwin-dorsey
 sector: cinemas
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

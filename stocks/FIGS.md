@@ -1,10 +1,16 @@
 ---
+analyst: spruce-point
+sector: finance
 tags:
-- focus/security
+- short
+- analyst/spruce-point
 - analyst/spruce-point-capital
-- source/bear-cave
+- focus/security
 - potential/short
+- sector/finance
+- source/bear-cave
 ---
+
 
 
 

@@ -1,10 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
-- thesis/fraud
+- short
 - analyst/iceberg-research
+- focus/security
 - potential/short
+- sector/technology
+- thesis/fraud
 ---
+
 
 
 

@@ -1,14 +1,16 @@
 ---
-thesis: technology edge
 analyst: citrini
 sector: technlogy
+thesis: technology edge
 tags:
+- analyst/citrini
 - focus/security
 - potential/long
-- analyst/citrini
 - sector/technlogy
 - thesis/technology-edge
+- thesis/technology-edge
 ---
+
 
 
 

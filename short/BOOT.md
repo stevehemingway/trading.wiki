@@ -17,4 +17,4 @@ Questions if Management Has Misportrayed its New Store Appearances with Evidence
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/boot-barn-holdings-inc)
-latest change: 2025-10-30
+latest change: 2025-10-29

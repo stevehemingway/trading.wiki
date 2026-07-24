@@ -15,4 +15,4 @@ We believe the company’s growth is largely an illusion, driven by fraudulent s
 </blockquote>
 
 [More ...](https://grizzlyreports.com/genedx-20250205/)
-latest change: 2025-10-30
+latest change: 2025-10-29

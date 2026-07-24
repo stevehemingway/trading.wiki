@@ -13,4 +13,4 @@ SEACOR Marine (SMHI) is an Offshore Support Vessel (OSV) play, and considered an
 </blockquote>
 
 [More ...](https://edfin.substack.com/p/smhi-back-to-black?utm_source=post-email-title&publication_id=947755&post_id=142198537&utm_campaign=email-post-title&isFreemail=true&r=nmbt&triedRedirect=true&utm_medium=email)
-latest change: 2025-11-04
+latest change: 2025-09-26

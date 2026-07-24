@@ -25,4 +25,4 @@ Despite reportedly saying approvals were “pretty much complete” for a uraniu
 </blockquote>
 
 [More ...](https://open.substack.com/pub/hntrbrk/p/fission-impossible-nano-nuclear-nne?r=nmbt&utm_campaign=post&utm_medium=email)
-latest change: 2025-10-30
+latest change: 2025-10-29

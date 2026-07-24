@@ -18,4 +18,4 @@ Believes That CLEAR’s Valuation Is Miscalculated and Its Shares Trade at an Ir
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/clear-secure-inc)
-latest change: 2025-10-30
+latest change: 2025-10-29

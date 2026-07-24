@@ -1,9 +1,13 @@
 ---
+sector: real-estate
 tags:
+- short
 - focus/security
-- thesis/rising-rates
 - potential/short
+- sector/real-estate
+- thesis/rising-rates
 ---
+
 
 
 

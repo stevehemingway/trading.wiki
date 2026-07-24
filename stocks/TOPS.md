@@ -1,5 +1,6 @@
 ---
 tags:
+- short
 - focus/security
 - thesis/shitco
 - potential/short

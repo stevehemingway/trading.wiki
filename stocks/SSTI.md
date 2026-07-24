@@ -1,9 +1,13 @@
 ---
+sector: mining
 tags:
+- short
 - focus/security
 - potential/short
+- sector/mining
 - thesis/fraud
 ---
+
 
 
 

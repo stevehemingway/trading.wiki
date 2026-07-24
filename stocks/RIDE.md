@@ -3,6 +3,7 @@ thesis: unprofitable
 analyst: mckenna
 sector: automotive
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/mckenna

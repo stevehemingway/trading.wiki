@@ -13,4 +13,4 @@ The good news? Rimini Street is firing on all cylinders. Their US growth is back
 </blockquote>
 
 [More ...](https://www.rogue-funds.com/blog/rogue-funds-big-bet-pays-off-rimini-streets-50-surge-after-a-courtroom-blitz?ss_source=sscampaigns&ss_campaign_id=657c7be9dc8a517ec575b236&ss_email_id=657c87dc0b273d43e7e2efd5&ss_campaign_name=Big+Bet+Pays+Off%3A+Rimini+Street%27s+50%25+Surge+After+a+Courtroom+Blitz&ss_campaign_sent_date=2023-12-15T17%3A16%3A35Z)
-latest change: 2025-11-04
+latest change: 2025-09-26

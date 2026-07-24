@@ -13,4 +13,4 @@ High Levels of Banned PFAS Detected in Hershey’s (NYSE: HSY) Packaging. Indepe
 </blockquote>
 
 [More ...](https://grizzlyreports.com/hsy)
-latest change: 2025-10-30
+latest change: 2025-10-29

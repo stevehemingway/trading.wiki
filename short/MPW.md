@@ -13,7 +13,7 @@ Aggressive healthcare property roll-up caters almost exclusively to distressed t
 </blockquote>
 
 [More ...](https://viceroyresearch.org/2023/12/06/mpw-viceroys-briefing-on-discovery-issues/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 Aggressive healthcare property roll-up caters almost exclusively to distressed tenants. Rent is round-tripped via “fake” purchases of massively inflated assets. The fat lady is singing.
 

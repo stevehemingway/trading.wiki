@@ -1,5 +1,6 @@
 ---
 tags:
+- short
 - focus/security
 - analyst/fabricated-knowledge
 - potential/short

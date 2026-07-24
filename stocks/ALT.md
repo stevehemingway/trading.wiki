@@ -3,6 +3,7 @@ thesis: thesis
 analyst: kerrisdale-capital
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

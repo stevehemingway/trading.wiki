@@ -13,4 +13,4 @@ Jehoshaphat Research published on Premier Inc (NASDAQ: PINC — $2.01 billion), 
 </blockquote>
 
 [More ...](https://jehoshaphatresearch.com/wp-content/uploads/2025/01/PINC-Research-Opinion-by-Jehoshaphat-Research-Jan-2025.pdf?)
-latest change: 2025-10-30
+latest change: 2025-10-29

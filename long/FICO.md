@@ -15,7 +15,7 @@ Scores
 </blockquote>
 
 [More ...](https://open.substack.com/pub/buybackcapital/p/fico-boring-and-excellent?r=nmbt&utm_campaign=post&utm_medium=email)
-latest change: 2025-11-04
+latest change: 2025-09-26
 
 Scores revenues came in at $201.8M for Q3 2023. This was an outstanding 13% growth YoY. It was also a bump of 2% QoQ. B2B Scores posted an impressive 24% growth YoY with B2C showing a predictable decline of 11%. The most… ah stunning… growth vector in B2B was Mortgage at growth 135% vs. Q3 22. As many have been speculating, normalisation in Mortgage originations will be a significant tailwind for the company for quite some time. CY 22 was a year of very precipitous declines in originations due to the stunning rise in interest rates coming out of the Pandemic. FICO enacted price rises in this part of the Scores business which not even the most swashbuckling capitalists amongst us could have envisioned:
 source: https://www.nationalmortgagenews.com/news/credit-score-prices-to-rise-as-much-as-400-in-2023

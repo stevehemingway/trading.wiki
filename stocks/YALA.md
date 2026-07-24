@@ -3,6 +3,7 @@ thesis: fraud
 analyst: pelican-bay-research
 sector: gaming
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/pelican-bay-research

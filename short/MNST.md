@@ -13,4 +13,4 @@ competition from Bud
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/monster-beverage-corp)
-latest change: 2025-06-09
+latest change: 2025-10-29

@@ -1,10 +1,16 @@
 ---
+analyst: bear-cave
+sector: finance
 tags:
-- focus/security
+- short
+- analyst/bear-cave
 - analyst/dirty-media-bubble
+- focus/security
 - potential/short
 - result/winner
+- sector/finance
 ---
+
 
 
 

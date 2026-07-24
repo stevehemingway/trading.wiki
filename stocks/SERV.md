@@ -3,20 +3,20 @@ thesis: product
 analyst: bonitas-research
 sector: tech
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bonitas-research
+- analyst/edwin-dorsey
 - sector/tech
 - thesis/product
 ---
 
-
-
-
-
 # Serve Robotics (stocks/SERV), Serve Robotics
 
 Thesis: product, analyst: bonitas-research, sector: tech.
+
+Dorsey posted a negative assessment too.
 
 <blockquote>
 <pre>
@@ -28,4 +28,6 @@ company robots struggling with basic manoeuvers
 latest change: 2026-02-28
 
 ---
-*Last updated: 2026-03-07 by automated standardization process*
+*updated: 2026-03-07 by automated standardization process*
+*updated: 2026-03-09 by steve.
+

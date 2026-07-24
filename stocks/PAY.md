@@ -1,9 +1,15 @@
 ---
+analyst: bear-cave
+sector: technology
 tags:
+- short
+- analyst/bear-cave
 - focus/security
 - potential/short
+- sector/technology
 - source/bear-cave
 ---
+
 
 
 

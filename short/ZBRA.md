@@ -13,4 +13,4 @@ Believes That Zebra Is Downplaying Competitive Pressures Across Its Core Hardwar
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/zebra-technologies-corp)
-latest change: 2025-10-30
+latest change: 2025-10-29

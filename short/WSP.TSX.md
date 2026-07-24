@@ -13,4 +13,4 @@ Headquartered in Montreal, Quebec, Canada, WSP Global Inc. is an engineering and
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/wsp-global)
-latest change: 2025-10-30
+latest change: 2025-10-29

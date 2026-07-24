@@ -13,4 +13,4 @@ Citron Research published on Apellis Pharmaceuticals (NASDAQ: APLS — $5.57 bil
 </blockquote>
 
 [More ...](https://citronresearch.com/wp-content/uploads/2023/11/Citron-Reports-on-Apellis-Pharmaceuticals.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29

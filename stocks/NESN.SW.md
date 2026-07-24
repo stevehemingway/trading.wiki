@@ -1,11 +1,14 @@
 ---
+sector: energy
 tags:
-- focus/security
-- potential/long
-- thesis/market-power
 - analyst/me
+- focus/security
 - market/switzerland
+- potential/long
+- sector/energy
+- thesis/market-power
 ---
+
 
 
 

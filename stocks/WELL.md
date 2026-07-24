@@ -1,18 +1,26 @@
 ---
+analyst: hindenburg
+sector: technology
 tags:
-- focus/security
+- short
 - analyst/hindenburg-research
-- thesis/fraud
-- sector/reit
+- analyst/land-n-building-im
+- focus/security
 - potential/short
+- sector/reit
+- sector/technology
+- thesis/fraud
+- double-hit
 ---
 
-
-
-
-
 # Welltower: Exposing The Shell Game
+
+## Update: 2026-04-27
+
+Land & Buildings Investment Management published a critical white paper against Welltower (NYSE: WELL — $147 billion), a healthcare REIT, citing “egregiously management-friendly compensation structures” and overvaluation.
+
 ## (NYSE:WELL)
+
 Welltower Inc. (NYSE:WELL) is a healthcare REIT with a $32.1 billion market cap that is the largest owner of senior housing facilities in the U.S., with investments in 1,568 properties.
 
 Until last month, Welltower’s largest tenant was a non-profit health system in the Midwest called ProMedica, which accounted for 12% of the company's annual Net Operating Income (NOI). ProMedica faced severe distress and began breaching bond covenants in early 2022, threatening Welltower’s investment.
@@ -57,16 +65,8 @@ Overall, we think Welltower is an overpriced-to-perfection REIT obfuscating its 
 
 Initial Disclosure: After extensive research, we have taken a short position in shares of Welltower, Inc. (NYSE:WELL). This report represents our opinion, and we encourage every reader to do their own due diligence. Please see our full disclaimer at the bottom of the report.
 
-Read The Full Report Here
-
- Follow Us On Twitter
-
-Follow Us On Twitter
-
-Copyright © 2022 *Hindenburg Research, All rights reserved.
-
 Want to change how you receive these emails?
 You can update your preferences or unsubscribe from this list.
 
 ---
-*Last updated: 2026-03-07 by automated standardization process*
+*Last updated: 2026-04-27 by automated standardization process*

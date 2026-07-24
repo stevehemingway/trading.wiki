@@ -13,7 +13,7 @@ sector: aviation
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/ehang/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 # Summary: EHang (NASDAQ:EH)
 <pre>

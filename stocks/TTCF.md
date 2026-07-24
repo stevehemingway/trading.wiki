@@ -1,9 +1,13 @@
 ---
+sector: technology
 tags:
+- short
+- analyst/blueskymngmt
 - focus/security
 - potential/short
-- analyst/blueskymngmt
+- sector/technology
 ---
+
 
 
 

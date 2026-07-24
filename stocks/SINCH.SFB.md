@@ -1,15 +1,20 @@
 ---
-thesis: fraud
 analyst: ningni
 sector: cloud computing
+thesis: fraud
 tags:
-- focus/security
-- potential/short
+- short
 - analyst/ningni
+- analyst/grizzly-research
+- focus/security
+- market/sweden
+- potential/short
+- sector/cloud-computing
 - sector/cloud-computing
 - thesis/fraud
-- market/sweden
+- double-strike
 ---
+
 
 
 
@@ -25,8 +30,10 @@ NINGI Research is short Sinch AB (Ticker: SINCH.ST) because, in our opinion, the
 </pre>
 </blockquote>
 
-[More ...](https://report-url)
+[Fraud report, Grizzly](https://grizzlyreports.com/sinch/)
+
 latest change: 2026-02-28
 
 ---
 *Last updated: 2026-03-07 by automated standardization process*
+

@@ -1,9 +1,12 @@
 ---
+sector: finance
 tags:
 - focus/security
 - potential/long
+- sector/finance
 - thesis/market-power
 ---
+
 
 
 

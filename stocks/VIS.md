@@ -1,14 +1,16 @@
 ---
-thesis: commodities
 analyst: citrini
 sector: ETF
+thesis: commodities
 tags:
+- analyst/citrini
 - focus/security
 - potential/long
-- analyst/citrini
+- sector/ETF
 - sector/etf
 - thesis/commodities
 ---
+
 
 
 

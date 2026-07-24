@@ -13,4 +13,4 @@ company robots struggling with basic manoeuvers
 </blockquote>
 
 [More ...](https://www.bonitasresearch.com/wp-content/uploads/dlm_uploads/2024/12/Bonitas-Short-Serve_Robotics-SERV-Dec-5-2024.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29

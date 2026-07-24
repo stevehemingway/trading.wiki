@@ -3,6 +3,7 @@ thesis: market
 analyst: me
 sector: fintech
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/me

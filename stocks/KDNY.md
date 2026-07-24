@@ -1,11 +1,16 @@
 ---
+analyst: muddy-waters
+sector: healthcare
 tags:
-- focus/security
+- short
 - analyst/muddy-waters
+- focus/security
 - potential/short
-- thesis/fraud
+- sector/healthcare
 - sector/pharma
+- thesis/fraud
 ---
+
 
 
 

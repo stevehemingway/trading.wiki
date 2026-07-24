@@ -13,7 +13,7 @@ eXp World Holdings (NASDAQ: EXPI — $1.50 billion) describes itself as “one 
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/more-problems-at-exp-world-holdings)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 ## 2024-07-02 More from edwin-dorsey
 

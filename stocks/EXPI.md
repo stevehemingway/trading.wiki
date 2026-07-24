@@ -3,6 +3,7 @@ thesis: economics
 analyst: edwin-dorsey
 sector: real-estate-brokerages
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

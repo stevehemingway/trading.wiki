@@ -13,7 +13,7 @@ Gotham City Research published on Grifols (NASDAQ: GRFS — $5.96 billion), a Sp
 </blockquote>
 
 [More ...](https://www.gothamcityresearch.com/post/grifols-sa-scranton-and-the-undisclosed-debts)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 ## 2024-3-10 Update from Gotham City
 

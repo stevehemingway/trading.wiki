@@ -3,6 +3,7 @@ thesis: stock-promotion
 analyst: capybara-research
 sector: phone-data
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/capybara-research

@@ -17,4 +17,4 @@ sector: REIT
 </blockquote>
 
 [More ...](https://seekingalpha.com/article/4663294-blackstone-mortgage-portfolio-reveals-2024-darker-than-it-appears)
-latest change: 2025-10-30
+latest change: 2025-10-29

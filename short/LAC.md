@@ -13,4 +13,4 @@ Bleecker Street Research published on Lithium Americas Corp (NYSE: LAC — $634 
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2025-10-30
+latest change: 2025-10-29

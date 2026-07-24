@@ -16,4 +16,4 @@ Colossal Failure Get Shoveled Into Yet Another Garbage SPAC.
 </blockquote>
 
 [More ...](https://scorpioncapital.s3.us-east-2.amazonaws.com/reports/DNA1.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29

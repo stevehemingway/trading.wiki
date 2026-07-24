@@ -3,6 +3,7 @@ thesis: fraud
 analyst: citron
 sector: resi-real-estate
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/citron

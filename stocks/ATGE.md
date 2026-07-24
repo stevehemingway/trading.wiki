@@ -3,6 +3,7 @@ thesis: thesis
 analyst: safkhet-capital
 sector: universities
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/safkhet-capital

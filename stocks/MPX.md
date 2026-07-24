@@ -1,9 +1,13 @@
 ---
+sector: retail
 tags:
+- short
 - focus/security
 - macroeconomics
 - potential/short
+- sector/retail
 ---
+
 
 
 

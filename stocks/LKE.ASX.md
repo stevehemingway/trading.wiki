@@ -1,11 +1,17 @@
 ---
+analyst: bear-cave
+sector: finance
 tags:
-- focus/security
+- short
+- analyst/bear-cave
 - analyst/j-capital-research
-- potential/short
-- source/bear-cave
+- focus/security
 - market/australia
+- potential/short
+- sector/finance
+- source/bear-cave
 ---
+
 
 
 

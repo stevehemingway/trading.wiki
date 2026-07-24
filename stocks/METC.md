@@ -3,6 +3,7 @@ thesis: fraud
 analyst: wolfpack-research
 sector: mining
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/wolfpack-research

@@ -1,7 +1,11 @@
 ---
+sector: technology
 tags:
+- short
 - focus/security
+- sector/technology
 ---
+
 
 
 
@@ -10,7 +14,9 @@ tags:
 # Twilio Inc
 ---
 tags: [potential/short]
+- short
 tags: [potential/short]
+- short
 ---
 # Twilio Inc
 https://twitter.com/search?q=%24twlo&src=typed_query

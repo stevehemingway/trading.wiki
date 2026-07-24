@@ -1,10 +1,15 @@
 ---
+analyst: citron
+sector: media
 tags:
+- short
+- analyst/citron
 - focus/security
 - potential/short
-- analyst/citron
+- sector/media
 - thesis/regulatory
 ---
+
 
 
 

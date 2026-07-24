@@ -1,18 +1,22 @@
 ---
-thesis: fraud
 analyst: terawulf
+sector: retail
+thesis: fraud
 tags:
-- focus/security
-- potential/long
+- short
 - analyst/terawulf
+- analyst/grizzly-reports
+- focus/security
+- sector/retail
 - thesis/fraud
 ---
 
 
+# Terawulf is a charade to enrich insiders 
 
 
 
-# https://grizzlyreports.com/beware-of-terawulf-we-believe-the-company-is-a-charade-to-enrich-insiders-at-the-cost-of-investors-and-backed-by-notorious-pump-and-dump-artists/ (stocks/WULF), https://grizzlyreports.com/beware-of-terawulf-we-believe-the-company-is-a-charade-to-enrich-insiders-at-the-cost-of-investors-and-backed-by-notorious-pump-and-dump-artists/
+https://grizzlyreports.com/beware-of-terawulf-we-believe-the-company-is-a-charade-to-enrich-insiders-at-the-cost-of-investors-and-backed-by-notorious-pump-and-dump-artists/ (stocks/WULF), https://grizzlyreports.com/beware-of-terawulf-we-believe-the-company-is-a-charade-to-enrich-insiders-at-the-cost-of-investors-and-backed-by-notorious-pump-and-dump-artists/
 
 Thesis: fraud, analyst: TeraWulf, sector: .
 

@@ -3,6 +3,7 @@ tags:
 - focus/security
 - potential/short
 - analyst/overlooked-alpha
+- analyst/herb-greenberg
 ---
 
 
@@ -18,4 +19,4 @@ Overlooked Alpha. A short candidate.
 2026-01-30 USD 278.39
 
 ---
-*Last updated: 2026-03-07 by automated standardization process*
+*Last updated: 2026-03-13 by Steve.

@@ -5,7 +5,7 @@ sector: fintech
 tags:
 - focus/security
 - potential/long
-- analyst/ian bezek
+- analyst/ian-bezek
 - sector/fintech
 - thesis/value
 ---

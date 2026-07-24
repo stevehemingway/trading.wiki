@@ -3,6 +3,7 @@ thesis: economics
 analyst: me
 sector: ponzi
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/me

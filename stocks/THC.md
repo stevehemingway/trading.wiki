@@ -3,6 +3,7 @@ thesis: fraud
 analyst: fuzzy-panda-research
 sector: healthcare
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/fuzzy-panda-research

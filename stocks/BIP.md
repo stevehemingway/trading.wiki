@@ -3,6 +3,7 @@ thesis: aggressive-accounting
 analyst: df-research
 sector: infrastructure
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/df-research

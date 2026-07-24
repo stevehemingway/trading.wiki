@@ -3,6 +3,7 @@ thesis: fraud
 analyst: spruce-point-capital
 sector: cosmetics
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/spruce-point-capital

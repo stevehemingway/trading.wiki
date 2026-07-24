@@ -13,4 +13,4 @@ Our 2nd largest holding, Sezzle ($SEZL:NASDAQ), continues to perform above expec
 </blockquote>
 
 [More ...](fintech)
-latest change: 2025-11-04
+latest change: 2025-09-26

@@ -1,11 +1,14 @@
 ---
+sector: materials
 tags:
-- focus/security
 - analyst/massif-capital
-- thesis/nickel
-- potential/long
+- focus/security
 - market/australia
+- potential/long
+- sector/materials
+- thesis/nickel
 ---
+
 
 
 

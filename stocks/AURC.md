@@ -1,20 +1,17 @@
 ---
-thesis: dilution
 analyst: guasty-winds
 sector: Aurora Acquisition Corp
+thesis: dilution
 tags:
-- focus/security
-- potential/short
+- short
 - analyst/guasty-winds
-- sector/aurora-acquisition-corp
+- focus/security
+- sector/Aurora-Acquisition-Corp
 - thesis/dilution
 ---
 
+# Aurora Acquisition Corp: death by dilution 
 
-
-
-
-# the SPAC that will be bringing Better.com to market next week. I think the fair value of the company is ~81 cents - it is currently trading at . (stocks/AURC), the SPAC that will be bringing Better.com to market next week. I think the fair value of the company is ~81 cents - it is currently trading at .
 
 Thesis: dilution, analyst: guasty-winds, sector: Aurora Acquisition Corp.
 

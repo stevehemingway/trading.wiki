@@ -1,14 +1,17 @@
 ---
-thesis: legal claims
 analyst: hunterbrook
 sector: manufacturing
+thesis: legal claims
 tags:
+- short
+- analyst/hunterbrook
 - focus/security
 - potential/short
-- analyst/hunterbrook
 - sector/manufacturing
 - thesis/legal-claims
+- thesis/legal-claims
 ---
+
 
 
 

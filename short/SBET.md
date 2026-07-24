@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 New activist Fugazi Research published on Sharplink Gaming (NASDAQ: SBET — $2.46 billion), a gaming marketing company that recently pivoted to buying Ethereum. Fugazi raised concerns about the validity of the company’s Ethereum holdings and highlighted that “no Ethereum assets appear on the company’s balance sheet, no wallet address has been disclosed, and no independent auditor or custodian has verified [the company’s claims].”
 

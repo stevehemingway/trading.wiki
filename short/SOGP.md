@@ -13,4 +13,4 @@ see below
 </blockquote>
 
 [More ...](https://substack.com/home/post/p-173227995)
-latest change: 2025-10-30
+latest change: 2025-10-29

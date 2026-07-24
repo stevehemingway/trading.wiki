@@ -3,6 +3,7 @@ thesis: fraud
 analyst: bristlemoon-capital
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bristlemoon-capital

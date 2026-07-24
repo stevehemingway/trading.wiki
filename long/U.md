@@ -13,4 +13,4 @@ Unity Software is a company that we have followed on and off since its IPO in Se
 </blockquote>
 
 [More ...](https://www.bristlemoonresearch.com/p/unity-software-u-applovin-at-home)
-latest change: 2025-11-04
+latest change: 2025-09-26

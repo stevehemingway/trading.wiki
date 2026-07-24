@@ -3,6 +3,7 @@ thesis: fraud
 analyst: bleeker-street-research
 sector: software
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bleeker-street-research

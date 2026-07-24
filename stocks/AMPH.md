@@ -3,6 +3,7 @@ thesis: competition
 analyst: black-mamba-research
 sector: pharma
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/black-mamba-research

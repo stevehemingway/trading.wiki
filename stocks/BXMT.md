@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: muddy-waters-capital
 sector: mortgage reit
+thesis: fraud
 tags:
+- short
+- analyst/muddy-waters-capital
 - focus/security
 - potential/short
-- analyst/muddy-waters-capital
+- sector/mortgage-reit
 - sector/mortgage-reit
 - thesis/fraud
 ---
+
 
 
 

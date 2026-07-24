@@ -17,4 +17,4 @@ Pinterest even pays for search traffic to window-dress key performance indicator
 </blockquote>
 
 [More ...](https://grizzlyreports.com/we-believe-pinterest-inc-nyse-pins-is-in-a-death-spiral-but-misleadingly-doctors-its-terrible-performance-statistics/)
-latest change: 2025-10-30
+latest change: 2025-10-29

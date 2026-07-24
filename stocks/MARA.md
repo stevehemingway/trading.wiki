@@ -1,10 +1,16 @@
 ---
+analyst: jcap
+sector: finance
 tags:
-- focus/security
+- short
 - analyst/j-cap-research
-- thesis/fraud
+- analyst/jcap
+- focus/security
 - potential/short
+- sector/finance
+- thesis/fraud
 ---
+
 
 
 

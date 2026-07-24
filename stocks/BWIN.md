@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: blue-orca
 sector: insurance brokers
+thesis: fraud
 tags:
+- short
+- analyst/blue-orca
 - focus/security
 - potential/short
-- analyst/blue-orca
+- sector/insurance-brokers
 - sector/insurance-brokers
 - thesis/fraud
 ---
+
 
 
 

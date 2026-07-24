@@ -3,6 +3,7 @@ thesis: fraud
 analyst: df-research
 sector: b-to-b
 tags:
+- short
 - focus/security
 - analyst/df-research
 - sector/b-to-b

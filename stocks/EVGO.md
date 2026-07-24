@@ -1,5 +1,6 @@
 ---
 tags:
+- short
 - focus/security
 - analyst/fuzzy-panda
 - thesis/fraud

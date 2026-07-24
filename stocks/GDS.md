@@ -3,6 +3,7 @@ thesis: fraud
 analyst: grizzly-research
 sector: pharma
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/grizzly-research

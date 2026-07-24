@@ -1,10 +1,13 @@
 ---
+sector: retail
 tags:
 - focus/security
-- thesis/buybacks
-- potential/long
 - market/germany
+- potential/long
+- sector/retail
+- thesis/buybacks
 ---
+
 
 
 

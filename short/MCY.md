@@ -13,5 +13,5 @@ Wolfpack Research published on Mercury General (NYSE: MCY — $2.76 billion), a 
 </blockquote>
 
 [More ...](https://www.wolfpackresearch.com/items/california-wildfire-events-a-gamechanger-for-mercury-(mcy)-as-we-estimate-more-than-%242-billion-in-losses-using-zip-code-data)
-latest change: 2025-10-30
+latest change: 2025-10-29
 

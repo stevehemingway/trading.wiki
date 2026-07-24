@@ -13,7 +13,7 @@ quote
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-planet-fitness-plnt)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 ---

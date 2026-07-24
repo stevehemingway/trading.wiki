@@ -1,10 +1,14 @@
 ---
+sector: transportation
 tags:
+- short
+- analyst/restrinct
 - focus/security
 - potential/short
-- analyst/restrinct
+- sector/transportation
 - thesis/moribund
 ---
+
 
 
 

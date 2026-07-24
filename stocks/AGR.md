@@ -3,6 +3,7 @@ thesis: resignations
 analyst: bear-cave
 sector: electricity
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bear-cave

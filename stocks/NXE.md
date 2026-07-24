@@ -1,10 +1,13 @@
 ---
 analyst: culpeper-research
+sector: technology
 tags:
+- analyst/culpeper-research
 - focus/security
 - potential/short
-- analyst/culpeper-research
+- sector/technology
 ---
+
 
 
 

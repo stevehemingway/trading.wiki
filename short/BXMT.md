@@ -13,7 +13,7 @@ Muddy Waters is short BXMT. Interest rate swaps and manipulated risk ratings / l
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 ## 2024-3-10 Old Time Reitser joins in
 

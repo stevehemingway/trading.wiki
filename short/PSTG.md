@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.kerrisdalecap.com/wp-content/uploads/2025/09/PSTG-Kerrisdale.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 Kerrisdale Capital published on Pure Storage (NYSE: PSTG — $26.9 billion), an all-flash data storage company. Kerrisdale says the company has “gone from disruptor to disrupted” and that its “core enterprise storage products face declining differentiation.” Kerrisdale highlighted recent investments from NVIDIA and Google in VAST Data and wrote,

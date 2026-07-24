@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.thecaptainslog.io/groupon-glp-1-office-racket/})
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 ndependent researcher Lauren Balik published on Groupon (NASDAQ: GRPN — $1.35 billion), a coupon company. Ms. Balik alleged the company’s recent growth was driven by temporary surges in questionable discount offers for GLP-1 medications as well as one-time discounts for new Microsoft Office software. Ms. Balik concluded, in part,

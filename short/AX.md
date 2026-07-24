@@ -13,5 +13,5 @@ Our research, including industry analysis, interviews with 21 former employees, 
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/axos/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 

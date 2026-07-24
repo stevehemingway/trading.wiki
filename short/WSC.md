@@ -15,4 +15,4 @@ We have extensive photographic evidence showing that WSC's modular space fleet c
 </blockquote>
 
 [More ...](https://open.substack.com/pub/dfresearch/p/willscots-overlevered-fleet-with?r=nmbt&utm_campaign=post&utm_medium=web)
-latest change: 2025-10-30
+latest change: 2025-10-29

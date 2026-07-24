@@ -1,10 +1,13 @@
 ---
+sector: healthcare
 tags:
-- focus/security
-- thesis/cheap
 - analyst/individual-investor
+- focus/security
 - potential/long
+- sector/healthcare
+- thesis/cheap
 ---
+
 
 
 

@@ -1,9 +1,13 @@
 ---
+sector: retail
 tags:
+- short
 - focus/security
 - potential/short
+- sector/retail
 - thesis/china-exposure
 ---
+
 
 
 

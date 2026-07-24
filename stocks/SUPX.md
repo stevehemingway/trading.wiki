@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: j-capital-research
 sector: interior design!
+thesis: fraud
 tags:
+- short
+- analyst/j-capital-research
 - focus/security
 - potential/short
-- analyst/j-capital-research
+- sector/interior-design!
 - sector/interior-design!
 - thesis/fraud
 ---
+
 
 
 

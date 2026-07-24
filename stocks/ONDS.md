@@ -1,10 +1,16 @@
 ---
+analyst: bear-cave
+sector: transportation
 tags:
-- focus/security
-- source/bear-cave
-- potential/short
+- short
+- analyst/bear-cave
 - analyst/night-market-research
+- focus/security
+- potential/short
+- sector/transportation
+- source/bear-cave
 ---
+
 
 
 

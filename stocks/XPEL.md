@@ -1,13 +1,16 @@
 ---
-thesis: fraud
 analyst: culpeper-research
 sector: https://substack.com/redirect/67983652-8ce3-4505-b524-c7a1a80e91db?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98
+thesis: fraud
 tags:
+- short
+- analyst/culpeper-research
 - focus/security
 - potential/short
-- analyst/culpeper-research
+- sector/https://substack.com/redirect/67983652-8ce3-4505-b524-c7a1a80e91db?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98
 - thesis/fraud
 ---
+
 
 
 

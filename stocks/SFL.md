@@ -1,12 +1,15 @@
 ---
-thesis: undervalued
 analyst: tudor-invest-holdings
+sector: technology
+thesis: undervalued
 tags:
+- analyst/tudor-invest-holdings
 - focus/security
 - potential/long
-- analyst/tudor-invest-holdings
+- sector/technology
 - thesis/undervalued
 ---
+
 
 
 

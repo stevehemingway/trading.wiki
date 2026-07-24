@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://jehoshaphatresearch.com/wp-content/uploads/2025/07/ENOV-Short-Thesis-by-Jehoshaphat-Research-July-2025.pdf?utm_source=substack&utm_medium=email)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 Enovis is an awful business, but that’s not really the point. In this short thesis, we focus heavily on accounting

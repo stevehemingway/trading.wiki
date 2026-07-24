@@ -3,6 +3,7 @@ thesis: fraud
 analyst: hunterbrook-media
 sector: retail-finance
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hunterbrook-media

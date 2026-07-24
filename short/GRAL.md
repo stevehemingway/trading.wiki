@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://ningiresearch.com/research/)
-latest change: 2025-06-09
+latest change: 2025-10-29
 
 
 GRAIL (NASDAQ: GRAL): Why Galleri Will Fail the Real Test: Regulatory Approval and Widespread Commercialization All But Impossible

@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: culpeper-research
 sector: IT
+thesis: fraud
 tags:
+- short
+- analyst/culpeper-research
 - focus/security
 - potential/short
-- analyst/culpeper-research
+- sector/IT
 - sector/it
 - thesis/fraud
 ---
+
 
 
 

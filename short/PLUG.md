@@ -15,4 +15,4 @@ A Hunterbrook investigation finds potential major roadblocks to getting the loan
 </blockquote>
 
 [More ...](https://newsletter.hntrbrk.com/p/plug-power-failure-part-i-critical?r=nmbt&utm_campaign=post&utm_medium=web)
-latest change: 2025-10-30
+latest change: 2025-10-29

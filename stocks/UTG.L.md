@@ -1,15 +1,18 @@
 ---
-thesis: macro
 analyst: me
 sector: REIT
+thesis: macro
 tags:
-- focus/security
-- potential/short
+- short
 - analyst/me
+- focus/security
+- market/uk
+- potential/short
+- sector/REIT
 - sector/reit
 - thesis/macro
-- market/uk
 ---
+
 
 
 

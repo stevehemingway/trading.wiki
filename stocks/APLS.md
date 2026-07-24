@@ -3,6 +3,7 @@ thesis: product
 analyst: citron
 sector: drugs
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/citron

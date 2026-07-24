@@ -13,4 +13,4 @@ quote
 </blockquote>
 
 [More ...](https://www.yetanothervalueblog.com/p/bank-opportunity-costs-forgoing-buybacks?r=nmbt&utm_campaign=post&utm_medium=web)
-latest change: 2025-11-04
+latest change: 2025-09-26

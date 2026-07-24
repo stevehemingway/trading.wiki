@@ -3,6 +3,7 @@ thesis: fraud
 analyst: glasshouse-research
 sector: construction
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/glasshouse-research

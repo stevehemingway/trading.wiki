@@ -3,6 +3,7 @@ thesis: fraud
 analyst: blue-orca
 sector: mining
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/blue-orca

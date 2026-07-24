@@ -1,10 +1,14 @@
 ---
+sector: finance
 tags:
+- short
+- analyst/grizzly-research
 - focus/security
 - potential/short
-- analyst/grizzly-research
+- sector/finance
 - thesis/fraud
 ---
+
 
 
 

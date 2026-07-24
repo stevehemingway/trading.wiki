@@ -1,10 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
+- short
 - analyst/white-diamond
-- thesis/fraud
+- focus/security
 - potential/short
+- sector/technology
+- thesis/fraud
 ---
+
 
 
 

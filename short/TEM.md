@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/tempus-ai-inc)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 

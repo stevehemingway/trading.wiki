@@ -13,7 +13,7 @@ optimistic income projection
 </blockquote>
 
 [More ...](https://muddywatersresearch.com/research/2025/mw-short-01152025/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 Also, Snowcap Research has produced a note: 

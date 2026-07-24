@@ -1,10 +1,16 @@
 ---
+analyst: bear-cave
+sector: finance
 tags:
-- focus/security
+- short
+- analyst/bear-cave
 - analyst/grizzly-research
-- thesis/fraud
+- focus/security
 - potential/short
+- sector/finance
+- thesis/fraud
 ---
+
 
 
 

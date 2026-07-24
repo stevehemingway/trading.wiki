@@ -13,7 +13,7 @@ sector: IT
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/perion-network-ltd/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 

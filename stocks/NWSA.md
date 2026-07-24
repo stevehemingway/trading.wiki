@@ -1,10 +1,13 @@
 ---
+sector: media
 tags:
+- analyst/scrooge-capital
 - focus/security
 - potential/long
+- sector/media
 - thesis/undervalued
-- analyst/scrooge-capital
 ---
+
 
 
 

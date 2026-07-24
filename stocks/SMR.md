@@ -3,6 +3,7 @@ thesis: fraud
 analyst: iceberg-research
 sector: generation
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/iceberg-research

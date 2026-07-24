@@ -13,4 +13,4 @@ Our diligence reveals that SUI’s CEO received an undisclosed $4 million loan f
 </blockquote>
 
 [More ...](https://mailchi.mp/f342f1ff18bb/blue-orca-is-short-sy-nasdaq-5202764)
-latest change: 2025-10-30
+latest change: 2025-10-29

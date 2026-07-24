@@ -15,5 +15,5 @@ Our investigation, which included a review of financial and litigation records a
 </blockquote>
 
 [More ...](https://hindenburgresearch.com/equinix/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 

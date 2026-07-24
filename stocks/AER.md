@@ -1,14 +1,15 @@
 ---
-thesis: economics
 analyst: bristlemoon-capital
 sector: aircraft leasing
+thesis: economics
 tags:
+- analyst/bristlemoon-capital
 - focus/security
 - potential/long
-- analyst/bristlemoon-capital
 - sector/aircraft-leasing
 - thesis/economics
 ---
+
 
 
 

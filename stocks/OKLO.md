@@ -3,6 +3,7 @@ thesis: regulator-approval
 analyst: kerrisdale-capital
 sector: energy
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

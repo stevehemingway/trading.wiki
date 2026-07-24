@@ -3,6 +3,7 @@ thesis: fraud
 analyst: morpheus-research
 sector: mining
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/morpheus-research

@@ -1,11 +1,15 @@
 ---
 tags:
+- short
+- analyst/bear-cave
+- analyst/edwin-dorsey
 - focus/security
 - thesis/departures
 - potential/short
 - analyst/edwin-dorsey
 - oil-price-opportunity
 ---
+
 
 
 

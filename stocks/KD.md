@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: me
 sector: IT
+thesis: fraud
 tags:
+- short
+- analyst/me
 - focus/security
 - potential/short
-- analyst/me
+- sector/IT
 - sector/it
 - thesis/fraud
 ---
+
 
 
 

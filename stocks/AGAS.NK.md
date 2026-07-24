@@ -1,11 +1,16 @@
 ---
+sector: energy
 tags:
-- focus/theme
-- thesis/thesis
+- long
 - analyst/me
-- sector/shipping
+- focus/security
+- focus/theme
 - market/norway
+- sector/energy
+- sector/shipping
+- thesis/thesis
 ---
+
 
 
 

@@ -1,9 +1,13 @@
 ---
+sector: technology
 tags:
+- short
 - focus/security
-- thesis/chronically-loss-making
 - potential/short
+- sector/technology
+- thesis/chronically-loss-making
 ---
+
 
 
 

@@ -3,6 +3,7 @@ thesis: market
 analyst: edwin-dorsey
 sector: retail
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/edwin-dorsey

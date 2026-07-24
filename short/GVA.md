@@ -19,4 +19,4 @@ recent statements.
 </blockquote>
 
 [More ...](https://www.glasshouseresearch.com/uploads/8/9/6/9/89690703/gva_final.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29

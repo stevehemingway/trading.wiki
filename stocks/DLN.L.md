@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
 - focus/security
-- potential/long
-- thesis/value
-- sector/real-estate
 - market/uk
+- potential/long
+- sector/real-estate
+- sector/technology
+- thesis/value
 ---
+
 
 
 

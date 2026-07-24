@@ -1,10 +1,14 @@
 ---
+sector: retail
 tags:
+- short
+- analyst/dirty-double-media
 - focus/security
 - potential/short
+- sector/retail
 - thesis/bank-vulnerability
-- analyst/dirty-double-media
 ---
+
 
 
 

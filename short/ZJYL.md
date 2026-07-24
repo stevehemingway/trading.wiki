@@ -15,4 +15,4 @@ Culper Research published a Twitter thread on Jin Medical International (NASDAQ:
 </blockquote>
 
 [More ...](https://twitter.com/CulperResearch/status/1747650037344092174)
-latest change: 2025-10-30
+latest change: 2025-10-29

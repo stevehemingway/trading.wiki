@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://grizzlyreports.com/genedx-20250205/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 # Insiders Attest That GeneDx (Nasdaq: WGS) Is Actively Committing Widespread Fraud

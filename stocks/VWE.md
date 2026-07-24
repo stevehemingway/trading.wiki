@@ -1,16 +1,15 @@
 ---
+sector: food-beverage
 tags:
+- analyst/vince-martin
 - focus/security
 - potential/long
-- analyst/vince-martin
-- thesis/growth-potential
+- sector/food-beverage
+- thesis/growth
 ---
 
-
-
-
-
 # Vintage Wine Estates
+
 Vintage Wine Estates has accounting problems, plunging margins, and an ugly balance sheet. Fundamental analysis suggests the stock is a
 +screaming sell.
 But the company and the stock have one enormously valuable attribute: time.

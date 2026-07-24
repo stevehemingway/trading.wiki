@@ -1,14 +1,17 @@
 ---
-thesis: economics
 analyst: viceroy-research
 sector: REIT
+thesis: economics
 tags:
+- short
+- analyst/viceroy-research
 - focus/security
 - potential/short
-- analyst/viceroy-research
+- sector/REIT
 - sector/reit
 - thesis/economics
 ---
+
 
 
 

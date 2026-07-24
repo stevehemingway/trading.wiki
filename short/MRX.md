@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://ningiresearch.com/2025/08/05/marex-group-plc-nasdaq-mrx-a-financial-house-of-cards/})
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 Marex Group plc (NASDAQ: MRX): A Financial House of Cards

@@ -3,6 +3,7 @@ thesis: thesis
 analyst: restrinct
 sector: tech
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/restrinct

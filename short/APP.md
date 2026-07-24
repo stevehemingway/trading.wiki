@@ -13,4 +13,4 @@ Independent researcher Lauren Balik published on AppLovin (NASDAQ: APP — $107 
 </blockquote>
 
 [More ...](https://www.thecaptainslog.io/applovin-nasdaq-app-is-a-round-tripping-hellhole/?utm_source=substack&utm_medium=email)
-latest change: 2025-10-30
+latest change: 2025-10-29

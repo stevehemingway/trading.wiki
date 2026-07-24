@@ -1,14 +1,17 @@
 ---
-thesis: economics
 analyst: bleeker-street
 sector: mining
+thesis: economics
 tags:
+- short
+- analyst/bleeker-street
+- analyst/bleeker-street-research
 - focus/security
 - potential/short
-- analyst/bleeker-street-research
 - sector/mining
 - thesis/economics
 ---
+
 
 
 

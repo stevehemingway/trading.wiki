@@ -1,11 +1,15 @@
 ---
+sector: mining
 tags:
-- focus/security
-- thesis/thesis
+- long
 - analyst/me
-- sector/shipping
+- focus/security
 - market/norway
+- sector/mining
+- sector/shipping
+- thesis/thesis
 ---
+
 
 
 

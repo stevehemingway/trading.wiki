@@ -1,10 +1,14 @@
 ---
+sector: technology
 tags:
-- focus/security
+- short
 - analyst/ackrams-razor
+- focus/security
 - potential/short
+- sector/technology
 - thesis/valuation
 ---
+
 
 
 

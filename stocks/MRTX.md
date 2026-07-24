@@ -1,9 +1,12 @@
 ---
+sector: healthcare
 tags:
-- focus/security
 - analyst/boxer-capital
+- focus/security
 - potential/long
+- sector/healthcare
 ---
+
 
 
 

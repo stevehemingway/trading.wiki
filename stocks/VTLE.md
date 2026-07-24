@@ -1,11 +1,14 @@
 ---
+sector: retail
 tags:
-- focus/security
 - analyst/bison-interests
+- focus/security
 - potential/long
-- thesis/undervalued
 - sector/energy
+- sector/retail
+- thesis/undervalued
 ---
+
 
 
 

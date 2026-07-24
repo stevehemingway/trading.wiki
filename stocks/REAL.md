@@ -1,9 +1,12 @@
 ---
+sector: real-estate
 tags:
 - focus/security
 - potential/long
 - potential/short
+- sector/real-estate
 ---
+
 
 
 

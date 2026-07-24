@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.herbgreenberg.com/p/weekly-wrap-when-the-music-stops?r=57a252&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 # Hims and Hers Health

@@ -1,15 +1,11 @@
 ---
 tags:
 - focus/security
-- todo
+- analyst/fugazi
+- short
 ---
 
+# Avis Budget Group
 
+2026-04-27: Fugazi Research published on Avis Budget Group (NASDAQ: CAR — $7.21 billion), the car rental company whose stock is rapidly rising and falling as part of a short squeeze.
 
-
-
-
-CAR?
-
----
-*Last updated: 2026-03-07 by automated standardization process*

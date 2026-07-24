@@ -1,9 +1,13 @@
 ---
+sector: retail
 tags:
+- short
 - focus/security
-- thesis/resignations
 - potential/short
+- sector/retail
+- thesis/resignations
 ---
+
 
 
 

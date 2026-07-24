@@ -44,4 +44,4 @@ Nexstar Media Group, Inc. (Nasdaq: NXST) is a media company that produces and di
 </blockquote>
 
 [More ...](https://grizzlyreports.com/nexstar/)
-latest change: 2025-10-30
+latest change: 2025-10-29

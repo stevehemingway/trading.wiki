@@ -13,4 +13,4 @@ Bristlemoon Capital published on National Vision Holdings (NASDAQ: EYE — $1.62
 </blockquote>
 
 [More ...](https://www.bristlemoonresearch.com/p/a-short-we-like-edition-1)
-latest change: 2025-10-30
+latest change: 2025-10-29

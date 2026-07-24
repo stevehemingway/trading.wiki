@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.kerrisdalecap.com/wp-content/uploads/2024/03/MicroStrategy-MSTR.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 Kerrisdale Capital published on MicroStrategy (NASDAQ: MSTR — $28.9 billion), a business software company better known for its large Bitcoin holdings. Kerrisdale suggested a pair trade of short MicroStrategy and long Bitcoin because MicroStrategy now trades at a 100%+ premium to its Bitcoin holdings. Kerrisdale argued,
 

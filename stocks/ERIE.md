@@ -3,6 +3,7 @@ thesis: thesis
 analyst: spruce-point-capital
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/spruce-point-capital

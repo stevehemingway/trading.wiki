@@ -13,4 +13,4 @@ Pinduoduo is a one-of-a-kind company. It was founded in 2015. The following year
 </blockquote>
 
 [More ...](https://www.bristlemoonresearch.com/p/pdd-holdings-pdd-amazons-greatest)
-latest change: 2025-11-04
+latest change: 2025-09-26

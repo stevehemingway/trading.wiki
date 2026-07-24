@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: spruce-point-capital
 sector: AI
+thesis: fraud
 tags:
+- short
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
-- analyst/spruce-point-capital
+- sector/AI
 - sector/ai
 - thesis/fraud
 ---
+
 
 
 

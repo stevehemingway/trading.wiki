@@ -13,4 +13,4 @@ Zedcor is a company I’ve looked at for around 2 years and have unfortunately o
 </blockquote>
 
 [More ...](https://leftfieldinvesting.substack.com/p/zedcor-inc-oil-field-rental-company)
-latest change: 2025-11-04
+latest change: 2025-09-26

@@ -3,6 +3,7 @@ thesis: economics
 analyst: kerrisdale-capital
 sector: retail
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

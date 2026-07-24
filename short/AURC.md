@@ -13,4 +13,4 @@ I am short AURC (Aurora Acquisition Corp)
 </blockquote>
 
 [More ...](mortgages)
-latest change: 2025-10-30
+latest change: 2025-10-29

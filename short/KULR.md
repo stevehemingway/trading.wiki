@@ -13,4 +13,4 @@ We believe KULR is just a fancy PR machine trying to impress gullible investors
 </blockquote>
 
 [More ...](https://grizzlyreports.com/kulr/)
-latest change: 2025-10-30
+latest change: 2025-10-29

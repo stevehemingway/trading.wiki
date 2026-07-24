@@ -13,4 +13,4 @@ Founded in 2001, San Ramon-based Five9 is one of many “Contact Center as a Ser
 </blockquote>
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-five9-fivn)
-latest change: 2025-10-30
+latest change: 2025-10-29

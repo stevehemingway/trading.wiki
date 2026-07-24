@@ -1,8 +1,13 @@
 ---
+analyst: spruce-point
+sector: technology
 tags:
+- analyst/spruce-point
 - focus/security
+- sector/technology
 - todo
 ---
+
 
 
 

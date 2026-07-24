@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://www.morpheus-research.com/cucinelli/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 Basically, a high-end fashion outlet with stores in Moscow etc.
 

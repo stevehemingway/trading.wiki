@@ -1,0 +1,6 @@
+PWD /home/steve/development/trading.wiki/stocks
+INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
+INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
+INPUT /var/lib/texmf/web2c/pdftex/latex.fmt
+INPUT private-credit-plays.tex
+OUTPUT private-credit-plays.log

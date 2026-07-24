@@ -1,11 +1,14 @@
 ---
+sector: technology
 tags:
+- analyst/rogue-funds
 - focus/security
 - potential/long
-- analyst/rogue-funds
-- thesis/undervalued
+- sector/technology
 - thesis/misunderstood
+- thesis/undervalued
 ---
+
 
 
 

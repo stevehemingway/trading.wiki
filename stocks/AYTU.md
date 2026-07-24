@@ -3,6 +3,7 @@ thesis: competition
 analyst: white-diamond-research
 sector: pharma
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/white-diamond-research

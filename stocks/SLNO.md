@@ -3,6 +3,7 @@ thesis: fraud
 analyst: scorpion-capital
 sector: pharma
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/scorpion-capital

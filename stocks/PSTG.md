@@ -3,6 +3,7 @@ thesis: technology
 analyst: kerrisdale-capital
 sector: tech-hardware
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/kerrisdale-capital

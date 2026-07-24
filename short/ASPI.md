@@ -13,4 +13,4 @@ paid stock promotion by notorious microcap fraudsters
 </blockquote>
 
 [More ...](https://fuzzypandaresearch.com/aspi-honig-stetson-paid-stock-promotion/)
-latest change: 2025-10-30
+latest change: 2025-10-29

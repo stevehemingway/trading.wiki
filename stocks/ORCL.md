@@ -3,9 +3,10 @@ thesis: manipulation
 analyst: rob s pierre
 sector: cloud
 tags:
+- short
 - focus/security
 - potential/short
-- analyst/rob s pierre
+- analyst/rob-s-pierre
 - sector/cloud
 - thesis/manipulation
 ---

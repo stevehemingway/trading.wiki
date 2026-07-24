@@ -13,5 +13,5 @@ quote
 </blockquote>
 
 [More ...](https://x.com/KerrisdaleCap/status/1757414378213618032?s=20)
-latest change: 2025-10-30
+latest change: 2025-10-29
 

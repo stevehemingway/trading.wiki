@@ -15,4 +15,4 @@ Also, on the day we issued our report, WSP filed its Management Information Circ
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/wsp-global)
-latest change: 2025-10-30
+latest change: 2025-10-29

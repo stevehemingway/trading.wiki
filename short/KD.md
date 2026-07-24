@@ -20,4 +20,4 @@ quote
 </blockquote>
 
 [More ...](https://www.gothamcityresearch.com/post/kyndryl-like-the-old-ibm-except-with-an-undisclosed-cost-problem-part-i)
-latest change: 2025-10-30
+latest change: 2025-10-29

@@ -13,7 +13,7 @@ For a cyclical company like Costamare I tend to ensure that a company like this 
 </blockquote>
 
 [More ...](https://www.rogue-funds.com/blog/unleashing-the-kraken-why-costamares-debt-is-fueling-not-anchoring-growth)
-latest change: 2025-11-04
+latest change: 2025-09-26
 
 
 |                                              | 2017    | 2018    | 2019   | 2020   | 2021   |

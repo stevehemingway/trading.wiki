@@ -13,7 +13,7 @@ quote
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 NEW YORK, March 11, 2025 /BusinessWire/ -- Spruce Point Capital Management, LLC (“Spruce Point” or “we” or “us”), a New York-based investment management firm that focuses on forensic research and short-selling, today issued a detailed report entitled, “Why We Mistrust Remitly”, that outlines why we believe and estimate that shares of Remitly Global, Inc. (Nasdaq: RELY) ("RELY" or the "Company") face approximately 40% – 55% potential long-term downside risk, or $9.00 – $12.00 per share. Download and view the report and its Full Legal Disclaimer by visiting www.sprucepointcap.com for additional information and exclusive updates.

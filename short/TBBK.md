@@ -13,4 +13,4 @@ Culper Research published on The Bancorp Inc (NASDAQ: TBBK — $1.65 billion), a
 </blockquote>
 
 [More ...](https://report-url)
-latest change: 2025-10-30
+latest change: 2025-10-29

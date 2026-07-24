@@ -1,14 +1,17 @@
 ---
-thesis: management
 analyst: spruce-point-capital
 sector: financial services
+thesis: management
 tags:
+- short
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
-- analyst/spruce-point-capital
+- sector/financial-services
 - sector/financial-services
 - thesis/management
 ---
+
 
 
 

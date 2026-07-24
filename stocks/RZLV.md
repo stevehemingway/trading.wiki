@@ -1,15 +1,18 @@
 ---
-thesis: fraud
 analyst: grizzly-research
 sector: AI
+thesis: fraud
 tags:
-- focus/security
-- potential/short
+- short
 - analyst/fuzzy-panda
 - analyst/grizzly-research
+- focus/security
+- potential/short
+- sector/AI
 - sector/ai
 - thesis/fraud
 ---
+
 
 
 

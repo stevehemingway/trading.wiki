@@ -1,14 +1,17 @@
 ---
-thesis: product
 analyst: edwin-dorsey
 sector: IT
+thesis: product
 tags:
+- short
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
+- sector/IT
 - sector/it
 - thesis/product
 ---
+
 
 
 

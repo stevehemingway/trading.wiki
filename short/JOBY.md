@@ -14,7 +14,7 @@ sector: aviation
 </blockquote>
 
 [More ...](https://twitter.com/KerrisdaleCap/status/1711725862196805928)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 But what about [this]("https://open.substack.com/pub/hntrbrk/p/exclusive-joby-hydrogen-powered-autonomous?r=57a252&utm_campaign=post&utm_medium=email")?

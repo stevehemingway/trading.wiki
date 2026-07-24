@@ -1,14 +1,17 @@
 ---
-thesis: legal threat
 analyst: grizzly-research
 sector: food
+thesis: legal threat
 tags:
+- short
+- analyst/grizzly-research
 - focus/security
 - potential/short
-- analyst/grizzly-research
 - sector/food
 - thesis/legal-threat
+- thesis/legal-threat
 ---
+
 
 
 

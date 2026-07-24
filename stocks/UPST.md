@@ -3,6 +3,7 @@ thesis: legal-threats
 analyst: bleeker-street-research
 sector: finance
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/bleeker-street-research

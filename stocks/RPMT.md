@@ -1,11 +1,15 @@
 ---
+sector: finance
 tags:
-- focus/security
+- short
 - analyst/white-diamond-research
+- focus/security
 - potential/short
-- thesis/uncompetitive
 - problem/micro-cap
+- sector/finance
+- thesis/uncompetitive
 ---
+
 
 
 

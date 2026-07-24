@@ -1,10 +1,14 @@
 ---
+sector: spac
 tags:
+- short
+- analyst/bonitas-research
 - focus/security
 - potential/short
+- sector/spac
 - thesis/fraud
-- analyst/bonitas-research
 ---
+
 
 
 

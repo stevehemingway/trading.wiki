@@ -3,6 +3,7 @@ thesis: fraud
 analyst: jehoshaphat-research
 sector: finance
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/jehoshaphat-research

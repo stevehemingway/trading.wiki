@@ -1,9 +1,15 @@
 ---
+analyst: hindenburg
+sector: technology
 tags:
+- short
+- analyst/hindenburg
+- analyst/hindenburg-research
 - focus/security
 - potential/short
-- analyst/hindenburg-research
+- sector/technology
 ---
+
 
 
 

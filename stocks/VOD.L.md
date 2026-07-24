@@ -1,10 +1,13 @@
 ---
+sector: mining
 tags:
 - focus/security
-- todo
-- potential/long
 - market/uk
+- potential/long
+- sector/mining
+- todo
 ---
+
 
 
 

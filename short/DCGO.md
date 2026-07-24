@@ -23,4 +23,4 @@ Leadership at DocGo has a long history of lies and connections to fraudulent sch
 </blockquote>
 
 [More ...](https://fuzzypandaresearch.com/docgo-employees-allege-medicare-fraud/)
-latest change: 2025-10-30
+latest change: 2025-10-29

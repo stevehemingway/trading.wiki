@@ -3,6 +3,7 @@ thesis: china
 analyst: me
 sector: retail
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/me

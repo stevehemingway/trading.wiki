@@ -13,4 +13,4 @@ Signet Jewelers (NYSE: SIG — $2.56 billion) is the world’s largest retailer 
 </blockquote>
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-signet-jewelers-sig?r=nmbt&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
-latest change: 2025-10-30
+latest change: 2025-10-29

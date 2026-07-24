@@ -1,14 +1,16 @@
 ---
-thesis: commodity
 analyst: me
 sector: commodity
+thesis: commodity
 tags:
+- analyst/me
+- focus/security
 - focus/theme
 - potential/long
-- analyst/me
 - sector/commodity
 - thesis/commodity
 ---
+
 
 
 

@@ -13,4 +13,4 @@ quote
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/powerschool-holdings-inc)
-latest change: 2025-10-30
+latest change: 2025-10-29

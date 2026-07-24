@@ -13,4 +13,4 @@ On a related note, NuScale (SMR) weekly chart continues to look constructive. I 
 </blockquote>
 
 [More ...]()
-latest change: 2025-11-04
+latest change: 2025-09-26

@@ -15,4 +15,4 @@ Kerrisdale Capital published a follow-up report on Carvana (NYSE: CVNA — $16
 </blockquote>
 
 [More ...](https://www.kerrisdalecap.com/wp-content/uploads/2024/02/Carvana-Kerrisdale-Feb-2024.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29

@@ -1,15 +1,18 @@
 ---
-thesis: good FCF
 analyst: brandon-at-micro ops
 sector: gold mining
+thesis: good FCF
 tags:
+- analyst/brandon-at-micro-ops
 - focus/security
-- potential/long
-- analyst/brandon-at-micro ops
-- sector/gold-mining
-- thesis/good-fcf
 - market/canada
+- potential/long
+- sector/gold-mining
+- sector/gold-mining
+- thesis/good-FCF
+- thesis/good-fcf
 ---
+
 
 
 

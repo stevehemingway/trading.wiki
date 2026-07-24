@@ -1,11 +1,14 @@
 ---
+sector: energy
 tags:
-- focus/security
-- potential/long
-- thesis/energy
 - analyst/long-player
+- focus/security
 - market/australia
+- potential/long
+- sector/energy
+- thesis/energy
 ---
+
 
 
 

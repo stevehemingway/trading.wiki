@@ -3,6 +3,7 @@ thesis: economics
 analyst: wasteland-capital
 sector: defence
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/wasteland-capital

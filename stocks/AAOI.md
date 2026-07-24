@@ -1,18 +1,21 @@
 ---
 thesis: thesis
 analyst: culpeper-research
+analyst: citron-research
 sector: sector
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/culpeper-research
+- analyst/citron-research
 - sector/sector
 - thesis/thesis
 ---
 
+# Update: 2024-04-12 
 
-
-
+[Citron Research piles in](https://x.com/CitronResearch/status/2042598525817463059?s=20)
 
 # Applied Optoelectronics (stocks/AAOI), Applied Optoelectronics
 

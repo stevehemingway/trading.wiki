@@ -1,10 +1,16 @@
 ---
+analyst: bear-cave
+sector: technology
 tags:
+- short
+- analyst/bear-cave
+- analyst/keith-dalrymple
 - focus/security
 - potential/short
+- sector/technology
 - source/bear-cave
-- analyst/keith-dalrymple
 ---
+
 
 
 

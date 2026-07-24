@@ -1,14 +1,12 @@
 ---
+sector: energy
 tags:
 - focus/security
-- thesis/sanctions
 - potential/long
+- sector/energy
 - sector/energy/oil
+- thesis/sanctions
 ---
-
-
-
-
 
 # Scorpio Tankers
 This is one of the incredible hulks.

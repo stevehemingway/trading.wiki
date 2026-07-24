@@ -3,6 +3,7 @@ thesis: fraud
 analyst: hindeberg-research
 sector: software
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hindeberg-research

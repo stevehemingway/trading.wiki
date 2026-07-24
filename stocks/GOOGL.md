@@ -1,14 +1,16 @@
 ---
-thesis: underrated
 analyst: bristlemoon-capital
 sector: AI
+thesis: underrated
 tags:
+- analyst/bristlemoon-capital
 - focus/security
 - potential/long
-- analyst/bristlemoon-capital
+- sector/AI
 - sector/ai
 - thesis/underrated
 ---
+
 
 
 

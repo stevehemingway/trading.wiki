@@ -13,4 +13,4 @@ Chegg’s primary business is selling students monthly subscriptions for homewor
 </blockquote>
 
 [More ...](https://open.substack.com/pub/thebearcave/p/problems-at-chegg-chgg?r=nmbt&utm_campaign=post&utm_medium=email)
-latest change: 2025-10-30
+latest change: 2025-10-29

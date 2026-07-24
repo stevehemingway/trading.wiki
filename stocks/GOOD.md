@@ -1,14 +1,17 @@
 ---
-thesis: economics
 analyst: old time reitster
 sector: REIT
+thesis: economics
 tags:
+- short
+- analyst/old-time-reitster
 - focus/security
 - potential/short
-- analyst/old time reitster
+- sector/REIT
 - sector/reit
 - thesis/economics
 ---
+
 
 
 

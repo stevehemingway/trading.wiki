@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: hindenburg-research
 sector: REIT
+thesis: fraud
 tags:
+- short
+- analyst/hindenburg-research
 - focus/security
 - potential/short
-- analyst/hindenburg-research
+- sector/REIT
 - sector/reit
 - thesis/fraud
 ---
+
 
 
 

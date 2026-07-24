@@ -1,14 +1,17 @@
 ---
-thesis: ramp
 analyst: grizzly-research
 sector: China IT
+thesis: ramp
 tags:
+- short
+- analyst/grizzly-research
 - focus/security
 - potential/short
-- analyst/grizzly-research
+- sector/China-IT
 - sector/china-it
 - thesis/ramp
 ---
+
 
 
 

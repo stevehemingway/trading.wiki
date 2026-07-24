@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
+- analyst/jevgenijs-kazanins
 - focus/security
 - potential/long
+- sector/finance
 - thesis/growth
-- analyst/jevgenijs-kazanins
 ---
+
 
 
 

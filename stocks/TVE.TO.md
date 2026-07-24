@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
 - focus/security
+- market/canada
 - potential/long
 - sector/energy/oil
-- market/canada
+- sector/technology
 ---
+
 
 
 

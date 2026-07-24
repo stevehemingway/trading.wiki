@@ -3,6 +3,7 @@ thesis: fraud
 analyst: hindenburg-research
 sector: aviation
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/hindenburg-research

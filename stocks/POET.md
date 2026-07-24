@@ -1,20 +1,23 @@
 ---
-thesis: fraud
 analyst: edwin-dorsey
-sector: null
+sector: technology
+thesis: fraud
 tags:
+- short
+- analyst/edwin-dorsey
+- analyst/night-market-research
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
 - sector/electronics
+- sector/technology
 - thesis/fraud
 ---
-
-
-
-
-
 # POET Technologies
+
+## Update: 2026-05-17 
+
+POET: Marvell Isn’t The Only Dead Partnership. Foxconn, LITEON and More Are Too. Lumilens Next? Appears a Recycled and Hollow Incestuous Promotion
+[Post]( https://nightmarketresearch.com/poet/)
 
 electronics (stocks/POET), electronics
 
@@ -31,4 +34,4 @@ POET Technologies
 latest change: 2026-02-28
 
 ---
-*Last updated: 2026-03-07 by automated standardization process*
+*Last updated: 2026-05-17 by Steve*

@@ -1,10 +1,13 @@
 ---
+sector: energy
 tags:
 - focus/security
 - potential/long
+- sector/energy
 - thesis/oil
 - thesis/undervalued
 ---
+
 
 
 

@@ -32,6 +32,6 @@ In reality, The Bear Cave believes Oddity is a glorified Instagram and Facebook 
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-oddity-tech-odd)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 [Update](https://ningiresearch.com/2024/05/21/research-report-oddity-tech-limited-nasdaq-odd/).

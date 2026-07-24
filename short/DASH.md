@@ -1,6 +1,6 @@
 ---
 thesis: economics
-analyst: blind-squirrel
+analyst: blind-squirrel and culper-research
 sector: Communication Services
 ---
 
@@ -27,5 +27,6 @@ Professional traders constantly monitor situations, where short sellers can get 
 </blockquote>
 
 [More ...]()
-latest change: 2025-10-30
+latest change: 2026-01-20
 
+Culper Research published on DoorDash (NASDAQ: DASH — $110 billion), a popular food delivery platform. Culper alleged that DoorDash would onboard dashers with less stringent ID vetting than peers and often without proper background checks. For example, Culper cited litigation in which a Dasher killed a mother while drunk driving, despite four prior DUIs, and a case in which DoorDash onboarded a Dasher who “had an aggravated assault with a deadly weapon charge” and later “attempted to rape an 18-year-old [DoorDash] customer after delivering an order to her home.”

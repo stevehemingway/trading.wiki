@@ -3,6 +3,7 @@ thesis: economics-fraud-legal
 analyst: spruce-point-capital
 sector: education
 tags:
+- short
 - focus/security
 - potential/short
 - analyst/spruce-point-capital

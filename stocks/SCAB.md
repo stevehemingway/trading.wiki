@@ -3,9 +3,10 @@ thesis: fraud
 analyst: ningi-research; viceroy-research
 sector: forestry
 tags:
+- short
 - focus/security
 - potential/short
-- analyst/ningi-research; viceroy-research
+- analyst/ningi-research;-viceroy-research
 - sector/forestry
 - thesis/fraud
 ---

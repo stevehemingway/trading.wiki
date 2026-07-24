@@ -14,7 +14,7 @@ Rollins, an S&P 500 index component, is the second largest pest control service 
 </blockquote>
 
 [More ...](https://x.com/sprucepointcap/status/1709557968797110398?s=20)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 # Additional comments, 20th Oct 2023
 

@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: spruce-point-capital
 sector: support services
+thesis: fraud
 tags:
+- short
+- analyst/spruce-point-capital
 - focus/security
 - potential/short
-- analyst/spruce-point-capital
+- sector/support-services
 - sector/support-services
 - thesis/fraud
 ---
+
 
 
 

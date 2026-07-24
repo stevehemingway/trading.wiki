@@ -13,7 +13,7 @@ sector: fintech
 </blockquote>
 
 [More ...](https://thebearcave.substack.com/p/problems-at-marqeta-mq?publication_id=26828&post_id=143262128&isFreemail=true&r=nmbt&triedRedirect=true)
-latest change: 2025-10-30
+latest change: 2025-10-29
 ---
 tags: [potential/short, source/bear-cave, analyst/restrinct]
 ---

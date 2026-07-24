@@ -1,10 +1,13 @@
 ---
+sector: finance
 tags:
-- focus/security
-- thesis/defence
 - analyst/me
+- focus/security
 - potential/long
+- sector/finance
+- thesis/defence
 ---
+
 
 
 

@@ -14,5 +14,5 @@ AMC Entertainment (NYSE: AMC — $1.62 billion) is the largest movie theater com
 
 [More ...](https://thebearcave.substack.com/p/problems-at-amc-entertainment-amc
 )
-latest change: 2025-10-30
+latest change: 2025-10-29
 

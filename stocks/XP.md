@@ -1,7 +1,13 @@
 ---
+analyst: bear-cave
+sector: retail
 tags:
+- short
+- analyst/bear-cave
 - focus/security
+- sector/retail
 ---
+
 
 
 

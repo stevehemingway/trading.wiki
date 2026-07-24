@@ -13,4 +13,4 @@ Hunterbrook Media, a new media outlet that shares its stories in advance with an
 </blockquote>
 
 [More ...](https://hntrbrk.com/uwm/)
-latest change: 2025-10-30
+latest change: 2025-10-29

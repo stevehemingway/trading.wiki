@@ -1,14 +1,18 @@
 ---
-thesis: competition
 analyst: bleeker-street-research
 sector: TMT
+thesis: competition
 tags:
+- short
+- analyst/bleeker-street
+- analyst/bleeker-street-research
 - focus/security
 - potential/short
-- analyst/bleeker-street
+- sector/TMT
 - sector/tmt
 - thesis/competition
 ---
+
 
 
 

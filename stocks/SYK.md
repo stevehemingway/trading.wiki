@@ -1,10 +1,16 @@
 ---
+analyst: spruce-point
+sector: healthcare
 tags:
-- focus/security
+- short
+- analyst/spruce-point
 - analyst/spruce-point-capital
-- thesis/management
+- focus/security
 - potential/short
+- sector/healthcare
+- thesis/management
 ---
+
 
 
 

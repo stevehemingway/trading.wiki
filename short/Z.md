@@ -19,7 +19,7 @@ Expresses Concern That Zillow’s Aggressive Accounting Methods May Enable the C
 </blockquote>
 
 [More ...](https://www.sprucepointcap.com/research/zillow-group-inc)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 # Zillow

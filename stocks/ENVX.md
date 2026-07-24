@@ -1,9 +1,13 @@
 ---
+sector: finance
 tags:
-- focus/security
+- short
 - analyst/pig-farmer-capital
+- focus/security
 - potential/short
+- sector/finance
 ---
+
 
 
 

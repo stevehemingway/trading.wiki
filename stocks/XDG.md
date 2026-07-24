@@ -1,14 +1,16 @@
 ---
-thesis: biggest companies:OK?
 analyst: me
 sector: etf
+thesis: biggest companies:OK?
 tags:
+- analyst/me
 - focus/security
 - potential/long
-- analyst/me
 - sector/etf
+- thesis/biggest-companies:OK?
 - thesis/biggest-companies:ok?
 ---
+
 
 
 

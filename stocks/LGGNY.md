@@ -1,11 +1,14 @@
 ---
+sector: finance
 tags:
+- analyst/tudor-invest
 - focus/security
 - potential/long
+- sector/finance
 - sector/insurance
 - thesis/dividend-growth
-- analyst/tudor-invest
 ---
+
 
 
 

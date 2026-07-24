@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://scorpionreports.s3.us-east-2.amazonaws.com/SLNO1.pdf)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 August 15, 2025 | Investigative report by Scorpion Capital | www.scorpioncapital.com
 

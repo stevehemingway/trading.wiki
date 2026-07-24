@@ -13,5 +13,5 @@ sector: flooring
 </blockquote>
 
 [More ...](LL Flooring Holdings)
-latest change: 2025-10-30
+latest change: 2025-10-29
 

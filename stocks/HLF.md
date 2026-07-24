@@ -1,9 +1,13 @@
 ---
+sector: real-estate
 tags:
+- short
 - focus/security
 - potential/short
+- sector/real-estate
 - thesis/fraud
 ---
+
 
 
 

@@ -13,4 +13,4 @@ New activist Black Mamba Research published on Amphastar Pharmaceuticals (NASDAQ
 </blockquote>
 
 [More ...](https://seekingalpha.com/article/4701780-amphastar-pharmaceuticals-shining-star-soon-to-fade-competitive-pressures-looming)
-latest change: 2025-10-30
+latest change: 2025-10-29

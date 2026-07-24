@@ -13,7 +13,7 @@ uneconomic business built on three shaky pillars
 </blockquote>
 
 [More ...]()
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 
 # Sunrun: “ESG” is for Everybody Screws the Government (RUN US)

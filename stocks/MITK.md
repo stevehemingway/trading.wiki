@@ -1,10 +1,13 @@
 ---
+sector: technology
 tags:
+- analyst/vince-martin
 - focus/security
 - potential/long
+- sector/technology
 - thesis/market-power
-- analyst/vince-martin
 ---
+
 
 
 

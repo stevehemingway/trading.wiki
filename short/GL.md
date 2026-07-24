@@ -13,7 +13,7 @@ Short Globe Life (GL) - Executives Disregarded Wide-Spread “Insurance Fraud”
 </blockquote>
 
 [More ...](https://fuzzypandaresearch.com/globe-life-american-income-life-david-zophin-steve-greer/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 ## Update 24-06-07
 

@@ -13,4 +13,4 @@ CEO of Lanvin Group Holdings (NYSE: LANV — $392 million) “decided to step d
 </blockquote>
 
 [More ...](bear-cave-199)
-latest change: 2025-10-30
+latest change: 2025-10-29

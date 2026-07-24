@@ -1,9 +1,12 @@
 ---
+sector: energy
 tags:
 - focus/security
-- thesis/value
 - potential/long
+- sector/energy
+- thesis/value
 ---
+
 
 
 

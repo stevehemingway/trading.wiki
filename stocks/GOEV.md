@@ -1,14 +1,17 @@
 ---
-thesis: fraud
 analyst: edwin-dorsey
 sector: EV
+thesis: fraud
 tags:
+- short
+- analyst/edwin-dorsey
 - focus/security
 - potential/short
-- analyst/edwin-dorsey
+- sector/EV
 - sector/ev
 - thesis/fraud
 ---
+
 
 
 

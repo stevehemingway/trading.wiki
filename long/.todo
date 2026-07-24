@@ -1,15 +1,25 @@
 <?xml version="1.0"?>
 <todo version="0.1.20">
-    <note priority="medium" time="1759176787" done="1769118761">
-        LGI Homes. Report by Hunterbrook saying they are very aggressive and have a high default rate
+    <note priority="low" time="1762450058" done="1767443570">
+        PGY -- Pagaya: AI based declined-loan routing provider. Complicated. https://open.substack.com/pub/convequity/p/pagaya-from-first-loss-pain-to-forward?r=57a252&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=false
         <comment>
-            wrong directory?
+            now a file.
         </comment>
     </note>
-    <note priority="medium" time="1759909489" done="1769118755">
+    <note priority="medium" time="1759176787">
+        LGI Homes. Report by Hunterbrook saying they are very aggressive and have a high default rate
+    </note>
+    <note priority="medium" time="1759909489">
         banco de chile, research
     </note>
+<<<<<<< HEAD
+    <note priority="medium" time="1760084591">
+        reconsider PAR
+    </note>
+    <note priority="medium" time="1760084665">
+=======
     <note priority="medium" time="1760084665" done="1769118625">
+>>>>>>> 6bc71828ad0df873fa909ab96e3c9f840a2912ec
         GOOGL
     </note>
     <note priority="medium" time="1766522813" done="1769507256">

@@ -1,7 +1,11 @@
 ---
+sector: energy
 tags:
+- focus/security
 - focus/theme
+- sector/energy
 ---
+
 
 
 

@@ -13,7 +13,7 @@ see below
 </blockquote>
 
 [More ...](https://hithawk.com/campaign/trst/)
-latest change: 2025-10-30
+latest change: 2025-10-29
 
 Trustpilot – A Brazenly Deceitful Business
  

@@ -1,14 +1,17 @@
 ---
-thesis: demand and supply
 analyst: bristlemoon-capital
 sector: retail
+thesis: demand and supply
 tags:
+- short
+- analyst/bristlemoon-capital
 - focus/security
 - potential/short
-- analyst/bristlemoon-capital
 - sector/retail
 - thesis/demand-and-supply
+- thesis/demand-and-supply
 ---
+
 
 
 

@@ -1,14 +1,17 @@
 ---
-thesis: legal
 analyst: blue-orca
 sector: medical devices
+thesis: legal
 tags:
+- short
+- analyst/blue-orca
 - focus/security
 - potential/short
-- analyst/blue-orca
+- sector/medical-devices
 - sector/medical-devices
 - thesis/legal
 ---
+
 
 
 
