@@ -45,3 +45,11 @@ The management picture is a study in contrasts: **world-class credibility at the
 If you want exposure to the US rare-earth reshoring theme with more liquid, revenue-backed names, MP Materials is the obvious comparison (and it's also wildly expensive). ALOY is a high-risk, policy-driven lottery ticket dressed in flag-wrapping — fine as a small speculative position if you understand the structure, but I wouldn't confuse the narrative with the value.
 
 Sources: SEC filings (10-Q 3/31/26, 8-K/A, S-4), stockanalysis.com, company releases, Powdermet/SBIR records. All data as of 2 Aug 2026. Happy to pull the full S-4 bios, compare against MP/Ucore/NioCorp, or check what the Q2 numbers (Aug 19) show.
+
+
+## Black Styx Performance
+
+Pelican Way Research on REalloys Inc. ($ALOY)
+System Exit: Friday, July 31, 2026 | Campaign Return: -28.4% / Pre-Publish: -7.7%
+
+Investor Impact: The campaign ran for just under three days following Pelican Way's $7.33 USD assumed entry on July 28, 2026. Pre-publication upward drift saw shares rise 10.0% to $8.065 USD at release, offering incoming investors an improved short entry price relative to the author's baseline. However, heavy momentum continued to drive $ALOY upward to $9.41 USD by July 31—lagging the Nasdaq Composite by 27.6% on a market-adjusted basis—before the BlackStyx system executed an automated exit to cap the campaign loss at 28.4%.
