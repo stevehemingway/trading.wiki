@@ -154,6 +154,6 @@ The filings still show the same picture: the legacy cannabis business is gone, t
 At these levels, this ranks among the more fragile long-term investments in the market, reliant on continued momentum rather than underlying support. We consider AKAN’s shares to be uninvestable and to have zero fundamental value.
 
 #short
-#analyst/fugazi
+#analyst/fugazi-research 
 #sector/cannabis
 #thesis/fraud

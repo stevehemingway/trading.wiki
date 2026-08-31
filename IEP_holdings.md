@@ -13,3 +13,7 @@ As of March 31, 2023, the biggest holdings of Icahn Enterprises LLP are:
 
 These holdings represent a significant portion of Icahn Enterprises LLP's overall portfolio, and they reflect the company's focus on a variety of industries, including manufacturing, energy, and transportation.
 
+NB this is not a stock, but some sort of LLP. It pays a massive dividend (26%), but by diluting existing shareholders. Interactive Brokers will not allow non-US residents to buy it. 
+
+It may now have reached its bottom. *May have.*
+

@@ -3,7 +3,7 @@ tags:
 - short
 - focus/security
 ---
-
+	Stock collapsed in Dec 21.
 
 
 

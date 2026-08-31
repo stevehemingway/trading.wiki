@@ -3,14 +3,15 @@ analyst: diogenes and kerrisdalecap
 sector: fintech
 thesis: unprofitable-tech
 tags:
-- short
-- analyst/diogenes
-- analyst/kerrisdalecap
-- analyst/kerrisdale-capital
-- focus/security
-- potential/short
-- sector/fintech
-- thesis/unprofitable-tech
+  - short
+  - analyst/diogenes
+  - analyst/kerrisdalecap
+  - analyst/kerrisdale-capital
+  - focus/security
+  - potential/short
+  - sector/fintech
+  - thesis/unprofitable-tech
+  - missed-boat
 ---
 
 

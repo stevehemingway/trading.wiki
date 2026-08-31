@@ -1,19 +1,14 @@
 ---
 sector: technology
 tags:
-- short
-- analyst/overlooked-alpha
-- analyst/vince-martin
-- focus/security
-- potential/short
-- sector/technology
+  - short
+  - analyst/overlooked-alpha
+  - analyst/vince-martin
+  - focus/security
+  - potential/short
+  - sector/technology
+  - missed-boat
 ---
-
-
-
-
-
-
 # Traeger
 
 Manufacturer of very expensive, high-tech BBQs which burn hardwood pellets, recent IPO.
