@@ -1,5 +1,9 @@
 Here's the overview of **Chiron Real Estate Inc. (NYSE: XRN)** — formerly Global Medical REIT:
 
+## Update 2026-09-04
+
+<https://orphanreits.substack.com/p/sixty-dollars-or-nothing?r=57a252&utm_campaign=post-expanded-share&utm_medium=web>
+
 **What it is**
 - An internally managed healthcare REIT, HQ'd in Bethesda, MD, founded 2011, REIT status since 2016.
 - **Formerly Global Medical REIT (GMRE)** — rebranded to Chiron Real Estate Inc. effective **Feb 23, 2026**, with the ticker changing from GMRE to XRN (named after the Greek healer-centaur; there's also a 1-for-5 reverse split baked into all the numbers from Sept 2025).
