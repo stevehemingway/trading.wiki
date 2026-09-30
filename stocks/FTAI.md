@@ -11,7 +11,7 @@ tags:
 - sector/aviation
 - thesis/fraud
 ---
-
+Update: <https://open.substack.com/pub/bristlemoon/p/ftai-aviation-ftai-us-the-engine?r=57a252&utm_campaign=post&utm_medium=email>. Quite a positive analysis. This one might be worth waiting out.
 
 
 
