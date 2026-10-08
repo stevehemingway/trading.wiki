@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: Jehospaphat-research
-sector: consumer-discretionary
+tags: ["thesis/economics", "sector/consumer-discretionary", "analyst/Jehospaphat-research"]
 ---
 
 # The Toro Company (TTC)

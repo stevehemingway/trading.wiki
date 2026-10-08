@@ -1,6 +1,6 @@
 ---
-tags: potential/long
-...
+tags: ["potential/long"]
+---
 
 # Tankers etc.
 - [[ATCO]]

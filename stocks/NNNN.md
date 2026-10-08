@@ -1,18 +1,6 @@
 ---
-thesis: fraud
-analyst: hithawk-research
-sector: medicine
-tags:
-- focus/security
-- potential/short
-- analyst/hithawk-research
-- sector/medicine
-- thesis/fraud
+tags: ["focus/security", "potential/short", "analyst/hithawk-research", "sector/medicine", "thesis/fraud", "thesis/fraud", "sector/medicine", "analyst/hithawk-research"]
 ---
-
-
-
-
 
 # Anbio (stocks/NNNN), Anbio
 

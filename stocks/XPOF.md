@@ -1,18 +1,6 @@
 ---
-thesis: cheap
-analyst: bristlemoon-capital
-sector: franchising
-tags:
-- focus/security
-- potential/long
-- analyst/bristlemoon-capital
-- sector/franchising
-- thesis/cheap
+tags: ["focus/security", "potential/long", "analyst/bristlemoon-capital", "sector/franchising", "thesis/cheap", "thesis/cheap", "sector/franchising", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
 
 # xponential fitness (stocks/XPOF), xponential fitness
 

@@ -1,17 +1,6 @@
 ---
-sector: mining
-tags:
-- short
-- analyst/overlooked-alpha
-- focus/security
-- potential/short
-- sector/mining
+tags: [short, "analyst/overlooked-alpha", "focus/security", "potential/short", "sector/mining", "sector/mining"]
 ---
-
-
-
-
-
 
 ## 📍 TL;DR
 

@@ -1,15 +1,6 @@
 ---
-sector: transportation
-tags:
-- focus/security
-- market/australia
-- sector/transportation
+tags: ["focus/security", "market/australia", "sector/transportation", "sector/transportation"]
 ---
-
-
-
-
-
 
 # Lynas Rare Earths
 

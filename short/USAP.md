@@ -1,7 +1,5 @@
 ---
-thesis: legal claims
-analyst: hunterbrook
-sector: manufacturing
+tags: ["thesis/legal claims", "sector/manufacturing", "analyst/hunterbrook"]
 ---
 
 # Universal Stainless (USAP)

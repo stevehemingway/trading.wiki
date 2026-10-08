@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: muddy-waters
-sector: drug testing
+tags: ["thesis/fraud", "sector/drug testing", "analyst/muddy-waters"]
 ---
 
 # Eurofins (E/ERF.FP)

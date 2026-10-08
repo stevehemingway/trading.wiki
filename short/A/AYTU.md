@@ -1,7 +1,5 @@
 ---
-thesis: competition
-analyst: white-diamond-research
-sector: pharma
+tags: ["thesis/competition", "sector/pharma", "analyst/white-diamond-research"]
 ---
 
 # Aytu Biopharma (A/AYTU)

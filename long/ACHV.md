@@ -1,7 +1,5 @@
 ---
-thesis: undervalued
-analyst: keith-dalrymple
-sector: pharma
+tags: ["thesis/undervalued", "sector/pharma", "analyst/keith-dalrymple"]
 ---
 
 # Achieve Life Sciences (ACHV)

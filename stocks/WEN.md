@@ -1,16 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- potential/long
-- sector/consumer-cyclical
-- sector/retail
+tags: ["focus/security", "potential/long", "sector/consumer-cyclical", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 # The Wendy's Company
 [Yahoo Finance stats](https://finance.yahoo.com/quote/WEN/cash-flow?p=WEN)

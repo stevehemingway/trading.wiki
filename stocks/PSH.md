@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/long
-- thesis/sad-ackerman
+tags: ["focus/security", "potential/long", "thesis/sad-ackerman"]
 ---
-
-
-
-
 
 # Pershing Square Holdings
 

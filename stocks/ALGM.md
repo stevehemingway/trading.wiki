@@ -1,20 +1,6 @@
 ---
-analyst: bear-cave
-sector: energy
-tags:
-- short
-- analyst/bear-cave
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/energy
-- thesis/fraud
+tags: [short, "analyst/bear-cave", "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/energy", "thesis/fraud", "sector/energy", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Allegro MicroSystems
 

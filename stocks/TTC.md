@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: jehospaphat-research
-sector: consumer-discretionary
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/jehospaphat-research
-- sector/consumer-discretionary
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/jehospaphat-research", "sector/consumer-discretionary", "thesis/economics", "thesis/economics", "sector/consumer-discretionary", "analyst/jehospaphat-research"]
 ---
-
-
-
-
 
 # The Toro Company (stocks/TTC), The Toro Company
 

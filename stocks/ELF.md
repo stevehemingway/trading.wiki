@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: spruce-point-capital
-sector: cosmetics
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/cosmetics
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/cosmetics", "thesis/fraud", "thesis/fraud", "sector/cosmetics", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # e.l.f. Beauty (stocks/ELF), e.l.f. Beauty
 

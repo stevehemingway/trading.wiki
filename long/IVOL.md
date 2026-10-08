@@ -1,9 +1,6 @@
 ---
-tags:
- - potential/long
- - thesis/steepening
- - asset-class/fixed-income
-...
+tags: ["potential/long", "thesis/steepening", "asset-class/fixed-income"]
+---
 
 # Quadratic Interest Rate Volatility and Inflation Hedge ETF 
 

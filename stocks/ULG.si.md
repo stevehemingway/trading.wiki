@@ -1,3 +1,7 @@
+---
+tags: [long, "analyst/myles"]
+---
+
 #long
 
 #analyst/myles-kuah

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: culpeper-research
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- sector/sector
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "sector/sector", "thesis/fraud", "thesis/fraud", "analyst/culpeper-research"]
 ---
-
-
-
-
 
 # company_name (stocks/AXSM), company_name
 

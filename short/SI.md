@@ -1,5 +1,5 @@
 ---
-tags: [thesis/fraud, analyst/edwin-dorsey, analyst/marcus-aurelius, potential/short]
+tags: ["thesis/fraud", "analyst/edwin-dorsey", "analyst/marcus-aurelius", "potential/short"]
 ---
 
 # Silvergate

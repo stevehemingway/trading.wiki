@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: sector
+tags: ["thesis/fraud", "analyst/fugazi-research"]
 ---
 
 # Davis Commodities (ds/DTCK)

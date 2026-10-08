@@ -1,23 +1,6 @@
 ---
-analyst: culper-research and capybara-research
-sector: technology
-thesis: None
-tags:
-- short
-- analyst/culpeper-research
-- analyst/culper-research
-- analyst/capybara-research
-- focus/security
-- potential/short
-- sector/ai
-- sector/technology
-- thesis/fraud
+tags: [short, "analyst/culpeper-research", "analyst/culper-research", "analyst/capybara-research", "focus/security", "potential/short", "sector/ai", "sector/technology", "thesis/fraud", "thesis/None", "sector/technology", "analyst/culper-research and capybara-research"]
 ---
-
-
-
-
-
 
 # White Castle
 

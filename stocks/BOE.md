@@ -1,18 +1,6 @@
 ---
-thesis: uranium
-analyst: me
-sector: miners
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/miners
-- thesis/uranium
+tags: ["focus/security", "potential/long", "analyst/me", "sector/miners", "thesis/uranium", "thesis/uranium", "sector/miners", "analyst/me"]
 ---
-
-
-
-
 
 # Boss Resources Ltd. (stocks/BOE), Boss Resources Ltd.
 

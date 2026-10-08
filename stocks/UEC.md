@@ -1,3 +1,7 @@
+---
+tags: [short]
+---
+
 #short
 
 ## Uranium Energy Corp (UEC: NYSE American) — Short Thesis

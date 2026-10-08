@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: spruce-point-capital
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/retail
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/retail", "thesis/fraud", "thesis/fraud", "sector/retail", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # Boot Barn Inc. (stocks/BOOT), Boot Barn Inc.
 

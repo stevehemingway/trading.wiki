@@ -1,13 +1,5 @@
 ---
-thesis: fintech
-analyst: me
-sector: fintech
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/fintech
-- thesis/fintech
+tags: ["focus/security", "potential/long", "analyst/me", "sector/fintech", "thesis/fintech", "thesis/fintech", "sector/fintech", "analyst/me"]
 ---
 
 # Beeline (stocks/Beeline), Beeline

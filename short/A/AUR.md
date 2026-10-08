@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: bleeker-street-research
-sector: software
+tags: ["thesis/fraud", "sector/software", "analyst/bleeker-street-research"]
 ---
 
 # Aurora Innovation (A/AUR)

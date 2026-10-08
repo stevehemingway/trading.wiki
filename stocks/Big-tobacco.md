@@ -1,15 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- focus/theme
-- sector/retail
+tags: ["focus/security", "focus/theme", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 BAT
 Imperial Brands

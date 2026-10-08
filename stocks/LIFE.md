@@ -1,3 +1,7 @@
+---
+tags: ["analyst/edwin", short, "sector/insurance", "thesis/scam"]
+---
+
 # Ethos Technologies 
 
 Update: 4 Oct 2026

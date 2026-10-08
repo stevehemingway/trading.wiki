@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: callisto-research
-sector: crypto
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/callisto-research
-- sector/crypto
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/callisto-research", "sector/crypto", "thesis/thesis", "sector/crypto", "analyst/callisto-research"]
 ---
-
-
-
-
 
 # Bitdeer Technologies (stocks/BTDR), Bitdeer Technologies
 

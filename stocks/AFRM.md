@@ -1,23 +1,6 @@
 ---
-analyst: diogenes and kerrisdalecap
-sector: fintech
-thesis: unprofitable-tech
-tags:
-  - short
-  - analyst/diogenes
-  - analyst/kerrisdalecap
-  - analyst/kerrisdale-capital
-  - focus/security
-  - potential/short
-  - sector/fintech
-  - thesis/unprofitable-tech
-  - missed-boat
+tags: [short, "analyst/diogenes", "analyst/kerrisdalecap", "analyst/kerrisdale-capital", "focus/security", "potential/short", "sector/fintech", "thesis/unprofitable-tech", missed-boat, "thesis/unprofitable-tech", "sector/fintech", "analyst/diogenes and kerrisdalecap"]
 ---
-
-
-
-
-
 
 # Affirm (stocks/AFRM), Affirm
 

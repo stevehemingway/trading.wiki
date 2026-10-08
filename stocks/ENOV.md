@@ -1,21 +1,6 @@
 ---
-analyst: jehoshaphat-research
-sector: medical technology
-thesis: economics
-tags:
-- short
-- analyst/jehoshaphat-research
-- focus/security
-- potential/short
-- sector/medical-technology
-- sector/medical-technology
-- thesis/economics
+tags: [short, "analyst/jehoshaphat-research", "focus/security", "potential/short", "sector/medical-technology", "sector/medical-technology", "thesis/economics", "thesis/economics", "sector/medical technology", "analyst/jehoshaphat-research"]
 ---
-
-
-
-
-
 
 # Enovis (stocks/ENOV), Enovis
 

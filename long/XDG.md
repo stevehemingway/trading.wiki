@@ -1,7 +1,5 @@
 ---
-thesis: biggest companies:OK?
-analyst: analyst
-sector: etf
+tags: ["thesis/biggest companies:OK?", "sector/etf"]
 ---
 
 # SPX 50 (XDG)

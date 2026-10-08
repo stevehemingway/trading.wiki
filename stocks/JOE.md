@@ -1,16 +1,6 @@
 ---
-sector: mining
-tags:
-- analyst/praetorian-capital
-- focus/security
-- potential/long
-- sector/mining
+tags: ["analyst/praetorian-capital", "focus/security", "potential/long", "sector/mining", "sector/mining"]
 ---
-
-
-
-
-
 
 # St Joe
 
@@ -34,7 +24,7 @@ _“It has been widely known that JOE traded for a tiny fraction of its liquidat
   
 _“I believe that JOE will grow revenue at 30% to 50% each year for the foreseeable future, with earnings growing at a much faster clip. Meanwhile, I believe the shares trade at a single-digit multiple on Adjusted Funds from Operations (AFFO) looking out to 2024, while substantial asset value is tossed in for free.”_  
   
-**Further Research Material** 
+**Further Research Material** 
 
 -   [Latest Annual Report](https://macro-operators.ontraport.com/c/s/p44/6EQwt/Y/s2tu/yZK/6VXWJi/6rfaGytTOT/P/P/YZ)
 -   [Latest Investor Presentation](https://macro-operators.ontraport.com/c/s/p44/6EQwt/e/s2GP/yZK/6VXWJi/6LuJ7JoRca/P/P/YZ)

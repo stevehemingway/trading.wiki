@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: citron
-sector: resi-real-estate
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/citron
-- sector/resi-real-estate
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/citron", "sector/resi-real-estate", "thesis/fraud", "thesis/fraud", "sector/resi-real-estate", "analyst/citron"]
 ---
-
-
-
-
 
 # Opendoor Technologies (stocks/OPEN), Opendoor Technologies
 

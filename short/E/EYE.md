@@ -1,7 +1,5 @@
 ---
-thesis: demand and supply
-analyst: bristlemoon-capital
-sector: retail
+tags: ["thesis/demand and supply", "sector/retail", "analyst/bristlemoon-capital"]
 ---
 
 # National Vision Holdings (E/EYE)

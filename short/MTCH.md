@@ -1,7 +1,5 @@
 ---
-thesis: declining revenue
-analyst: bristle moon capital
-sector: sector
+tags: ["thesis/declining revenue", "analyst/bristle moon capital"]
 ---
 
 # company name (MTCH)

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: gotham-city-research
-sector: pharma
+tags: ["thesis/fraud", "sector/pharma", "analyst/gotham-city-research"]
 ---
 
 # Grifols (GRFS)
@@ -17,6 +15,6 @@ latest change: 2025-10-29
 
 ## 2024-3-10 Update from Gotham City
 
-> Gotham City Research published an update on Grifols (NASDAQ: GRFS — $5.77 billion), a Spanish pharmaceutical company. The update focuses on a roughly $300 million loan between Grifols and a related party classified vaguely as “other financial assets with other related parties.”
+> Gotham City Research published an update on Grifols (NASDAQ: GRFS — $5.77 billion), a Spanish pharmaceutical company. The update focuses on a roughly $300 million loan between Grifols and a related party classified vaguely as “other financial assets with other related parties.”
 
 [Link.](https://www.gothamcityresearch.com/post/grifols-sa-how-an-advance-payment-becomes-a-loan-part-i)

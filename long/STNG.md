@@ -1,5 +1,5 @@
 ---
-tags: [thesis/sanctions, potential/long, sector/energy/oil]
+tags: ["thesis/sanctions", "potential/long", "sector/energy/oil"]
 ---
 
 # Scorpio Tankers

@@ -1,17 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- focus/security
-- potential/short
-- sector/technology
-- thesis/value
+tags: [short, "focus/security", "potential/short", "sector/technology", "thesis/value", "sector/technology"]
 ---
-
-
-
-
-
 
 # Celsius Holdings Inc
 

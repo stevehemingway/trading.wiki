@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: crypto
+tags: ["thesis/fraud", "sector/crypto", "analyst/fugazi-research"]
 ---
 
 # Sharplink Gaming (SBET)

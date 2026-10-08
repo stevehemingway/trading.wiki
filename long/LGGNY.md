@@ -1,6 +1,7 @@
 ---
-tags: [potential/long, sector/insurance, thesis/dividend-growth, analyst/tudor-invest]
+tags: ["potential/long", "sector/insurance", "thesis/dividend-growth", "analyst/tudor-invest"]
 ---
+
 # Legal and General
 
 It's rare to see a US-focussed analyst recommending a UK stock.

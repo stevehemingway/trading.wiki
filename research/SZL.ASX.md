@@ -1,9 +1,6 @@
 ---
-tags:
-  - potential/long
-  - needs-more-research
-  - analyst/rogue-funds
-...
+tags: ["potential/long", needs-more-research, "analyst/rogue-funds"]
+---
 
 # Sezzle (ASX)
 

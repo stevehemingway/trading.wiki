@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hithawk
-sector: media
+tags: ["thesis/fraud", "sector/media", "analyst/hithawk"]
 ---
 
 # Trustpilot (TRST)

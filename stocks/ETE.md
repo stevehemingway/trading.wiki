@@ -1,16 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/oil-transportation
-sector: oil-transportation
-analyst: me
+tags: ["focus/security", "potential/long", "analyst/me", "sector/oil-transportation", "sector/oil-transportation", "analyst/me"]
 ---
-
-
-
-
 
 Not sure how you came across this.
 

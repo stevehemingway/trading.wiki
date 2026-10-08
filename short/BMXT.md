@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: Old Time REITser
-sector: REIT
+tags: ["thesis/economics", "sector/REIT", "analyst/Old Time REITser"]
 ---
 
 # Blackstone Mortgage Trust (BMXT)

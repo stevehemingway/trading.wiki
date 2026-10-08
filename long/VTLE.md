@@ -1,5 +1,5 @@
 ---
-tags: [analyst/bison-interests, potential/long, thesis/undervalued, sector/energy]
+tags: ["analyst/bison-interests", "potential/long", "thesis/undervalued", "sector/energy"]
 ---
 
 # Vital Energy
@@ -7,7 +7,7 @@ tags: [analyst/bison-interests, potential/long, thesis/undervalued, sector/energ
 Permian play:
 ![](https://mailgun.substack.com/api/v1/email/open?token=eyJtIjoiPDIwMjMwMTIwMTUxODIyLjMuOThkNGQyYTU0ZDI4Yjg1YUBtZzIuc3Vic3RhY2suY29tPiIsInUiOjExMDIwMjUsInIiOiJzdGV2ZUBhY2tzYW0uY29tIiwiZCI6Im1nMi5zdWJzdGFjay5jb20iLCJwIjo5NzkxMjU3NCwidCI6Im5ld3NsZXR0ZXIiLCJhIjoiZXZlcnlvbmUiLCJzIjoxMjQ1OTgyLCJjIjoicG9zdCIsImYiOnRydWUsInBvc2l0aW9uIjoidG9wIiwiaWF0IjoxNjc0MjI3OTA2LCJleHAiOjE2NzY4MTk5MDYsImlzcyI6InB1Yi0wIiwic3ViIjoiZW8ifQ.P-3B_ldi7b4ojCqaVHlkn0hm3dFyCQecnVRA14DQ3ho)
 
-[Open in app](https://open.substack.com/pub/bisoninterests/p/vital-energy-is-deeply-discounted?utm_source=email&redirect=app-store "Click to open https://open.substack.com/pub/bisoninterests/p/vital-energy-is-deeply-discounted?utm_source=email&redirect=app-store") or [online](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE1UQXlNREkxTENKd2IzTjBYMmxrSWpvNU56a3hNalUzTkN3aWFXRjBJam94TmpjME1qSTNPVEEyTENKbGVIQWlPakUyTnpZNE1UazVNRFlzSW1semN5STZJbkIxWWkweE1qUTFPVGd5SWl3aWMzVmlJam9pY0c5emRDMXlaV0ZqZEdsdmJpSjkuLURUVW1rT3pMd2lCYzgzVGJ2dnhWZGRuZ1FST01DeXpzSDVocDRLeGJ1dyIsInAiOjk3OTEyNTc0LCJzIjoxMjQ1OTgyLCJmIjp0cnVlLCJ1IjoxMTAyMDI1LCJpYXQiOjE2NzQyMjc5MDYsImV4cCI6MTY3NjgxOTkwNiwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.c9_NU28cXFH4-FIaT33s-9CfY07-XCnTZkN9jCl_2jY? "Click to open https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_…")
+[Open in app](https://open.substack.com/pub/bisoninterests/p/vital-energy-is-deeply-discounted?utm_source=email&redirect=app-store "Click to open https://open.substack.com/pub/bisoninterests/p/vital-energy-is-deeply-discounted?utm_source=email&redirect=app-store") or [online](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE1UQXlNREkxTENKd2IzTjBYMmxrSWpvNU56a3hNalUzTkN3aWFXRjBJam94TmpjME1qSTNPVEEyTENKbGVIQWlPakUyTnpZNE1UazVNRFlzSW1semN5STZJbkIxWWkweE1qUTFPVGd5SWl3aWMzVmlJam9pY0c5emRDMXlaV0ZqZEdsdmJpSjkuLURUVW1rT3pMd2lCYzgzVGJ2dnhWZGRuZ1FST01DeXpzSDVocDRLeGJ1dyIsInAiOjk3OTEyNTc0LCJzIjoxMjQ1OTgyLCJmIjp0cnVlLCJ1IjoxMTAyMDI1LCJpYXQiOjE2NzQyMjc5MDYsImV4cCI6MTY3NjgxOTkwNiwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.c9_NU28cXFH4-FIaT33s-9CfY07-XCnTZkN9jCl_2jY? "Click to open https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_…")
 
 [![](https://substackcdn.com/image/fetch/w_1100,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5c80e78c-189f-4fbe-92f7-e1936641edd1_3527x974.png)](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE1UQXlNREkxTENKd2IzTjBYMmxrSWpvNU56a3hNalUzTkN3aWFXRjBJam94TmpjME1qSTNPVEEyTENKbGVIQWlPakUyTnpZNE1UazVNRFlzSW1semN5STZJbkIxWWkweE1qUTFPVGd5SWl3aWMzVmlJam9pY0c5emRDMXlaV0ZqZEdsdmJpSjkuLURUVW1rT3pMd2lCYzgzVGJ2dnhWZGRuZ1FST01DeXpzSDVocDRLeGJ1dyIsInAiOjk3OTEyNTc0LCJzIjoxMjQ1OTgyLCJmIjp0cnVlLCJ1IjoxMTAyMDI1LCJpYXQiOjE2NzQyMjc5MDYsImV4cCI6MTY3NjgxOTkwNiwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.c9_NU28cXFH4-FIaT33s-9CfY07-XCnTZkN9jCl_2jY? "Click to open https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_…")
 
@@ -21,7 +21,7 @@ Permian play:
 
 [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/87453426-5736-487a-ac61-bade04100d18_3545x1970.png)](https://substack.com/redirect/302d1e71-36de-419e-bc83-b0fc3cd70ccf?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/302d1e71-36de-419e-bc83-b0fc3cd70ccf?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98")
 
- 
+ 
 
 [![](https://substackcdn.com/image/fetch/w_36,c_scale,f_png,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Ficon%2FLucideHeart%3Fv%3D4%26height%3D36%26fill%3Dnone%26stroke%3D%2523808080%26strokeWidth%3D2)](https://substack.com/app-link/post?publication_id=1245982&post_id=97912574&utm_source=substack&isFreemail=true&submitLike=true&token=eyJ1c2VyX2lkIjoxMTAyMDI1LCJwb3N0X2lkIjo5NzkxMjU3NCwicmVhY3Rpb24iOiLinaQiLCJpYXQiOjE2NzQyMjc5MDYsImV4cCI6MTY3NjgxOTkwNiwiaXNzIjoicHViLTEyNDU5ODIiLCJzdWIiOiJyZWFjdGlvbiJ9.8orgM2Nn_JY8NUaBzR8MWHBSZIMLRrDL_lWFJMZYyMA&utm_medium=email "Click to open https://substack.com/app-link/post?publication_id=1245982&post_id=97912574&utm_source=substack&isFreemail=true&submitLike=true&token=eyJ…")
 
@@ -31,11 +31,11 @@ Permian play:
 
 [![](https://substackcdn.com/image/fetch/w_36,c_scale,f_png,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Ficon%2FLucideArrowLeftRight%3Fv%3D4%26height%3D36%26fill%3Dnone%26stroke%3D%2523808080%26strokeWidth%3D2)CROSS-POST](https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_dXRtX3NvdXJjZT1zdWJzdGFjayZ1dG1fbWVkaXVtPWVtYWlsJnNob3dSZXN0YWNrTW9kYWw9dHJ1ZSIsInAiOjk3OTEyNTc0LCJzIjoxMjQ1OTgyLCJmIjp0cnVlLCJ1IjoxMTAyMDI1LCJpYXQiOjE2NzQyMjc5MDYsImV4cCI6MTY3NjgxOTkwNiwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.9e78KYxINmUPD_Fn8EcKo_Ors1z3YN5jklVFZDEsYzg? "Click to open https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9iaXNvbmludGVyZXN0cy5zdWJzdGFjay5jb20vcC92aXRhbC1lbmVyZ3ktaXMtZGVlcGx5LWRpc2NvdW50ZWQ_…")
 
- 
+ 
 
 The fundamental setup for oil and related equities remains compelling due to steadily rising demand and supply disappointments due to underinvestment and policy constraints. However, oil prices languished in the back half of 2022 as China’s unexpected, extended zero-Covid lockdowns softened demand, potentially by as much as 3MM bbl/d.
 
-Now that China is unwinding it’s zero-Covid policy, its economic activity is rebounding, and oil prices are on the move in response to rising demand. With higher interest in oil and associated equities, and having highlighted the disproportionate opportunity in smaller cap oil & gas equities in our [2023 Outlook](https://substack.com/redirect/6d305b74-324c-4f55-8594-ad1ee46375ec?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/6d305b74-324c-4f55-8594-ad1ee46375ec?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98"), it is timely to share a portion of our investment thesis on a heavily discounted Bison portfolio position: Vital Energy (NYSE: VTLE).
+Now that China is unwinding it’s zero-Covid policy, its economic activity is rebounding, and oil prices are on the move in response to rising demand. With higher interest in oil and associated equities, and having highlighted the disproportionate opportunity in smaller cap oil & gas equities in our [2023 Outlook](https://substack.com/redirect/6d305b74-324c-4f55-8594-ad1ee46375ec?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/6d305b74-324c-4f55-8594-ad1ee46375ec?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98"), it is timely to share a portion of our investment thesis on a heavily discounted Bison portfolio position: Vital Energy (NYSE: VTLE).
 
 Vital Energy is ~75,000 boe/d Permian focused E&P operating on 163,000 net acres. Vital’s share price has underperformed peers in the last year due to operational headwinds, production misses, and other issues:
 
@@ -55,7 +55,7 @@ The situation has since improved, with Vital having recorded better well perform
 
 [![](https://substackcdn.com/image/fetch/w_2882,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50d726b2-d42d-4655-b479-5ad78d90c8cd_1441x646.png)](https://substack.com/redirect/6f11b633-338f-4811-ad42-401391744c50?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/6f11b633-338f-4811-ad42-401391744c50?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98")
 
- Despite producing more oil than the high end of management guidance in Q4 2022, Vital’s shares aren’t getting any credit, which presents an opportunity to invest in Vital at a steep discount ahead of broader market realization of operational recovery:
+ Despite producing more oil than the high end of management guidance in Q4 2022, Vital’s shares aren’t getting any credit, which presents an opportunity to invest in Vital at a steep discount ahead of broader market realization of operational recovery:
 
 [![](https://substackcdn.com/image/fetch/w_2912,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff10924d9-e73c-49e1-91fc-e7b00bb41424_2667x1500.png)](https://substack.com/redirect/1204f4f4-f64d-482b-8207-ecada3effca8?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/1204f4f4-f64d-482b-8207-ecada3effca8?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98")
 
@@ -93,7 +93,7 @@ And while there is upside to all VTLE’s peers if they were to trade up to thei
 
 [![](https://substackcdn.com/image/fetch/w_2912,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F731263fa-54e0-44d5-bb23-b948cbbac753_2667x1500.png)](https://substack.com/redirect/aa7de7bb-d484-46b5-87d1-d618740b95ed?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/aa7de7bb-d484-46b5-87d1-d618740b95ed?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98")
 
-**Debt & Liquidity** 
+**Debt & Liquidity** 
 
 Even if commodity prices don’t rise, Vital’s free cash flow is likely to be higher in 2023 as it pays off high interest debt and buys back debt on the open market. Vital’s debt repurchases significantly lower interest payments, unlock free cash flow and are highly accretive to shareholders as they make room for Vital to buy back deeply discounted shares. In 2022, Vital repurchased $285MM of various senior note tranches, with interest rates ranging from 7.750% to 10.125%.
 
@@ -109,7 +109,7 @@ Like all oil and gas producers, Vital is exposed to commodity price risk. If oil
 
 **Management**
 
-It is important to note that Vital is increasingly focused on ESG and non-commercial measures and activities. This includes the recent rebranding of the company from Laredo to Vital. We are returns oriented, and the costs of these measures seem unjustified and may be **increasing** the discount VTLE is experiencing in the market. However, as the company pays off debt and increasingly buys back stock, this discount may result in more accretion from share buybacks. And this ESG focus may make a buyout more palatable for larger companies, particularly to pay the premium likely necessary to successfully acquire such a heavily discounted producer.
+It is important to note that Vital is increasingly focused on ESG and non-commercial measures and activities. This includes the recent rebranding of the company from Laredo to Vital. We are returns oriented, and the costs of these measures seem unjustified and may be **increasing** the discount VTLE is experiencing in the market. However, as the company pays off debt and increasingly buys back stock, this discount may result in more accretion from share buybacks. And this ESG focus may make a buyout more palatable for larger companies, particularly to pay the premium likely necessary to successfully acquire such a heavily discounted producer.
 
 **Conclusion/Takeaways**
 

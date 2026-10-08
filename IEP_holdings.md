@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 As of March 31, 2023, the biggest holdings of Icahn Enterprises LLP are:
 
 * Dana Incorporated (DAN) - 9.9%

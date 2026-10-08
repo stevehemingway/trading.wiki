@@ -1,21 +1,6 @@
 ---
-analyst: me
-sector: builing and security systems
-thesis: dominant position
-tags:
-- analyst/me
-- focus/security
-- potential/long
-- sector/builing-and-security-systems
-- sector/builing-and-security-systems
-- thesis/dominant-position
-- thesis/dominant-position
+tags: ["analyst/me", "focus/security", "potential/long", "sector/builing-and-security-systems", "sector/builing-and-security-systems", "thesis/dominant-position", "thesis/dominant-position", "thesis/dominant position", "sector/builing and security systems", "analyst/me"]
 ---
-
-
-
-
-
 
 # Assa Abloy (stocks/ASSAB), Assa Abloy
 

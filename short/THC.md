@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda-research
-sector: healthcare
+tags: ["thesis/fraud", "sector/healthcare", "analyst/fuzzy-panda-research"]
 ---
 
 # Tenet Healthcare (THC)

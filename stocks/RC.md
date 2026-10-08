@@ -1,3 +1,7 @@
+---
+tags: [short, "sector/reit", "thesis/credit", "analyst/old"]
+---
+
 # Ready Capital ($RC)
 
 Basically, non-performing loans might tip this mortgage REIT over the edge.

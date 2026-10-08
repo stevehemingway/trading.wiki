@@ -1,9 +1,6 @@
 ---
-tags: 
-- short
-  - thesis/expensive
-  - analyst/me
-...
+tags: [short, "thesis/expensive", "analyst/me"]
+---
 
 # Digital Realty Trust
 

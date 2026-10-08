@@ -1,7 +1,5 @@
 ---
-thesis: technology
-analyst: kerrisdale-capital
-sector: tech-hardware
+tags: ["thesis/technology", "sector/tech-hardware", "analyst/kerrisdale-capital"]
 ---
 
 # Pure Storage (PSTG)

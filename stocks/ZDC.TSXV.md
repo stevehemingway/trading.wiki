@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: left-field-investing
-sector: infrastructure
-tags:
-- focus/security
-- potential/long
-- analyst/left-field-investing
-- sector/infrastructure
-- thesis/economics
-- market/canada
+tags: ["focus/security", "potential/long", "analyst/left-field-investing", "sector/infrastructure", "thesis/economics", "market/canada", "thesis/economics", "sector/infrastructure", "analyst/left-field-investing"]
 ---
-
-
-
-
 
 # Zedcor Inc (stocks/ZDC.TSXV), Zedcor Inc
 

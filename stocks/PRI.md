@@ -1,19 +1,6 @@
 ---
-thesis: ponzi
-analyst: edwin-dorsey
-sector: insurance
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/insurance
-- thesis/ponzi
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/insurance", "thesis/ponzi", "thesis/ponzi", "sector/insurance", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Primerica Inc (stocks/PRI), Primerica Inc
 

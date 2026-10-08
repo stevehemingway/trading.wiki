@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- potential/long
-- sector/defence
-- sector/retail
-- thesis/wars
+tags: ["focus/security", "potential/long", "sector/defence", "sector/retail", "thesis/wars", "sector/retail"]
 ---
-
-
-
-
-
 
 # Lockheed Martin
 This is a cashflow monster. It is a bit expensive tho.

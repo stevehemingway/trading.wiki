@@ -1,9 +1,6 @@
 ---
-tags:
-  - analyst/marc-rubenstein
-  - thesis/roll-up
-  - potential/short
-...
+tags: ["analyst/marc-rubenstein", "thesis/roll-up", "potential/short"]
+---
 
 # PacWest (and others)
 

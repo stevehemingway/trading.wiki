@@ -1,10 +1,5 @@
 ---
-tags: 
-- analyst/fugazi-research
-    - thesis/chinese-microcap-fraud
-        - sector/financial-services 
-        - risk/china 
-        - short 
+tags: ["analyst/fugazi-research", "thesis/chinese-microcap-fraud", "sector/financial-services", "risk/china", short]
 ---
 
 # $MTC: From Delisting Risk to a Half-Billion-Dollar Fantasy

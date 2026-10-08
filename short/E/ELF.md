@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point
-sector: cosmetics
+tags: ["thesis/fraud", "sector/cosmetics", "analyst/spruce-point"]
 ---
 
 # e.l.f. Beauty (E/ELF)

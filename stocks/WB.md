@@ -1,3 +1,7 @@
+---
+tags: ["analyst/j"]
+---
+
 # Weibo
 
 #analyst/j-capital-research 

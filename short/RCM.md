@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: jehoshaphat-research
-sector: health-admin
+tags: ["thesis/fraud", "sector/health-admin", "analyst/jehoshaphat-research"]
 ---
 
 # R1 RCM (RCM)

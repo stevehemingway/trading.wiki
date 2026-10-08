@@ -1,18 +1,6 @@
 ---
-thesis: fraud
-analyst: me
-sector: sector
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/sector
-- thesis/fraud
+tags: ["focus/security", "potential/long", "analyst/me", "sector/sector", "thesis/fraud", "thesis/fraud", "analyst/me"]
 ---
-
-
-
-
 
 # company_name (stocks/BANCO-DE-CHILE), company_name
 

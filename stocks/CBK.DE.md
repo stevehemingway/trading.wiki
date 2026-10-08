@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- market/germany
-- potential/long
-- sector/retail
-- thesis/buybacks
+tags: ["focus/security", "market/germany", "potential/long", "sector/retail", "thesis/buybacks", "sector/retail"]
 ---
-
-
-
-
-
 
 # Commerzbank
 

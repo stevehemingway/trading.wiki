@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: dorsey
-sector: digital media
+tags: ["thesis/fraud", "sector/digital media", "analyst/dorsey"]
 ---
 
 # QMMM Holdings (QMMM)

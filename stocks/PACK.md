@@ -1,14 +1,6 @@
 ---
-sector: mining
-tags:
-- focus/security
-- sector/mining
+tags: ["focus/security", "sector/mining", "sector/mining"]
 ---
-
-
-
-
-
 
 # Ranpack
 

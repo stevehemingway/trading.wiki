@@ -1,19 +1,6 @@
 ---
-sector: industrial
-tags:
-- focus/security
-- market/denmark
-- potential/long
-- sector/industrial
-- sector/industrials
-- source/self
-- thesis/cheap
+tags: ["focus/security", "market/denmark", "potential/long", "sector/industrial", "sector/industrials", "source/self", "thesis/cheap", "sector/industrial"]
 ---
-
-
-
-
-
 
 # Rias A/S (Denmark)
 

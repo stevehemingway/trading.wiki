@@ -1,7 +1,6 @@
-
-
-
-
+---
+tags: []
+---
 
 theworks(fraud, bear-cave, XP Inc (NASDAQ: XP — .8 billion) is a Brazilian investment services company on a mission “to transform the financial markets in Brazil to improve the lives of people in our country.” Through a collection of more than 13,000 autonomous brokers, XP offers a variety of financial products to Brazilians ranging from stock trading, credit cards, and private funds. The Bear Cave believes the XP model is on the brink of implosion, with infuriated brokers, a broken sales culture, and meddling management among the company’s many problems.
 

@@ -1,7 +1,5 @@
 ---
-thesis: oversold
-analyst: hunterbrook
-sector: ai
+tags: ["thesis/oversold", "sector/ai", "analyst/hunterbrook"]
 ---
 
 # Evolv Technologies Inc. (EVLV)

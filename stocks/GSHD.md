@@ -1,18 +1,6 @@
 ---
-analyst: wolfpack
-tags:
-- short
-- analyst/wolfpack
-- analyst/wolfpack-research
-- focus/security
-- potential/short
-- thesis/fraud
+tags: [short, "analyst/wolfpack", "analyst/wolfpack-research", "focus/security", "potential/short", "thesis/fraud", "analyst/wolfpack"]
 ---
-
-
-
-
-
 
 https://wolfpackresearch.com/research/goosehead/
 

@@ -1,7 +1,5 @@
 ---
-tags: 
-- short
-- sector/
+tags: [short, "sector/"]
 ---
 
 # WATT: diluting share to extinction.

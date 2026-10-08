@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: spruce-point
-sector: services
+tags: ["thesis/economics", "sector/services", "analyst/spruce-point"]
 ---
 
 # Zillow Group (Z)

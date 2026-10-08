@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- analyst/me
-- focus/security
-- potential/long
-- sector/finance
-- thesis/defence
+tags: ["analyst/me", "focus/security", "potential/long", "sector/finance", "thesis/defence", "sector/finance"]
 ---
-
-
-
-
-
 
 # Huntingdon-Ingalls
 

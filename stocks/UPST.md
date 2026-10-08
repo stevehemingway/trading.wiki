@@ -1,19 +1,6 @@
 ---
-thesis: legal-threats
-analyst: bleeker-street-research
-sector: finance
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/bleeker-street-research
-- sector/finance
-- thesis/legal-threats
+tags: [short, "focus/security", "potential/short", "analyst/bleeker-street-research", "sector/finance", "thesis/legal-threats", "thesis/legal-threats", "sector/finance", "analyst/bleeker-street-research"]
 ---
-
-
-
-
 
 # Upstart Holdings (stocks/UPST), Upstart Holdings
 

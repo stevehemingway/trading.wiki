@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: IT
-thesis: fraud
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/IT
-- sector/it
-- thesis/fraud
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/IT", "sector/it", "thesis/fraud", "thesis/fraud", "sector/IT", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Perion Network Ltd. (stocks/PERI), Perion Network Ltd.
 

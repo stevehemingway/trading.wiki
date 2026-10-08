@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: restrinct
-sector: tech
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/restrinct
-- sector/tech
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/restrinct", "sector/tech", "thesis/thesis", "sector/tech", "analyst/restrinct"]
 ---
-
-
-
-
 
 # Fabrinet (stocks/FN), Fabrinet
 

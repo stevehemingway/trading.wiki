@@ -1,17 +1,6 @@
 ---
-thesis: fraud
-analyst: snowcap-research
-sector: construction
-tags:
-- focus/security
-- analyst/snowcap-research
-- sector/construction
-- thesis/fraud
+tags: ["focus/security", "analyst/snowcap-research", "sector/construction", "thesis/fraud", "thesis/fraud", "sector/construction", "analyst/snowcap-research"]
 ---
-
-
-
-
 
 # Sterling Infrastructure Inc (stocks/STRL), Sterling Infrastructure Inc
 

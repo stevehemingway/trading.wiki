@@ -1,5 +1,5 @@
 ---
-tags: [potential/short, thesis/fraud, analyst/scorpion-capital]
+tags: ["potential/short", "thesis/fraud", "analyst/scorpion-capital"]
 ---
 
 # Twist Biologics(?)

@@ -1,3 +1,7 @@
+---
+tags: [short]
+---
+
 #short
 
 ## Cloudflare (NET) — Short Thesis

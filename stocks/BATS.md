@@ -1,17 +1,6 @@
 ---
-tags:
-- focus/security
-- thesis/cashflow
-- potential/long
-- trigger/fines
-- trigger/return-to-buybacks
-- analyst/me
-- thesis/value
+tags: ["focus/security", "thesis/cashflow", "potential/long", "trigger/fines", "trigger/return-to-buybacks", "analyst/me", "thesis/value"]
 ---
-
-
-
-
 
 # British American Tobacco
 

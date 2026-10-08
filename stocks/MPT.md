@@ -1,7 +1,5 @@
 ---
-tags:
-- short
-- market/usa
+tags: [short, "market/usa"]
 ---
 
 # Medical Properties Trust (MPW)

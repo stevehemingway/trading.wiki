@@ -1,17 +1,6 @@
 ---
-sector: energy
-tags:
-- short
-- focus/security
-- potential/short
-- sector/energy
-- thesis/legal-crackdown
+tags: [short, "focus/security", "potential/short", "sector/energy", "thesis/legal-crackdown", "sector/energy"]
 ---
-
-
-
-
-
 
 # Las Vegas Sands
 

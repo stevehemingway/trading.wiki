@@ -1,7 +1,5 @@
 ---
-thesis: weak tech
-analyst: grizzly-research
-sector: AI
+tags: ["thesis/weak tech", "sector/AI", "analyst/grizzly-research"]
 ---
 
 # Pony AI (PONY)

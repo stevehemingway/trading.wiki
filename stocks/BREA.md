@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: sport
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/fugazi-research
-- sector/sport
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/fugazi-research", "sector/sport", "thesis/fraud", "thesis/fraud", "sector/sport", "analyst/fugazi-research"]
 ---
-
-
-
-
 
 # Brera Holdings PLC (stocks/BREA), Brera Holdings PLC
 

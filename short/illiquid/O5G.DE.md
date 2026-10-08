@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: muddy-waters
-sector: real-estate
+tags: ["thesis/fraud", "sector/real-estate", "analyst/muddy-waters"]
 ---
 
 # CPI Property Group (O5G.DE)

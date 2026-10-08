@@ -1,7 +1,5 @@
 ---
-thesis: politics
-analyst: dorsey
-sector: employees
+tags: ["thesis/politics", "sector/employees", "analyst/dorsey"]
 ---
 
 # Elon Musk and Starlink have gained a powerful new ally in competing against Viasat. Based on the collective reviews of customers (VSAT)

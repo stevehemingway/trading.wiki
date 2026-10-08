@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: morpheus-research
-sector: mining
+tags: ["thesis/fraud", "sector/mining", "analyst/morpheus-research"]
 ---
 
 # Collective Mining (CNL)

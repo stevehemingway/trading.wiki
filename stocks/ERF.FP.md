@@ -1,22 +1,6 @@
 ---
-analyst: muddy-waters
-sector: drug testing
-thesis: fraud
-tags:
-- short
-- analyst/muddy-waters
-- focus/security
-- market/france
-- potential/short
-- sector/drug-testing
-- sector/drug-testing
-- thesis/fraud
+tags: [short, "analyst/muddy-waters", "focus/security", "market/france", "potential/short", "sector/drug-testing", "sector/drug-testing", "thesis/fraud", "thesis/fraud", "sector/drug testing", "analyst/muddy-waters"]
 ---
-
-
-
-
-
 
 # Eurofins (stocks/ERF.FP), Eurofins
 

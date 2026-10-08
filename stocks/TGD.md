@@ -1,18 +1,6 @@
 ---
-thesis: thesis
-analyst: byrne hobart
-sector: aerospace
-tags:
-- focus/security
-- potential/long
-- analyst/byrne-hobart
-- sector/aerospace
-- thesis/thesis
+tags: ["focus/security", "potential/long", "analyst/byrne-hobart", "sector/aerospace", "thesis/thesis", "sector/aerospace", "analyst/byrne hobart"]
 ---
-
-
-
-
 
 # Transdigm (stocks/TGD), Transdigm
 

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: hindenburg-research
-sector: leisure
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hindenburg-research
-- sector/leisure
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/hindenburg-research", "sector/leisure", "thesis/fraud", "thesis/fraud", "sector/leisure", "analyst/hindenburg-research"]
 ---
-
-
-
-
 
 # Golden Heaven Group Holdings (stocks/GDHG), Golden Heaven Group Holdings
 

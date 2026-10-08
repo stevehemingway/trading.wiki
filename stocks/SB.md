@@ -1,18 +1,6 @@
 ---
-sector: mining
-tags:
-- analyst/me
-- focus/security
-- sector/mining
-- sector/shipping
-- thesis/thesis
+tags: ["analyst/me", "focus/security", "sector/mining", "sector/shipping", "thesis/thesis", "sector/mining"]
 ---
-
-
-
-
-
-
 
 # Safe Bulkers Ltd. (SB)
 

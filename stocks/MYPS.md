@@ -1,3 +1,7 @@
+---
+tags: [long, "thesis/buybacks", "thesis/balance"]
+---
+
 # Playstudio 
 
 

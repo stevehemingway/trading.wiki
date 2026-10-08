@@ -1,18 +1,6 @@
 ---
-thesis: legal-turnaround
-analyst: rogue funds
-sector: software
-tags:
-- focus/security
-- potential/long
-- analyst/rogue-funds
-- sector/software
-- thesis/legal-turnaround
+tags: ["focus/security", "potential/long", "analyst/rogue-funds", "sector/software", "thesis/legal-turnaround", "thesis/legal-turnaround", "sector/software", "analyst/rogue funds"]
 ---
-
-
-
-
 
 # Rimini Street (stocks/RS), Rimini Street
 

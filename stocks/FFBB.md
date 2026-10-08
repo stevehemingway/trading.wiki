@@ -1,18 +1,6 @@
 ---
-thesis: thesis
-analyst: rogue-funds
-sector: banking
-tags:
-- focus/security
-- potential/long
-- analyst/rogue-funds
-- sector/banking
-- thesis/thesis
+tags: ["focus/security", "potential/long", "analyst/rogue-funds", "sector/banking", "thesis/thesis", "sector/banking", "analyst/rogue-funds"]
 ---
-
-
-
-
 
 # FFB Bancorp (stocks/FFBB), FFB Bancorp
 

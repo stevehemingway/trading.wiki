@@ -1,6 +1,7 @@
 ---
-tags: [todo, potential/long]
+tags: [todo, "potential/long"]
 ---
+
 # Vodafone
 
 Maybe it's finally got cheap enough to buy.

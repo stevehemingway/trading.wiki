@@ -1,3 +1,7 @@
+---
+tags: [long]
+---
+
 # Tanker Operators - Overview
 
 Main publicly traded tanker operators, organized by vessel type and primary listing.

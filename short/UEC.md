@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point-research
-sector: Uranium Enrichment Corporation
+tags: ["thesis/fraud", "sector/Uranium Enrichment Corporation", "analyst/spruce-point-research"]
 ---
 
 # see below (UEC)

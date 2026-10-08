@@ -1,18 +1,5 @@
 ---
-analyst: me
-sector: healthcare
-tags:
-- analyst/me
-- focus/security
-- potential/long
-- sector/healthcare
-- sector/pharmacy
-- thesis/LTC
-- thesis/ALF
-- thesis/defensive
-- thesis/demographics
-- thesis/growth
-- thesis/M&A
+tags: ["analyst/me", "focus/security", "potential/long", "sector/healthcare", "sector/pharmacy", "thesis/LTC", "thesis/ALF", "thesis/defensive", "thesis/demographics", "thesis/growth", "thesis/M&A", "sector/healthcare", "analyst/me"]
 ---
 
 # Guardian Pharmacy Services (GRDN-US) - LTC Analysis

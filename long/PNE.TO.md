@@ -1,7 +1,5 @@
 ---
-thesis: value
-analyst: ??
-sector: energy
+tags: ["thesis/value", "sector/energy", "analyst/??"]
 ---
 
 # Pine Cliff Energy Ltd. (PNE.TO)

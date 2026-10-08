@@ -1,21 +1,6 @@
 ---
-analyst: viceroy-research
-sector: REIT
-thesis: economics
-tags:
-- short
-- analyst/viceroy-research
-- focus/security
-- potential/short
-- sector/REIT
-- sector/reit
-- thesis/economics
+tags: [short, "analyst/viceroy-research", "focus/security", "potential/short", "sector/REIT", "sector/reit", "thesis/economics", "thesis/economics", "sector/REIT", "analyst/viceroy-research"]
 ---
-
-
-
-
-
 
 # Arbor Realty Trust Inc. (stocks/ARB), Arbor Realty Trust Inc.
 

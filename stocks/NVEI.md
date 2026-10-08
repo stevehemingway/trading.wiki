@@ -1,18 +1,6 @@
 ---
-analyst: spruce-point
-sector: technology
-tags:
-- analyst/spruce-point
-- focus/security
-- sector/technology
-- todo
+tags: ["analyst/spruce-point", "focus/security", "sector/technology", todo, "sector/technology", "analyst/spruce-point"]
 ---
-
-
-
-
-
-
 
 # Spruce Point Capital Management Will Release A Unique And Special New Investigative Report Tomorrow
 

@@ -1,6 +1,7 @@
 ---
-tags: [potential/short,  source/Bear-Cave, analyst/culper-research, problem/unborrowable]
+tags: ["potential/short", "source/Bear-Cave", "analyst/culper-research", "problem/unborrowable"]
 ---
+
 # Rumble Inc
 
 > **Rumble** (NASDAQ: RUM — $2.29 billion) describes itself as “a high growth, video sharing platform designed to help content creators manage, distribute, and monetize their content.” In reality, Rumble is largely YouTube for hyper-conservatives and it has struggled to move into mainstream content. Despite backing from Republican heavyweights, financial progress has been slow and the company’s key operating metrics appear dubious. Currently trading for ~170x revenue, Rumble shares may be priced to tumble.
@@ -21,7 +22,7 @@ tags: [potential/short,  source/Bear-Cave, analyst/culper-research, problem/unbo
 > 
 
 <blockquote>
-Rumble (NASDAQ: RUM — $1.46 billion) describes itself as “a high-growth neutral video platform designed to be immune to cancel culture.” Rumble is functionally equivalent to a conservative YouTube with stars ranging from Alex Jones to Andrew Tate, many of whom are paid millions to post on the platform. The company now faces a number of headwinds including a shrinking set of users, accelerating losses, continued trouble expanding into mainstream content, a lock-up expiration, legal issues for its major stars, newfound competition from Twitter (now X), and an exodus of advertisers. In sum, The Bear Cave believes Rumble is a business model that simply doesn’t work.
+Rumble (NASDAQ: RUM — $1.46 billion) describes itself as “a high-growth neutral video platform designed to be immune to cancel culture.” Rumble is functionally equivalent to a conservative YouTube with stars ranging from Alex Jones to Andrew Tate, many of whom are paid millions to post on the platform. The company now faces a number of headwinds including a shrinking set of users, accelerating losses, continued trouble expanding into mainstream content, a lock-up expiration, legal issues for its major stars, newfound competition from Twitter (now X), and an exodus of advertisers. In sum, The Bear Cave believes Rumble is a business model that simply doesn’t work.
 </blockquote>
 
 ## Update 2023-10-24

@@ -1,19 +1,6 @@
 ---
-thesis: china
-analyst: me
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/me
-- sector/retail
-- thesis/china
+tags: [short, "focus/security", "potential/short", "analyst/me", "sector/retail", "thesis/china", "thesis/china", "sector/retail", "analyst/me"]
 ---
-
-
-
-
 
 # Starbucks Corp (stocks/SBUX), Starbucks Corp
 

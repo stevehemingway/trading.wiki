@@ -1,9 +1,6 @@
 ---
-tags:
-  - thesis/thethesis
-  - sector/thesector
-  - analyst/theanalyst
-...
+tags: ["thesis/thethesis", "sector/thesector", "analyst/theanalyst"]
+---
 
 # thecompany
 

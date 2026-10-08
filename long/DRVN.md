@@ -1,7 +1,5 @@
 ---
-thesis: tariffs
-analyst: daily-shot
-sector: retail
+tags: ["thesis/tariffs", "sector/retail", "analyst/daily-shot"]
 ---
 
 # Driven Brands (DRVN)

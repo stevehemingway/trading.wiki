@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: dorsey
-sector: leisure
+tags: ["thesis/fraud", "sector/leisure", "analyst/dorsey"]
 ---
 
 # Planet Fitness (PLNT)

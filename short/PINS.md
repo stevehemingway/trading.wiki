@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: grizzly-research
-sector: cmt
+tags: ["thesis/economics", "sector/cmt", "analyst/grizzly-research"]
 ---
 
 # Pinterest (PINS)

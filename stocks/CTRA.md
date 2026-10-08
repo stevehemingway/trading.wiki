@@ -1,18 +1,6 @@
 ---
-thesis: cheap
-analyst: robert armstrong
-sector: drilling
-tags:
-- focus/security
-- potential/long
-- analyst/robert-armstrong
-- sector/drilling
-- thesis/cheap
+tags: ["focus/security", "potential/long", "analyst/robert-armstrong", "sector/drilling", "thesis/cheap", "thesis/cheap", "sector/drilling", "analyst/robert armstrong"]
 ---
-
-
-
-
 
 # Coterra Energy (stocks/CTRA), Coterra Energy
 

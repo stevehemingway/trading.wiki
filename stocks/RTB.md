@@ -1,3 +1,7 @@
+---
+tags: ["analyst/white", short]
+---
+
 # RTB Digital
 
 <https://whitediamondresearch.com/research/rtb-digital-is-essentially-a-thinly-trafficked-crypto-media-website-valued-at-over-200m/>

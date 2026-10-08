@@ -1,7 +1,5 @@
 ---
-thesis: insider action
-analyst: hunterbrook
-sector: wholesale food
+tags: ["thesis/insider action", "sector/wholesale food", "analyst/hunterbrook"]
 ---
 
 # Cal-Maine (CALM)

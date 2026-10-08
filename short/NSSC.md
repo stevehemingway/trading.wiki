@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda
-sector: IT
+tags: ["thesis/fraud", "sector/IT", "analyst/fuzzy-panda"]
 ---
 
 # Napco Security Technologies (NSSC)

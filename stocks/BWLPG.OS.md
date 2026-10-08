@@ -1,20 +1,6 @@
 ---
-sector: mining
-tags:
-- long
-- analyst/me
-- focus/security
-- market/norway
-- sector/mining
-- sector/shipping
-- thesis/thesis
+tags: [long, "analyst/me", "focus/security", "market/norway", "sector/mining", "sector/shipping", "thesis/thesis", "sector/mining"]
 ---
-
-
-
-
-
-
 
 # BW LPG Limited (BWLPG.OS)
 

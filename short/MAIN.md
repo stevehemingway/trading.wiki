@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: jehosaphat-research
-sector: shadow-banking
+tags: ["thesis/fraud", "sector/shadow-banking", "analyst/jehosaphat-research"]
 ---
 
 # Main Street Capital (MAIN)

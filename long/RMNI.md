@@ -1,5 +1,5 @@
 ---
-tags: [potential/long, analyst/rogue-funds, thesis/undervalued, thesis/misunderstood]
+tags: ["potential/long", "analyst/rogue-funds", "thesis/undervalued", "thesis/misunderstood"]
 ---
 
 # Rimini Street
@@ -46,11 +46,11 @@ _Rimini’s primary competitors, from Rimini Q3 earnings report_
 
 So why does Oracle feel so threatened by Rimini? It’s because Rimini has created a monster value proposition that has grown with a CAGR in the double digits for the last 15 years. They have done this by hiring over 800 engineers, having the best in industry costumer service, and charging roughly 50% of what competitors charge for arguably worse services. These three things define Rimini’s success thus far:
 
-·         Engineering Expertise: Rimini hires and trains engineers with an average of 15-20 years of experience. This allows customers to get answers to the hardest questions they face when it comes to long term maintenance. They have response times in under 10 minutes with most being close to 5 minutes. Overall, according to customers and my time scanning the web, Rimini is the best IT company when it comes to customer services and quality of service, most likely due to their experienced and efficient engineering team.
+·         Engineering Expertise: Rimini hires and trains engineers with an average of 15-20 years of experience. This allows customers to get answers to the hardest questions they face when it comes to long term maintenance. They have response times in under 10 minutes with most being close to 5 minutes. Overall, according to customers and my time scanning the web, Rimini is the best IT company when it comes to customer services and quality of service, most likely due to their experienced and efficient engineering team.
 
-·         Their customer service is considered the best in the industry with a satisfactory rating of 4.9/5. This has translated to a 94% retention rate. According to the CEO they have never lost a client due to dissatisfaction with the service. Their entire client base operates on a subscription model, making short term revenue relatively stable and predictable. The lock period for these subscriptions is 12 months.
+·         Their customer service is considered the best in the industry with a satisfactory rating of 4.9/5. This has translated to a 94% retention rate. According to the CEO they have never lost a client due to dissatisfaction with the service. Their entire client base operates on a subscription model, making short term revenue relatively stable and predictable. The lock period for these subscriptions is 12 months.
 
-·         Rimini is the value deal in the industry, charging roughly 50% less for their services compared to SAP and Oracle. Even with this value proposition, they maintain a 60%-65% gross margin.
+·         Rimini is the value deal in the industry, charging roughly 50% less for their services compared to SAP and Oracle. Even with this value proposition, they maintain a 60%-65% gross margin.
 
 The total addressable market (TAM) is roughly $352B (currently Rimini has a SAM of $33.7B) for levels 2/3/4, security, and consulting. This leaves them with plenty of room to acquire market share (while still leaving plenty of room for oracle and sap, basically guaranteeing that margins will likely stay steady). This doesn’t include the growth experienced by the support services (level 4) market, which is roughly 10% CAGR expected for at least a decade, and 20%+ growth in the AMS market.
 
@@ -98,7 +98,7 @@ _This article may contain certain opinions and “forward-looking statements,”
 
 PO BOX, Newport, United States
 
-Powered by [Squarespace](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.squarespace.com%3Fchannel%3Dproduct_refer%26subchannel%3Dcustomer%26source%3Demail_campaigns_button%26campaign%3D63ea7c750528e32fcc1f1305%26utm_medium%3Dproduct_refer%26utm_source%3Demail_campaigns_button%26ss_source%3Dsscampaigns%26ss_campaign_id%3D6423091bbe7c913fff2b3fbc%26ss_email_id%3D642314058281cc45fdf75ddd%26ss_campaign_name%3DRimini%2BStreet%253A%2BA%2BRecession%2BHedge%2Bwith%2BIncredible%2BUpside%2B%2528Part%2B1%2529%26ss_campaign_sent_date%3D2023-03-28T16%253A21%253A56Z&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=QwVDc8IyvefN21sH5WkJwR1OcCI%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.squarespace.com%3Fchannel%3Dproduct_refer%26su…")
+Powered by [Squarespace](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.squarespace.com%3Fchannel%3Dproduct_refer%26subchannel%3Dcustomer%26source%3Demail_campaigns_button%26campaign%3D63ea7c750528e32fcc1f1305%26utm_medium%3Dproduct_refer%26utm_source%3Demail_campaigns_button%26ss_source%3Dsscampaigns%26ss_campaign_id%3D6423091bbe7c913fff2b3fbc%26ss_email_id%3D642314058281cc45fdf75ddd%26ss_campaign_name%3DRimini%2BStreet%253A%2BA%2BRecession%2BHedge%2Bwith%2BIncredible%2BUpside%2B%2528Part%2B1%2529%26ss_campaign_sent_date%3D2023-03-28T16%253A21%253A56Z&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=QwVDc8IyvefN21sH5WkJwR1OcCI%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fwww.squarespace.com%3Fchannel%3Dproduct_refer%26su…")
 
 [Unsubscribe](https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fcampaign-preferences.com%2Funsubscribe%2F_Ek9Drfz_YzF7OVRQ2bU1evt5yX5K-aVxzyLoL0ZsjAmg4vyU2M5LZ-K266Ji0tRtcLgnBolXLkimYOYXqohrVK-Qcw-ag54WDIgX4Q6ki-ojsVqmLjSJfpGLX4jVLYHgcZc9iW4AXfE-V797Yp4_aTkjLWjCBxOWYPMj9U1kAHDcwiG8m1O96J5IBQuUrsQcGrVYPmZ6QKg5c47gw-P9yU96fIK_10NiAcYCXGCn8gidQc0MlNbzLzWY6ii8XghZLfz127jkdKydrV1CzCGL8E_-8wXHgTw1T9sKfzoSJqsrEadfcdCcconEJmReR0BZ49_GPVo7wGBdRdxKSD3pCgFLZOloA9eIxf5EMjTEzwxGKvQOC3UJ5Q%3D&w=63ea7c750528e32fcc1f1305&c=b_6423091bbe7c913fff2b3fbc&l=en-US&s=7c8mmT0ZhT7wsifQmo9PVGgN3dE%3D "Click to open https://a1e0.engage.squarespace-mail.com/r?m=642314058281cc45fdf75ddd&u=https%3A%2F%2Fcampaign-preferences.com%2Funsubscribe%2F_Ek9Drfz_…")
 

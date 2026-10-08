@@ -1,7 +1,5 @@
 ---
-thesis: regulator-approval
-analyst: kerrisdale-capital
-sector: energy
+tags: ["thesis/regulator-approval", "sector/energy", "analyst/kerrisdale-capital"]
 ---
 
 # Oklo Inc (OKLO)

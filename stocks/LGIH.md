@@ -1,18 +1,6 @@
 ---
-thesis: short_thesis
-analyst: hunterbrook
-sector: homebuilding
-tags:
-- focus/security
-- potential/long
-- analyst/hunterbrook
-- sector/homebuilding
-- thesis/short_thesis
+tags: ["focus/security", "potential/long", "analyst/hunterbrook", "sector/homebuilding", "thesis/short_thesis", "thesis/short_thesis", "sector/homebuilding", "analyst/hunterbrook"]
 ---
-
-
-
-
 
 # LGI Homes (stocks/LGIH), LGI Homes
 

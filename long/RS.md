@@ -1,7 +1,5 @@
 ---
-thesis: legal-turnaround
-analyst: rogue funds
-sector: software
+tags: ["thesis/legal-turnaround", "sector/software", "analyst/rogue funds"]
 ---
 
 # Rimini Street (RS)

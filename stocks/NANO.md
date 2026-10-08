@@ -1,17 +1,6 @@
 ---
-sector: technology
-tags:
-- analyst/blind-squirrel
-- focus/security
-- potential/long
-- sector/technology
-- thesis/ev-transition
+tags: ["analyst/blind-squirrel", "focus/security", "potential/long", "sector/technology", "thesis/ev-transition", "sector/technology"]
 ---
-
-
-
-
-
 
 # Nano One Materials Corp.
 

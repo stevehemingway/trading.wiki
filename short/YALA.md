@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: pelican-bay-research
-sector: gaming
+tags: ["thesis/fraud", "sector/gaming", "analyst/pelican-bay-research"]
 ---
 
 # Yala Group (YALA)

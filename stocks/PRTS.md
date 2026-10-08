@@ -1,18 +1,6 @@
 ---
-thesis: turnaround
-analyst: elmer-spud
-sector: retail
-tags:
-- focus/security
-- potential/long
-- analyst/elmer-spud
-- sector/retail
-- thesis/turnaround
+tags: ["focus/security", "potential/long", "analyst/elmer-spud", "sector/retail", "thesis/turnaround", "thesis/turnaround", "sector/retail", "analyst/elmer-spud"]
 ---
-
-
-
-
 
 # Car Parts (stocks/PRTS), Car Parts
 

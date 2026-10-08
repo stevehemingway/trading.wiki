@@ -1,18 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/overlooked-alpha
-- focus/security
-- potential/long
-- sector/retail
-- thesis/energy-transition
-- thesis/undervalued
+tags: ["analyst/overlooked-alpha", "focus/security", "potential/long", "sector/retail", "thesis/energy-transition", "thesis/undervalued", "sector/retail"]
 ---
-
-
-
-
-
 
 # Chart Industries
 

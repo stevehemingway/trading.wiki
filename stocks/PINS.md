@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: grizzly-research
-sector: cmt
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/grizzly-research
-- sector/cmt
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/grizzly-research", "sector/cmt", "thesis/economics", "thesis/economics", "sector/cmt", "analyst/grizzly-research"]
 ---
-
-
-
-
 
 # Pinterest (stocks/PINS), Pinterest
 

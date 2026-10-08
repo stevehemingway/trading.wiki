@@ -1,3 +1,7 @@
+---
+tags: [short, private, "thesis/fraud", "analyst/hunterbrook"]
+---
+
 Inside Hamilton Lane’s Pandora’s Box
 Bethany McLean: While the world obsesses over private credit, private equity might be in murkier territory.
 

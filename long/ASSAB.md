@@ -1,7 +1,5 @@
 ---
-thesis: dominant position
-analyst: me
-sector: builing and security systems
+tags: ["thesis/dominant position", "sector/builing and security systems", "analyst/me"]
 ---
 
 # Assa Abloy (ASSAB)

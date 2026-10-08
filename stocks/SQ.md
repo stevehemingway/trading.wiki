@@ -1,19 +1,6 @@
 ---
-analyst: hindenburg
-tags:
-- short
-- analyst/hindenburg
-- analyst/hindenburg-research
-- focus/security
-- potential/short
-- thesis/fraud
-- thesis/insider-enrichment
+tags: [short, "analyst/hindenburg", "analyst/hindenburg-research", "focus/security", "potential/short", "thesis/fraud", "thesis/insider-enrichment", "analyst/hindenburg"]
 ---
-
-
-
-
-
 
 # Block Inc.
 

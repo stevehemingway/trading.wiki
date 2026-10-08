@@ -1,16 +1,6 @@
 ---
-sector: defense
-tags:
-- focus/security
-- potential/long
-- sector/defense
-- thesis/guns-over-butter
+tags: ["focus/security", "potential/long", "sector/defense", "thesis/guns-over-butter", "sector/defense"]
 ---
-
-
-
-
-
 
 # iShares U.S. Aerospace & Defense ETF
 

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: culper-research
-sector: the court ruled to certify the Plaintiff class
+tags: ["thesis/fraud", "sector/the court ruled to certify the Plaintiff class", "analyst/culper-research"]
 ---
 
 # all the while never disclosing its existence to investors. We think the litigation

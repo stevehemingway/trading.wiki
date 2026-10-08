@@ -1,8 +1,5 @@
 ---
-tags:
-- short 
-- market/USA
-- analyst/glasshouse-research
+tags: [short, "market/USA", "analyst/glasshouse-research"]
 ---
 
 Today we’ve published a new report on Aviat Networks (AVNW).

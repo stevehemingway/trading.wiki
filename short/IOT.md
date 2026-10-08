@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point-capital
-sector: IT-hardware
+tags: ["thesis/fraud", "sector/IT-hardware", "analyst/spruce-point-capital"]
 ---
 
 # Samsara Inc. (IOT)

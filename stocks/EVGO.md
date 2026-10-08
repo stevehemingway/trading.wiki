@@ -1,15 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- analyst/fuzzy-panda
-- thesis/fraud
-- potential/short
+tags: [short, "focus/security", "analyst/fuzzy-panda", "thesis/fraud", "potential/short"]
 ---
-
-
-
-
 
 # EVgo Inc.
 

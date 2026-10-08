@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: j-capital-research
-sector: interior design!
+tags: ["thesis/fraud", "sector/interior design!", "analyst/j-capital-research"]
 ---
 
 # SuperX AI Technology (SUPX)

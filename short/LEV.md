@@ -1,7 +1,5 @@
 ---
-thesis: safety
-analyst: Sunshine Research
-sector: electric vehicles
+tags: ["thesis/safety", "sector/electric vehicles", "analyst/Sunshine Research"]
 ---
 
 # Lion Electric Inc (LEV)

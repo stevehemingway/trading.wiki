@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: bristlemoon-capital
-sector: retail
+tags: ["thesis/economics", "sector/retail", "analyst/bristlemoon-capital"]
 ---
 
 # Pinduoduo (PDD)

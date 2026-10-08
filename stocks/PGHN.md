@@ -1,3 +1,7 @@
+---
+tags: ["analyst/grizzly", short, "thesis/fraud"]
+---
+
 [link](https://grizzlyreports.com/pghn/)
 
 # Partners Group Holding AG

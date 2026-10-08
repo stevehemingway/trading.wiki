@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/individual-trader
-- focus/security
-- potential/long
-- sector/retail
-- thesis/value
+tags: ["analyst/individual-trader", "focus/security", "potential/long", "sector/retail", "thesis/value", "sector/retail"]
 ---
-
-
-
-
-
 
 # Spok Holdings
 

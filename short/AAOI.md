@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: culper-research
-sector: sector
+tags: ["analyst/culper-research"]
 ---
 
 # Applied Optoelectronics (AAOI)

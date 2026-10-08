@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: SaaS
-thesis: competition
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/SaaS
-- sector/saas
-- thesis/competition
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/SaaS", "sector/saas", "thesis/competition", "thesis/competition", "sector/SaaS", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Zebra Technologies Corp. (stocks/ZBRA), Zebra Technologies Corp.
 

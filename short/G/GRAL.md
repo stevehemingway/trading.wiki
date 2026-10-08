@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: ningi-research
-sector: pharmaceuticals and biotechnology
+tags: ["thesis/fraud", "sector/pharmaceuticals and biotechnology", "analyst/ningi-research"]
 ---
 
 # GRAIL Inc. (G/GRAL)

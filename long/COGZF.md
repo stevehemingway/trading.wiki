@@ -1,9 +1,6 @@
 ---
-tags:
- - sector/pharma
- - thesis/blockbuster-drug
- - analyst/@negdiscountrt
-...
+tags: ["sector/pharma", "thesis/blockbuster-drug", "analyst/@negdiscountrt"]
+---
 
 [FDA panel backs full approval for Eisai, Biogen Alzheimer’s drug][1]
 

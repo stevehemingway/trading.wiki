@@ -1,7 +1,5 @@
 ---
-thesis: undeveralued
-analyst: rogue-funds
-sector: civil-engineering
+tags: ["thesis/undeveralued", "sector/civil-engineering", "analyst/rogue-funds"]
 ---
 
 # Mitchell Services (based in Aus,presumably) (MSV.AX)

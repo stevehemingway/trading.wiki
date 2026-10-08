@@ -1,7 +1,5 @@
 ---
-thesis: ramp
-analyst: grizzly-research
-sector: China IT
+tags: ["thesis/ramp", "sector/China IT", "analyst/grizzly-research"]
 ---
 
 # Shark Ninja (SN)

@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: AI
-thesis: fraud
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/AI
-- sector/ai
-- thesis/fraud
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/AI", "sector/ai", "thesis/fraud", "thesis/fraud", "sector/AI", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # Gorilla Technology Group (stocks/GRRR), Gorilla Technology Group
 

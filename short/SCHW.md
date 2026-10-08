@@ -1,5 +1,5 @@
 ---
-tags: [potential/short, thesis/bank-vulnerability, analyst/dirty-double-media]
+tags: ["potential/short", "thesis/bank-vulnerability", "analyst/dirty-double-media"]
 ---
 
 # Schwab

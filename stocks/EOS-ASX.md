@@ -1,18 +1,6 @@
 ---
-thesis: technology
-analyst: crash capital
-sector: defence
-tags:
-- focus/security
-- potential/long
-- analyst/crash-capital
-- sector/defence
-- thesis/technology
+tags: ["focus/security", "potential/long", "analyst/crash-capital", "sector/defence", "thesis/technology", "thesis/technology", "sector/defence", "analyst/crash capital"]
 ---
-
-
-
-
 
 # Electro-Optic Systems (stocks/EOS-ASX), Electro-Optic Systems
 

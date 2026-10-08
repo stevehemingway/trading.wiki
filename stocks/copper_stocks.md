@@ -1,15 +1,6 @@
 ---
-sector: mining
-tags:
-- focus/security
-- focus/theme
-- sector/mining
+tags: ["focus/security", "focus/theme", "sector/mining", "sector/mining"]
 ---
-
-
-
-
-
 
 # highly leveraged copper stocks
 

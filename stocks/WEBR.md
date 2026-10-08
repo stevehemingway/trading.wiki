@@ -1,18 +1,6 @@
 ---
-analyst: bear-cave
-tags:
-- short
-- analyst/bear-cave
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- source/bear-cave
+tags: [short, "analyst/bear-cave", "analyst/edwin-dorsey", "focus/security", "potential/short", "source/bear-cave", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Weber Inc
 Maker of BBQ grills.

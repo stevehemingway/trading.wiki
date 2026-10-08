@@ -1,9 +1,5 @@
 ---
-tags:
-- short
-thesis: fraud
-analyst: fuzzy-panda-research
-sector: health and transportation(!)
+tags: [short, "thesis/fraud", "sector/health and transportation(!)", "analyst/fuzzy-panda-research"]
 ---
 
 # DocGo (DCGO)

@@ -1,20 +1,6 @@
 ---
-analyst: macro-ops
-sector: oil and gas exploration
-thesis: value
-tags:
-- analyst/macro-ops
-- focus/security
-- potential/long
-- sector/oil-and-gas-exploration
-- sector/oil-and-gas-exploration
-- thesis/value
+tags: ["analyst/macro-ops", "focus/security", "potential/long", "sector/oil-and-gas-exploration", "sector/oil-and-gas-exploration", "thesis/value", "thesis/value", "sector/oil and gas exploration", "analyst/macro-ops"]
 ---
-
-
-
-
-
 
 # Borr Drilling (stocks/BORR), Borr Drilling
 

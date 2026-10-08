@@ -1,19 +1,6 @@
 ---
-sector: mining
-tags:
-- long
-- analyst/me
-- focus/security
-- sector/mining
-- sector/shipping
-- thesis/thesis
+tags: [long, "analyst/me", "focus/security", "sector/mining", "sector/shipping", "thesis/thesis", "sector/mining"]
 ---
-
-
-
-
-
-
 
 # company name (BDRY)
 

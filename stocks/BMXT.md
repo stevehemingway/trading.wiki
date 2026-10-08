@@ -1,22 +1,6 @@
 ---
-analyst: old time reitser
-sector: REIT
-thesis: economics
-tags:
-- short
-- analyst/old-time-reitser
-- analyst/old-time-reitster
-- focus/security
-- potential/short
-- sector/REIT
-- sector/reit
-- thesis/economics
+tags: [short, "analyst/old-time-reitser", "analyst/old-time-reitster", "focus/security", "potential/short", "sector/REIT", "sector/reit", "thesis/economics", "thesis/economics", "sector/REIT", "analyst/old time reitser"]
 ---
-
-
-
-
-
 
 # Blackstone Mortgage Trust (stocks/BMXT), Blackstone Mortgage Trust
 

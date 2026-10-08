@@ -1,9 +1,5 @@
 ---
-tags:
-- short
-thesis: economics
-analyst: scorpion-capital
-sector: biotech
+tags: [short, "thesis/economics", "sector/biotech", "analyst/scorpion-capital"]
 ---
 
 # ginkgo bioworks (DNA)

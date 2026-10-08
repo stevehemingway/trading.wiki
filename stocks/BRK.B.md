@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/long
-- thesis/buffett
+tags: ["focus/security", "potential/long", "thesis/buffett"]
 ---
-
-
-
-
 
 # Berkshire Hathaway
 

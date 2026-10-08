@@ -1,19 +1,6 @@
 ---
-thesis: economics-fraud-legal
-analyst: spruce-point-capital
-sector: education
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/education
-- thesis/economics-fraud-legal
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/education", "thesis/economics-fraud-legal", "thesis/economics-fraud-legal", "sector/education", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # PowerSchool Holdings (stocks/PWSC), PowerSchool Holdings
 

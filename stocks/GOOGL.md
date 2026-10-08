@@ -1,20 +1,6 @@
 ---
-analyst: bristlemoon-capital
-sector: AI
-thesis: underrated
-tags:
-- analyst/bristlemoon-capital
-- focus/security
-- potential/long
-- sector/AI
-- sector/ai
-- thesis/underrated
+tags: ["analyst/bristlemoon-capital", "focus/security", "potential/long", "sector/AI", "sector/ai", "thesis/underrated", "thesis/underrated", "sector/AI", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
-
 
 # Alphabet (stocks/GOOGL), Alphabet
 

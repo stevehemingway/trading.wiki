@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: dorsey
-sector: EV
+tags: ["thesis/fraud", "sector/EV", "analyst/dorsey"]
 ---
 
 # Canoo (GOEV)

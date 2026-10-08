@@ -1,14 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- potential/short
-- sector/healthcare
+tags: [short, "focus/security", "potential/short", "sector/healthcare"]
 ---
-
-
-
-
 
 # Adaptive Health
 

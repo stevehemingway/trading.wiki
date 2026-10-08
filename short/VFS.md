@@ -1,7 +1,5 @@
 ---
-thesis: poor product
-analyst: hunterbrook media
-sector: automotive
+tags: ["thesis/poor product", "sector/automotive", "analyst/hunterbrook media"]
 ---
 
 # VinFast (VFS)

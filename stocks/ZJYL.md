@@ -1,21 +1,6 @@
 ---
-analyst: culpeper-research
-sector: medical devices
-thesis: fraud
-tags:
-- short
-- analyst/culpeper-research
-- focus/security
-- potential/short
-- sector/medical-devices
-- sector/medical-devices
-- thesis/fraud
+tags: [short, "analyst/culpeper-research", "focus/security", "potential/short", "sector/medical-devices", "sector/medical-devices", "thesis/fraud", "thesis/fraud", "sector/medical devices", "analyst/culpeper-research"]
 ---
-
-
-
-
-
 
 # Jin Medical International (stocks/ZJYL), Jin Medical International
 

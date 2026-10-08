@@ -1,6 +1,7 @@
 ---
-tags: [source/bear-cave, potential/short, analyst/edwin-dorsey]
+tags: ["source/bear-cave", "potential/short", "analyst/edwin-dorsey"]
 ---
+
 # Shotspotter Inc.
 
 Bear case:

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda and grizzly-research
-sector: AI
+tags: ["thesis/fraud", "sector/AI", "analyst/fuzzy-panda and grizzly-research"]
 ---
 
 # Rezolve AI (RZLV)

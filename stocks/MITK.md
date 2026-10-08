@@ -1,17 +1,6 @@
 ---
-sector: technology
-tags:
-- analyst/vince-martin
-- focus/security
-- potential/long
-- sector/technology
-- thesis/market-power
+tags: ["analyst/vince-martin", "focus/security", "potential/long", "sector/technology", "thesis/market-power", "sector/technology"]
 ---
-
-
-
-
-
 
 https://www.overlookedalpha.com/p/mitek-systems-monopoly-business-under?utm_source=post-email-title&publication_id=97545&post_id=99498503&isFreemail=true&utm_medium=email
 
@@ -297,7 +286,7 @@ Market data by [Intrinio](https://intrinio.com/)
 
 [Start Writing](https://your.substack.com/publish)[Get the app](https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&utm_content=web-footer-button)
 
-[Substack](https://substack.com) is the home for great writing
+[Substack](https://substack.com) is the home for great writing
 
 ---
 *Last updated: 2026-03-07 by automated standardization process*

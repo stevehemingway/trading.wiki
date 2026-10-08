@@ -1,20 +1,6 @@
 ---
-analyst: comment in ft
-sector: mining
-thesis: cheap exposure
-tags:
-- analyst/comment-in-ft
-- focus/security
-- potential/long
-- sector/mining
-- thesis/cheap-exposure
-- thesis/cheap-exposure
+tags: ["analyst/comment-in-ft", "focus/security", "potential/long", "sector/mining", "thesis/cheap-exposure", "thesis/cheap-exposure", "thesis/cheap exposure", "sector/mining", "analyst/comment in ft"]
 ---
-
-
-
-
-
 
 # iShares Gold Producers (stocks/SPGP), iShares Gold Producers
 

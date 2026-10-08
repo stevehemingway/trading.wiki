@@ -1,6 +1,6 @@
 ---
-tags: [potential/long]
-...
+tags: ["potential/long"]
+---
 
 # Cardinal Energy Ltd (Toronto)
 

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: blue-orca
-sector: energy
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/blue-orca
-- sector/energy
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/blue-orca", "sector/energy", "thesis/fraud", "thesis/fraud", "sector/energy", "analyst/blue-orca"]
 ---
-
-
-
-
 
 # Fluence Energy Inc. (stocks/FLNC), Fluence Energy Inc.
 
@@ -22,8 +9,8 @@ Thesis: fraud, analyst: blue-orca, sector: energy.
 <blockquote>
 <pre>
 We are short Fluence Energy, Inc. (“Fluence” or the “Company”), because undisclosed to investors, the U.S. affiliate of its largest shareholder and corporate parent, Siemens, has a filed a lawsuit accusing Fluence of a laundry list of embarrassing and costly engineering and design failures, false representations, and most notably fraud.
- 
-Incredibly, Fluence has yet to disclose this ongoing lawsuit to investors.  News has not leaked as the claim is not readily available on PACER.  We had to send a courier to a court in Arlington, Virginia, to fetch a copy of the counterclaim.  But the contents, in our opinion are material and incendiary.  We think this lawsuit explains why its largest shareholder, Siemens, has ceased to be major customer and has begun to sell its shares. 
+ 
+Incredibly, Fluence has yet to disclose this ongoing lawsuit to investors.  News has not leaked as the claim is not readily available on PACER.  We had to send a courier to a court in Arlington, Virginia, to fetch a copy of the counterclaim.  But the contents, in our opinion are material and incendiary.  We think this lawsuit explains why its largest shareholder, Siemens, has ceased to be major customer and has begun to sell its shares. 
 </pre>
 </blockquote>
 

@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: support services
-thesis: fraud
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/support-services
-- sector/support-services
-- thesis/fraud
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/support-services", "sector/support-services", "thesis/fraud", "thesis/fraud", "sector/support services", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Clear Secure, Inc. (stocks/YOU), Clear Secure, Inc.
 

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: muddy-waters and snowcap research
-sector: aviation
+tags: ["thesis/fraud", "sector/aviation", "analyst/muddy-waters and snowcap research"]
 ---
 
 # FTAI Aviation (F/FTAI)

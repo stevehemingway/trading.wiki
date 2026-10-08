@@ -1,21 +1,6 @@
 ---
-analyst: bristlemoon-capital
-sector: retail
-thesis: demand and supply
-tags:
-- short
-- analyst/bristlemoon-capital
-- focus/security
-- potential/short
-- sector/retail
-- thesis/demand-and-supply
-- thesis/demand-and-supply
+tags: [short, "analyst/bristlemoon-capital", "focus/security", "potential/short", "sector/retail", "thesis/demand-and-supply", "thesis/demand-and-supply", "thesis/demand and supply", "sector/retail", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
-
 
 # National Vision Holdings (stocks/EYE), National Vision Holdings
 

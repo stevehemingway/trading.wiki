@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- analyst/white-diamond
-- focus/security
-- potential/short
-- sector/technology
-- thesis/fraud
+tags: [short, "analyst/white-diamond", "focus/security", "potential/short", "sector/technology", "thesis/fraud", "sector/technology"]
 ---
-
-
-
-
-
 
 # Greenwich LifeSciences
 

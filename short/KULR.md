@@ -1,7 +1,5 @@
 ---
-thesis: accounting-fraud
-analyst: grizzly-research
-sector: batteries
+tags: ["thesis/accounting-fraud", "sector/batteries", "analyst/grizzly-research"]
 ---
 
 # KULR Technology Group (KULR)

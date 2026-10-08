@@ -1,7 +1,5 @@
 ---
-thesis: growth
-analyst: rogue-funds
-sector: Inc.
+tags: ["thesis/growth", "sector/Inc.", "analyst/rogue-funds"]
 ---
 
 # Sezzle (SEZL)

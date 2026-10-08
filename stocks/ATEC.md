@@ -1,16 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- sector/healthcare
-- thesis/value
-- thesis/technicals
-- potential/short
+tags: [short, "focus/security", "sector/healthcare", "thesis/value", "thesis/technicals", "potential/short"]
 ---
-
-
-
-
 
 # Alphatech
 

@@ -1,14 +1,6 @@
 ---
-tags:
-- focus/security
-- etf
-- potential/long
-- thesis/value
+tags: ["focus/security", etf, "potential/long", "thesis/value"]
 ---
-
-
-
-
 
 # Noble Absolute Return ETF
 

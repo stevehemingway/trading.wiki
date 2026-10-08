@@ -1,9 +1,6 @@
 ---
-tags:
-  - thesis/undervalued
-  - potential/long
-  - analyst/avala-global
-...
+tags: ["thesis/undervalued", "potential/long", "analyst/avala-global"]
+---
 
 # Sony Corp
 

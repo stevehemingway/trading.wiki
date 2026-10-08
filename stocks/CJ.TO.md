@@ -1,15 +1,6 @@
 ---
-sector: technology
-tags:
-- focus/security
-- market/canada
-- sector/technology
+tags: ["focus/security", "market/canada", "sector/technology", "sector/technology"]
 ---
-
-
-
-
-
 
 # Cardinal Energy Ltd (Toronto)
 

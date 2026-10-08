@@ -1,12 +1,6 @@
 ---
-tags:
-- long
-- focus/security
+tags: [long, "focus/security"]
 ---
-
-
-
-
 
 # EAFE min. vol ETF
 

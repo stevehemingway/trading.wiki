@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- potential/long
-- potential/short
-- sector/retail
+tags: [short, "focus/security", "potential/long", "potential/short", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 # Skechers USA, Inc.
 

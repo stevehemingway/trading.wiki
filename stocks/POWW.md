@@ -1,16 +1,6 @@
 ---
-sector: healthcare
-tags:
-- focus/security
-- potential/long
-- sector/healthcare
-- thesis/civil-unrest
+tags: ["focus/security", "potential/long", "sector/healthcare", "thesis/civil-unrest", "sector/healthcare"]
 ---
-
-
-
-
-
 
 # Ammo Inc.
 This is a Kuppy story stock.

@@ -1,17 +1,6 @@
 ---
-analyst: bear-cave
-tags:
-- short
-- analyst/bear-cave
-- focus/security
-- potential/short
-- source/bear-cave
+tags: [short, "analyst/bear-cave", "focus/security", "potential/short", "source/bear-cave", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Moderna
 Based on exit of a couple of CFOs, not an actual analysis.

@@ -1,7 +1,5 @@
 ---
-thesis: manipulation
-analyst: rob s pierre
-sector: cloud
+tags: ["thesis/manipulation", "sector/cloud", "analyst/rob s pierre"]
 ---
 
 # Oracle (ORCL)

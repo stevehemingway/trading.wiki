@@ -1,6 +1,7 @@
 ---
-tags: [potential/short, source/bear-cave]
+tags: ["potential/short", "source/bear-cave"]
 ---
+
 # Paymentus Holding
 Cloud provider of payment services.
 Up against some strong players.

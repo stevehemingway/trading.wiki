@@ -1,7 +1,5 @@
 ---
-thesis: product
-analyst: dorsey
-sector: IT
+tags: ["thesis/product", "sector/IT", "analyst/dorsey"]
 ---
 
 # Progress Software (PRGS)

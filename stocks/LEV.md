@@ -1,21 +1,6 @@
 ---
-analyst: sunshine research
-sector: electric vehicles
-thesis: safety
-tags:
-- short
-- analyst/sunshine-research
-- focus/security
-- potential/short
-- sector/electric-vehicles
-- sector/electric-vehicles
-- thesis/safety
+tags: [short, "analyst/sunshine-research", "focus/security", "potential/short", "sector/electric-vehicles", "sector/electric-vehicles", "thesis/safety", "thesis/safety", "sector/electric vehicles", "analyst/sunshine research"]
 ---
-
-
-
-
-
 
 # Lion Electric Inc (stocks/LEV), Lion Electric Inc
 

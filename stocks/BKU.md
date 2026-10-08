@@ -1,18 +1,6 @@
 ---
-thesis: thesis
-analyst: me
-sector: sector
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/sector
-- thesis/thesis
+tags: ["focus/security", "potential/long", "analyst/me", "sector/sector", "thesis/thesis", "analyst/me"]
 ---
-
-
-
-
 
 # company name (stocks/BKU), company name
 

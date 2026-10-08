@@ -1,6 +1,6 @@
 ---
-tags: [thesis/defence, analyst/me, potential/long]
-...
+tags: ["thesis/defence", "analyst/me", "potential/long"]
+---
 
 # Huntingdon-Ingalls
 

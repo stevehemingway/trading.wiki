@@ -1,19 +1,6 @@
 ---
-thesis: pe-rollup
-analyst: spruce-point-capital
-sector: pest-control
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/pest-control
-- thesis/pe-rollup
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/pest-control", "thesis/pe-rollup", "thesis/pe-rollup", "sector/pest-control", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # Rollins Inc. (stocks/ROL), Rollins Inc.
 

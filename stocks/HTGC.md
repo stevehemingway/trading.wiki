@@ -1,21 +1,6 @@
 ---
-analyst: bear-cave
-sector: finance
-tags:
-- short
-- analyst/bear-cave
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- problem/unborrowable
-- sector/finance
-- thesis/fraud
+tags: [short, "analyst/bear-cave", "analyst/edwin-dorsey", "focus/security", "potential/short", "problem/unborrowable", "sector/finance", "thesis/fraud", "sector/finance", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Hercules Capital
 

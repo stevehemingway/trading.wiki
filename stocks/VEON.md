@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/nutstuff
-- focus/security
-- potential/long
-- sector/retail
-- thesis/value
+tags: ["analyst/nutstuff", "focus/security", "potential/long", "sector/retail", "thesis/value", "sector/retail"]
 ---
-
-
-
-
-
 
 # VEON Ltd. (VEON)
 

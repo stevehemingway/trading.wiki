@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: @unemon1
-sector: optical tech
+tags: ["thesis/fraud", "sector/optical tech", "analyst/@unemon1"]
 ---
 
 # Neonode (NEON)

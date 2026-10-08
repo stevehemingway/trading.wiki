@@ -1,3 +1,7 @@
+---
+tags: ["potential/short"]
+---
+
 --- analyst: culpeper-research sector: thesis: fraud tags: - short
 - analyst/culper-research - focus/security - potential/short -
 sector/the-court-ruled-to-certify-the-plaintiff-class - thesis/fraud ---

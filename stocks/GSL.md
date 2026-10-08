@@ -1,16 +1,6 @@
 ---
-sector: transportation
-tags:
-- focus/security
-- potential/long
-- sector/shipping
-- sector/transportation
+tags: ["focus/security", "potential/long", "sector/shipping", "sector/transportation", "sector/transportation"]
 ---
-
-
-
-
-
 
 # Global Ship Lease
 

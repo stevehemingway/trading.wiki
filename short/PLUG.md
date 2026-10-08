@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: hunterbrook
-sector: green energy
+tags: ["thesis/economics", "sector/green energy", "analyst/hunterbrook"]
 ---
 
 # Plug Power Inc (PLUG)

@@ -1,17 +1,6 @@
 ---
-sector: mining
-tags:
-- focus/security
-- market/uk
-- potential/long
-- sector/mining
-- todo
+tags: ["focus/security", "market/uk", "potential/long", "sector/mining", todo, "sector/mining"]
 ---
-
-
-
-
-
 
 # Vodafone
 

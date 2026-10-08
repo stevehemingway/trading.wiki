@@ -1,16 +1,6 @@
 ---
-sector: finance
-tags:
-- focus/security
-- potential/long
-- sector/finance
-- thesis/market-power
+tags: ["focus/security", "potential/long", "sector/finance", "thesis/market-power", "sector/finance"]
 ---
-
-
-
-
-
 
 # Canadian Pacific
 [Investor page on company's website.](https://investor.cpr.ca/financials/default.aspx?section=results)

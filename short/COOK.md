@@ -1,6 +1,6 @@
 ---
-tags: [potential/short,  analyst/overlooked-alpha,  analyst/vince-martin]
-...
+tags: ["potential/short", "analyst/overlooked-alpha", "analyst/vince-martin"]
+---
 
 # Traeger
 

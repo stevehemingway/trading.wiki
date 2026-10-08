@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: hindeberg-research
-sector: software
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hindeberg-research
-- sector/software
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/hindeberg-research", "sector/software", "thesis/fraud", "thesis/fraud", "sector/software", "analyst/hindeberg-research"]
 ---
-
-
-
-
 
 # Temenos (stocks/TEMN), Temenos
 

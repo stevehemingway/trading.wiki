@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: rogue-funds
-sector: retailing
+tags: ["thesis/economics", "sector/retailing", "analyst/rogue-funds"]
 ---
 
 # HAYPP Group (Stockholm) (HAYPP.STO)

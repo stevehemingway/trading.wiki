@@ -1,5 +1,5 @@
 ---
-tags: [potential/short, source/bear-cave, thesis/fraud, analyst/iceberg-research]
+tags: ["potential/short", "source/bear-cave", "thesis/fraud", "analyst/iceberg-research"]
 ---
 
 # Victoria Carpet PLC

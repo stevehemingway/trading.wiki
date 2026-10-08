@@ -1,18 +1,6 @@
 ---
-thesis: value
-analyst: me
-sector: currency
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/currency
-- thesis/value
+tags: ["focus/security", "potential/long", "analyst/me", "sector/currency", "thesis/value", "thesis/value", "sector/currency", "analyst/me"]
 ---
-
-
-
-
 
 # Norweigen Kroner (stocks/NOK), Norweigen Kroner
 

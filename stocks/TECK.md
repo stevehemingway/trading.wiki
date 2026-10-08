@@ -1,11 +1,6 @@
 ---
-tags:
-- focus/security
+tags: ["focus/security"]
 ---
-
-
-
-
 
 Teck Resources Inc.
 

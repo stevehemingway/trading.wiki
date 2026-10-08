@@ -1,17 +1,6 @@
 ---
-tags:
-- focus/security
-- thesis/value
-- potential/long
-- analyst/me
-- sector/tobacco
-- risk/esg
-- start/2023-05
+tags: ["focus/security", "thesis/value", "potential/long", "analyst/me", "sector/tobacco", "risk/esg", "start/2023-05"]
 ---
-
-
-
-
 
 # Philip Morris International
 

@@ -1,3 +1,7 @@
+---
+tags: [short, "analyst/grizzly", "thesis/risk"]
+---
+
 # Ottobock
 
 https://grizzlyreports.com/ottobock/

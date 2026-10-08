@@ -1,15 +1,5 @@
 ---
-thesis: product
-analyst: bonitas-research
-sector: tech
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/bonitas-research
-- analyst/edwin-dorsey
-- sector/tech
-- thesis/product
+tags: [short, "focus/security", "potential/short", "analyst/bonitas-research", "analyst/edwin-dorsey", "sector/tech", "thesis/product", "thesis/product", "sector/tech", "analyst/bonitas-research"]
 ---
 
 # Serve Robotics (stocks/SERV), Serve Robotics

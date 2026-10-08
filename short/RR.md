@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fugaziresearch
-sector: china-hype
+tags: ["thesis/fraud", "sector/china-hype", "analyst/fugaziresearch"]
 ---
 
 # Richtech Robotics (RR)

@@ -1,6 +1,7 @@
 ---
-tags: [potential/long, sector/oil, thesis/coiled-spring]
+tags: ["potential/long", "sector/oil", "thesis/coiled-spring"]
 ---
+
 # Sandridge
 
 Sandridge is a long-time favourite of many oil bulls, not least Josh Young.  

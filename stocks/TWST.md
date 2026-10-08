@@ -1,20 +1,6 @@
 ---
-analyst: scorpion
-sector: healthcare
-tags:
-- short
-- analyst/scorpion
-- analyst/scorpion-capital
-- focus/security
-- potential/short
-- sector/healthcare
-- thesis/fraud
+tags: [short, "analyst/scorpion", "analyst/scorpion-capital", "focus/security", "potential/short", "sector/healthcare", "thesis/fraud", "sector/healthcare", "analyst/scorpion"]
 ---
-
-
-
-
-
 
 # Twist Biologics(?)
 

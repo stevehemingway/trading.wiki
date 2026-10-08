@@ -1,3 +1,7 @@
+---
+tags: ["analyst/pelican"]
+---
+
 #analyst/pelican-bay-research 
 
 	

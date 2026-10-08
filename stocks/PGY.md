@@ -1,20 +1,6 @@
 ---
-analyst: convequity
-sector: AI
-thesis: economics
-tags:
-- analyst/convequity
-- focus/security
-- potential/long
-- sector/AI
-- sector/ai
-- thesis/economics
+tags: ["analyst/convequity", "focus/security", "potential/long", "sector/AI", "sector/ai", "thesis/economics", "thesis/economics", "sector/AI", "analyst/convequity"]
 ---
-
-
-
-
-
 
 # Pagaya (stocks/PGY), Pagaya
 

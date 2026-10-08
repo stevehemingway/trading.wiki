@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: ningni-research
-sector: Arbor Realty Trust
+tags: ["thesis/fraud", "sector/Arbor Realty Trust", "analyst/ningni-research"]
 ---
 
 # Arbor’s underlying CLO performance data for November is now live on Trepp, and it is as bad as we expected, if not worse. This report will track Arbor’s underlying asset delinquencies and debt service coverage ratios (DSCR), which now show clear and dangerous negative trends to the downside.  (A/ABR)
@@ -16,7 +14,7 @@ viceroy-research"
 latest change: 2026-02-08
 
 
-NINGI Research [published](https://substack.com/redirect/d530b178-142a-4198-9152-af06c9a07793?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/d530b178-142a-4198-9152-af06c9a07793?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98") on **Arbor Realty Trust** (NYSE: ABR — $2.01 billion), a mortgage REIT focused on bridge financing. NINGI Research said Arbor “owns a toxic and worthless portfolio of mobile homes called Lexford/Empirian” and alleged the company is understating credit loss allowances. Specifically, NINGI Research highlighted that the company’s credit loss allowance for its multifamily loan portfolio has grown only $1.7 million since 2020 despite a ~$9 billion increase in its multifamily loan portfolio. NINGI Research also highlighted accounting anomalies and alleged the company hides debt off its balance sheet. NINGI Research concluded,
+NINGI Research [published](https://substack.com/redirect/d530b178-142a-4198-9152-af06c9a07793?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98 "Click to open https://substack.com/redirect/d530b178-142a-4198-9152-af06c9a07793?j=eyJ1Ijoibm1idCJ9.oKN8sNuAta-fKDvVXVf40Ijrk4j2KaDlakvdPE7BH98") on **Arbor Realty Trust** (NYSE: ABR — $2.01 billion), a mortgage REIT focused on bridge financing. NINGI Research said Arbor “owns a toxic and worthless portfolio of mobile homes called Lexford/Empirian” and alleged the company is understating credit loss allowances. Specifically, NINGI Research highlighted that the company’s credit loss allowance for its multifamily loan portfolio has grown only $1.7 million since 2020 despite a ~$9 billion increase in its multifamily loan portfolio. NINGI Research also highlighted accounting anomalies and alleged the company hides debt off its balance sheet. NINGI Research concluded,
 
 > “Most of Arbor’s peers trade at a discount to book value. Arbor trades at 1.2x of common book value per share. We think, ABR's stock is significantly overvalued and median downside is 55%.”
 

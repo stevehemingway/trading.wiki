@@ -1,6 +1,7 @@
 ---
-tags: [potential/long, thesis/softs]
+tags: ["potential/long", "thesis/softs"]
 ---
+
 # John Deere and Company
 
 

@@ -1,20 +1,6 @@
 ---
-analyst: me
-sector: etf
-thesis: biggest companies:OK?
-tags:
-- analyst/me
-- focus/security
-- potential/long
-- sector/etf
-- thesis/biggest-companies:OK?
-- thesis/biggest-companies:ok?
+tags: ["analyst/me", "focus/security", "potential/long", "sector/etf", "thesis/biggest-companies:OK?", "thesis/biggest-companies:ok?", "thesis/biggest companies:OK?", "sector/etf", "analyst/me"]
 ---
-
-
-
-
-
 
 # SPX 50 (stocks/XDG), SPX 50
 

@@ -1,17 +1,6 @@
 ---
-analyst: scorpion
-sector: technology
-tags:
-- short
-- analyst/scorpion
-- focus/security
-- sector/technology
+tags: [short, "analyst/scorpion", "focus/security", "sector/technology", "sector/technology", "analyst/scorpion"]
 ---
-
-
-
-
-
 
 # IonQ, Inc. (IONQ) 
 

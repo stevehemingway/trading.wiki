@@ -1,18 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/clark-square-capital
-- focus/security
-- potential/long
-- sector/retail
-- thesis/sum-of-parts
-- thesis/undervalued
+tags: ["analyst/clark-square-capital", "focus/security", "potential/long", "sector/retail", "thesis/sum-of-parts", "thesis/undervalued", "sector/retail"]
 ---
-
-
-
-
-
 
 # Companhia Brasileira De Distribuição
 

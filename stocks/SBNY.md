@@ -1,20 +1,6 @@
 ---
-analyst: bear-cave
-sector: finance
-tags:
-- short
-- analyst/bear-cave
-- analyst/dirty-media-bubble
-- focus/security
-- potential/short
-- result/winner
-- sector/finance
+tags: [short, "analyst/bear-cave", "analyst/dirty-media-bubble", "focus/security", "potential/short", "result/winner", "sector/finance", "sector/finance", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Signature Bank (etc.)
 

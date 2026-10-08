@@ -1,10 +1,6 @@
 ---
-tags: 
-- thesis/economics 
-- analyst/white-diamond-research 
-- sector/medical 
---- 
-
+tags: ["thesis/economics", "analyst/white-diamond-research", "sector/medical"]
+---
 
 # Microbot Medical ($MBOT)
 

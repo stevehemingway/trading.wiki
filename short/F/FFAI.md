@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: wolfpack-research
-sector: EV
+tags: ["thesis/fraud", "sector/EV", "analyst/wolfpack-research"]
 ---
 
 # Faraday Future (F/FFAI)

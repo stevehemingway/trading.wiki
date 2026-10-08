@@ -1,7 +1,5 @@
 ---
-thesis: undervalued
-analyst: ed-fin
-sector: shipping
+tags: ["thesis/undervalued", "sector/shipping", "analyst/ed-fin"]
 ---
 
 # Seacore Marine (SMHI)

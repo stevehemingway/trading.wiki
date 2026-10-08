@@ -1,16 +1,5 @@
 ---
-analyst: hindenburg
-sector: technology
-tags:
-- short
-- analyst/hindenburg-research
-- analyst/land-n-building-im
-- focus/security
-- potential/short
-- sector/reit
-- sector/technology
-- thesis/fraud
-- double-hit
+tags: [short, "analyst/hindenburg-research", "analyst/land-n-building-im", "focus/security", "potential/short", "sector/reit", "sector/technology", "thesis/fraud", double-hit, "sector/technology", "analyst/hindenburg"]
 ---
 
 # Welltower: Exposing The Shell Game

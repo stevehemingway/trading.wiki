@@ -1,8 +1,6 @@
 ---
-tags:
-  - thesis/fraud
-  - analyst/gotham-city-research
-...
+tags: ["thesis/fraud", "analyst/gotham-city-research"]
+---
 
 # SES-imagotag
 

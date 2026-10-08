@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point-research
-sector: retail
+tags: ["thesis/fraud", "sector/retail", "analyst/spruce-point-research"]
 ---
 
 # Boot Barn Inc. (B/BOOT)

@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: Restrinct
-sector: tech
+tags: ["sector/tech", "analyst/Restrinct"]
 ---
 
 # Fabrinet (FN)

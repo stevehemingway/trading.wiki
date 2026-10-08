@@ -1,7 +1,5 @@
 ---
-thesis: reputation
-analyst: hindenberg
-sector: gaming
+tags: ["thesis/reputation", "sector/gaming", "analyst/hindenberg"]
 ---
 
 # Roblox (RBLX)

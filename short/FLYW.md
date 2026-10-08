@@ -1,7 +1,5 @@
 ---
-thesis: valuation
-analyst: edwin-dorsey
-sector: 
+tags: ["thesis/valuation", "analyst/edwin-dorsey"]
 ---
 
 # Flywire (FLYW)

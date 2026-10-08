@@ -1,6 +1,6 @@
 ---
-tags: potential/long, analyst/mintzmeyer
-...
+tags: ["potential/long", "analyst/mintzmeyer"]
+---
 
 # Time to overweight shipping?
 

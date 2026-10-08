@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: grizzly-research
-sector: batteries
+tags: ["thesis/fraud", "sector/batteries", "analyst/grizzly-research"]
 ---
 
 # microvast holdings (MVST)

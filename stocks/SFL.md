@@ -1,19 +1,6 @@
 ---
-analyst: tudor-invest-holdings
-sector: technology
-thesis: undervalued
-tags:
-- analyst/tudor-invest-holdings
-- focus/security
-- potential/long
-- sector/technology
-- thesis/undervalued
+tags: ["analyst/tudor-invest-holdings", "focus/security", "potential/long", "sector/technology", "thesis/undervalued", "thesis/undervalued", "sector/technology", "analyst/tudor-invest-holdings"]
 ---
-
-
-
-
-
 
 # https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet (stocks/SFL), https://seekingalpha.com/article/4572569-sfl-putting-to-rest-concern-about-large-container-fleet
 

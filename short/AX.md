@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: dorsey
-sector: real estate
+tags: ["thesis/fraud", "sector/real estate", "analyst/dorsey"]
 ---
 
 # AXOS (AX)

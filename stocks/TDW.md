@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- analyst/kuppy
-- potential/long
+tags: ["focus/security", "analyst/kuppy", "potential/long"]
 ---
-
-
-
-
 
 # Tidewater
 

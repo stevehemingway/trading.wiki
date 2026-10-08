@@ -1,22 +1,6 @@
 ---
-analyst: me
-sector: REIT
-thesis: macro
-tags:
-- short
-- analyst/me
-- focus/security
-- market/uk
-- potential/short
-- sector/REIT
-- sector/reit
-- thesis/macro
+tags: [short, "analyst/me", "focus/security", "market/uk", "potential/short", "sector/REIT", "sector/reit", "thesis/macro", "thesis/macro", "sector/REIT", "analyst/me"]
 ---
-
-
-
-
-
 
 # Unite Group PLC (stocks/UTG.L), Unite Group PLC
 

@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: Inc.
-thesis: quality
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/Inc.
-- sector/inc.
-- thesis/quality
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/Inc.", "sector/inc.", "thesis/quality", "thesis/quality", "sector/Inc.", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Enfusion (stocks/ENFN), Enfusion
 

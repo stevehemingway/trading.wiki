@@ -1,21 +1,6 @@
 ---
-analyst: bear-cave
-sector: finance
-tags:
-- short
-- analyst/bear-cave
-- analyst/edwin-dorsey
-- analyst/marcus-aurelius
-- focus/security
-- potential/short
-- sector/finance
-- thesis/fraud
+tags: [short, "analyst/bear-cave", "analyst/edwin-dorsey", "analyst/marcus-aurelius", "focus/security", "potential/short", "sector/finance", "thesis/fraud", "sector/finance", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Silvergate
 

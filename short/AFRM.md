@@ -1,7 +1,5 @@
 ---
-thesis: unprofitable-tech
-analyst: diogenes
-sector: fintech
+tags: ["thesis/unprofitable-tech", "sector/fintech", "analyst/diogenes"]
 ---
 
 # Affirm (AFRM)

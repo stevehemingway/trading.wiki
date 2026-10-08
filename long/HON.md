@@ -1,7 +1,5 @@
 ---
-thesis: elliot
-analyst: ft
-sector: engineering
+tags: ["thesis/elliot", "sector/engineering", "analyst/ft"]
 ---
 
 # honeywell international (HON)

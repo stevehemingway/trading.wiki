@@ -1,20 +1,6 @@
 ---
-analyst: me
-sector: ETF
-thesis: undervalued
-tags:
-- analyst/me
-- focus/security
-- potential/long
-- sector/ETF
-- sector/etf
-- thesis/undervalued
+tags: ["analyst/me", "focus/security", "potential/long", "sector/ETF", "sector/etf", "thesis/undervalued", "thesis/undervalued", "sector/ETF", "analyst/me"]
 ---
-
-
-
-
-
 
 # Global X MSCI Argentina ETF (stocks/ARGT), Global X MSCI Argentina ETF
 

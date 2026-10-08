@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- focus/security
-- potential/short
-- sector/finance
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "sector/finance", "thesis/fraud", "sector/finance"]
 ---
-
-
-
-
-
 
 # 374 Water
 

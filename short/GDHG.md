@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: Hindenberg
-sector: leisure
+tags: ["thesis/fraud", "sector/leisure", "analyst/Hindenberg"]
 ---
 
 # Golden Heaven Group Holdings (GDHG)

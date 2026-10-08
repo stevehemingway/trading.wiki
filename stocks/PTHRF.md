@@ -1,17 +1,6 @@
 ---
-sector: mining
-tags:
-- short
-- focus/security
-- potential/short
-- sector/mining
-- thesis/cash-burn
+tags: [short, "focus/security", "potential/short", "sector/mining", "thesis/cash-burn", "sector/mining"]
 ---
-
-
-
-
-
 
 # Pantheon
 

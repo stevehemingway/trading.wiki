@@ -1,21 +1,6 @@
 ---
-analyst: <unsure>
-sector: energy
-thesis: energy
-tags:
-- analyst/<unsure>
-- analyst/unknown
-- focus/security
-- market/canada
-- potential/long
-- sector/energy
-- thesis/energy
+tags: ["analyst/<unsure>", "analyst/unknown", "focus/security", "market/canada", "potential/long", "sector/energy", "thesis/energy", "thesis/energy", "sector/energy", "analyst/<unsure>"]
 ---
-
-
-
-
-
 
 # quote (stocks/BNE.TO), quote
 

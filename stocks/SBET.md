@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: crypto
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/fugazi-research
-- sector/crypto
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/fugazi-research", "sector/crypto", "thesis/fraud", "thesis/fraud", "sector/crypto", "analyst/fugazi-research"]
 ---
-
-
-
-
 
 # Sharplink Gaming (stocks/SBET), Sharplink Gaming
 

@@ -1,8 +1,6 @@
 ---
-tags: 
-  - high-tech
-  -
-...
+tags: [high-tech]
+---
 
 # Tenet Fintech Group
 

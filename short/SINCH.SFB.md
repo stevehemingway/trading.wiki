@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: NINGNI
-sector: cloud computing
+tags: ["thesis/fraud", "sector/cloud computing", "analyst/NINGNI"]
 ---
 
 # SINCH AB (SINCH.SFB)

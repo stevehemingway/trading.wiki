@@ -1,17 +1,6 @@
 ---
-sector: energy
-tags:
-- analyst/vince-martin
-- focus/security
-- potential/long
-- sector/energy
-- thesis/undervalued
+tags: ["analyst/vince-martin", "focus/security", "potential/long", "sector/energy", "thesis/undervalued", "sector/energy"]
 ---
-
-
-
-
-
 
 # L B Foster Co.
 ## 📍 TLDR:

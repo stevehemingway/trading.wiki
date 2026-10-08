@@ -1,7 +1,5 @@
 ---
-thesis: pe-rollup
-analyst: spruce-point-capital
-sector: pest-control
+tags: ["thesis/pe-rollup", "sector/pest-control", "analyst/spruce-point-capital"]
 ---
 
 # Rollins Inc. (ROL)

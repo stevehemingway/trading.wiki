@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: left-field-investing
-sector: infrastructure
+tags: ["thesis/economics", "sector/infrastructure", "analyst/left-field-investing"]
 ---
 
 # Zedcor Inc (ZDC.TSXV)

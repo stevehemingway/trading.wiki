@@ -1,7 +1,5 @@
 ---
-thesis: market
-analyst: dorsey
-sector: retail
+tags: ["thesis/market", "sector/retail", "analyst/dorsey"]
 ---
 
 # Signet Jewellers (SIG)

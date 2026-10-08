@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: bristlemoon
-sector: IT
+tags: ["thesis/economics", "sector/IT", "analyst/bristlemoon"]
 ---
 
 # Unity Software (U)

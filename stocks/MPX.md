@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- macroeconomics
-- potential/short
-- sector/retail
+tags: [short, "focus/security", macroeconomics, "potential/short", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 # Marine Products Corporation
 

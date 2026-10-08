@@ -1,15 +1,5 @@
 ---
-thesis: fraud
-analyst: hunterbrook
-sector: furniture
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hunterbrook
-- analyst/herb-greenberg
-- sector/furniture
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/hunterbrook", "analyst/herb-greenberg", "sector/furniture", "thesis/fraud", "thesis/fraud", "sector/furniture", "analyst/hunterbrook"]
 ---
 
 # Restoration Hardware Holdings (stocks/RH), Restoration Hardware Holdings

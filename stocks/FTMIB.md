@@ -1,14 +1,6 @@
 ---
-sector: finance
-tags:
-- focus/security
-- sector/finance
+tags: ["focus/security", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # FTSE MIB Index (Milan Bourse)
 If Italy crashes out of the Euro, real Italian assets will be rebased against a devalued currency.

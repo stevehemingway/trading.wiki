@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: spruce-point-capital
-sector: services
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/services
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/services", "thesis/economics", "thesis/economics", "sector/services", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # Zillow Group (stocks/Z), Zillow Group
 

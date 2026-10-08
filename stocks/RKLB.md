@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: bleekr-street-research
-sector: space
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/bleekr-street-research
-- sector/space
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/bleekr-street-research", "sector/space", "thesis/fraud", "thesis/fraud", "sector/space", "analyst/bleekr-street-research"]
 ---
-
-
-
-
 
 # Rocket Lab (stocks/RKLB), Rocket Lab
 

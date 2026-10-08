@@ -1,20 +1,6 @@
 ---
-analyst: citrini
-sector: technlogy
-thesis: technology edge
-tags:
-- analyst/citrini
-- focus/security
-- potential/long
-- sector/technlogy
-- thesis/technology-edge
-- thesis/technology-edge
+tags: ["analyst/citrini", "focus/security", "potential/long", "sector/technlogy", "thesis/technology-edge", "thesis/technology-edge", "thesis/technology edge", "sector/technlogy", "analyst/citrini"]
 ---
-
-
-
-
-
 
 # Ouster Lidar Sensors (stocks/OUST), Ouster Lidar Sensors
 

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: viceroy-research
-sector: conglomerate
+tags: ["thesis/fraud", "sector/conglomerate", "analyst/viceroy-research"]
 ---
 
 # Vedanta (VEDL)

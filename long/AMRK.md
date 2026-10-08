@@ -1,7 +1,5 @@
 ---
-thesis: gold-play
-analyst: kuppy
-sector: mints
+tags: ["thesis/gold-play", "sector/mints", "analyst/kuppy"]
 ---
 
 # A-Mark Precious Metas (AMRK)

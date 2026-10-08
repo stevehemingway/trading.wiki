@@ -1,7 +1,5 @@
 ---
-thesis: optimism
-analyst: bleeker-street-research and kerrisdale-capital
-sector: aviation
+tags: ["thesis/optimism", "sector/aviation", "analyst/bleeker-street-research and kerrisdale-capital"]
 ---
 
 # Joby Aviation (JOBY)

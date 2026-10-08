@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point
-sector: sector food and beverage
+tags: ["thesis/fraud", "sector/sector food and beverage", "analyst/spruce-point"]
 ---
 
 # MGP Ingredients (MGPI)

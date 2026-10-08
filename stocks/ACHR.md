@@ -1,22 +1,6 @@
 ---
-analyst: grizzly-research
-sector: vtol aviation
-thesis: fraud
-tags:
-- short
-- analyst/culpeper-research
-- analyst/grizzly-research
-- focus/security
-- potential/short
-- sector/vtol-aviation
-- sector/vtol-aviation
-- thesis/fraud
+tags: [short, "analyst/culpeper-research", "analyst/grizzly-research", "focus/security", "potential/short", "sector/vtol-aviation", "sector/vtol-aviation", "thesis/fraud", "thesis/fraud", "sector/vtol aviation", "analyst/grizzly-research"]
 ---
-
-
-
-
-
 
 # Archer Aviation Inc. (stocks/ACHR), Archer Aviation Inc.
 

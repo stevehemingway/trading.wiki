@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: ningni research
-sector: financial
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/ningni-research
-- sector/financial
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/ningni-research", "sector/financial", "thesis/fraud", "thesis/fraud", "sector/financial", "analyst/ningni research"]
 ---
-
-
-
-
 
 # Marex Group plc (stocks/MRX), Marex Group plc
 

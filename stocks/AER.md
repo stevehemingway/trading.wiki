@@ -1,19 +1,6 @@
 ---
-analyst: bristlemoon-capital
-sector: aircraft leasing
-thesis: economics
-tags:
-- analyst/bristlemoon-capital
-- focus/security
-- potential/long
-- sector/aircraft-leasing
-- thesis/economics
+tags: ["analyst/bristlemoon-capital", "focus/security", "potential/long", "sector/aircraft-leasing", "thesis/economics", "thesis/economics", "sector/aircraft leasing", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
-
 
 # AerCap (stocks/AER), AerCap
 

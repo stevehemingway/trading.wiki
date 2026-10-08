@@ -1,19 +1,6 @@
 ---
-thesis: reputation
-analyst: hindenburg-research
-sector: gaming
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hindenburg-research
-- sector/gaming
-- thesis/reputation
+tags: [short, "focus/security", "potential/short", "analyst/hindenburg-research", "sector/gaming", "thesis/reputation", "thesis/reputation", "sector/gaming", "analyst/hindenburg-research"]
 ---
-
-
-
-
 
 # Roblox (stocks/RBLX), Roblox
 

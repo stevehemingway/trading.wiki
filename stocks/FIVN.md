@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: IT
-thesis: economics
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/IT
-- sector/it
-- thesis/economics
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/IT", "sector/it", "thesis/economics", "thesis/economics", "sector/IT", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # Five9 (stocks/FIVN), Five9
 

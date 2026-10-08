@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: edwin-dorsey
-sector: leisure
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/leisure
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/leisure", "thesis/fraud", "thesis/fraud", "sector/leisure", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Planet Fitness (stocks/PLNT), Planet Fitness
 

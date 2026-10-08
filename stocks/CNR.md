@@ -1,11 +1,6 @@
 ---
-tags:
-- focus/security
+tags: ["focus/security"]
 ---
-
-
-
-
 
 # Cornerstone Building Products
 ---

@@ -1,7 +1,5 @@
 ---
-thesis: stock pump via fake offer
-analyst: bleeker-street-research
-sector: flooring
+tags: ["thesis/stock pump via fake offer", "sector/flooring", "analyst/bleeker-street-research"]
 ---
 
 # LL Flooring Holdings (LL)

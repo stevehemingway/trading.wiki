@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: analyst
-sector: sector
+tags: []
 ---
 
 # company_name (A/ATX)

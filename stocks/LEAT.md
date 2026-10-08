@@ -1,9 +1,5 @@
 ---
-tags: 
-- analyst/guasty-winds
-- long 
-- sector/consumer-discretionary 
-- thesis/undervalued 
+tags: ["analyst/guasty-winds", long, "sector/consumer-discretionary", "thesis/undervalued"]
 ---
 
 Disclaimer: Not financial advice, do your own research, I may own, buy or sell stocks mentioned in this article at any time, etc.

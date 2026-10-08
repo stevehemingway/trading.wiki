@@ -1,7 +1,6 @@
 ---
-tags:
-  - thesis/legal-crackdown
-...
+tags: ["thesis/legal-crackdown"]
+---
 
 # Las Vegas Sands
 

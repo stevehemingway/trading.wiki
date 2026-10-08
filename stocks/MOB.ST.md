@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: rogue-funds
-sector: pharma
-tags:
-- focus/security
-- potential/long
-- analyst/rogue-funds
-- sector/pharma
-- thesis/thesis
-- market/sweden
+tags: ["focus/security", "potential/long", "analyst/rogue-funds", "sector/pharma", "thesis/thesis", "market/sweden", "sector/pharma", "analyst/rogue-funds"]
 ---
-
-
-
-
 
 # Moberg Pharma (stocks/MOB.ST), Moberg Pharma
 

@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: Byrne Hobart
-sector: sector
+tags: ["analyst/Byrne Hobart"]
 ---
 
 # Danaher (DHR)

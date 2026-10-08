@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: bristlemoon-capital
-sector: aircraft leasing
+tags: ["thesis/economics", "sector/aircraft leasing", "analyst/bristlemoon-capital"]
 ---
 
 # AerCap (AER)

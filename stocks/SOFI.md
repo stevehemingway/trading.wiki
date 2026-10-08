@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 How SOFI’s Borrowing Money and Booking it as a Sale Enriched Management (SOFI US)
 ==========
 

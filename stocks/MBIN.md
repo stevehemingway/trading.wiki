@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: ningi-research
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/ningi-research
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/ningi-research", "sector/sector", "thesis/thesis", "analyst/ningi-research"]
 ---
-
-
-
-
 
 # company_name (stocks/MBIN), company_name
 

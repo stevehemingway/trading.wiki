@@ -1,7 +1,5 @@
 ---
-thesis: market
-analyst: me
-sector: fintech
+tags: ["thesis/market", "sector/fintech", "analyst/me"]
 ---
 
 # Robin Hood Markets (H/HOOD)

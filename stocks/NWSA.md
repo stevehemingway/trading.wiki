@@ -1,17 +1,6 @@
 ---
-sector: media
-tags:
-- analyst/scrooge-capital
-- focus/security
-- potential/long
-- sector/media
-- thesis/undervalued
+tags: ["analyst/scrooge-capital", "focus/security", "potential/long", "sector/media", "thesis/undervalued", "sector/media"]
 ---
-
-
-
-
-
 
 # News Corp
 

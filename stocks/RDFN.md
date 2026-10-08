@@ -1,12 +1,6 @@
 ---
-tags:
-- short
-- focus/security
+tags: [short, "focus/security"]
 ---
-
-
-
-
 
 # Redfin
 Somewhat like [[ZI]]

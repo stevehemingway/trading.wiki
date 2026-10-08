@@ -1,14 +1,6 @@
 ---
-sector: transportation
-tags:
-- focus/security
-- sector/transportation
+tags: ["focus/security", "sector/transportation", "sector/transportation"]
 ---
-
-
-
-
-
 
 # Okeanis
 

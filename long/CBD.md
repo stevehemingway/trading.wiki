@@ -1,6 +1,6 @@
 ---
-tags: [analyst/clark-square-capital, thesis/sum-of-parts, thesis/undervalued]
-...
+tags: ["analyst/clark-square-capital", "thesis/sum-of-parts", "thesis/undervalued"]
+---
 
 # Companhia Brasileira De Distribuição
 

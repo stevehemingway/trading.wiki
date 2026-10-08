@@ -1,20 +1,6 @@
 ---
-analyst: pinecone macro
-sector: offshore-oil
-thesis: global supply
-tags:
-- analyst/pinecone-macro
-- focus/security
-- potential/long
-- sector/offshore-oil
-- thesis/global-supply
-- thesis/global-supply
+tags: ["analyst/pinecone-macro", "focus/security", "potential/long", "sector/offshore-oil", "thesis/global-supply", "thesis/global-supply", "thesis/global supply", "sector/offshore-oil", "analyst/pinecone macro"]
 ---
-
-
-
-
-
 
 # W&T Offshore (stocks/WTI), W&T Offshore
 

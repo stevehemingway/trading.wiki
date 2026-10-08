@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: EV
-thesis: fraud
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/EV
-- sector/ev
-- thesis/fraud
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/EV", "sector/ev", "thesis/fraud", "thesis/fraud", "sector/EV", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # Canoo (stocks/GOEV), Canoo
 

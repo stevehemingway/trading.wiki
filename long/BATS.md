@@ -1,11 +1,6 @@
 ---
-tags:
- - thesis/cashflow
- - trigger/fines
- - trigger/return-to-buybacks
- - analyst/me
- - thesis/value
-...
+tags: ["thesis/cashflow", "trigger/fines", "trigger/return-to-buybacks", "analyst/me", "thesis/value"]
+---
 
 # British American Tobacco
 

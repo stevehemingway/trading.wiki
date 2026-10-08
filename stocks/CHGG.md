@@ -1,19 +1,6 @@
 ---
-thesis: competition
-analyst: edwin-dorsey
-sector: tech
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/tech
-- thesis/competition
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/tech", "thesis/competition", "thesis/competition", "sector/tech", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Chegg (stocks/CHGG), Chegg
 

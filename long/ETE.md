@@ -1,8 +1,6 @@
 ---
-tags: potential/long
-sector: oil-transportation
-analyst: you
-...
+tags: ["potential/long", "sector/oil-transportation", "analyst/you"]
+---
 
 Not sure how you came across this.
 

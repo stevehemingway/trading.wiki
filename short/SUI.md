@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: blue-orca
-sector: RV and mobile home sites
+tags: ["thesis/fraud", "sector/RV and mobile home sites", "analyst/blue-orca"]
 ---
 
 # Sun Communities Inc. (SUI)

@@ -1,5 +1,6 @@
 ---
-tags: [sector/transport, potential/long ]
+tags: ["sector/transport", "potential/long"]
 ---
+
 # Union Pacific
 	

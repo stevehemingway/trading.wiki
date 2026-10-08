@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- sector/retail
-- thesis/china-exposure
+tags: [short, "focus/security", "potential/short", "sector/retail", "thesis/china-exposure", "sector/retail"]
 ---
-
-
-
-
-
 
 # Starbucks
 

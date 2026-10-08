@@ -1,7 +1,5 @@
 ---
-thesis: politics
-analyst: dorsey
-sector: manufacturing
+tags: ["thesis/politics", "sector/manufacturing", "analyst/dorsey"]
 ---
 
 # TransDigm (TDG)

@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: alex(macro-ops)
-sector: power
+tags: ["thesis/economics", "sector/power", "analyst/alex(macro-ops)"]
 ---
 
 # NuScale Power Corp. (SMR)

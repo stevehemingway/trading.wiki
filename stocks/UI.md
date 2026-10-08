@@ -1,18 +1,6 @@
 ---
-thesis: moat
-analyst: hunterbrook
-sector: technology
-tags:
-- focus/security
-- potential/long
-- analyst/hunterbrook
-- sector/technology
-- thesis/moat
+tags: ["focus/security", "potential/long", "analyst/hunterbrook", "sector/technology", "thesis/moat", "thesis/moat", "sector/technology", "analyst/hunterbrook"]
 ---
-
-
-
-
 
 # Ubiquity Inc (stocks/UI), Ubiquity Inc
 

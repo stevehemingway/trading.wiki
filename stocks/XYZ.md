@@ -1,13 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- potential/short
+tags: [short, "focus/security", "potential/short"]
 ---
-
-
-
-
 
 # XYZ Corporation
 

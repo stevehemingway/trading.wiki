@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/long
-- analyst/individual-trader
+tags: ["focus/security", "potential/long", "analyst/individual-trader"]
 ---
-
-
-
-
 
 # Twin Disc, Incorporated
 

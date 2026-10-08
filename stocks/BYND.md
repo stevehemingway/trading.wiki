@@ -1,15 +1,6 @@
 ---
-sector: food-beverage
-tags:
-- short
-- focus/security
-- sector/food-beverage
+tags: [short, "focus/security", "sector/food-beverage", "sector/food-beverage"]
 ---
-
-
-
-
-
 
 # Beyond Meat
 

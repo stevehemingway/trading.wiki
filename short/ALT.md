@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: kerrisdale-cap
-sector: sector
+tags: ["analyst/kerrisdale-cap"]
 ---
 
 # company name (ALT)

@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- sector/retail
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "sector/retail", "thesis/fraud", "sector/retail"]
 ---
-
-
-
-
-
 
 # Bluebird Bio
 

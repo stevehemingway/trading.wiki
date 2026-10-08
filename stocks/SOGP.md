@@ -1,21 +1,6 @@
 ---
-analyst: fugazi-research
-sector: chinese scam
-thesis: fraud
-tags:
-- short
-- analyst/fugazi-research
-- focus/security
-- potential/short
-- sector/chinese-scam
-- sector/chinese-scam
-- thesis/fraud
+tags: [short, "analyst/fugazi-research", "focus/security", "potential/short", "sector/chinese-scam", "sector/chinese-scam", "thesis/fraud", "thesis/fraud", "sector/chinese scam", "analyst/fugazi-research"]
 ---
-
-
-
-
-
 
 # sound group (stocks/SOGP), sound group
 

@@ -1,18 +1,6 @@
 ---
-thesis: economics
-analyst: bristlemoon-capital
-sector: finance
-tags:
-- focus/security
-- potential/long
-- analyst/bristlemoon-capital
-- sector/finance
-- thesis/economics
+tags: ["focus/security", "potential/long", "analyst/bristlemoon-capital", "sector/finance", "thesis/economics", "thesis/economics", "sector/finance", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
 
 # Interactive Brokers (stocks/IBKR), Interactive Brokers
 

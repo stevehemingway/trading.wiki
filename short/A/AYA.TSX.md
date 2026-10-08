@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: blue orca
-sector: mining
+tags: ["thesis/fraud", "sector/mining", "analyst/blue orca"]
 ---
 
 # Aya Gold and Silver (A/AYA.TSX)

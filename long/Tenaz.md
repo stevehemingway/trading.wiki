@@ -1,8 +1,6 @@
 ---
-tags:
-  - thesis/european-natgas
-  - notes/needs-more-research
-...
+tags: ["thesis/european-natgas", "notes/needs-more-research"]
+---
 
 # Tenaz
 

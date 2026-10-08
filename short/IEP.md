@@ -1,9 +1,6 @@
 ---
-tags:
-    thesis/overextended
-    analyst/hindenberg-research
-    thesis/dilution
-...
+tags: []
+---
 
 # Icahn Enterprises
 
@@ -43,7 +40,7 @@ around or at a discount to their NAVs. For
 comparison, vehicles run by other star
 managers, like Dan Loeb's Third Point and
 Bill Ackman's Pershing Square, trade
-at *discounts*of 14% and 35% to NAV,
+at *discounts*of 14% and 35% to NAV,
 respectively.
 
 -   We further compared IEP to all 526 U.S.-based
@@ -78,7 +75,7 @@ reducing the overall cash outlay required to
 meet the dividend payment for remaining
 unitholders.
 
--   The dividend is entirely *unsupported* by
+-   The dividend is entirely *unsupported* by
 IEP's cash flow and investment performance,
 which has been negative for years. IEP's
 investment portfolio has lost \~53%
@@ -115,7 +112,7 @@ coverage on IEP. It has continuously placed a
 "buy" rating on IEP units. In one of the
 worst cases of sell-side research malpractice
 we've seen, Jefferies' research assumes in
-all cases, *even in its bear case*, that
+all cases, *even in its bear case*, that
 IEP's dividend will be safe "into
 perpetuity", despite providing no support for
 that assumption.
@@ -125,7 +122,7 @@ that assumption.
 essence, Jefferies is luring in retail
 investors through its research arm under the
 guise of IEP's 'safe' dividend,
-while *also *selling billions in IEP units
+while *also *selling billions in IEP units
 through its investment banking arm to support
 the very same dividend.
 

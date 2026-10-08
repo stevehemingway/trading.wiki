@@ -1,6 +1,7 @@
 ---
-tags: [potential/short, analyst/white-diamond-research]
+tags: ["potential/short", "analyst/white-diamond-research"]
 ---
+
 [![White Diamond Research](https://whitediamondresearch.com/wp-content/uploads/2019/08/final_1logo.png)](https://whitediamondresearch.com/)
 
 - 
@@ -38,9 +39,9 @@ _We think all these factors leave us exceptionally well positioned to execute on
 
 _Regarding the launch of HVT 2.0, we successfully obtained FDA 510(k) clearance for this next-generation product, which does not require a source of wall air and will be central to our ability to treat patients anywhere in the hospital as well as in the home and during emergency transport._
 
-_Regarding expansion of our digital presence, we launched Vapotherm Access 365 and Vapotherm Access Post Care in 2021._ 
+_Regarding expansion of our digital presence, we launched Vapotherm Access 365 and Vapotherm Access Post Care in 2021._ 
 
-_In addition to HVT 2.0, we made significant progress expanding our digital footprint, building on our acquisition of HGE Medical in late 2020 and putting additional pieces in place for a complete health care ecosystem focused on complex lung disease patients. We rebranded all of this as Vapotherm Access and midyear launched Vapotherm Access Post Care to hospitals, a program dedicated to reducing 30-day readmissions of recently discharged COPD patients._ 
+_In addition to HVT 2.0, we made significant progress expanding our digital footprint, building on our acquisition of HGE Medical in late 2020 and putting additional pieces in place for a complete health care ecosystem focused on complex lung disease patients. We rebranded all of this as Vapotherm Access and midyear launched Vapotherm Access Post Care to hospitals, a program dedicated to reducing 30-day readmissions of recently discharged COPD patients._ 
 
 _Second, we will introduce new products such as the HVT 2.0 platform and Oxygen Assist Module or OAM, which will result in higher clinical and economic value for our customers, which we expect will translate into higher recurring revenue per installed capital unit._
 
@@ -54,11 +55,11 @@ VAPO’s Q322 earnings call sang a different tune from their optimistic Q421 cal
 
 Joe Army
 
-_Another driver of gross margin improvement is our exit from our Vapotherm Access and RespirCare operations, both of which negatively impacted gross margin. We made the tough decision to exit these businesses as it was a necessary step on our path to profitability which is presently a primary focus._ 
+_Another driver of gross margin improvement is our exit from our Vapotherm Access and RespirCare operations, both of which negatively impacted gross margin. We made the tough decision to exit these businesses as it was a necessary step on our path to profitability which is presently a primary focus._ 
 
 _We signed a letter of offer to lease R&D space in Singapore and hired 9 engineers, led by a senior engineer who has worked with our Chief Technology Officer in the past. Our challenge is to aggressively remove expenses while continuing to invest in future growth drivers. This is a delicate balance and we are pleased with our progress to date._
 
-_During the quarter, we successfully renegotiated our 2022 revenue covenants which modified minimum revenue required for the remainder of the year. As part of this amendment, our lender added a minimum liquidity covenant which requires us to maintain a cash balance of greater than $20 million._ 
+_During the quarter, we successfully renegotiated our 2022 revenue covenants which modified minimum revenue required for the remainder of the year. As part of this amendment, our lender added a minimum liquidity covenant which requires us to maintain a cash balance of greater than $20 million._ 
 
 Notes on the above earnings call quotes:
 
@@ -118,7 +119,7 @@ As shown above, despite having a larger base of Capital Equipment held at hospit
 
 **Vapotherm’s Main Restructuring Actions**
 
-In Q322, VAPO established a subsidiary in Singapore, a research and development lab with 9 scientists. As stated earlier, we believe this is one sign that the products that VAPO currently has aren’t sufficient for the company to reach profitability. R&D efforts are expensive (especially in Singapore)  and lengthy. How is VAPO planning to fund these projects? We think Singapore R&D is a bad idea, consistent with prior management mistakes, such as the debt increase.
+In Q322, VAPO established a subsidiary in Singapore, a research and development lab with 9 scientists. As stated earlier, we believe this is one sign that the products that VAPO currently has aren’t sufficient for the company to reach profitability. R&D efforts are expensive (especially in Singapore)  and lengthy. How is VAPO planning to fund these projects? We think Singapore R&D is a bad idea, consistent with prior management mistakes, such as the debt increase.
 
 Also in mid-2022, VAPO began moving its manufacturing to Mexico from the US. While this may cut costs in the long run, it will require significant short-term investment to transfer manufacturing, train labor and set up proper quality control systems. Where will the required money will come from? Another peculiar story by management.
 

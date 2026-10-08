@@ -1,16 +1,7 @@
 ---
-analyst: muddy-waters and snowcap research
-sector: aviation
-thesis: fraud
-tags:
-- short
-- analyst/muddy-waters
-- analyst/snowcap-research
-- focus/security
-- potential/short
-- sector/aviation
-- thesis/fraud
+tags: [short, "analyst/muddy-waters", "analyst/snowcap-research", "focus/security", "potential/short", "sector/aviation", "thesis/fraud", "thesis/fraud", "sector/aviation", "analyst/muddy-waters and snowcap research"]
 ---
+
 Update: <https://open.substack.com/pub/bristlemoon/p/ftai-aviation-ftai-us-the-engine?r=57a252&utm_campaign=post&utm_medium=email>. Quite a positive analysis. This one might be worth waiting out.
 
 

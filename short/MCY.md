@@ -1,7 +1,5 @@
 ---
-thesis: risks
-analyst: wolfpack-research
-sector: insurance
+tags: ["thesis/risks", "sector/insurance", "analyst/wolfpack-research"]
 ---
 
 # Mercury General (MCY)

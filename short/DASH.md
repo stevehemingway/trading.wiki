@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: blind-squirrel and culper-research
-sector: Communication Services
+tags: ["thesis/economics", "sector/Communication Services", "analyst/blind-squirrel and culper-research"]
 ---
 
 # DoorDash (DASH)

@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: FMCG
-thesis: economics
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/FMCG
-- sector/fmcg
-- thesis/economics
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/FMCG", "sector/fmcg", "thesis/economics", "thesis/economics", "sector/FMCG", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Monster Beverage Corp (stocks/MNST), Monster Beverage Corp
 

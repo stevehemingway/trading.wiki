@@ -1,5 +1,5 @@
 ---
-tags: [potential/short, thesis/cash-burn]
+tags: ["potential/short", "thesis/cash-burn"]
 ---
 
 # Pantheon

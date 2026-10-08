@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: real estate
-thesis: fraud
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/real-estate
-- sector/real-estate
-- thesis/fraud
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/real-estate", "sector/real-estate", "thesis/fraud", "thesis/fraud", "sector/real estate", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # AXOS (stocks/AX), AXOS
 

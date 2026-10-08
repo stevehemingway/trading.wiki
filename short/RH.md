@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hunterbrook
-sector: furniture
+tags: ["thesis/fraud", "sector/furniture", "analyst/hunterbrook"]
 ---
 
 # Restoration Hardware Holdings (RH)

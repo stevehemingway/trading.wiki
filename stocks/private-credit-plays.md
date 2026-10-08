@@ -1,15 +1,5 @@
 ---
-title: Private Credit Casualties
-direction: short
-thesis: private-credit-is-toast
-analyst: me
-date: 2026-02-28
-tags:
-- focus/theme
-- potential/short
-- sector/technology
-- thesis/private-credit-is-toast
-- theme 
+tags: ["focus/theme", "potential/short", "sector/technology", "thesis/private-credit-is-toast", theme, "thesis/private-credit-is-toast", "analyst/me"]
 ---
 
 # Private Credit & AI Infrastructure Plays

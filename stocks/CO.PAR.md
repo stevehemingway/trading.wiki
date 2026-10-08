@@ -1,15 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- potential/short
-- thesis/overleveraged
-- market/france
+tags: [short, "focus/security", "potential/short", "thesis/overleveraged", "market/france"]
 ---
-
-
-
-
 
 # Casino Guichard Perrachon
 2026-01-30 USD 0.23

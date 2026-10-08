@@ -1,6 +1,7 @@
 ---
-# Builders Firstsource Inc
+tags: ["potential/long"]
 ---
+
 tags: [potential/long]
 ---
 

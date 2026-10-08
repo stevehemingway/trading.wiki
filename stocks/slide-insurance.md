@@ -1,16 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- focus/security
-- focus/theme
-- sector/finance
+tags: [short, "focus/security", "focus/theme", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 Slide Insurance: A House of Cards In Hurricane Alley
 

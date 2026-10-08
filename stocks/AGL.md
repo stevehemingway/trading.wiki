@@ -1,19 +1,6 @@
 ---
-analyst: citron
-sector: finance
-tags:
-- short
-- analyst/citron
-- focus/security
-- potential/short
-- sector/finance
-- thesis/legal
+tags: [short, "analyst/citron", "focus/security", "potential/short", "sector/finance", "thesis/legal", "sector/finance", "analyst/citron"]
 ---
-
-
-
-
-
 
 # Agilon Health
 

@@ -1,18 +1,6 @@
 ---
-thesis: thesis
-analyst: byrne hobart
-sector: sector
-tags:
-- focus/security
-- potential/long
-- analyst/byrne-hobart
-- sector/sector
-- thesis/thesis
+tags: ["focus/security", "potential/long", "analyst/byrne-hobart", "sector/sector", "thesis/thesis", "analyst/byrne hobart"]
 ---
-
-
-
-
 
 # Danaher (stocks/DHR), Danaher
 

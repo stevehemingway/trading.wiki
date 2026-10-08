@@ -1,15 +1,6 @@
 ---
-sector: healthcare
-tags:
-- short
-- focus/security
-- sector/healthcare
+tags: [short, "focus/security", "sector/healthcare", "sector/healthcare"]
 ---
-
-
-
-
-
 
 New Amsterdam Pharma, on NASDAQ, nothing obvious for shorting.
 

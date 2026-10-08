@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: grizzly-research
-sector: china
+tags: ["sector/china", "analyst/grizzly-research"]
 ---
 
 # Qifu Technology Inc. (QFIN)

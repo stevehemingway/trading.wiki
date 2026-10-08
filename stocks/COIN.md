@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- focus/security
-- potential/short
-- sector/finance
-- thesis/crypto
+tags: [short, "focus/security", "potential/short", "sector/finance", "thesis/crypto", "sector/finance"]
 ---
-
-
-
-
-
 
 # Coinbase
 The stats on this are irrelevant.

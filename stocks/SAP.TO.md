@@ -1,19 +1,6 @@
 ---
-analyst: spruce-point
-tags:
-- short
-- analyst/spruce-point
-- analyst/spruce-point-capital
-- focus/security
-- market/canada
-- potential/short
-- thesis/pension-liabilities
+tags: [short, "analyst/spruce-point", "analyst/spruce-point-capital", "focus/security", "market/canada", "potential/short", "thesis/pension-liabilities", "analyst/spruce-point"]
 ---
-
-
-
-
-
 
 # Saputo
 

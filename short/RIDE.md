@@ -1,7 +1,5 @@
 ---
-thesis: unprofitable
-analyst: mckenna
-sector: automotive
+tags: ["thesis/unprofitable", "sector/automotive", "analyst/mckenna"]
 ---
 
 # Lordstown Motors (RIDE)

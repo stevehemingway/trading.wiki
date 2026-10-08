@@ -1,7 +1,5 @@
 ---
-thesis: accounting-fraud
-analyst: spruce-point-capital
-sector: consulting
+tags: ["thesis/accounting-fraud", "sector/consulting", "analyst/spruce-point-capital"]
 ---
 
 # WSP Global Inc. (WSP.TSX)

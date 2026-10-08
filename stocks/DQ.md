@@ -1,18 +1,6 @@
 ---
-thesis: solar
-analyst: wasteland-capital
-sector: solar
-tags:
-- focus/security
-- potential/long
-- analyst/wasteland-capital
-- sector/solar
-- thesis/solar
+tags: ["focus/security", "potential/long", "analyst/wasteland-capital", "sector/solar", "thesis/solar", "thesis/solar", "sector/solar", "analyst/wasteland-capital"]
 ---
-
-
-
-
 
 # Daqo New Energy Corp (stocks/DQ), Daqo New Energy Corp
 

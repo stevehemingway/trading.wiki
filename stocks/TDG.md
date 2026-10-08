@@ -1,19 +1,6 @@
 ---
-thesis: politics
-analyst: edwin-dorsey
-sector: manufacturing
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/manufacturing
-- thesis/politics
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/manufacturing", "thesis/politics", "thesis/politics", "sector/manufacturing", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # TransDigm (stocks/TDG), TransDigm
 

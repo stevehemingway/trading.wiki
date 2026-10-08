@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: spruce-point-management
-sector: sector
+tags: ["analyst/spruce-point-management"]
 ---
 
 # Erie Indeminity Company (E/ERIE)

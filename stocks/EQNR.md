@@ -1,16 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- thesis/nat-gas
+tags: ["focus/security", "potential/long", "sector/energy", "thesis/nat-gas", "sector/energy"]
 ---
-
-
-
-
-
 
 # Equinor
 

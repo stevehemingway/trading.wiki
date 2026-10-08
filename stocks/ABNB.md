@@ -1,15 +1,6 @@
 ---
-analyst: bear-cave
-tags:
-- short
-- analyst/bear-cave
-- focus/security
+tags: [short, "analyst/bear-cave", "focus/security", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # AirBnB
 

@@ -1,5 +1,5 @@
 ---
-tags: [potential/short, potential/long, ]
+tags: ["potential/short", "potential/long"]
 ---
 
 # Skechers USA, Inc.

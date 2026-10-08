@@ -1,7 +1,5 @@
 ---
-thesis: competition
-analyst: spruce-point-capital
-sector: SaaS
+tags: ["thesis/competition", "sector/SaaS", "analyst/spruce-point-capital"]
 ---
 
 # Zebra Technologies Corp. (ZBRA)

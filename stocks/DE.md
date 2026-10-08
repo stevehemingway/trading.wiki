@@ -1,16 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- potential/long
-- sector/retail
-- thesis/softs
+tags: ["focus/security", "potential/long", "sector/retail", "thesis/softs", "sector/retail"]
 ---
-
-
-
-
-
 
 # John Deere and Company
 

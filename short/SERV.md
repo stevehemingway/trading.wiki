@@ -1,7 +1,5 @@
 ---
-thesis: product
-analyst: bonitas-research
-sector: tech
+tags: ["thesis/product", "sector/tech", "analyst/bonitas-research"]
 ---
 
 # Serve Robotics (SERV)

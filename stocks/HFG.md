@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: me
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/me
-- sector/sector
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/me", "sector/sector", "thesis/fraud", "thesis/fraud", "analyst/me"]
 ---
-
-
-
-
 
 # company_name (stocks/HFG), company_name
 

@@ -1,10 +1,7 @@
 ---
-tags:
-  - short
-  - analyst/hunterbrook
-ticker: LEN
-source: https://newsletter.hntrbrk.com/p/what-lennar-owes
+tags: [short, "analyst/hunterbrook"]
 ---
+
 Update: 2026-10-03:
 
 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |

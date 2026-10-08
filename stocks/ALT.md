@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: kerrisdale-capital
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "sector/sector", "thesis/thesis", "analyst/kerrisdale-capital"]
 ---
-
-
-
-
 
 # company name (stocks/ALT), company name
 

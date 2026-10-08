@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: Jehoshaphat
-sector: healthcare-purchasing
+tags: ["sector/healthcare-purchasing", "analyst/Jehoshaphat"]
 ---
 
 # Premier Inc (PINC)

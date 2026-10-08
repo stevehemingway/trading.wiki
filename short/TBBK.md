@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: culper-research
-sector: finance
+tags: ["thesis/economics", "sector/finance", "analyst/culper-research"]
 ---
 
 # The Bancorp Inc. (TBBK)

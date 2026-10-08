@@ -1,18 +1,6 @@
 ---
-thesis: value
-analyst: greenlight-capital
-sector: pharma
-tags:
-- focus/security
-- potential/long
-- analyst/greenlight-capital
-- sector/pharma
-- thesis/value
+tags: ["focus/security", "potential/long", "analyst/greenlight-capital", "sector/pharma", "thesis/value", "thesis/value", "sector/pharma", "analyst/greenlight-capital"]
 ---
-
-
-
-
 
 # Roivant Sciences (stocks/ROIV), Roivant Sciences
 

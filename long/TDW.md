@@ -1,9 +1,6 @@
 ---
-tags:
-  - analyst/kuppy
-  - thesis/not-sure
-  - sector/drilling
-...
+tags: ["analyst/kuppy", "thesis/not-sure", "sector/drilling"]
+---
 
 # Tidewater
 

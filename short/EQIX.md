@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: Hindenberg-research
-sector: REIT
+tags: ["thesis/fraud", "sector/REIT", "analyst/Hindenberg-research"]
 ---
 
 # Equinix (EQIX)

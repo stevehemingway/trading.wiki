@@ -1,22 +1,6 @@
 ---
-analyst: bear-cave, herb-greenberg
-sector: pharma
-thesis: fraud
-tags:
-- short
-- analyst/bear-cave
-- analyst/bear-cave,-herb-greenberg
-- analyst/herb-greenberg
-- focus/security
-- potential/short
-- sector/pharma
-- thesis/fraud
+tags: [short, "analyst/bear-cave", "analyst/bear-cave,-herb-greenberg", "analyst/herb-greenberg", "focus/security", "potential/short", "sector/pharma", "thesis/fraud", "thesis/fraud", "sector/pharma", "analyst/bear-cave, herb-greenberg"]
 ---
-
-
-
-
-
 
 # Hims and Hers (stocks/HIMS), Hims and Hers
 

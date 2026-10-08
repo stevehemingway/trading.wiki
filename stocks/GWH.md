@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- analyst/grizzly-research
-- focus/security
-- potential/short
-- sector/technology
-- thesis/fraud
+tags: [short, "analyst/grizzly-research", "focus/security", "potential/short", "sector/technology", "thesis/fraud", "sector/technology"]
 ---
-
-
-
-
-
 
 # ESS Tech
 

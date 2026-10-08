@@ -1,7 +1,5 @@
 ---
-thesis: unprofitable-tech
-analyst: diogenes and kerrisdalecap
-sector: fintech
+tags: ["thesis/unprofitable-tech", "sector/fintech", "analyst/diogenes and kerrisdalecap"]
 ---
 
 # Affirm (A/AFRM)

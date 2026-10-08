@@ -1,3 +1,7 @@
+---
+tags: [short, "thesis/fraud", "analyst/ningni"]
+---
+
 # Sivers Semiconductors
 
 Sivers Semiconductors (SIVE.ST): Dubious Revenue Accounting, Hollow Customer Contracts, and Broken Promises of an Imminent Volume Ramp-up Since 2018

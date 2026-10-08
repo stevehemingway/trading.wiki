@@ -1,17 +1,6 @@
 ---
-analyst: culpeper-research
-sector: technology
-tags:
-- analyst/culpeper-research
-- focus/security
-- potential/short
-- sector/technology
+tags: ["analyst/culpeper-research", "focus/security", "potential/short", "sector/technology", "sector/technology", "analyst/culpeper-research"]
 ---
-
-
-
-
-
 
 # NextGen Energy 
 #

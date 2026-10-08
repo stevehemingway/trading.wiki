@@ -1,14 +1,5 @@
 ---
-sector: energy
-tags:
-- 2026-03
-- analyst/me
-- focus/security
-- market/canada
-- potential/long
-- sector/energy
-- sector/oil_ep
-- thesis/trump-iran-war
+tags: [2026-03, "analyst/me", "focus/security", "market/canada", "potential/long", "sector/energy", "sector/oil_ep", "thesis/trump-iran-war", "sector/energy"]
 ---
 
 # Surge Energy 

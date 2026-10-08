@@ -1,18 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- focus/security
-- high-tech
-- none
-- potential/short
-- sector/finance
+tags: [short, "focus/security", high-tech, none, "potential/short", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # Tenet Fintech Group
 

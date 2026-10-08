@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: culper-research
-sector: IT
+tags: ["thesis/fraud", "sector/IT", "analyst/culper-research"]
 ---
 
 # GigaCloud Technology (GCT)

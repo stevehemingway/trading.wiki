@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: macro-ops
-sector: sector
+tags: ["analyst/macro-ops"]
 ---
 
 # company_name (APM.V)

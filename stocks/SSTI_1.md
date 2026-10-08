@@ -1,20 +1,6 @@
 ---
-analyst: bear-cave
-sector: mining
-tags:
-- short
-- analyst/bear-cave
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/mining
-- source/bear-cave
+tags: [short, "analyst/bear-cave", "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/mining", "source/bear-cave", "sector/mining", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Shotspotter Inc.
 

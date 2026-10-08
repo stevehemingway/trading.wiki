@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: culpeper-research
-sector: payments
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- sector/payments
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "sector/payments", "thesis/fraud", "thesis/fraud", "sector/payments", "analyst/culpeper-research"]
 ---
-
-
-
-
 
 # Kaspi (stocks/KSPI), Kaspi
 

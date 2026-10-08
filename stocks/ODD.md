@@ -1,19 +1,6 @@
 ---
-thesis: misrepresentation
-analyst: edwin-dorsey
-sector: advertising
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/advertising
-- thesis/misrepresentation
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/advertising", "thesis/misrepresentation", "thesis/misrepresentation", "sector/advertising", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Oddity (stocks/ODD), Oddity
 

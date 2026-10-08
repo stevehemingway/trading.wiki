@@ -1,20 +1,6 @@
 ---
-thesis: accounting-fraud
-analyst: spruce-point-capital
-sector: consulting
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/consulting
-- thesis/accounting-fraud
-- market/canada
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/consulting", "thesis/accounting-fraud", "market/canada", "thesis/accounting-fraud", "sector/consulting", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # WSP Global Inc. (stocks/WSP.TSX), WSP Global Inc.
 

@@ -1,6 +1,7 @@
 ---
-tags: [potential/long, thesis/oil, thesis/undervalued]
+tags: ["potential/long", "thesis/oil", "thesis/undervalued"]
 ---
+
 # Whitecap
 
 https://wtirealist.substack.com/p/what-is-whitecap?utm_source=substack&utm_medium=email

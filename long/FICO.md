@@ -1,7 +1,5 @@
 ---
-thesis: growth
-analyst: buyback-capital
-sector: financial-services
+tags: ["thesis/growth", "sector/financial-services", "analyst/buyback-capital"]
 ---
 
 # FICO Inc. (FICO)

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: culper-research
-sector: tech
+tags: ["thesis/fraud", "sector/tech", "analyst/culper-research"]
 ---
 
 # Zeta Global Holdings Corp (ZETA)

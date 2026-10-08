@@ -1,7 +1,5 @@
 ---
-thesis: value
-analyst: greenlight-capital
-sector: pharma
+tags: ["thesis/value", "sector/pharma", "analyst/greenlight-capital"]
 ---
 
 # Roivant Sciences (ROIV)

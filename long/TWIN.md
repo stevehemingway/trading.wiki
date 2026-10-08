@@ -1,5 +1,5 @@
 ---
-tags: [potential/long, analyst/individual-trader]
+tags: ["potential/long", "analyst/individual-trader"]
 ---
 
 # Twin Disc, Incorporated

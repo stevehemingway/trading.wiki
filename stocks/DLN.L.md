@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- focus/security
-- market/uk
-- potential/long
-- sector/real-estate
-- sector/technology
-- thesis/value
+tags: ["focus/security", "market/uk", "potential/long", "sector/real-estate", "sector/technology", "thesis/value", "sector/technology"]
 ---
-
-
-
-
-
 
 # Derwent London PLC
 This has fairly strong balance sheet: debt/equity of 22%, it's P/B is about 70%, it has £12 of cashflow per share (~£27), it's exposed a lot to London, but this is likely to continue to recover after the pandemic.

@@ -1,21 +1,6 @@
 ---
-analyst: me
-sector: IT
-thesis: fraud
-tags:
-- short
-- analyst/me
-- focus/security
-- potential/short
-- sector/IT
-- sector/it
-- thesis/fraud
+tags: [short, "analyst/me", "focus/security", "potential/short", "sector/IT", "sector/it", "thesis/fraud", "thesis/fraud", "sector/IT", "analyst/me"]
 ---
-
-
-
-
-
 
 # Kyndryl (stocks/KD), Kyndryl
 

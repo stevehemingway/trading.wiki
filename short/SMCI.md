@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hindenberg
-sector: IT hardware
+tags: ["thesis/fraud", "sector/IT hardware", "analyst/hindenberg"]
 ---
 
 # Super Micro (SMCI)

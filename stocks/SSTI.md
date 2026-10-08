@@ -1,17 +1,6 @@
 ---
-sector: mining
-tags:
-- short
-- focus/security
-- potential/short
-- sector/mining
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "sector/mining", "thesis/fraud", "sector/mining"]
 ---
-
-
-
-
-
 
 # Shotspotter Inc.
 

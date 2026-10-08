@@ -1,16 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- analyst/me
-- potential/short
-- thesis/macro
-- market/uk
+tags: [short, "focus/security", "analyst/me", "potential/short", "thesis/macro", "market/uk"]
 ---
-
-
-
-
 
 this is the actual post.
 

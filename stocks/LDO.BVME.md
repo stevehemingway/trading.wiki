@@ -1,18 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/mare-labs
-- focus/security
-- market/italy
-- potential/long
-- sector/retail
-- thesis/defence
+tags: ["analyst/mare-labs", "focus/security", "market/italy", "potential/long", "sector/retail", "thesis/defence", "sector/retail"]
 ---
-
-
-
-
-
 
 # Leonardo
 

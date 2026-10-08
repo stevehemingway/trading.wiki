@@ -1,7 +1,5 @@
 ---
-thesis: china
-analyst: me
-sector: retail
+tags: ["thesis/china", "sector/retail", "analyst/me"]
 ---
 
 # Starbucks Corp (SBUX)

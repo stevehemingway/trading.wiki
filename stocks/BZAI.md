@@ -1,3 +1,7 @@
+---
+tags: ["sector/ai", "analyst/pelican", "thesis/fraud", short]
+---
+
 # Blaize AI -- short 
 
 ## Blaize AI: Short Report on Artificially Boosted Share Price

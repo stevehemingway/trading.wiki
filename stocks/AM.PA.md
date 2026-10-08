@@ -1,12 +1,6 @@
 ---
-tags:
-- focus/security
-- market/france
+tags: ["focus/security", "market/france"]
 ---
-
-
-
-
 
 Dassault Aviation
 beneficiary of increased defence spending.

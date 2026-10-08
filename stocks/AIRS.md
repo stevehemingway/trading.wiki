@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: fuzzy-panda-research
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/fuzzy-panda-research
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/fuzzy-panda-research", "sector/sector", "thesis/thesis", "analyst/fuzzy-panda-research"]
 ---
-
-
-
-
 
 # Airsculpt (stocks/AIRS), Airsculpt
 

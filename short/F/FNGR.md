@@ -1,7 +1,5 @@
 ---
-thesis: stock-promotion
-analyst: capybara-research
-sector: phone-data
+tags: ["thesis/stock-promotion", "sector/phone-data", "analyst/capybara-research"]
 ---
 
 # FingerMotion (F/FNGR)

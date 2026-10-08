@@ -1,14 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- analyst/edwin-dorsey
-- potential/short
+tags: [short, "focus/security", "analyst/edwin-dorsey", "potential/short"]
 ---
-
-
-
-
 
 # Barings BDC
 

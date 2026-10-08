@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: scorpion-capital
-sector: pharma
+tags: ["thesis/fraud", "sector/pharma", "analyst/scorpion-capital"]
 ---
 
 # Soleno Therapeutics (SLNO)

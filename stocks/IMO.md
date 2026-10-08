@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/long
-- sector/energy
+tags: ["focus/security", "potential/long", "sector/energy"]
 ---
-
-
-
-
 
 # Imperial Oil Limited
 

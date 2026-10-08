@@ -1,6 +1,7 @@
 ---
-tags: potential/long
+tags: ["potential/long"]
 ---
+
 - [[PACK]]
 - [[NESN.SW]]
 - [[BBBY]]

@@ -1,7 +1,5 @@
 ---
-thesis: macro
-analyst: me
-sector: REIT
+tags: ["thesis/macro", "sector/REIT", "analyst/me"]
 ---
 
 # Unite Group PLC (UTG.L)

@@ -1,6 +1,7 @@
 ---
-tags: [analyst/spruce-point, potential/short]
+tags: ["analyst/spruce-point", "potential/short"]
 ---
+
 # Broadridge
 **Believes That Broadridge’s Claims of Being a Fintech Leader with SaaS Qualities and a $60 Billion TAM Are Exaggerated. In Reality, We Believe It Is Primarily a Low Margin Business Process Outsourcer Exhibiting Rising Financial Strains and Long-Term Disintermediation Risks**
 
@@ -10,5 +11,5 @@ tags: [analyst/spruce-point, potential/short]
 
 **Provides Evidence That Suggests a High Likelihood Broadridge Has Come Under Recent Regulatory Scrutiny From the SEC**
 
-**Sees 65% To 75% Downside Risk to Broadridge's Share Price and Urges Investors to Visit [www.SprucePointCap.com](https://sable.madmimi.com/c/21782?id=1358479.2568.1.d4e005cb591bca41bc5f1a876f3439ec "https://sable.madmimi.com/c/21782?id=1358479.2568.1.d4e005cb591bca41bc5f1a876f3439ec") and Follow [@SprucePointCap](https://sable.madmimi.com/c/21782?id=1358479.2569.1.1808ea0d65a7a966eca2b7b751ea00a3 "https://sable.madmimi.com/c/21782?id=1358479.2569.1.1808ea0d65a7a966eca2b7b751ea00a3") on Twitter for the Latest on $BR**
+**Sees 65% To 75% Downside Risk to Broadridge's Share Price and Urges Investors to Visit [www.SprucePointCap.com](https://sable.madmimi.com/c/21782?id=1358479.2568.1.d4e005cb591bca41bc5f1a876f3439ec "https://sable.madmimi.com/c/21782?id=1358479.2568.1.d4e005cb591bca41bc5f1a876f3439ec") and Follow [@SprucePointCap](https://sable.madmimi.com/c/21782?id=1358479.2569.1.1808ea0d65a7a966eca2b7b751ea00a3 "https://sable.madmimi.com/c/21782?id=1358479.2569.1.1808ea0d65a7a966eca2b7b751ea00a3") on Twitter for the Latest on $BR**
 

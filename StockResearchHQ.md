@@ -1,6 +1,6 @@
 ---
-tags: todo
-...
+tags: [todo]
+---
 
 # List
 - $WINA

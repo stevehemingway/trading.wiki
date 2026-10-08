@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: df-research
-sector: b-to-b
+tags: ["thesis/fraud", "sector/b-to-b", "analyst/df-research"]
 ---
 
 # Willscot Inc. (WSC)

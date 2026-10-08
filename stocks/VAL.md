@@ -1,16 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/drilling
-- sector/energy
+tags: ["focus/security", "potential/long", "sector/drilling", "sector/energy", "sector/energy"]
 ---
-
-
-
-
-
 
 # Valaris
 

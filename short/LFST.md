@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: edwin-dorsey and Hindenberg
-sector: health
+tags: ["thesis/fraud", "sector/health", "analyst/edwin-dorsey and Hindenberg"]
 ---
 
 # LifeStance Health (LFST)

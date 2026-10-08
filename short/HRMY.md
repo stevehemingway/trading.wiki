@@ -1,3 +1,6 @@
+---
+tags: ["potential/short"]
+---
 
 ---
 tags: [potential/short, analyst/scorpion-capital, thesis/fraud]

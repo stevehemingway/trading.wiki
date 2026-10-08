@@ -1,14 +1,6 @@
 ---
-tags:
-- focus/security
-- sector/energy
-- sector/metals
-- potential/long
+tags: ["focus/security", "sector/energy", "sector/metals", "potential/long"]
 ---
-
-
-
-
 
 # Glencore
 

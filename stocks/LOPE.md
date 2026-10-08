@@ -1,22 +1,6 @@
 ---
-analyst: citron
-sector: mining
-thesis: fraud
-tags:
-- short
-- analyst/citron
-- focus/security
-- potential/short
-- sector/
-- sector/mining
-- thesis/fraud
-- ticker/lope
+tags: [short, "analyst/citron", "focus/security", "potential/short", "sector/", "sector/mining", "thesis/fraud", "ticker/lope", "thesis/fraud", "sector/mining", "analyst/citron"]
 ---
-
-
-
-
-
 
 # Grand Canyon Education Inc.
 

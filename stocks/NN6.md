@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 AI-discovered deep-value play.
 
 Found it. The company matching all four criteria is Paedi Protect AG — with the caveat that it isn't itself listed; it's the fully-consolidated crown jewel of the listed nano-cap NanoRepro AG (NN6).

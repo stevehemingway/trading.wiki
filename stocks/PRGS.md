@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: IT
-thesis: product
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/IT
-- sector/it
-- thesis/product
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/IT", "sector/it", "thesis/product", "thesis/product", "sector/IT", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # Progress Software (stocks/PRGS), Progress Software
 

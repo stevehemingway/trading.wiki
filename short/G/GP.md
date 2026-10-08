@@ -1,10 +1,6 @@
 ---
-tags:
-  - thesis/fraud
-  - analyst/white-diamond-research
-  - sector/green
-  - potential/short
-...
+tags: ["thesis/fraud", "analyst/white-diamond-research", "sector/green", "potential/short"]
+---
 
 # GreenPower Motors
 

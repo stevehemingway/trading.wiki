@@ -1,17 +1,6 @@
 ---
-sector: real-estate
-tags:
-- short
-- focus/security
-- potential/short
-- sector/real-estate
-- thesis/rising-rates
+tags: [short, "focus/security", "potential/short", "sector/real-estate", "thesis/rising-rates", "sector/real-estate"]
 ---
-
-
-
-
-
 
 # AG Mortage Investment Trust
 

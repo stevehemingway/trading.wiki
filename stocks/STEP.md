@@ -1,3 +1,7 @@
+---
+tags: ["analyst/hunterbrook", short]
+---
+
 # Stepstone ($STEP)
 
 StepStone (NASDAQ: STEP) is valued at $5 billion on fees it charges for asset management. Those assets have ballooned on paper, driven by stakes in AI companies and SpaceX. But that boom has set up a potential bust. StepStone is obligated to buy out a stake in its retail arm, while the STEP balance sheet only has $200 million in cash. To survive the impending payout, STEP will likely need to raise billions in stock and debt. How did a major global asset manager end up in a liquidity trap?

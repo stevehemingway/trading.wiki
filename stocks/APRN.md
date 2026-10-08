@@ -1,14 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- thesis/shitco
-- potential/short
+tags: [short, "focus/security", "thesis/shitco", "potential/short"]
 ---
-
-
-
-
 
 # Blue Apron
 

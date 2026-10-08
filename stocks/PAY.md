@@ -1,19 +1,6 @@
 ---
-analyst: bear-cave
-sector: technology
-tags:
-- short
-- analyst/bear-cave
-- focus/security
-- potential/short
-- sector/technology
-- source/bear-cave
+tags: [short, "analyst/bear-cave", "focus/security", "potential/short", "sector/technology", "source/bear-cave", "sector/technology", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Paymentus Holding
 Cloud provider of payment services.

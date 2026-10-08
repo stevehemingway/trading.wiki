@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: anonymous and hunterbrook
-sector: sector
+tags: ["analyst/anonymous and hunterbrook"]
 ---
 
 # company_name (SYM)

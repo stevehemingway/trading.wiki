@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: culpeper-research
-sector: tech
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- sector/tech
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "sector/tech", "thesis/fraud", "thesis/fraud", "sector/tech", "analyst/culpeper-research"]
 ---
-
-
-
-
 
 # Zeta Global Holdings Corp (stocks/ZETA), Zeta Global Holdings Corp
 

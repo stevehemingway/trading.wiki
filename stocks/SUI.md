@@ -1,21 +1,6 @@
 ---
-analyst: blue-orca
-sector: RV and mobile home sites
-thesis: fraud
-tags:
-- short
-- analyst/blue-orca
-- focus/security
-- potential/short
-- sector/RV-and-mobile-home-sites
-- sector/rv-and-mobile-home-sites
-- thesis/fraud
+tags: [short, "analyst/blue-orca", "focus/security", "potential/short", "sector/RV-and-mobile-home-sites", "sector/rv-and-mobile-home-sites", "thesis/fraud", "thesis/fraud", "sector/RV and mobile home sites", "analyst/blue-orca"]
 ---
-
-
-
-
-
 
 # Sun Communities Inc. (stocks/SUI), Sun Communities Inc.
 

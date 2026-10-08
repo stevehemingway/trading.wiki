@@ -1,7 +1,5 @@
 ---
-thesis: badly run
-analyst: edwin dorsey
-sector: education
+tags: ["thesis/badly run", "sector/education", "analyst/edwin dorsey"]
 ---
 
 # KinderCare Learning Companies (KLC)

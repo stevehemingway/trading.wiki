@@ -1,22 +1,6 @@
 ---
-analyst: grizzly-research
-sector: AI
-thesis: fraud
-tags:
-- short
-- analyst/fuzzy-panda
-- analyst/grizzly-research
-- focus/security
-- potential/short
-- sector/AI
-- sector/ai
-- thesis/fraud
+tags: [short, "analyst/fuzzy-panda", "analyst/grizzly-research", "focus/security", "potential/short", "sector/AI", "sector/ai", "thesis/fraud", "thesis/fraud", "sector/AI", "analyst/grizzly-research"]
 ---
-
-
-
-
-
 
 # Rezolve AI (stocks/RZLV), Rezolve AI
 

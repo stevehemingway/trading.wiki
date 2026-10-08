@@ -1,18 +1,6 @@
 ---
-thesis: elliot
-analyst: ft
-sector: engineering
-tags:
-- focus/security
-- potential/long
-- analyst/ft
-- sector/engineering
-- thesis/elliot
+tags: ["focus/security", "potential/long", "analyst/ft", "sector/engineering", "thesis/elliot", "thesis/elliot", "sector/engineering", "analyst/ft"]
 ---
-
-
-
-
 
 # honeywell international (stocks/HON), honeywell international
 

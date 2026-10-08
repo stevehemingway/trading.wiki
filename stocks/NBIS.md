@@ -1,7 +1,5 @@
 ---
-tags: 
-- short 
-- analyst/me 
+tags: [short, "analyst/me"]
 ---
 
 **NBIS is Nebius Group** — a Dutch AI cloud infrastructure company. Yes, it's very much like CoreWeave, but with some key differences.

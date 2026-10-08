@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 date: 16 may 2022
 status: published
 title: Will the exorbitant privilege end in our lifetimes?

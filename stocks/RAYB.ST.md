@@ -1,9 +1,5 @@
 ---
-tags:
-- sector/software
-- long 
-- thesis/monopoly 
-- analyst/myles-kuah
+tags: ["sector/software", long, "thesis/monopoly", "analyst/myles-kuah"]
 ---
 
 Raysearch: Laser Focused

@@ -1,19 +1,6 @@
 ---
-sector: technology
-tags:
-- long
-- analyst/j-mintzmyer
-- focus/security
-- sector/shipping
-- sector/technology
-- thesis/economics
+tags: [long, "analyst/j-mintzmyer", "focus/security", "sector/shipping", "sector/technology", "thesis/economics", "sector/technology"]
 ---
-
-
-
-
-
-
 
 # Star Bulk Carriers (SBLK)
 

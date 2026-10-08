@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: culpeper-research
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "sector/sector", "thesis/thesis", "analyst/culpeper-research"]
 ---
-
-
-
-
 
 # company name (stocks/ACAD), company name
 

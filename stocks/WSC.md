@@ -1,18 +1,6 @@
 ---
-thesis: fraud
-analyst: df-research
-sector: b-to-b
-tags:
-- short
-- focus/security
-- analyst/df-research
-- sector/b-to-b
-- thesis/fraud
+tags: [short, "focus/security", "analyst/df-research", "sector/b-to-b", "thesis/fraud", "thesis/fraud", "sector/b-to-b", "analyst/df-research"]
 ---
-
-
-
-
 
 # Willscot Inc. (stocks/WSC), Willscot Inc.
 

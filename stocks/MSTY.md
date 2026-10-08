@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: me
-sector: ponzi
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/me
-- sector/ponzi
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/me", "sector/ponzi", "thesis/economics", "thesis/economics", "sector/ponzi", "analyst/me"]
 ---
-
-
-
-
 
 # Microstrategy Treasury (stocks/MSTY), Microstrategy Treasury
 

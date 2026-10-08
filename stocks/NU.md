@@ -1,18 +1,6 @@
 ---
-thesis: value
-analyst: ian bezek
-sector: fintech
-tags:
-- focus/security
-- potential/long
-- analyst/ian-bezek
-- sector/fintech
-- thesis/value
+tags: ["focus/security", "potential/long", "analyst/ian-bezek", "sector/fintech", "thesis/value", "thesis/value", "sector/fintech", "analyst/ian bezek"]
 ---
-
-
-
-
 
 # Nu Holdings Inc. (stocks/NU), Nu Holdings Inc.
 

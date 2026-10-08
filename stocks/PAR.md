@@ -1,18 +1,6 @@
 ---
-thesis: growth
-analyst: bristlemoon-capital
-sector: software
-tags:
-- focus/security
-- potential/long
-- analyst/bristlemoon-capital
-- sector/software
-- thesis/growth
+tags: ["focus/security", "potential/long", "analyst/bristlemoon-capital", "sector/software", "thesis/growth", "thesis/growth", "sector/software", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
 
 # PAR Technology Corp. (stocks/PAR), PAR Technology Corp.
 

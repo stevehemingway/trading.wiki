@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: ningi-research
-sector: dating
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/ningi-research
-- sector/dating
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/ningi-research", "sector/dating", "thesis/economics", "thesis/economics", "sector/dating", "analyst/ningi-research"]
 ---
-
-
-
-
 
 # Grindr Inc. (stocks/GRND), Grindr Inc.
 

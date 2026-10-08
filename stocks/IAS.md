@@ -1,18 +1,6 @@
 ---
-analyst: spruce-point
-sector: finance
-tags:
-- analyst/spruce-point
-- analyst/spruce-point-capital
-- focus/security
-- potential/long
-- sector/finance
+tags: ["analyst/spruce-point", "analyst/spruce-point-capital", "focus/security", "potential/long", "sector/finance", "sector/finance", "analyst/spruce-point"]
 ---
-
-
-
-
-
 
 # Integral Ad Science
 

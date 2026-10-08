@@ -1,20 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/ben-graham
-- date/2023-04-14
-- focus/security
-- market/germany
-- potential/long
-- sector/retail
-- thesis/ev-transition
-- thesis/luxury
+tags: ["analyst/ben-graham", "date/2023-04-14", "focus/security", "market/germany", "potential/long", "sector/retail", "thesis/ev-transition", "thesis/luxury", "sector/retail"]
 ---
-
-
-
-
-
 
 # Mercedes Benz Group
 

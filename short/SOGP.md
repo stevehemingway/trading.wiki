@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: chinese scam
+tags: ["thesis/fraud", "sector/chinese scam", "analyst/fugazi-research"]
 ---
 
 # sound group (SOGP)

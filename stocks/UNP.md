@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- sector/transport
-- potential/long
+tags: ["focus/security", "sector/transport", "potential/long"]
 ---
-
-
-
-
 
 # Union Pacific
 

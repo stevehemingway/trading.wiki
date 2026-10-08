@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: spruce-point-capital
-sector: software
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/software
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/software", "thesis/economics", "thesis/economics", "sector/software", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # Intuit Inc. (stocks/INTU), Intuit Inc.
 

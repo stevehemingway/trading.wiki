@@ -1,6 +1,6 @@
 ---
-tags: [potential/short]
-...
+tags: ["potential/short"]
+---
 
 # Leatherback long/short Alternative Yield
 

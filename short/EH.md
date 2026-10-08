@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hindenberg
-sector: aviation
+tags: ["thesis/fraud", "sector/aviation", "analyst/hindenberg"]
 ---
 
 # EHang Holdings (EH)

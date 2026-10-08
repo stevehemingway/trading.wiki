@@ -1,19 +1,6 @@
 ---
-thesis: resignation
-analyst: edwin-dorsey
-sector: unknown
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/unknown
-- thesis/resignation
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/unknown", "thesis/resignation", "thesis/resignation", "sector/unknown", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Lanvin Group (stocks/LANV), Lanvin Group
 
@@ -21,7 +8,7 @@ Thesis: resignation, analyst: edwin-dorsey, sector: unknown.
 
 <blockquote>
 <pre>
-CEO of Lanvin Group Holdings (NYSE: LANV — $392 million) “decided to step down from her roles to pursue new endeavors outside the group” after one and a half years and also departed the board. In January, the company’s CFO also resigned after one year and the company is down ~70% since its December 2022 SPAC merger.  
+CEO of Lanvin Group Holdings (NYSE: LANV — $392 million) “decided to step down from her roles to pursue new endeavors outside the group” after one and a half years and also departed the board. In January, the company’s CFO also resigned after one year and the company is down ~70% since its December 2022 SPAC merger.  
 </pre>
 </blockquote>
 

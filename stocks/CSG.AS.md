@@ -1,3 +1,7 @@
+---
+tags: ["thesis/fraud", "analyst/hunterbrook"]
+---
+
 # CSG
 
 Czechoslovak arms dealer. AS listing. 

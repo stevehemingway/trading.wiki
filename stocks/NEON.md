@@ -1,21 +1,6 @@
 ---
-analyst: unemon1
-sector: optical tech
-thesis: fraud
-tags:
-- short
-- analyst/unemon1
-- focus/security
-- potential/short
-- sector/optical-tech
-- sector/optical-tech
-- thesis/fraud
+tags: [short, "analyst/unemon1", "focus/security", "potential/short", "sector/optical-tech", "sector/optical-tech", "thesis/fraud", "thesis/fraud", "sector/optical tech", "analyst/unemon1"]
 ---
-
-
-
-
-
 
 # Neonode (stocks/NEON), Neonode
 

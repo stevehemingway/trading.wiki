@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: kerrisdale-capital
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- sector/retail
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "sector/retail", "thesis/economics", "thesis/economics", "sector/retail", "analyst/kerrisdale-capital"]
 ---
-
-
-
-
 
 # Carvana (stocks/CVNA), Carvana
 

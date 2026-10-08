@@ -1,16 +1,6 @@
 ---
-tags:
-- focus/security
-- thesis/value
-- sector/energy
-- thesis/special-situation
-- potential/long
-- market/uk
+tags: ["focus/security", "thesis/value", "sector/energy", "thesis/special-situation", "potential/long", "market/uk"]
 ---
-
-
-
-
 
 # Enwell Energy
 

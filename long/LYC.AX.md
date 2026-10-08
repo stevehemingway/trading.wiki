@@ -1,6 +1,6 @@
 ---
-tags: [potential/long , thesis/rare-earths , analyst/]
-...
+tags: ["potential/long", "thesis/rare-earths", "analyst/"]
+---
 
 # Lynas Rare Earths
 

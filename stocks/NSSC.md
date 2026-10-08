@@ -1,21 +1,6 @@
 ---
-analyst: fuzzy-panda
-sector: IT
-thesis: fraud
-tags:
-- short
-- analyst/fuzzy-panda
-- focus/security
-- potential/short
-- sector/IT
-- sector/it
-- thesis/fraud
+tags: [short, "analyst/fuzzy-panda", "focus/security", "potential/short", "sector/IT", "sector/it", "thesis/fraud", "thesis/fraud", "sector/IT", "analyst/fuzzy-panda"]
 ---
-
-
-
-
-
 
 # Napco Security Technologies (stocks/NSSC), Napco Security Technologies
 

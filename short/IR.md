@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: analyst
-sector: sector
+tags: ["thesis/fraud"]
 ---
 
 # company_name (IR)

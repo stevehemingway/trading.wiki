@@ -1,9 +1,6 @@
 ---
-tags:
-  - thesis/misunderstood
-  - sector/semiconductors
-  - analyst/thediff
-...
+tags: ["thesis/misunderstood", "sector/semiconductors", "analyst/thediff"]
+---
 
 # Broadcom Inc.
 

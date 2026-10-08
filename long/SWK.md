@@ -1,6 +1,7 @@
 ---
-tags: [potential/long]
+tags: ["potential/long"]
 ---
+
 # Stanley Black & Decker (SWK)
 > 
 > One of these companies is not like the others, admittedly. But I’m truly a bit stunned at how little attention has been paid to Q2 earnings from Stanley Black & Decker.

@@ -1,19 +1,6 @@
 ---
-thesis: management
-analyst: grizzly-research
-sector: media
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/grizzly-research
-- sector/media
-- thesis/management
+tags: [short, "focus/security", "potential/short", "analyst/grizzly-research", "sector/media", "thesis/management", "thesis/management", "sector/media", "analyst/grizzly-research"]
 ---
-
-
-
-
 
 # Nextstar Media Group Inc (stocks/NXST), Nextstar Media Group Inc
 

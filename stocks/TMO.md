@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- focus/security
-- potential/long
-- sector/biotech
-- sector/technology
-- thesis/platform
-- thesis/undervalued
+tags: ["focus/security", "potential/long", "sector/biotech", "sector/technology", "thesis/platform", "thesis/undervalued", "sector/technology"]
 ---
-
-
-
-
-
 
 # Thermo Fisher Scientific Inc.
 

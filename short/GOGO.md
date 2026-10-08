@@ -1,7 +1,5 @@
 ---
-thesis: competition
-analyst: bleeker-street
-sector: TMT
+tags: ["thesis/competition", "sector/TMT", "analyst/bleeker-street"]
 ---
 
 # Gogo Inc. (GOGO)

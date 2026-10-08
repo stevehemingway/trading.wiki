@@ -1,6 +1,7 @@
 ---
-tags: [potential/short, thesis/crypto]
+tags: ["potential/short", "thesis/crypto"]
 ---
+
 # Coinbase
 The stats on this are irrelevant.
 It's a play on crypto.

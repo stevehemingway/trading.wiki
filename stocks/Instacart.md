@@ -1,15 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- focus/security
-- sector/technology
+tags: [short, "focus/security", "sector/technology", "sector/technology"]
 ---
-
-
-
-
-
 
 # Instacart
 

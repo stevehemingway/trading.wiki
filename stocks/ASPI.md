@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda-research
-sector: mining
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/fuzzy-panda-research
-- sector/mining
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/fuzzy-panda-research", "sector/mining", "thesis/fraud", "thesis/fraud", "sector/mining", "analyst/fuzzy-panda-research"]
 ---
-
-
-
-
 
 # ASP Isotopes (stocks/ASPI), ASP Isotopes
 

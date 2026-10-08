@@ -1,21 +1,6 @@
 ---
-analyst: bear-cave
-sector: finance
-tags:
-- short
-- analyst/bear-cave
-- analyst/bleeker-street-research
-- focus/security
-- potential/short
-- sector/finance
-- source/bear-cave
-- thesis/economics
+tags: [short, "analyst/bear-cave", "analyst/bleeker-street-research", "focus/security", "potential/short", "sector/finance", "source/bear-cave", "thesis/economics", "sector/finance", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Hall of Fame Resort and Entertainment
 

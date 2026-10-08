@@ -1,21 +1,6 @@
 ---
-analyst: grizzly-research
-sector: China IT
-thesis: ramp
-tags:
-- short
-- analyst/grizzly-research
-- focus/security
-- potential/short
-- sector/China-IT
-- sector/china-it
-- thesis/ramp
+tags: [short, "analyst/grizzly-research", "focus/security", "potential/short", "sector/China-IT", "sector/china-it", "thesis/ramp", "thesis/ramp", "sector/China IT", "analyst/grizzly-research"]
 ---
-
-
-
-
-
 
 # Shark Ninja (stocks/SN), Shark Ninja
 

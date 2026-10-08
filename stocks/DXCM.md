@@ -1,9 +1,5 @@
 ---
-tags:
-- short
-thesis: product defect
-analyst: hunterbrook
-sector: med-tech
+tags: [short, "thesis/product defect", "sector/med-tech", "analyst/hunterbrook"]
 ---
 
 # Dexcom (DXCM)

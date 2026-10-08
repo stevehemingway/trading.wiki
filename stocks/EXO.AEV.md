@@ -1,17 +1,6 @@
 ---
-sector: energy
-tags:
-- analyst/mare-research
-- focus/security
-- market/netherlands
-- potential/long
-- sector/energy
+tags: ["analyst/mare-research", "focus/security", "market/netherlands", "potential/long", "sector/energy", "sector/energy"]
 ---
-
-
-
-
-
 
 # Exor N.V.
 

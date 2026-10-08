@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: bristlemoon-capital
-sector: internet
+tags: ["thesis/economics", "sector/internet", "analyst/bristlemoon-capital"]
 ---
 
 # Pinterest (PINS)

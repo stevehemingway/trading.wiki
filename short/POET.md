@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: edwin-dorsey
-sector: https://open.substack.com/pub/thebearcave/p/problems-at-poet-technologies-poet?r=nmbt&utm_campaign=post&utm_medium=email
+tags: ["thesis/fraud", "sector/https://open.substack.com/pub/thebearcave/p/problems-at-poet-technologies-poet?r=nmbt&utm_campaign=post&utm_medium=email", "analyst/edwin-dorsey"]
 ---
 
 # electronics (POET)

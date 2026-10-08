@@ -1,7 +1,5 @@
 ---
-thesis: competition
-analyst: black-mamba-research
-sector: pharma
+tags: ["thesis/competition", "sector/pharma", "analyst/black-mamba-research"]
 ---
 
 # Amphastar Pharma (A/AMPH)

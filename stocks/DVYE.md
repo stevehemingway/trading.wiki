@@ -1,18 +1,6 @@
 ---
-sector: mining
-tags:
-- analyst/jared-dillian
-- class/etf
-- focus/security
-- potential/long
-- sector/mining
-- thesis/commodities
+tags: ["analyst/jared-dillian", "class/etf", "focus/security", "potential/long", "sector/mining", "thesis/commodities", "sector/mining"]
 ---
-
-
-
-
-
 
 # iShares Emerging Markets Dividend ETF
 

@@ -1,18 +1,6 @@
 ---
-thesis: oversold
-analyst: hunterbrook
-sector: ai
-tags:
-- focus/security
-- potential/long
-- analyst/hunterbrook
-- sector/ai
-- thesis/oversold
+tags: ["focus/security", "potential/long", "analyst/hunterbrook", "sector/ai", "thesis/oversold", "thesis/oversold", "sector/ai", "analyst/hunterbrook"]
 ---
-
-
-
-
 
 # Evolv Technologies Inc. (stocks/EVLV), Evolv Technologies Inc.
 

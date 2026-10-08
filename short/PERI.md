@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point-management
-sector: IT
+tags: ["thesis/fraud", "sector/IT", "analyst/spruce-point-management"]
 ---
 
 # Perion Network Ltd. (PERI)

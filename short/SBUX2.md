@@ -1,6 +1,7 @@
 ---
-tags: [potential/short, thesis/china-exposure]
+tags: ["potential/short", "thesis/china-exposure"]
 ---
+
 # Starbucks
 
 Starbucks makes a modest profit from selling coffee from shops.

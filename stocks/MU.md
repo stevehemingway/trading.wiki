@@ -1,14 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- potential/short
-- source/fleckenstein
+tags: [short, "focus/security", "potential/short", "source/fleckenstein"]
 ---
-
-
-
-
 
 # Micron
 This is a stock that makes memory.

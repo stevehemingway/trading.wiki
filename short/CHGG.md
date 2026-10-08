@@ -1,7 +1,5 @@
 ---
-thesis: competition
-analyst: dorsey
-sector: tech
+tags: ["thesis/competition", "sector/tech", "analyst/dorsey"]
 ---
 
 # Chegg (CHGG)

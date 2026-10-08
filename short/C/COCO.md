@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: Ningi-research
-sector: food manufacturing
+tags: ["sector/food manufacturing", "analyst/Ningi-research"]
 ---
 
 # Vita Coco Company (C/COCO)

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: kerrisdale-capital
-sector: bitmining
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- sector/bitmining
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "sector/bitmining", "thesis/fraud", "thesis/fraud", "sector/bitmining", "analyst/kerrisdale-capital"]
 ---
-
-
-
-
 
 # Bitmine Immersion Technologies (stocks/BMNR), Bitmine Immersion Technologies
 

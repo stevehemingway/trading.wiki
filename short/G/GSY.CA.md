@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: jehosaphat-research
-sector: finance
+tags: ["thesis/fraud", "sector/finance", "analyst/jehosaphat-research"]
 ---
 
 # Go Easy (G/GSY.CA)

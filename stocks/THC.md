@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda-research
-sector: healthcare
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/fuzzy-panda-research
-- sector/healthcare
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/fuzzy-panda-research", "sector/healthcare", "thesis/fraud", "thesis/fraud", "sector/healthcare", "analyst/fuzzy-panda-research"]
 ---
-
-
-
-
 
 # Tenet Healthcare (stocks/THC), Tenet Healthcare
 

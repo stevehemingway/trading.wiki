@@ -1,6 +1,7 @@
 ---
-tags: [analyst/mare-labs, thesis/defence, potential/long]
+tags: ["analyst/mare-labs", "thesis/defence", "potential/long"]
 ---
+
 # Leonardo
 
 ## Summary

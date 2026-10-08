@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point
-sector: finance
-tags:
-- short
-- analyst/spruce-point
-- analyst/spruce-point-capital
-- focus/security
-- market/canada
-- potential/short
-- sector/finance
-- thesis/fraud
+tags: [short, "analyst/spruce-point", "analyst/spruce-point-capital", "focus/security", "market/canada", "potential/short", "sector/finance", "thesis/fraud", "sector/finance", "analyst/spruce-point"]
 ---
-
-
-
-
-
 
 # Nuvei Corp.
 

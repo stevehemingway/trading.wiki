@@ -1,3 +1,7 @@
+---
+tags: [short, "analyst/fugazi", "sector/cannabis", "thesis/fraud"]
+---
+
 # Akanda
 
 

@@ -1,3 +1,7 @@
+---
+tags: ["market/korea", long, "analyst/citrini"]
+---
+
 # power transformers bottleneck
 
 From Citrini Research: 

@@ -1,18 +1,6 @@
 ---
-sector: mining
-tags:
-- short
-- analyst/night-market-research
-- country/canada
-- focus/security
-- potential/short
-- sector/mining
+tags: [short, "analyst/night-market-research", "country/canada", "focus/security", "potential/short", "sector/mining", "sector/mining"]
 ---
-
-
-
-
-
 
 # International Battery Metals
 International Battery Metals: Overinflated And Precariously Underfunded

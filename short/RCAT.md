@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: kerrisdale-capital and fuzzy-panda
-sector: sector
+tags: ["analyst/kerrisdale-capital and fuzzy-panda"]
 ---
 
 # company_name (RCAT)

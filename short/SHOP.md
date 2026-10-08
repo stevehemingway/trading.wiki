@@ -1,9 +1,6 @@
 ---
-tags:
-  - potential/short
-  - thesis/crowded-sector
-  - sector/technology
-...
+tags: ["potential/short", "thesis/crowded-sector", "sector/technology"]
+---
 
 # Shopify Inc.
 

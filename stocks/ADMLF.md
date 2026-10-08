@@ -1,11 +1,6 @@
 ---
-tags:
-- focus/security
+tags: ["focus/security"]
 ---
-
-
-
-
 
 https://seekingalpha.com/symbol/ADMLF?hasComeFromMpArticle=false
 

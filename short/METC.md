@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: wolfpack-research
-sector: mining
+tags: ["thesis/fraud", "sector/mining", "analyst/wolfpack-research"]
 ---
 
 # Ramco Resources (METC)

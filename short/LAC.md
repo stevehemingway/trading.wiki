@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: bleeker-street
-sector: mining
+tags: ["thesis/economics", "sector/mining", "analyst/bleeker-street"]
 ---
 
 # Lithium Americas Corp (LAC)

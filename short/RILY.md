@@ -1,6 +1,7 @@
 ---
-tags: [analyst/wolfpack-research, potential/short, thesis/bad-lending, analyst/friendly-bear]
+tags: ["analyst/wolfpack-research", "potential/short", "thesis/bad-lending", "analyst/friendly-bear"]
 ---
+
 # Riley Financial
 > "B. Riley is overleveraged to low quality assets and staring down the
       barrel of several negative catalysts. Yet on a price to book value

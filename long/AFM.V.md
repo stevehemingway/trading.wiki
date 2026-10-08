@@ -1,6 +1,7 @@
 ---
-tags: [sector/mining, sector/metals/non-ferrous-metals, potential/long]
+tags: ["sector/mining", "sector/metals/non-ferrous-metals", "potential/long"]
 ---
+
 # Alphamin Resources
 Tin mining in the DRC. What could possibly go wrong?
 

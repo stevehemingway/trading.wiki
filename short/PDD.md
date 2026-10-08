@@ -1,7 +1,5 @@
 ---
-thesis: spyware
-analyst: grizzlyreports
-sector: Chinese listing
+tags: ["thesis/spyware", "sector/Chinese listing", "analyst/grizzlyreports"]
 ---
 
 # PDD Holdings (PDD)

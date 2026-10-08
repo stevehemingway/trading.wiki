@@ -1,10 +1,6 @@
 ---
-tags:
- - thesis/re-opening
- - sector/consumer-discretionary
- - geography/china
- - analyst/mule
-...
+tags: ["thesis/re-opening", "sector/consumer-discretionary", "geography/china", "analyst/mule"]
+---
 
 # Melco 
 

@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- analyst/kerrisdale-capital
-- analyst/overlooked-alpha
-- focus/security
-- potential/short
-- sector/technology
+tags: [short, "analyst/kerrisdale-capital", "analyst/overlooked-alpha", "focus/security", "potential/short", "sector/technology", "sector/technology"]
 ---
-
-
-
-
-
 
 # AST SpaceMobile
 The following is copied from Vince Martin (@overlookedalpha) dated 27 Oct 2022.

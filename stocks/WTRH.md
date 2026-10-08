@@ -1,18 +1,6 @@
 ---
-sector: transportation
-tags:
-- short
-- analyst/restrinct
-- focus/security
-- potential/short
-- sector/transportation
-- thesis/moribund
+tags: [short, "analyst/restrinct", "focus/security", "potential/short", "sector/transportation", "thesis/moribund", "sector/transportation"]
 ---
-
-
-
-
-
 
 # Waitr
 [$WTRH](https://twitter.com/search?q=%24WTRH&src=cashtag_click) - [https://twitter.com/restrinct/status/1446120003263025155](https://twitter.com/restrinct/status/1446120003263025155)

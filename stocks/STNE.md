@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- analyst/jevgenijs-kazanins
-- focus/security
-- potential/long
-- sector/finance
-- thesis/growth
+tags: ["analyst/jevgenijs-kazanins", "focus/security", "potential/long", "sector/finance", "thesis/growth", "sector/finance"]
 ---
-
-
-
-
-
 
 # Stone
 

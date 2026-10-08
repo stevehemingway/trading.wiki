@@ -1,7 +1,5 @@
 ---
-thesis: cheap
-analyst: robert armstrong
-sector: drilling
+tags: ["thesis/cheap", "sector/drilling", "analyst/robert armstrong"]
 ---
 
 # Coterra Energy (CTRA)

@@ -1,8 +1,5 @@
 ---
-tags: 
-- theme/optical-electronics
-- potential/long
-- analyst/citrini
+tags: ["theme/optical-electronics", "potential/long", "analyst/citrini"]
 ---
 
 [[HIMX]]

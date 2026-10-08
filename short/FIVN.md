@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: dorsey
-sector: IT
+tags: ["thesis/economics", "sector/IT", "analyst/dorsey"]
 ---
 
 # Five9 (FIVN)

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hindenberg
-sector: retail
+tags: ["thesis/fraud", "sector/retail", "analyst/hindenberg"]
 ---
 
 # LPP (LPP.WSE)

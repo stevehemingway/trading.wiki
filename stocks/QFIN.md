@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: grizzly-research
-sector: china
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/grizzly-research
-- sector/china
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/grizzly-research", "sector/china", "thesis/thesis", "sector/china", "analyst/grizzly-research"]
 ---
-
-
-
-
 
 # Qifu Technology Inc. (stocks/QFIN), Qifu Technology Inc.
 

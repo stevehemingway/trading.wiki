@@ -1,21 +1,6 @@
 ---
-analyst: j-capital-research
-sector: interior design!
-thesis: fraud
-tags:
-- short
-- analyst/j-capital-research
-- focus/security
-- potential/short
-- sector/interior-design!
-- sector/interior-design!
-- thesis/fraud
+tags: [short, "analyst/j-capital-research", "focus/security", "potential/short", "sector/interior-design!", "sector/interior-design!", "thesis/fraud", "thesis/fraud", "sector/interior design!", "analyst/j-capital-research"]
 ---
-
-
-
-
-
 
 # SuperX AI Technology (stocks/SUPX), SuperX AI Technology
 

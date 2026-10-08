@@ -1,3 +1,7 @@
+---
+tags: ["analyst/nick", "thesis/fraud", "sector/private", short]
+---
+
 # Ares Capital 
 
 

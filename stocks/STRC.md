@@ -1,18 +1,6 @@
 ---
-thesis: preferreds
-analyst: me
-sector: preferred_stock
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/preferred_stock
-- thesis/preferreds
+tags: ["focus/security", "potential/long", "analyst/me", "sector/preferred_stock", "thesis/preferreds", "thesis/preferreds", "sector/preferred_stock", "analyst/me"]
 ---
-
-
-
-
 
 # Strategy Stretch Preferred (stocks/STRC), Strategy Stretch Preferred
 

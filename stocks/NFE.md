@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: me
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/me
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/me", "sector/sector", "thesis/thesis", "analyst/me"]
 ---
-
-
-
-
 
 # New Fortress Energy (stocks/NFE), New Fortress Energy
 

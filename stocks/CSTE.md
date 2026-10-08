@@ -1,18 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/overlooked-alpha
-- focus/security
-- potential/long
-- sector/consumer-cyclical
-- sector/retail
-- thesis/value
+tags: ["analyst/overlooked-alpha", "focus/security", "potential/long", "sector/consumer-cyclical", "sector/retail", "thesis/value", "sector/retail"]
 ---
-
-
-
-
-
 
 # Caesarstone Corp
 

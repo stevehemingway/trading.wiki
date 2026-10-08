@@ -1,22 +1,6 @@
 ---
-analyst: bleeker-street-research
-sector: TMT
-thesis: competition
-tags:
-- short
-- analyst/bleeker-street
-- analyst/bleeker-street-research
-- focus/security
-- potential/short
-- sector/TMT
-- sector/tmt
-- thesis/competition
+tags: [short, "analyst/bleeker-street", "analyst/bleeker-street-research", "focus/security", "potential/short", "sector/TMT", "sector/tmt", "thesis/competition", "thesis/competition", "sector/TMT", "analyst/bleeker-street-research"]
 ---
-
-
-
-
-
 
 # Gogo Inc. (stocks/GOGO), Gogo Inc.
 

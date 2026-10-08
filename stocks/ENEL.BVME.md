@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- focus/security
-- market/italy
-- potential/long
-- sector/energy
-- sector/finance
+tags: ["focus/security", "market/italy", "potential/long", "sector/energy", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # Enel SpA
 

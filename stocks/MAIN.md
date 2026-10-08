@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: jehoshaphat-research
-sector: shadow-banking
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/jehoshaphat-research
-- sector/shadow-banking
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/jehoshaphat-research", "sector/shadow-banking", "thesis/fraud", "thesis/fraud", "sector/shadow-banking", "analyst/jehoshaphat-research"]
 ---
-
-
-
-
 
 # Main Street Capital (stocks/MAIN), Main Street Capital
 

@@ -1,16 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- thesis/value
+tags: ["focus/security", "potential/long", "sector/energy", "thesis/value", "sector/energy"]
 ---
-
-
-
-
-
 
 # Nomad Foods
 

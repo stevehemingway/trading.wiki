@@ -1,19 +1,6 @@
 ---
-thesis: moat
-analyst: massif-capital
-sector: defence
-tags:
-- focus/security
-- potential/long
-- analyst/massif-capital
-- sector/defence
-- thesis/moat
-- market/uk
+tags: ["focus/security", "potential/long", "analyst/massif-capital", "sector/defence", "thesis/moat", "market/uk", "thesis/moat", "sector/defence", "analyst/massif-capital"]
 ---
-
-
-
-
 
 # CHEMRING (stocks/CHG.LN), CHEMRING
 

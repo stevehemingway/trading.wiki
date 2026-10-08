@@ -1,6 +1,6 @@
 ---
-tags: analyst/spruce-point-capital
-...
+tags: ["analyst/spruce-point-capital"]
+---
 
 # Integral Ad Science
 

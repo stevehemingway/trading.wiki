@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: viceroy-research
-sector: REIT
+tags: ["thesis/economics", "sector/REIT", "analyst/viceroy-research"]
 ---
 
 # Arbor Realty Trust Inc. (A/ARB)

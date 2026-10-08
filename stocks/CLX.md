@@ -1,14 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- thesis/expensive
-- potential/short
+tags: [short, "focus/security", "thesis/expensive", "potential/short"]
 ---
-
-
-
-
 
 # The Chlorox Company
 

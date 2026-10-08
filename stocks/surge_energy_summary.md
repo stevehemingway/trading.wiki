@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 # Surge Energy Inc (TSX: SGY)
 
 ## Overview

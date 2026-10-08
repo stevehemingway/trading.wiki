@@ -1,17 +1,6 @@
 ---
-sector: real-estate
-tags:
-- short
-- focus/security
-- potential/short
-- sector/housing
-- sector/real-estate
+tags: [short, "focus/security", "potential/short", "sector/housing", "sector/real-estate", "sector/real-estate"]
 ---
-
-
-
-
-
 
 # Zillow
 

@@ -1,18 +1,6 @@
 ---
-thesis: tariffs
-analyst: daily-shot
-sector: retail
-tags:
-- focus/security
-- potential/long
-- analyst/daily-shot
-- sector/retail
-- thesis/tariffs
+tags: ["focus/security", "potential/long", "analyst/daily-shot", "sector/retail", "thesis/tariffs", "thesis/tariffs", "sector/retail", "analyst/daily-shot"]
 ---
-
-
-
-
 
 # Driven Brands (stocks/DRVN), Driven Brands
 

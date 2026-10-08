@@ -1,7 +1,5 @@
 ---
-thesis: notsure
-analyst: me
-sector: retail
+tags: ["thesis/notsure", "sector/retail", "analyst/me"]
 ---
 
 # Dollar Tree (DLTR)

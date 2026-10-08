@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: IT-hardware
-thesis: fraud
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/IT-hardware
-- sector/it-hardware
-- thesis/fraud
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/IT-hardware", "sector/it-hardware", "thesis/fraud", "thesis/fraud", "sector/IT-hardware", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Samsara Inc. (stocks/IOT), Samsara Inc.
 

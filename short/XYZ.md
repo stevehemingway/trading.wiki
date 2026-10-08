@@ -1,6 +1,6 @@
 ---
-tags:
-...
+tags: []
+---
 
 # XYZ Corporation
 

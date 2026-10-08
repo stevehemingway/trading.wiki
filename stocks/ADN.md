@@ -1,15 +1,5 @@
 ---
-analyst: fugazi-research
-sector: hydrogen fuel cells
-thesis: fraud
-tags:
-- short
-- analyst/fugazi-research
-- focus/security
-- potential/short
-- sector/hydrogen-fuel-cells
-- sector/hydrogen-fuel-cells
-- thesis/fraud
+tags: [short, "analyst/fugazi-research", "focus/security", "potential/short", "sector/hydrogen-fuel-cells", "sector/hydrogen-fuel-cells", "thesis/fraud", "thesis/fraud", "sector/hydrogen fuel cells", "analyst/fugazi-research"]
 ---
 
 # Advent Technologies (stocks/ADN), Advent Technologies

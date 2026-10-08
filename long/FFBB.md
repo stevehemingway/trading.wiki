@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: rogue-funds
-sector: banking
+tags: ["sector/banking", "analyst/rogue-funds"]
 ---
 
 # FFB Bancorp (FFBB)

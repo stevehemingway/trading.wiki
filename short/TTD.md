@@ -1,7 +1,5 @@
 ---
-thesis: weak economics
-analyst: me
-sector: ad-tech
+tags: ["thesis/weak economics", "sector/ad-tech", "analyst/me"]
 ---
 
 # the trade desk (TTD)

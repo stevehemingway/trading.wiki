@@ -1,20 +1,6 @@
 ---
-analyst: bear-cave
-sector: healthcare
-tags:
-- short
-- analyst/bear-cave
-- focus/security
-- potential/short
-- sector/healthcare
-- source/bear-cave
-- thesis/resignations
+tags: [short, "analyst/bear-cave", "focus/security", "potential/short", "sector/healthcare", "source/bear-cave", "thesis/resignations", "sector/healthcare", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Hello Group
 CEO of Hello Group (NASDAQ: MOMO — $925 million) resigned “because of health reasons, effective immediately” after two years. In September a board member departed “due to personal reasons” and in June the company’s CFO retired.

@@ -1,16 +1,6 @@
 ---
-sector: healthcare
-tags:
-- analyst/boxer-capital
-- focus/security
-- potential/long
-- sector/healthcare
+tags: ["analyst/boxer-capital", "focus/security", "potential/long", "sector/healthcare", "sector/healthcare"]
 ---
-
-
-
-
-
 
 # Mirati Therapeutics
 

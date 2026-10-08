@@ -1,6 +1,6 @@
 ---
-tags: [potential/long, thesis/sad-ackerman]
-...
+tags: ["potential/long", "thesis/sad-ackerman"]
+---
 
 # Pershing Square Holdings
 

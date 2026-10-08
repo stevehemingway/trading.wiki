@@ -1,10 +1,6 @@
 ---
-tags:
-- analyst/valuezoomer 
-- thesis/illiquid
-- thesis/economic
+tags: ["analyst/valuezoomer", "thesis/illiquid", "thesis/economic"]
 ---
-
 
 # Viel & Cie 
 

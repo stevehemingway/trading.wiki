@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda-research
-sector: mining
+tags: ["thesis/fraud", "sector/mining", "analyst/fuzzy-panda-research"]
 ---
 
 # ASP Isotopes (ASPI)

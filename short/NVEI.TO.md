@@ -1,6 +1,6 @@
 ---
-tags: analyst/spruce-point-capital, thesis/fraud
-...
+tags: ["analyst/spruce-point-capital", "thesis/fraud"]
+---
 
 # Nuvei Corp.
 

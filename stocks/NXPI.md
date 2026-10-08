@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 # NXP Semiconductors
 
 ## Citrini report: 

@@ -1,16 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- thesis/european-natgas
+tags: ["focus/security", "potential/long", "sector/energy", "thesis/european-natgas", "sector/energy"]
 ---
-
-
-
-
-
 
 # Tenaz
 

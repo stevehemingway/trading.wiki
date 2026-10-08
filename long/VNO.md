@@ -1,7 +1,5 @@
 ---
-thesis: fairly_valued
-analyst: me
-sector: real-estate
+tags: ["thesis/fairly_valued", "sector/real-estate", "analyst/me"]
 ---
 
 # Vornado Reality Trust (VNO)

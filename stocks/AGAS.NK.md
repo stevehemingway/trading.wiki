@@ -1,21 +1,6 @@
 ---
-sector: energy
-tags:
-- long
-- analyst/me
-- focus/security
-- focus/theme
-- market/norway
-- sector/energy
-- sector/shipping
-- thesis/thesis
+tags: [long, "analyst/me", "focus/security", "focus/theme", "market/norway", "sector/energy", "sector/shipping", "thesis/thesis", "sector/energy"]
 ---
-
-
-
-
-
-
 
 # Avance Gas Holdings Ltd. (AGAS.NK)
 

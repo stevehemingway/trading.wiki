@@ -1,14 +1,6 @@
 ---
-sector: technology
-tags:
-- focus/security
-- market/canada
-- sector/technology
+tags: ["focus/security", "market/canada", "sector/technology", "sector/technology"]
 ---
-
-
-
-
 
 ## Constellation Software Inc. — Business Profile
 

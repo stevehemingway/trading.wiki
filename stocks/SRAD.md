@@ -1,14 +1,5 @@
 ---
-sector: technology
-tags:
-- analyst/vince-martin
-- focus/security
-- potential/long
-- sector/technology
-- analyst/muddy-waters
-- analyst/bear-cave
-- triple-flag
-- division-of-opinion
+tags: ["analyst/vince-martin", "focus/security", "potential/long", "sector/technology", "analyst/muddy-waters", "analyst/bear-cave", triple-flag, division-of-opinion, "sector/technology"]
 ---
 
 # Sportradar

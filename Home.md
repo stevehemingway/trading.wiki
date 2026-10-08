@@ -1,3 +1,7 @@
+---
+tags: [potential, "potential/long", "analyst/blue", "thesis/fraud"]
+---
+
 This is a sort of scrapbook, where I make notes on stocks, and trends, 
 that catch my eye.
 

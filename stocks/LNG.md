@@ -1,18 +1,6 @@
 ---
-thesis: commodity
-analyst: massif-capital
-sector: energy
-tags:
-- focus/security
-- potential/long
-- analyst/massif-capital
-- sector/energy
-- thesis/commodity
+tags: ["focus/security", "potential/long", "analyst/massif-capital", "sector/energy", "thesis/commodity", "thesis/commodity", "sector/energy", "analyst/massif-capital"]
 ---
-
-
-
-
 
 # LNG (stocks/LNG), LNG
 

@@ -1,4 +1,5 @@
 ---
-tags: [potential/short]
-...
+tags: ["potential/short"]
+---
+
 # Align Technology

@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- analyst/marc-rubenstein
-- focus/security
-- potential/short
-- sector/finance
+tags: [short, "analyst/marc-rubenstein", "focus/security", "potential/short", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # PacWest (and others)
 

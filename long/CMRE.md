@@ -1,7 +1,5 @@
 ---
-thesis: value
-analyst: rogue-funds
-sector: bulk-shipping
+tags: ["thesis/value", "sector/bulk-shipping", "analyst/rogue-funds"]
 ---
 
 # Costamare Inc. (CMRE)

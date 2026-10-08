@@ -1,9 +1,5 @@
 ---
-tags:
-- short
-thesis: fraud
-analyst: dorsey
-sector: crypto
+tags: [short, "thesis/fraud", "sector/crypto", "analyst/dorsey"]
 ---
 
 # DeFI Technologies (DEFTF)

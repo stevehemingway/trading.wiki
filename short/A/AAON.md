@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: jehoshaphat-research
-sector: building
+tags: ["thesis/fraud", "sector/building", "analyst/jehoshaphat-research"]
 ---
 
 # AAON (A/AAON)

@@ -1,17 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- thesis/energy
-- thesis/undervalued
+tags: ["focus/security", "potential/long", "sector/energy", "thesis/energy", "thesis/undervalued", "sector/energy"]
 ---
-
-
-
-
-
 
 # Petrobras
 

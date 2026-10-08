@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: rogue-funds
-sector: pharma
+tags: ["sector/pharma", "analyst/rogue-funds"]
 ---
 
 # Moberg Pharma (MOB.ST)

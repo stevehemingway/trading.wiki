@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: wolfpack-research
-sector: sector
+tags: ["analyst/wolfpack-research"]
 ---
 
 # company name (INOD)

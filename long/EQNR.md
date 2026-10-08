@@ -1,7 +1,5 @@
 ---
-tags:
-  - thesis/nat-gas
-  - analyst/me
-...
+tags: ["thesis/nat-gas", "analyst/me"]
+---
 
 # Equinor

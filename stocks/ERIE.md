@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: spruce-point-capital
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/spruce-point-capital
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/spruce-point-capital", "sector/sector", "thesis/thesis", "analyst/spruce-point-capital"]
 ---
-
-
-
-
 
 # Erie Indeminity Company (stocks/ERIE), Erie Indeminity Company
 

@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: AI
-thesis: fraud
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/AI
-- sector/ai
-- thesis/fraud
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/AI", "sector/ai", "thesis/fraud", "thesis/fraud", "sector/AI", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # Tempus AI Inc. (stocks/TEM), Tempus AI Inc.
 

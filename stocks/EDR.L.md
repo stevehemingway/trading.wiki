@@ -1,16 +1,6 @@
 ---
-tags:
-- focus/security
-- sector/energy
-- thesis/value
-- size/nano-cap
-- potential/long
-- market/uk
+tags: ["focus/security", "sector/energy", "thesis/value", "size/nano-cap", "potential/long", "market/uk"]
 ---
-
-
-
-
 
 # Egdon Resources
 

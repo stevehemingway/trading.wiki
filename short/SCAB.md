@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: NINGI-research; viceroy-research
-sector: forestry
+tags: ["thesis/fraud", "sector/forestry", "analyst/NINGI-research; viceroy-research"]
 ---
 
 # Svenska Cellulosa (SCAB)

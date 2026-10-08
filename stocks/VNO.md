@@ -1,18 +1,6 @@
 ---
-thesis: fairly_valued
-analyst: me
-sector: real-estate
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/real-estate
-- thesis/fairly_valued
+tags: ["focus/security", "potential/long", "analyst/me", "sector/real-estate", "thesis/fairly_valued", "thesis/fairly_valued", "sector/real-estate", "analyst/me"]
 ---
-
-
-
-
 
 # Vornado Reality Trust (stocks/VNO), Vornado Reality Trust
 

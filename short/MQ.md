@@ -1,7 +1,5 @@
 ---
-thesis: aml-failure
-analyst: restrinct
-sector: fintech
+tags: ["thesis/aml-failure", "sector/fintech", "analyst/restrinct"]
 ---
 
 # Marqueta (MQ)
@@ -18,7 +16,7 @@ latest change: 2025-10-29
 tags: [potential/short, source/bear-cave, analyst/restrinct]
 ---
 # Marqueta
-Anonymous Twitter user [@restrinct](https://substack.com/redirect/e0573b99-a20e-45c4-8d26-35581983ee2d?r=nmbt "https://substack.com/redirect/e0573b99-a20e-45c4-8d26-35581983ee2d?r=nmbt") [published](https://substack.com/redirect/98262d12-6b3c-4cba-986c-42c9db8af09f?r=nmbt "https://substack.com/redirect/98262d12-6b3c-4cba-986c-42c9db8af09f?r=nmbt") on **Marqeta** (NASDAQ: MQ — $4.43 billion), a card issuing and payment solutions company. Restrinct said that “the current business model is unsustainable” and aided by one-time pandemic tailwinds. Restrinct predicted that the company’s exposure to growth-oriented consumer startups would “now drag them down as [venture capital] dries up” and competition from other fintech companies like Stripe will continue to intensify.
+Anonymous Twitter user [@restrinct](https://substack.com/redirect/e0573b99-a20e-45c4-8d26-35581983ee2d?r=nmbt "https://substack.com/redirect/e0573b99-a20e-45c4-8d26-35581983ee2d?r=nmbt") [published](https://substack.com/redirect/98262d12-6b3c-4cba-986c-42c9db8af09f?r=nmbt "https://substack.com/redirect/98262d12-6b3c-4cba-986c-42c9db8af09f?r=nmbt") on **Marqeta** (NASDAQ: MQ — $4.43 billion), a card issuing and payment solutions company. Restrinct said that “the current business model is unsustainable” and aided by one-time pandemic tailwinds. Restrinct predicted that the company’s exposure to growth-oriented consumer startups would “now drag them down as [venture capital] dries up” and competition from other fintech companies like Stripe will continue to intensify.
 
 	
 Forwarded this email? Subscribe here for more
@@ -29,13 +27,13 @@ Apr 4
 ∙
 		
 Preview
- 
+ 
 		
 		
 		
 	
 READ IN APP
- 
+ 
 
 Marqeta (NASDAQ: MQ — $3.09 billion) describes itself as “the world's first modern card issuing platform” that is “modernizing financial services by making the entire payment experience native and delightful.” In reality, The Bear Cave believes Marqeta is a financial platform in distress with its biggest customer, Block, and its biggest banking partner, Sutton Bank, both under the aggressively growing scrutiny of regulators. The Bear Cave further believes that Marqeta, through its partnership with Cash App, is facilitating criminal payments and becoming the preferred payment processor for child pornography.
 

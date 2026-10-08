@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- analyst/blue-orca
-- focus/security
-- potential/short
-- sector/technology
-- thesis/fraud
+tags: [short, "analyst/blue-orca", "focus/security", "potential/short", "sector/technology", "thesis/fraud", "sector/technology"]
 ---
-
-
-
-
-
 
 # Miniso Group
 

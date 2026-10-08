@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 # Trading Wiki
 
 None of this is investment advice. It is basically a scrapbook for me in which I write notes

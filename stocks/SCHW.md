@@ -1,18 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- analyst/dirty-double-media
-- focus/security
-- potential/short
-- sector/retail
-- thesis/bank-vulnerability
+tags: [short, "analyst/dirty-double-media", "focus/security", "potential/short", "sector/retail", "thesis/bank-vulnerability", "sector/retail"]
 ---
-
-
-
-
-
 
 # Schwab
 > 

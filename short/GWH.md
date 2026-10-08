@@ -1,5 +1,5 @@
 ---
-tags: [analyst/grizzly-research, thesis/fraud, potential/short]
+tags: ["analyst/grizzly-research", "thesis/fraud", "potential/short"]
 ---
 
 # ESS Tech

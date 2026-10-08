@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: jehoshaphat-research
-sector: health-admin
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/jehoshaphat-research
-- sector/health-admin
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/jehoshaphat-research", "sector/health-admin", "thesis/fraud", "thesis/fraud", "sector/health-admin", "analyst/jehoshaphat-research"]
 ---
-
-
-
-
 
 # R1 RCM (stocks/RCM), R1 RCM
 

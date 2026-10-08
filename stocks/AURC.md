@@ -1,13 +1,5 @@
 ---
-analyst: guasty-winds
-sector: Aurora Acquisition Corp
-thesis: dilution
-tags:
-- short
-- analyst/guasty-winds
-- focus/security
-- sector/Aurora-Acquisition-Corp
-- thesis/dilution
+tags: [short, "analyst/guasty-winds", "focus/security", "sector/Aurora-Acquisition-Corp", "thesis/dilution", "thesis/dilution", "sector/Aurora Acquisition Corp", "analyst/guasty-winds"]
 ---
 
 # Aurora Acquisition Corp: death by dilution 

@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 View this post on the web at https://www.fugaziresearch.com/p/sidu-the-final-orbit-before-disaster
 
 Executive Summary

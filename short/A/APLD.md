@@ -1,8 +1,6 @@
 ---
-tags:
-  - analyst/guasty-winds
-  - thesis/fraud
-...
+tags: ["analyst/guasty-winds", "thesis/fraud"]
+---
 
 # Applied Digital
 

@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: ningi-research
-sector: sector
+tags: ["analyst/ningi-research"]
 ---
 
 # company_name (MBIN)

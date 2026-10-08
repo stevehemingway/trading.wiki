@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 # Why the governments decision to bail out the banks in 2007/2008 was the definining government mistake of the twenty-first century
 
 ## Overview 

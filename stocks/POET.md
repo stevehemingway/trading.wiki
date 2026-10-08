@@ -1,17 +1,7 @@
 ---
-analyst: edwin-dorsey
-sector: technology
-thesis: fraud
-tags:
-- short
-- analyst/edwin-dorsey
-- analyst/night-market-research
-- focus/security
-- potential/short
-- sector/electronics
-- sector/technology
-- thesis/fraud
+tags: [short, "analyst/edwin-dorsey", "analyst/night-market-research", "focus/security", "potential/short", "sector/electronics", "sector/technology", "thesis/fraud", "thesis/fraud", "sector/technology", "analyst/edwin-dorsey"]
 ---
+
 # POET Technologies
 
 ## Update: 2026-05-17 

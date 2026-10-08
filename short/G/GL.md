@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fuzzy-panda-research, friendly-bear, viceroy-research
-sector: insurance
+tags: ["thesis/fraud", "sector/insurance", "analyst/fuzzy-panda-research, friendly-bear, viceroy-research"]
 ---
 
 # Globe Life (G/GL)

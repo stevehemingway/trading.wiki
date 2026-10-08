@@ -1,18 +1,6 @@
 ---
-sector: technology
-tags:
-- analyst/vince-martin
-- focus/security
-- potential/long
-- sector/cloud
-- sector/technology
-- thesis/value
+tags: ["analyst/vince-martin", "focus/security", "potential/long", "sector/cloud", "sector/technology", "thesis/value", "sector/technology"]
 ---
-
-
-
-
-
 
 https://www.overlookedalpha.com/p/engagesmart-a-growth-name-you-can
 

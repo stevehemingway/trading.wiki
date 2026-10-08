@@ -1,7 +1,5 @@
 ---
-thesis: legal threat
-analyst: grizzly-research
-sector: food
+tags: ["thesis/legal threat", "sector/food", "analyst/grizzly-research"]
 ---
 
 # Hershey (HSY)

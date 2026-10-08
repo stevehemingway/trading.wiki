@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: bear-cave, herb-greenberg
-sector: pharma
+tags: ["thesis/fraud", "sector/pharma", "analyst/bear-cave, herb-greenberg"]
 ---
 
 # Hims and Hers (H/HIMS)

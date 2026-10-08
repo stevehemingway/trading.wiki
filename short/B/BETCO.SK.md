@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: dorsey
-sector: sector
+tags: ["thesis/fraud", "analyst/dorsey"]
 ---
 
 # Better Collective (B/BETCO.SK)

@@ -1,3 +1,7 @@
+---
+tags: ["analyst/ian"]
+---
+
 # Suareste Airports 
 
 Mexican airport group. 

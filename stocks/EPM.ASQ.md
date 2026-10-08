@@ -1,18 +1,6 @@
 ---
-sector: energy
-tags:
-- analyst/long-player
-- focus/security
-- market/australia
-- potential/long
-- sector/energy
-- thesis/energy
+tags: ["analyst/long-player", "focus/security", "market/australia", "potential/long", "sector/energy", "thesis/energy", "sector/energy"]
 ---
-
-
-
-
-
 
 # Evolution Petroleum
 https://seekingalpha.com/article/4544224-evolution-petroleum-stock-jackpot

@@ -1,20 +1,6 @@
 ---
-thesis: economics
-analyst: wasteland-capital
-sector: defence
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/wasteland-capital
-- sector/defence
-- thesis/economics
-- market/italy
+tags: [short, "focus/security", "potential/short", "analyst/wasteland-capital", "sector/defence", "thesis/economics", "market/italy", "thesis/economics", "sector/defence", "analyst/wasteland-capital"]
 ---
-
-
-
-
 
 # AVIO SPA (stocks/AVIO.BVME), AVIO SPA
 

@@ -1,18 +1,6 @@
 ---
-thesis: tech_giant
-analyst: howard-yu
-sector: technology
-tags:
-- focus/security
-- potential/long
-- analyst/howard-yu
-- sector/technology
-- thesis/tech_giant
+tags: ["focus/security", "potential/long", "analyst/howard-yu", "sector/technology", "thesis/tech_giant", "thesis/tech_giant", "sector/technology", "analyst/howard-yu"]
 ---
-
-
-
-
 
 # Tencent Holdings Ltd (stocks/Tencent), Tencent Holdings Ltd
 

@@ -1,17 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- thesis/oil
-- thesis/undervalued
+tags: ["focus/security", "potential/long", "sector/energy", "thesis/oil", "thesis/undervalued", "sector/energy"]
 ---
-
-
-
-
-
 
 # Whitecap
 

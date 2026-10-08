@@ -1,21 +1,6 @@
 ---
-analyst: hindenburg-research
-sector: IT hardware
-thesis: fraud
-tags:
-- short
-- analyst/hindenburg-research
-- focus/security
-- potential/short
-- sector/IT-hardware
-- sector/it-hardware
-- thesis/fraud
+tags: [short, "analyst/hindenburg-research", "focus/security", "potential/short", "sector/IT-hardware", "sector/it-hardware", "thesis/fraud", "thesis/fraud", "sector/IT hardware", "analyst/hindenburg-research"]
 ---
-
-
-
-
-
 
 # Super Micro (stocks/SMCI), Super Micro
 

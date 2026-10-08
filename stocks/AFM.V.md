@@ -1,15 +1,6 @@
 ---
-tags:
-- focus/security
-- sector/mining
-- sector/metals/non-ferrous-metals
-- potential/long
-- market/canada
+tags: ["focus/security", "sector/mining", "sector/metals/non-ferrous-metals", "potential/long", "market/canada"]
 ---
-
-
-
-
 
 # Alphamin Resources
 Tin mining in the DRC. What could possibly go wrong?

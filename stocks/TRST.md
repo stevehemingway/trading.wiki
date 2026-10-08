@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: hithawk
-sector: media
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hithawk
-- sector/media
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/hithawk", "sector/media", "thesis/fraud", "thesis/fraud", "sector/media", "analyst/hithawk"]
 ---
-
-
-
-
 
 # Trustpilot (stocks/TRST), Trustpilot
 

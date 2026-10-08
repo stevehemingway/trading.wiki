@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- potential/long
-- sector/retail
-- technicals
-- thesis/growth
+tags: ["focus/security", "potential/long", "sector/retail", technicals, "thesis/growth", "sector/retail"]
 ---
-
-
-
-
-
 
 | **Metric**             |**Values**                               |
 |-------------------|-------------------------------------|

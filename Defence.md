@@ -1,6 +1,7 @@
 ---
-tags: thesis/defence, thesis/sin, potential/long
+tags: ["thesis/defence", "thesis/sin", "potential/long"]
 ---
+
 # The Military Industrial Complex
 Eisenhower warned against the rise of the power of the defence industry, aided and abetted by the military, who consume their products.
 

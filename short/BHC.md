@@ -1,6 +1,6 @@
 ---
-tags: [potential/short]
-...
+tags: ["potential/short"]
+---
 
 # Bausch Health Companies Inc.
 

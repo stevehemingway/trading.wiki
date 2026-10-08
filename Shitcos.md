@@ -1,6 +1,7 @@
 ---
-tags: potential/short
+tags: ["potential/short"]
 ---
+
 # Shitcos according to Overlooked Alpha
 
 The numbers are the short interest plus the increase in share price (over a year) both in percent. Basically, the higher the worse.

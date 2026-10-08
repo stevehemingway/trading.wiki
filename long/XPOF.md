@@ -1,7 +1,5 @@
 ---
-thesis: cheap
-analyst: bristlemoon-capital
-sector: franchising
+tags: ["thesis/cheap", "sector/franchising", "analyst/bristlemoon-capital"]
 ---
 
 # xponential fitness (XPOF)

@@ -1,19 +1,6 @@
 ---
-thesis: accounting-fraud
-analyst: grizzly-research
-sector: batteries
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/grizzly-research
-- sector/batteries
-- thesis/accounting-fraud
+tags: [short, "focus/security", "potential/short", "analyst/grizzly-research", "sector/batteries", "thesis/accounting-fraud", "thesis/accounting-fraud", "sector/batteries", "analyst/grizzly-research"]
 ---
-
-
-
-
 
 # KULR Technology Group (stocks/KULR), KULR Technology Group
 

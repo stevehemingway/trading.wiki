@@ -1,18 +1,6 @@
 ---
-thesis: undervalued
-analyst: ed-fin
-sector: shipping
-tags:
-- focus/security
-- potential/long
-- analyst/ed-fin
-- sector/shipping
-- thesis/undervalued
+tags: ["focus/security", "potential/long", "analyst/ed-fin", "sector/shipping", "thesis/undervalued", "thesis/undervalued", "sector/shipping", "analyst/ed-fin"]
 ---
-
-
-
-
 
 # Seacore Marine (stocks/SMHI), Seacore Marine
 

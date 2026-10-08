@@ -1,21 +1,6 @@
 ---
-analyst: bristlemoon-capital
-sector: sector
-thesis: declining revenue
-tags:
-- short
-- analyst/bristlemoon-capital
-- focus/security
-- potential/short
-- sector/sector
-- thesis/declining-revenue
-- thesis/declining-revenue
+tags: [short, "analyst/bristlemoon-capital", "focus/security", "potential/short", "sector/sector", "thesis/declining-revenue", "thesis/declining-revenue", "thesis/declining revenue", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
-
 
 # company name (stocks/MTCH), company name
 

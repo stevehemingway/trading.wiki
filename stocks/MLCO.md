@@ -1,19 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/mule
-- focus/security
-- geography/china
-- potential/long
-- sector/consumer-discretionary
-- sector/retail
-- thesis/re-opening
+tags: ["analyst/mule", "focus/security", "geography/china", "potential/long", "sector/consumer-discretionary", "sector/retail", "thesis/re-opening", "sector/retail"]
 ---
-
-
-
-
-
 
 # Melco 
 

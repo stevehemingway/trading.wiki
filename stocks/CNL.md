@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: morpheus-research
-sector: mining
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/morpheus-research
-- sector/mining
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/morpheus-research", "sector/mining", "thesis/fraud", "thesis/fraud", "sector/mining", "analyst/morpheus-research"]
 ---
-
-
-
-
 
 # Collective Mining (stocks/CNL), Collective Mining
 

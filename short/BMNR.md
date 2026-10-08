@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: kerrisdale-cap
-sector: bitmining
+tags: ["thesis/fraud", "sector/bitmining", "analyst/kerrisdale-cap"]
 ---
 
 # Bitmine Immersion Technologies (BMNR)

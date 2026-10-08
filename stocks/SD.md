@@ -1,17 +1,6 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- sector/oil
-- thesis/coiled-spring
+tags: ["focus/security", "potential/long", "sector/energy", "sector/oil", "thesis/coiled-spring", "sector/energy"]
 ---
-
-
-
-
-
 
 # Sandridge
 

@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: you
-sector: ponzi
+tags: ["thesis/economics", "sector/ponzi", "analyst/you"]
 ---
 
 # Microstrategy Treasury (MSTY)

@@ -1,16 +1,6 @@
 ---
-sector: technology
-tags:
-- focus/security
-- potential/long
-- sector/technology
-- thesis/undervalued
+tags: ["focus/security", "potential/long", "sector/technology", "thesis/undervalued", "sector/technology"]
 ---
-
-
-
-
-
 
 # Sony Corp
 

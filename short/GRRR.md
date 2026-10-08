@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: edmund-dorsey
-sector: AI
+tags: ["thesis/fraud", "sector/AI", "analyst/edmund-dorsey"]
 ---
 
 # Gorilla Technology Group (GRRR)

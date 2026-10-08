@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: Old Time REITster
-sector: REIT
+tags: ["thesis/economics", "sector/REIT", "analyst/Old Time REITster"]
 ---
 
 # Gladstone Commercial Corp. (G/GOOD)

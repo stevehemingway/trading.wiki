@@ -1,7 +1,5 @@
 ---
-thesis: arbitrage
-analyst: kerrisdale-capital
-sector: crypto
+tags: ["thesis/arbitrage", "sector/crypto", "analyst/kerrisdale-capital"]
 ---
 
 # MicroStrategy (MSTR)

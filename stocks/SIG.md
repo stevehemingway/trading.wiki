@@ -1,19 +1,6 @@
 ---
-thesis: market
-analyst: edwin-dorsey
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/retail
-- thesis/market
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/retail", "thesis/market", "thesis/market", "sector/retail", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Signet Jewellers (stocks/SIG), Signet Jewellers
 

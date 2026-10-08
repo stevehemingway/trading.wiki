@@ -1,18 +1,6 @@
 ---
-thesis: gold-play
-analyst: kuppy
-sector: mints
-tags:
-- focus/security
-- potential/long
-- analyst/kuppy
-- sector/mints
-- thesis/gold-play
+tags: ["focus/security", "potential/long", "analyst/kuppy", "sector/mints", "thesis/gold-play", "thesis/gold-play", "sector/mints", "analyst/kuppy"]
 ---
-
-
-
-
 
 # A-Mark Precious Metas (stocks/AMRK), A-Mark Precious Metas
 

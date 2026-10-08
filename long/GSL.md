@@ -1,3 +1,4 @@
 ---
-tags: [sector/shipping, potential/long]
+tags: ["sector/shipping", "potential/long"]
 ---
+

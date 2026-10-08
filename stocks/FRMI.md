@@ -1,7 +1,5 @@
 ---
-tags:
-- analyst/fuzzy-panda
-- thesis/economics
+tags: ["analyst/fuzzy-panda", "thesis/economics"]
 ---
 
 # Fermi

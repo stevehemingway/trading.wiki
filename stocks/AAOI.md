@@ -1,16 +1,5 @@
 ---
-thesis: thesis
-analyst: culpeper-research
-analyst: citron-research
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- analyst/citron-research
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "analyst/citron-research", "sector/sector", "thesis/thesis", "analyst/citron-research"]
 ---
 
 # Update: 2024-04-12 

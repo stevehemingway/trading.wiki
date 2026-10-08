@@ -1,11 +1,5 @@
 ---
-sector: energy
-tags:
-- focus/security
-- potential/long
-- sector/energy
-- sector/energy/oil
-- thesis/sanctions
+tags: ["focus/security", "potential/long", "sector/energy", "sector/energy/oil", "thesis/sanctions", "sector/energy"]
 ---
 
 # Scorpio Tankers

@@ -1,16 +1,6 @@
 ---
-thesis: politics
-analyst: edwin-dorsey
-sector: employees
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/employees
-- thesis/politics
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/employees", "thesis/politics", "thesis/politics", "sector/employees", "analyst/edwin-dorsey"]
 ---
-
 
 # Starlink (stale)
 

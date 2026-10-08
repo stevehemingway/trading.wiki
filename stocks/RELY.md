@@ -1,11 +1,5 @@
 ---
-tags:
-- short
-- analyst/spruce-point
-- focus/security
-- potential/long
-- potential/short
-- sector/retail
+tags: [short, "analyst/spruce-point", "focus/security", "potential/long", "potential/short", "sector/retail"]
 ---
 
 # company_name (stocks/RELY), company_name

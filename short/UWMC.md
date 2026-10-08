@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hunterbrook-media
-sector: retail-finance
+tags: ["thesis/fraud", "sector/retail-finance", "analyst/hunterbrook-media"]
 ---
 
 # UWM Holdings (UWMC)

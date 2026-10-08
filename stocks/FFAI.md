@@ -1,21 +1,6 @@
 ---
-analyst: wolfpack-research
-sector: EV
-thesis: fraud
-tags:
-- short
-- analyst/wolfpack-research
-- focus/security
-- potential/short
-- sector/EV
-- sector/ev
-- thesis/fraud
+tags: [short, "analyst/wolfpack-research", "focus/security", "potential/short", "sector/EV", "sector/ev", "thesis/fraud", "thesis/fraud", "sector/EV", "analyst/wolfpack-research"]
 ---
-
-
-
-
-
 
 # Faraday Future (stocks/FFAI), Faraday Future
 

@@ -1,15 +1,7 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: space
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/fugazi-research
-- sector/space
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/fugazi-research", "sector/space", "thesis/fraud", "thesis/fraud", "sector/space", "analyst/fugazi-research"]
 ---
+
 # Update 
 
 View this post on the web at https://www.fugaziresearch.com/p/sidu-the-final-orbit-before-disaster

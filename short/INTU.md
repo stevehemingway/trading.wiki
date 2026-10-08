@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: spruce-point
-sector: software
+tags: ["thesis/economics", "sector/software", "analyst/spruce-point"]
 ---
 
 # Intuit Inc. (INTU)

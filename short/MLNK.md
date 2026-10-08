@@ -1,6 +1,7 @@
 ---
-tags: [potential/short, analyst/overlooked-alpha]
+tags: ["potential/short", "analyst/overlooked-alpha"]
 ---
+
 ## 📍 TL;DR
 
 -   MLNK is a busted IPO from 2021. But the stock has rallied 25% off an all-time low reached last month.

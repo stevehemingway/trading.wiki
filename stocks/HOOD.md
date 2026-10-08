@@ -1,19 +1,6 @@
 ---
-thesis: market
-analyst: me
-sector: fintech
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/me
-- sector/fintech
-- thesis/market
+tags: [short, "focus/security", "potential/short", "analyst/me", "sector/fintech", "thesis/market", "thesis/market", "sector/fintech", "analyst/me"]
 ---
-
-
-
-
 
 # Robin Hood Markets (stocks/HOOD), Robin Hood Markets
 

@@ -1,18 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- potential/short
-- thesis/fraud
-- analyst/boatman-capital
-- analyst/viceroy-research
-- sector/real-estate
-- market/uk
+tags: [short, "focus/security", "potential/short", "thesis/fraud", "analyst/boatman-capital", "analyst/viceroy-research", "sector/real-estate", "market/uk"]
 ---
-
-
-
-
 
 See [this](https://theboatmancapital.com/wp-content/uploads/2022/12/Home-REIT-Letter-05Dec22.pdf).
 

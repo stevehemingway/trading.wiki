@@ -1,9 +1,6 @@
 ---
-tags:
-  - thesis/buybacks
-  - thesis/value
-  - analyst/me
-...
+tags: ["thesis/buybacks", "thesis/value", "analyst/me"]
+---
 
 # Commerzbank
 

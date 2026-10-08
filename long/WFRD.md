@@ -1,7 +1,5 @@
 ---
-thesis: offshore-oil-demand
-analyst: bison-energy
-sector: oil-services
+tags: ["thesis/offshore-oil-demand", "sector/oil-services", "analyst/bison-energy"]
 ---
 
 # Weatherford Precision Energy (WFRD)

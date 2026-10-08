@@ -1,18 +1,6 @@
 ---
-sector: finance
-tags:
-- comment/high-risk
-- focus/security
-- market/canada
-- potential/long
-- sector/finance
-- sector/oil
+tags: ["comment/high-risk", "focus/security", "market/canada", "potential/long", "sector/finance", "sector/oil", "sector/finance"]
 ---
-
-
-
-
-
 
 # Tamarack Valley Energy
 

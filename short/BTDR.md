@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: callisto-research
-sector: crypto
+tags: ["sector/crypto", "analyst/callisto-research"]
 ---
 
 # Bitdeer Technologies (BTDR)

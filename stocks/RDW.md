@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 # Redwire
 
 Fugazi Research published on Redwire (NYSE: RDW — $2.70 billion), a space equipment manufacturing company. Fugazi wrote:

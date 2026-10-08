@@ -1,7 +1,5 @@
 ---
-thesis: uranium
-analyst: me
-sector: miners
+tags: ["thesis/uranium", "sector/miners", "analyst/me"]
 ---
 
 # Boss Resources Ltd. (BOE)

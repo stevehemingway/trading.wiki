@@ -1,20 +1,6 @@
 ---
-analyst: me
-sector: mining
-thesis: value
-tags:
-- long
-- analyst/me
-- focus/security
-- potential/long
-- sector/mining
-- thesis/value
+tags: [long, "analyst/me", "focus/security", "potential/long", "sector/mining", "thesis/value", "thesis/value", "sector/mining", "analyst/me"]
 ---
-
-
-
-
-
 
 # Emerging Markets Ex-China (stocks/EMXC), Emerging Markets Ex-China
 

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: jehoshaphat-research
-sector: building
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/jehoshaphat-research
-- sector/building
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/jehoshaphat-research", "sector/building", "thesis/fraud", "thesis/fraud", "sector/building", "analyst/jehoshaphat-research"]
 ---
-
-
-
-
 
 # AAON (stocks/AAON), AAON
 

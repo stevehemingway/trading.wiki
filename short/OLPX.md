@@ -1,5 +1,5 @@
 ---
-tags: [source/bear-cave, potential/short]
+tags: ["source/bear-cave", "potential/short"]
 ---
 
 # Olaplex Holdings

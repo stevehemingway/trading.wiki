@@ -1,5 +1,5 @@
 ---
-tags: analyst/massif-capital, thesis/nickel, potential/long
+tags: ["analyst/massif-capital", "thesis/nickel", "potential/long"]
 ---
 
 # Centaurus Metals

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: pelican-bay-research
-sector: gaming
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/pelican-bay-research
-- sector/gaming
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/pelican-bay-research", "sector/gaming", "thesis/fraud", "thesis/fraud", "sector/gaming", "analyst/pelican-bay-research"]
 ---
-
-
-
-
 
 # Yala Group (stocks/YALA), Yala Group
 

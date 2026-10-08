@@ -1,15 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- sector/retail
+tags: [short, "focus/security", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 # Katapult
 

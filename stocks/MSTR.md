@@ -1,19 +1,6 @@
 ---
-thesis: arbitrage
-analyst: kerrisdale-capital
-sector: crypto
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- sector/crypto
-- thesis/arbitrage
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "sector/crypto", "thesis/arbitrage", "thesis/arbitrage", "sector/crypto", "analyst/kerrisdale-capital"]
 ---
-
-
-
-
 
 # MicroStrategy (stocks/MSTR), MicroStrategy
 

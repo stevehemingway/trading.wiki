@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: spruce-point
-sector: FMCG
+tags: ["thesis/economics", "sector/FMCG", "analyst/spruce-point"]
 ---
 
 # Monster Beverage Corp (MNST)

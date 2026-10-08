@@ -1,14 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- sector/retail
+tags: ["focus/security", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 # Stanley Black & Decker (SWK)
 > 

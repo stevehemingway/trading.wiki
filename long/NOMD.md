@@ -1,9 +1,6 @@
 ---
-tags:
-  - thesis/value
-  - thesis/market-power
-  - sector/consumer-staples
-...
+tags: ["thesis/value", "thesis/market-power", "sector/consumer-staples"]
+---
 
 # Nomad Foods
 

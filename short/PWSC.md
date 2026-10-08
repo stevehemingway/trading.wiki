@@ -1,7 +1,5 @@
 ---
-thesis: economics-fraud-legal
-analyst: spruce-point-capital
-sector: education
+tags: ["thesis/economics-fraud-legal", "sector/education", "analyst/spruce-point-capital"]
 ---
 
 # PowerSchool Holdings (PWSC)

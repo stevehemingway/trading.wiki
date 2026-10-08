@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: fuzzy-panda-research
-sector: sector
+tags: ["analyst/fuzzy-panda-research"]
 ---
 
 # Airsculpt (A/AIRS)

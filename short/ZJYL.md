@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: culper-research
-sector: medical devices
+tags: ["thesis/fraud", "sector/medical devices", "analyst/culper-research"]
 ---
 
 # Jin Medical International (ZJYL)

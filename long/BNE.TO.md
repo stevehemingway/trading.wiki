@@ -1,7 +1,5 @@
 ---
-thesis: energy
-analyst: <unsure>
-sector: energy
+tags: ["thesis/energy", "sector/energy", "analyst/<unsure>"]
 ---
 
 # quote (BNE.TO)

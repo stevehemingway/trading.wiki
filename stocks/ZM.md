@@ -1,3 +1,7 @@
+---
+tags: ["analyst/spruce", "thesis/undervalued", long]
+---
+
 # Zoom Communications Inc.
 
 $ZM 

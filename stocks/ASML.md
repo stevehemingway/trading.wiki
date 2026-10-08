@@ -1,20 +1,6 @@
 ---
-analyst: bristlemoon-capital
-sector: IT
-thesis: monopoly
-tags:
-- analyst/bristlemoon-capital
-- focus/security
-- potential/long
-- sector/IT
-- sector/it
-- thesis/monopoly
+tags: ["analyst/bristlemoon-capital", "focus/security", "potential/long", "sector/IT", "sector/it", "thesis/monopoly", "thesis/monopoly", "sector/IT", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
-
 
 # ASML (stocks/ASML), ASML
 

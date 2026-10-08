@@ -1,6 +1,6 @@
 ---
-tags: [potential/short, thesis/fraud , analyst/bonitas-research]
-...
+tags: ["potential/short", "thesis/fraud", "analyst/bonitas-research"]
+---
 
 # FREYR Battery
 

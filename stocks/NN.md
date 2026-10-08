@@ -1,21 +1,6 @@
 ---
-analyst: bleeker-street-research and night market research
-sector: tech
-thesis: competition
-tags:
-- short
-- analyst/bleeker-street-research
-- analyst/night-market-research
-- focus/security
-- potential/short
-- sector/tech
-- thesis/competition
+tags: [short, "analyst/bleeker-street-research", "analyst/night-market-research", "focus/security", "potential/short", "sector/tech", "thesis/competition", "thesis/competition", "sector/tech", "analyst/bleeker-street-research and night market research"]
 ---
-
-
-
-
-
 
 # NextNav (stocks/NN), NextNav
 

@@ -1,7 +1,5 @@
 ---
-thesis: ponzi
-analyst: edwin-dorsey
-sector: insurance
+tags: ["thesis/ponzi", "sector/insurance", "analyst/edwin-dorsey"]
 ---
 
 # Primerica Inc (PRI)

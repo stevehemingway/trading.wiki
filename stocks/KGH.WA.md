@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: me
-sector: mining
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/mining
-- thesis/economics
-- market/poland
+tags: ["focus/security", "potential/long", "analyst/me", "sector/mining", "thesis/economics", "market/poland", "thesis/economics", "sector/mining", "analyst/me"]
 ---
-
-
-
-
 
 # KGHM (stocks/KGH.WA), KGHM
 

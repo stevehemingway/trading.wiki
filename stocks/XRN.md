@@ -1,3 +1,7 @@
+---
+tags: [long, "analyst/orphan"]
+---
+
 Here's the overview of **Chiron Real Estate Inc. (NYSE: XRN)** — formerly Global Medical REIT:
 
 ## Update 2026-09-04

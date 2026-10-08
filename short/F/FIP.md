@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: snowcap-research
-sector: infrastructure
+tags: ["thesis/fraud", "sector/infrastructure", "analyst/snowcap-research"]
 ---
 
 # FTAI Infrastructure (F/FIP)

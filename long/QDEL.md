@@ -1,6 +1,7 @@
 ---
-tags: [potential/long]
+tags: ["potential/long"]
 ---
+
 # QuidelOrtho Corporation
 
 [Data](https://finance.yahoo.com/quote/QDEL/financials?p=QDEL)

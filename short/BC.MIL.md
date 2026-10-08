@@ -1,7 +1,5 @@
 ---
-thesis: sanctions busting
-analyst: morpheus-research
-sector: luxury fashion
+tags: ["thesis/sanctions busting", "sector/luxury fashion", "analyst/morpheus-research"]
 ---
 
 # Brunello Cucinelli (BC.MIL)

@@ -1,20 +1,6 @@
 ---
-thesis: fraud
-analyst: edwin-dorsey
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/sector
-- thesis/fraud
-- market/sweden
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/sector", "thesis/fraud", "market/sweden", "thesis/fraud", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # Better Collective (stocks/BETCO.SK), Better Collective
 

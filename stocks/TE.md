@@ -1,15 +1,5 @@
 ---
-thesis: fraud
-analyst: culpeper-research
-sector: clean-energy
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- analyst/fuzzy-panda
-- sector/clean-energy
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "analyst/fuzzy-panda", "sector/clean-energy", "thesis/fraud", "thesis/fraud", "sector/clean-energy", "analyst/culpeper-research"]
 ---
 
 # T1 Energy (stocks/TE), T1 Energy

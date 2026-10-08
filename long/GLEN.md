@@ -1,5 +1,5 @@
 ---
-tags: [sector/energy, sector/metals, potential/long]
+tags: ["sector/energy", "sector/metals", "potential/long"]
 ---
 
 # Glencore

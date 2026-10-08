@@ -1,21 +1,6 @@
 ---
-analyst: hindenburg-research
-sector: REIT
-thesis: fraud
-tags:
-- short
-- analyst/hindenburg-research
-- focus/security
-- potential/short
-- sector/REIT
-- sector/reit
-- thesis/fraud
+tags: [short, "analyst/hindenburg-research", "focus/security", "potential/short", "sector/REIT", "sector/reit", "thesis/fraud", "thesis/fraud", "sector/REIT", "analyst/hindenburg-research"]
 ---
-
-
-
-
-
 
 # Equinix (stocks/EQIX), Equinix
 

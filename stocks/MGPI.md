@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: sector food and beverage
-thesis: fraud
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/sector-food-and-beverage
-- sector/sector-food-and-beverage
-- thesis/fraud
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/sector-food-and-beverage", "sector/sector-food-and-beverage", "thesis/fraud", "thesis/fraud", "sector/sector food and beverage", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # MGP Ingredients (stocks/MGPI), MGP Ingredients
 

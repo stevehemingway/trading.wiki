@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: citron-research
-sector: https://twitter.com/CitronResearch/status/1714277628914569539
+tags: ["thesis/fraud", "sector/https://twitter.com/CitronResearch/status/1714277628914569539", "analyst/citron-research"]
 ---
 
 # education (LOPE)

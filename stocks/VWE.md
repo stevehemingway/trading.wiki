@@ -1,11 +1,5 @@
 ---
-sector: food-beverage
-tags:
-- analyst/vince-martin
-- focus/security
-- potential/long
-- sector/food-beverage
-- thesis/growth
+tags: ["analyst/vince-martin", "focus/security", "potential/long", "sector/food-beverage", "thesis/growth", "sector/food-beverage"]
 ---
 
 # Vintage Wine Estates

@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 From: Hunterbrook <hntrbrk@substack.com>
 To: steve@stevehemingway.com
 Subject: Bloom's Big Lie

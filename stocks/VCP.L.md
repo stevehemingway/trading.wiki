@@ -1,22 +1,6 @@
 ---
-analyst: bear-cave
-sector: retail
-tags:
-- short
-- analyst/bear-cave
-- analyst/iceberg-research
-- focus/security
-- market/uk
-- potential/short
-- sector/retail
-- source/bear-cave
-- thesis/fraud
+tags: [short, "analyst/bear-cave", "analyst/iceberg-research", "focus/security", "market/uk", "potential/short", "sector/retail", "source/bear-cave", "thesis/fraud", "sector/retail", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Victoria Carpet PLC
 

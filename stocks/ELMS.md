@@ -1,18 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- analyst/fuzzy-panda
-- focus/security
-- potential/short
-- sector/finance
-- thesis/fraud
+tags: [short, "analyst/fuzzy-panda", "focus/security", "potential/short", "sector/finance", "thesis/fraud", "sector/finance"]
 ---
-
-
-
-
-
 
 # Electric Last-mile solutions
 Now bankrupt.

@@ -1,14 +1,6 @@
 ---
-sector: technology
-tags:
-- focus/security
-- sector/technology
+tags: ["focus/security", "sector/technology", "sector/technology"]
 ---
-
-
-
-
-
 
 David Rosen — Rubric Capital
 

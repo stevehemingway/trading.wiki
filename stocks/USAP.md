@@ -1,21 +1,6 @@
 ---
-analyst: hunterbrook
-sector: manufacturing
-thesis: legal claims
-tags:
-- short
-- analyst/hunterbrook
-- focus/security
-- potential/short
-- sector/manufacturing
-- thesis/legal-claims
-- thesis/legal-claims
+tags: [short, "analyst/hunterbrook", "focus/security", "potential/short", "sector/manufacturing", "thesis/legal-claims", "thesis/legal-claims", "thesis/legal claims", "sector/manufacturing", "analyst/hunterbrook"]
 ---
-
-
-
-
-
 
 # Universal Stainless (stocks/USAP), Universal Stainless
 

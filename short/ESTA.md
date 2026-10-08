@@ -1,8 +1,6 @@
 ---
-tags:
-	- potential/short
-	- analyst/hindenberg
-...
+tags: ["potential/short", "analyst/hindenberg"]
+---
 
 # Establishment Labs: A Financially Stretched Silicone Safety Charade
 

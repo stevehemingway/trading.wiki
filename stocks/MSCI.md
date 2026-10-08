@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: financial services
-thesis: management
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/financial-services
-- sector/financial-services
-- thesis/management
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/financial-services", "sector/financial-services", "thesis/management", "thesis/management", "sector/financial services", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # MSCI Inc. (stocks/MSCI), MSCI Inc.
 

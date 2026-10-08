@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: me
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/me
-- sector/retail
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/me", "sector/retail", "thesis/economics", "thesis/economics", "sector/retail", "analyst/me"]
 ---
-
-
-
-
 
 # Lululemon Athletica (stocks/LULU), Lululemon Athletica
 

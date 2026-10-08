@@ -1,7 +1,5 @@
 ---
-thesis: management
-analyst: grizzly-reports
-sector: media
+tags: ["thesis/management", "sector/media", "analyst/grizzly-reports"]
 ---
 
 # Nextstar Media Group Inc (NXST)

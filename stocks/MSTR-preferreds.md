@@ -1,15 +1,6 @@
 ---
-sector: crypto
-tags:
-- short
-- focus/security
-- sector/crypto
+tags: [short, "focus/security", "sector/crypto", "sector/crypto"]
 ---
-
-
-
-
-
 
 STRF: (strife) 10% cum. fixed div, senior to common,
 STRC: (strategy): preferred common

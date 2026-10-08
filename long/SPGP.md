@@ -1,7 +1,5 @@
 ---
-thesis: cheap exposure
-analyst: comment in FT
-sector: mining
+tags: ["thesis/cheap exposure", "sector/mining", "analyst/comment in FT"]
 ---
 
 # iShares Gold Producers (SPGP)

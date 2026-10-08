@@ -1,18 +1,6 @@
 ---
-sector: finance
-tags:
-- focus/security
-- market/italy
-- potential/long
-- sector/finance
-- thesis/italian-bank
-- thesis/undervalued
+tags: ["focus/security", "market/italy", "potential/long", "sector/finance", "thesis/italian-bank", "thesis/undervalued", "sector/finance"]
 ---
-
-
-
-
-
 
 # BFF Bank SpA (Also called Banca Farmafactoring, confusingly)
 

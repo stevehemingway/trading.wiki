@@ -1,15 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- focus/security
-- sector/technology
+tags: [short, "focus/security", "sector/technology", "sector/technology"]
 ---
-
-
-
-
-
 
 We are short Teladoc Health, Inc. ("Teladoc" or the "Company") because evidence shows that even though patients on the BetterHelp platform pay for mental health therapy from licensed therapists, with meaningful frequency, patients unknowingly receive "therapy" from AI.  We think this is rotten and potentially harmful.  BetterHelp knows this is wrong, because it warns on its website that therapy by AI dehumanizes patients and "may harm the mental health of clients who use it for therapy."  Yet, in our opinion, BetterHelp gives its therapists perverse incentives to cut corners by using AI. 
  

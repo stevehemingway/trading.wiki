@@ -1,18 +1,6 @@
 ---
-sector: mining
-tags:
-- analyst/mintzmeyer
-- focus/security
-- potential/long
-- sector/mining
-- sector/shipping
-- thesis/cheap
+tags: ["analyst/mintzmeyer", "focus/security", "potential/long", "sector/mining", "sector/shipping", "thesis/cheap", "sector/mining"]
 ---
-
-
-
-
-
 
 # International Seaways
 

@@ -1,19 +1,6 @@
 ---
-thesis: everything
-analyst: edwin-dorsey
-sector: cinemas
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/edwin-dorsey
-- sector/cinemas
-- thesis/everything
+tags: [short, "focus/security", "potential/short", "analyst/edwin-dorsey", "sector/cinemas", "thesis/everything", "thesis/everything", "sector/cinemas", "analyst/edwin-dorsey"]
 ---
-
-
-
-
 
 # AMC Entertainment (stocks/AMC), AMC Entertainment
 

@@ -1,18 +1,6 @@
 ---
-sector: energy
-tags:
-- analyst/me
-- focus/security
-- market/switzerland
-- potential/long
-- sector/energy
-- thesis/market-power
+tags: ["analyst/me", "focus/security", "market/switzerland", "potential/long", "sector/energy", "thesis/market-power", "sector/energy"]
 ---
-
-
-
-
-
 
 Everyone knows what Nestlé does.
 It sells food, for humans and their pets.

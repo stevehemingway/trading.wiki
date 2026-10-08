@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point
-sector: support services
+tags: ["thesis/fraud", "sector/support services", "analyst/spruce-point"]
 ---
 
 # Clear Secure, Inc. (YOU)

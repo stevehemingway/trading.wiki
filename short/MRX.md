@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: Ningni research
-sector: financial
+tags: ["thesis/fraud", "sector/financial", "analyst/Ningni research"]
 ---
 
 # Marex Group plc (MRX)

@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: snowcap-research
-sector: infrastructure
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/snowcap-research
-- sector/infrastructure
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/snowcap-research", "sector/infrastructure", "thesis/fraud", "thesis/fraud", "sector/infrastructure", "analyst/snowcap-research"]
 ---
-
-
-
-
 
 # FTAI Infrastructure (stocks/FIP), FTAI Infrastructure
 

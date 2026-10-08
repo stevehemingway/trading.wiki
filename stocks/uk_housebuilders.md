@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 Here's the full P/E and P/B breakdown for the UK listed housebuilders, sorted by P/B (the more reliable metric for a deeply cyclical sector):
 
 ---

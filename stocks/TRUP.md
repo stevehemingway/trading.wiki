@@ -1,15 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- focus/security
-- sector/finance
+tags: [short, "focus/security", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # Trupanion 
 

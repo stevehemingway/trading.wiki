@@ -1,18 +1,6 @@
 ---
-thesis: cheap
-analyst: me
-sector: insurance
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/insurance
-- thesis/cheap
+tags: ["focus/security", "potential/long", "analyst/me", "sector/insurance", "thesis/cheap", "thesis/cheap", "sector/insurance", "analyst/me"]
 ---
-
-
-
-
 
 # Greenlight Re (stocks/GLRE), Greenlight Re
 

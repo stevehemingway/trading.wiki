@@ -1,20 +1,6 @@
 ---
-thesis: fraud
-analyst: hindenburg-research
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hindenburg-research
-- sector/retail
-- thesis/fraud
-- market/poland
+tags: [short, "focus/security", "potential/short", "analyst/hindenburg-research", "sector/retail", "thesis/fraud", "market/poland", "thesis/fraud", "sector/retail", "analyst/hindenburg-research"]
 ---
-
-
-
-
 
 # LPP (stocks/LPP.WSE), LPP
 

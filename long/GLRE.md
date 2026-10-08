@@ -1,7 +1,5 @@
 ---
-thesis: cheap
-analyst: me
-sector: insurance
+tags: ["thesis/cheap", "sector/insurance", "analyst/me"]
 ---
 
 # Greenlight Re (GLRE)

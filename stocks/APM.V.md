@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: macro-ops
-sector: sector
-tags:
-- focus/security
-- potential/long
-- analyst/macro-ops
-- sector/sector
-- thesis/thesis
-- market/canada
+tags: ["focus/security", "potential/long", "analyst/macro-ops", "sector/sector", "thesis/thesis", "market/canada", "analyst/macro-ops"]
 ---
-
-
-
-
 
 # company_name (stocks/APM.V), company_name
 

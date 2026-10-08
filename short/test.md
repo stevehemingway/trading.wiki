@@ -1,8 +1,5 @@
 ---
-tags
-  - potential/short
-  - source/bear-cave
-  - analyst/restrinct
+tags: []
 ---
 
 This is the content.

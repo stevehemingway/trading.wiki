@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: lauren-balik, culper-research, fuzzy-panda
-sector: internet
+tags: ["thesis/fraud", "sector/internet", "analyst/lauren-balik, culper-research, fuzzy-panda"]
 ---
 
 # AppLovin (APP)

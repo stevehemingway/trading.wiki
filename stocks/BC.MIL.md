@@ -1,23 +1,6 @@
 ---
-analyst: morpheus-research
-sector: luxury fashion
-thesis: sanctions busting
-tags:
-- short
-- analyst/morpheus-research
-- focus/security
-- market/italy
-- potential/short
-- sector/luxury-fashion
-- sector/luxury-fashion
-- thesis/sanctions-busting
-- thesis/sanctions-busting
+tags: [short, "analyst/morpheus-research", "focus/security", "market/italy", "potential/short", "sector/luxury-fashion", "sector/luxury-fashion", "thesis/sanctions-busting", "thesis/sanctions-busting", "thesis/sanctions busting", "sector/luxury fashion", "analyst/morpheus-research"]
 ---
-
-
-
-
-
 
 # Brunello Cucinelli (stocks/BC.MIL), Brunello Cucinelli
 

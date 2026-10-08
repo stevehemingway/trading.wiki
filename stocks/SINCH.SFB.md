@@ -1,24 +1,6 @@
 ---
-analyst: ningni
-sector: cloud computing
-thesis: fraud
-tags:
-- short
-- analyst/ningni
-- analyst/grizzly-research
-- focus/security
-- market/sweden
-- potential/short
-- sector/cloud-computing
-- sector/cloud-computing
-- thesis/fraud
-- double-strike
+tags: [short, "analyst/ningni", "analyst/grizzly-research", "focus/security", "market/sweden", "potential/short", "sector/cloud-computing", "sector/cloud-computing", "thesis/fraud", double-strike, "thesis/fraud", "sector/cloud computing", "analyst/ningni"]
 ---
-
-
-
-
-
 
 # SINCH AB (stocks/SINCH.SFB), SINCH AB
 

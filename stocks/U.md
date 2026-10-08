@@ -1,20 +1,6 @@
 ---
-analyst: bristlemoon-capital
-sector: IT
-thesis: economics
-tags:
-- analyst/bristlemoon-capital
-- focus/security
-- potential/long
-- sector/IT
-- sector/it
-- thesis/economics
+tags: ["analyst/bristlemoon-capital", "focus/security", "potential/long", "sector/IT", "sector/it", "thesis/economics", "thesis/economics", "sector/IT", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
-
 
 # Unity Software (stocks/U), Unity Software
 

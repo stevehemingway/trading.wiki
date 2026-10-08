@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- analyst/fuzzy-panda
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "analyst/fuzzy-panda", "sector/sector", "thesis/thesis"]
 ---
-
-
-
-
 
 # company_name (stocks/RCAT), company_name
 

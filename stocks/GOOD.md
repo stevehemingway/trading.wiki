@@ -1,21 +1,6 @@
 ---
-analyst: old time reitster
-sector: REIT
-thesis: economics
-tags:
-- short
-- analyst/old-time-reitster
-- focus/security
-- potential/short
-- sector/REIT
-- sector/reit
-- thesis/economics
+tags: [short, "analyst/old-time-reitster", "focus/security", "potential/short", "sector/REIT", "sector/reit", "thesis/economics", "thesis/economics", "sector/REIT", "analyst/old time reitster"]
 ---
-
-
-
-
-
 
 # Gladstone Commercial Corp. (stocks/GOOD), Gladstone Commercial Corp.
 

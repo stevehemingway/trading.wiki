@@ -1,18 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- analyst/jehoshaphat-research
-- focus/security
-- potential/short
-- sector/finance
-- thesis/fraud
+tags: [short, "analyst/jehoshaphat-research", "focus/security", "potential/short", "sector/finance", "thesis/fraud", "sector/finance"]
 ---
-
-
-
-
-
 
 # Progyny
 

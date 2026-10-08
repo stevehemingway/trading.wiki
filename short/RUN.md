@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: muddy-waters
-sector: 
+tags: ["thesis/fraud", "analyst/muddy-waters"]
 ---
 
 # Sunrun (RUN)

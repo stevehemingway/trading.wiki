@@ -1,6 +1,7 @@
 ---
-tags: [potential/short, thesis/fraud]
+tags: ["potential/short", "thesis/fraud"]
 ---
+
 # Shotspotter Inc.
 
 Bear case:

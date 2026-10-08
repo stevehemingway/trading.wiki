@@ -1,14 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/short
-- analyst/overlooked-alpha
-- analyst/herb-greenberg
+tags: ["focus/security", "potential/short", "analyst/overlooked-alpha", "analyst/herb-greenberg"]
 ---
-
-
-
-
 
 # AeroVironment
 

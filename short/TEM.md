@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point-management
-sector: AI
+tags: ["thesis/fraud", "sector/AI", "analyst/spruce-point-management"]
 ---
 
 # Tempus AI Inc. (TEM)

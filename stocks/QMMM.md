@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: digital media
-thesis: fraud
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/digital-media
-- sector/digital-media
-- thesis/fraud
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/digital-media", "sector/digital-media", "thesis/fraud", "thesis/fraud", "sector/digital media", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # QMMM Holdings (stocks/QMMM), QMMM Holdings
 

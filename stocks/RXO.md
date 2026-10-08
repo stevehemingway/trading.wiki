@@ -1,14 +1,5 @@
 ---
-thesis: fraud
-analyst: keith dalrymple
-sector: freight-forwarding
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/keith-dalrymple
-- sector/freight-forwarding
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/keith-dalrymple", "sector/freight-forwarding", "thesis/fraud", "thesis/fraud", "sector/freight-forwarding", "analyst/keith dalrymple"]
 ---
 
 # RXO Inc. (stocks/RXO), RXO Inc.

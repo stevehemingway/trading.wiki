@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- potential/short
-- sector/retail
-- todo
+tags: [short, "focus/security", "potential/short", "sector/retail", todo, "sector/retail"]
 ---
-
-
-
-
-
 
 # KPIT Technologies
 

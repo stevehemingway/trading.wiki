@@ -1,7 +1,5 @@
 ---
-thesis: management
-analyst: spruce-point-research
-sector: financial services
+tags: ["thesis/management", "sector/financial services", "analyst/spruce-point-research"]
 ---
 
 # MSCI Inc. (MSCI)

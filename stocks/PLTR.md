@@ -1,19 +1,6 @@
 ---
-analyst: bear-cave
-sector: technology
-tags:
-- short
-- analyst/bear-cave
-- focus/security
-- potential/short
-- sector/technology
-- thesis/hype
+tags: [short, "analyst/bear-cave", "focus/security", "potential/short", "sector/technology", "thesis/hype", "sector/technology", "analyst/bear-cave"]
 ---
-
-
-
-
-
 
 # Palantir
 

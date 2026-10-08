@@ -1,18 +1,6 @@
 ---
-sector: spac
-tags:
-- short
-- analyst/bonitas-research
-- focus/security
-- potential/short
-- sector/spac
-- thesis/fraud
+tags: [short, "analyst/bonitas-research", "focus/security", "potential/short", "sector/spac", "thesis/fraud", "sector/spac"]
 ---
-
-
-
-
-
 
 # FREYR Battery
 

@@ -1,19 +1,6 @@
 ---
-thesis: technology
-analyst: kerrisdale-capital
-sector: tech-hardware
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- sector/tech-hardware
-- thesis/technology
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "sector/tech-hardware", "thesis/technology", "thesis/technology", "sector/tech-hardware", "analyst/kerrisdale-capital"]
 ---
-
-
-
-
 
 # Pure Storage (stocks/PSTG), Pure Storage
 

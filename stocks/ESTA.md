@@ -1,19 +1,6 @@
 ---
-analyst: hindenburg
-sector: technology
-tags:
-- short
-- analyst/hindenburg
-- analyst/hindenburg-research
-- focus/security
-- potential/short
-- sector/technology
+tags: [short, "analyst/hindenburg", "analyst/hindenburg-research", "focus/security", "potential/short", "sector/technology", "sector/technology", "analyst/hindenburg"]
 ---
-
-
-
-
-
 
 # Establishment Labs: A Financially Stretched Silicone Safety Charade
 

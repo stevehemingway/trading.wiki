@@ -1,17 +1,6 @@
 ---
-sector: technology
-tags:
-- short
-- analyst/guasty-winds
-- focus/security
-- potential/short
-- sector/technology
+tags: [short, "analyst/guasty-winds", "focus/security", "potential/short", "sector/technology", "sector/technology"]
 ---
-
-
-
-
-
 
 # Applied Digital
 

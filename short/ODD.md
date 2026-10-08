@@ -1,7 +1,5 @@
 ---
-thesis: misrepresentation
-analyst: edwin-dorsey
-sector: advertising
+tags: ["thesis/misrepresentation", "sector/advertising", "analyst/edwin-dorsey"]
 ---
 
 # Oddity (ODD)

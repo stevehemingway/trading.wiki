@@ -1,19 +1,6 @@
 ---
-sector: finance
-tags:
-- analyst/som-macro-strategies
-- focus/security
-- market/italy
-- potential/long
-- sector/finance
-- thesis/macro
-- thesis/undervalued
+tags: ["analyst/som-macro-strategies", "focus/security", "market/italy", "potential/long", "sector/finance", "thesis/macro", "thesis/undervalued", "sector/finance"]
 ---
-
-
-
-
-
 
 # Intesa Sanpaolo SpA
 

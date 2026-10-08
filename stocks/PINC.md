@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: jehoshaphat-research
-sector: healthcare-purchasing
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/jehoshaphat-research
-- sector/healthcare-purchasing
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/jehoshaphat-research", "sector/healthcare-purchasing", "thesis/thesis", "sector/healthcare-purchasing", "analyst/jehoshaphat-research"]
 ---
-
-
-
-
 
 # Premier Inc (stocks/PINC), Premier Inc
 

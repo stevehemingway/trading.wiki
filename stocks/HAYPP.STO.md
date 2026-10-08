@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: rogue-funds
-sector: retailing
-tags:
-- focus/security
-- potential/long
-- analyst/rogue-funds
-- sector/retailing
-- thesis/economics
-- market/sweden
+tags: ["focus/security", "potential/long", "analyst/rogue-funds", "sector/retailing", "thesis/economics", "market/sweden", "thesis/economics", "sector/retailing", "analyst/rogue-funds"]
 ---
-
-
-
-
 
 # HAYPP Group (Stockholm) (stocks/HAYPP.STO), HAYPP Group (Stockholm)
 

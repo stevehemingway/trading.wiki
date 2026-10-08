@@ -1,15 +1,6 @@
 ---
-tags:
-- focus/security
-- thesis/undervalued
-- sector/energy
-- analyst/kuppy
-- potential/long
+tags: ["focus/security", "thesis/undervalued", "sector/energy", "analyst/kuppy", "potential/long"]
 ---
-
-
-
-
 
 # Journey Energy
 

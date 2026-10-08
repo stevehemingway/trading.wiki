@@ -1,16 +1,6 @@
 ---
-analyst: terawulf
-sector: retail
-thesis: fraud
-tags:
-- short
-- analyst/terawulf
-- analyst/grizzly-reports
-- focus/security
-- sector/retail
-- thesis/fraud
+tags: [short, "analyst/terawulf", "analyst/grizzly-reports", "focus/security", "sector/retail", "thesis/fraud", "thesis/fraud", "sector/retail", "analyst/terawulf"]
 ---
-
 
 # Terawulf is a charade to enrich insiders 
 

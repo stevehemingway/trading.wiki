@@ -1,14 +1,6 @@
 ---
-tags:
-- short
-- focus/security
-- thesis/cfo-departure
-- potential/short
+tags: [short, "focus/security", "thesis/cfo-departure", "potential/short"]
 ---
-
-
-
-
 
 > CFO of Taylor Morrison Home Corp (NYSE: TMHC — $4.70 billion) stepped down after a little over one year “to attend to family commitments that will require him to relocate out of Arizona.”
 

@@ -1,6 +1,7 @@
 ---
-tags: [potential/short]
+tags: ["potential/short"]
 ---
+
 # Iron Mountain Inc
 
 Bear case:

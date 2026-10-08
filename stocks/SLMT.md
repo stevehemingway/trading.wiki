@@ -1,9 +1,5 @@
 ---
-tags:
-- short
-thesis: fraud
-analyst: fugazi-research
-sector: sport
+tags: [short, "thesis/fraud", "sector/sport", "analyst/fugazi-research"]
 ---
 
 # Brera Holdings PLC (SLMT)

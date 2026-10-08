@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: bleekr-street-research
-sector: space
+tags: ["thesis/fraud", "sector/space", "analyst/bleekr-street-research"]
 ---
 
 # Rocket Lab (RKLB)

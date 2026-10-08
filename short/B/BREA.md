@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: fugazi-research
-sector: sport
+tags: ["thesis/fraud", "sector/sport", "analyst/fugazi-research"]
 ---
 
 # Brera Holdings PLC (B/BREA)

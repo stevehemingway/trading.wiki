@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: glasshouse-research
-sector: construction
+tags: ["thesis/fraud", "sector/construction", "analyst/glasshouse-research"]
 ---
 
 # Granite Construction (G/GVA)

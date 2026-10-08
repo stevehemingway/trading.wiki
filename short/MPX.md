@@ -1,7 +1,6 @@
 ---
-tags:
-  - macroeconomics
-...
+tags: [macroeconomics]
+---
 
 # Marine Products Corporation
 

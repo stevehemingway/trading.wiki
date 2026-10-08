@@ -1,10 +1,6 @@
 ---
-tags:
- - potential/long
- - thesis/undervalued
- - thesis/platform
- - sector/biotech
-...
+tags: ["potential/long", "thesis/undervalued", "thesis/platform", "sector/biotech"]
+---
 
 # Thermo Fisher Scientific Inc.
 

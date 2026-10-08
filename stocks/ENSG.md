@@ -1,3 +1,7 @@
+---
+tags: ["analyst/hunterbrook"]
+---
+
 # Ensign 
 
 > Ensign ($ENSG) is a $10 billion skilled nursing facility roll-up that markets 5-star ratings and "industry-leading" outcomes.

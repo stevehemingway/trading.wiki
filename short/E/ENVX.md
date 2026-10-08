@@ -1,8 +1,6 @@
 ---
-tags:
-  - analyst/pig-farmer-capital
-  - thesis/fraud
-...
+tags: ["analyst/pig-farmer-capital", "thesis/fraud"]
+---
 
 # Enovix
 

@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- asset-class/fixed-income
-- potential/long
+tags: ["focus/security", "asset-class/fixed-income", "potential/long"]
 ---
-
-
-
-
 
 # JPM Short(Term) Bond fund
 

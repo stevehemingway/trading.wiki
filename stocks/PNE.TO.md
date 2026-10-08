@@ -1,19 +1,6 @@
 ---
-thesis: value
-analyst: unknown
-sector: energy
-tags:
-- focus/security
-- potential/long
-- analyst/unknown
-- sector/energy
-- thesis/value
-- market/canada
+tags: ["focus/security", "potential/long", "analyst/unknown", "sector/energy", "thesis/value", "market/canada", "thesis/value", "sector/energy", "analyst/unknown"]
 ---
-
-
-
-
 
 # Pine Cliff Energy Ltd. (stocks/PNE.TO), Pine Cliff Energy Ltd.
 

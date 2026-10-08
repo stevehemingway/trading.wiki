@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- focus/security
-- market-depth/shallow
-- market/canada
-- potential/long
-- sector/finance
+tags: ["focus/security", "market-depth/shallow", "market/canada", "potential/long", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # Amerigo Resources (Toronto Listed) 
 ## Also trades as ARREF in the US

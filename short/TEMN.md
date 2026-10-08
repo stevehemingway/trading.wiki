@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: hindeberg-research
-sector: software
+tags: ["thesis/fraud", "sector/software", "analyst/hindeberg-research"]
 ---
 
 # Temenos (TEMN)

@@ -1,6 +1,6 @@
 ---
-tags: type/screen-results, potential/long, sector/energy
-...
+tags: ["type/screen-results", "potential/long", "sector/energy"]
+---
 
 - STEP Energy Services [[STEP.TO]]
 - Cathedral Energy Services [[CET.TO]]

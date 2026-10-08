@@ -1,18 +1,6 @@
 ---
-thesis: monopoly
-analyst: bristlemoon-capital
-sector: chips
-tags:
-- focus/security
-- potential/long
-- analyst/bristlemoon-capital
-- sector/chips
-- thesis/monopoly
+tags: ["focus/security", "potential/long", "analyst/bristlemoon-capital", "sector/chips", "thesis/monopoly", "thesis/monopoly", "sector/chips", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
 
 # synopsys (stocks/SNPS), synopsys
 

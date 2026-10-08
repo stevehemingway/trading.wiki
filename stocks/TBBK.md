@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: culpeper-research
-sector: finance
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/culpeper-research
-- sector/finance
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/culpeper-research", "sector/finance", "thesis/economics", "thesis/economics", "sector/finance", "analyst/culpeper-research"]
 ---
-
-
-
-
 
 # The Bancorp Inc. (stocks/TBBK), The Bancorp Inc.
 

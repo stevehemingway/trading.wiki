@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- analyst/blue-orca
-- focus/security
-- potential/short
-- sector/finance
+tags: [short, "analyst/blue-orca", "focus/security", "potential/short", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 > Blue Orca is Short Shift4 Payments, Inc. (NYSE: FOUR)
 > 

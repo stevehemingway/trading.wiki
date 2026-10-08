@@ -1,14 +1,6 @@
 ---
-tags:
-- focus/security
-- potential/long
-- thesis/esg
-- analyst/paul-krake
+tags: ["focus/security", "potential/long", "thesis/esg", "analyst/paul-krake"]
 ---
-
-
-
-
 
 # Kraneshares Global Carbon Strategy ETF
 

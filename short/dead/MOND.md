@@ -1,7 +1,5 @@
 ---
-thesis: debt-burden
-analyst: night-market-research
-sector: travel
+tags: ["thesis/debt-burden", "sector/travel", "analyst/night-market-research"]
 ---
 
 # Mondee Holdings (MOND)

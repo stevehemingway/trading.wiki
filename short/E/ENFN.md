@@ -1,7 +1,5 @@
 ---
-thesis: quality
-analyst: spruce-point
-sector: Inc.
+tags: ["thesis/quality", "sector/Inc.", "analyst/spruce-point"]
 ---
 
 # Enfusion (E/ENFN)

@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: edwin-dorsey
-sector: betting
+tags: ["thesis/fraud", "sector/betting", "analyst/edwin-dorsey"]
 ---
 
 # Draft Kings (ds/DKNG)

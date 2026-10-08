@@ -1,6 +1,6 @@
 ---
-tags: [thesis/undervalued, thesis/macro, analyst/som-macro-strategies, potential/long]
-...
+tags: ["thesis/undervalued", "thesis/macro", "analyst/som-macro-strategies", "potential/long"]
+---
 
 # Intesa Sanpaolo SpA
 

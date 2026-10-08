@@ -1,7 +1,5 @@
 ---
-thesis: value
-analyst: macro-ops
-sector: oil and gas exploration
+tags: ["thesis/value", "sector/oil and gas exploration", "analyst/macro-ops"]
 ---
 
 # Borr Drilling (BORR)

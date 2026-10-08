@@ -1,6 +1,6 @@
 ---
-tags: thesis/rising-rates
-...
+tags: ["thesis/rising-rates"]
+---
 
 # AG Mortage Investment Trust
 

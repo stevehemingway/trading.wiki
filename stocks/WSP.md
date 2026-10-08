@@ -1,21 +1,6 @@
 ---
-analyst: spruce-point-capital
-sector: not sure
-thesis: fraud
-tags:
-- short
-- analyst/spruce-point-capital
-- focus/security
-- potential/short
-- sector/not-sure
-- sector/not-sure
-- thesis/fraud
+tags: [short, "analyst/spruce-point-capital", "focus/security", "potential/short", "sector/not-sure", "sector/not-sure", "thesis/fraud", "thesis/fraud", "sector/not sure", "analyst/spruce-point-capital"]
 ---
-
-
-
-
-
 
 # WSP Global Inc. (stocks/WSP), WSP Global Inc.
 

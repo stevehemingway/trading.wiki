@@ -1,17 +1,6 @@
 ---
-sector: healthcare
-tags:
-- analyst/stock-research-bot
-- focus/security
-- potential/long
-- sector/healthcare
-- thesis/growth
+tags: ["analyst/stock-research-bot", "focus/security", "potential/long", "sector/healthcare", "thesis/growth", "sector/healthcare"]
 ---
-
-
-
-
-
 
 # Biolase
 [Tweet](https://twitter.com/stockresearchhq/status/1598926771260473345?t=5TZSFBeeVgXF_qxabXfoiw&s=03)

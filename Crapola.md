@@ -1,6 +1,7 @@
 ---
-tags: potential/short
+tags: ["potential/short"]
 ---
+
 [[AFRM]]
 [[TSLA]]
 [[PTON]]

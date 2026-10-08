@@ -1,18 +1,6 @@
 ---
-thesis: materials
-analyst: me
-sector: materials
-tags:
-- focus/security
-- potential/long
-- analyst/me
-- sector/materials
-- thesis/materials
+tags: ["focus/security", "potential/long", "analyst/me", "sector/materials", "thesis/materials", "thesis/materials", "sector/materials", "analyst/me"]
 ---
-
-
-
-
 
 # Solstice Advanced Materials (stocks/SOLS), Solstice Advanced Materials
 

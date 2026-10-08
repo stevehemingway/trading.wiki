@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: spruce-point-capital
-sector: retail
+tags: ["thesis/economics", "sector/retail", "analyst/spruce-point-capital"]
 ---
 
 # Floor and Decor (F/FND)

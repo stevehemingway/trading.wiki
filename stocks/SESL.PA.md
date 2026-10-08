@@ -1,18 +1,6 @@
 ---
-sector: retail
-tags:
-- short
-- focus/security
-- market/france
-- potential/short
-- sector/retail
-- thesis/fraud
+tags: [short, "focus/security", "market/france", "potential/short", "sector/retail", "thesis/fraud", "sector/retail"]
 ---
-
-
-
-
-
 
 # SES-imagotag
 

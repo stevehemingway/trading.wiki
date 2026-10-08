@@ -1,21 +1,6 @@
 ---
-analyst: edwin-dorsey
-sector: education
-thesis: badly run
-tags:
-- short
-- analyst/edwin-dorsey
-- focus/security
-- potential/short
-- sector/education
-- thesis/badly-run
-- thesis/badly-run
+tags: [short, "analyst/edwin-dorsey", "focus/security", "potential/short", "sector/education", "thesis/badly-run", "thesis/badly-run", "thesis/badly run", "sector/education", "analyst/edwin-dorsey"]
 ---
-
-
-
-
-
 
 # KinderCare Learning Companies (stocks/KLC), KinderCare Learning Companies
 

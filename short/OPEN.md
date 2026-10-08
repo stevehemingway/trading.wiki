@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: Citron
-sector: resi-real-estate
+tags: ["thesis/fraud", "sector/resi-real-estate", "analyst/Citron"]
 ---
 
 # Opendoor Technologies (OPEN)

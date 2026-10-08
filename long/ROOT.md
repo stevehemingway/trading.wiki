@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: rogue-funds
-sector: https://open.substack.com/pub/roguefunds/p/root-is-rapidly-changing-the-car?r=nmbt&utm_campaign=post&utm_medium=web
+tags: ["sector/https://open.substack.com/pub/roguefunds/p/root-is-rapidly-changing-the-car?r=nmbt&utm_campaign=post&utm_medium=web", "analyst/rogue-funds"]
 ---
 
 # Root Inc (ROOT)

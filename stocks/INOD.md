@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: wolfpack-research
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/wolfpack-research
-- sector/sector
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/wolfpack-research", "sector/sector", "thesis/thesis", "analyst/wolfpack-research"]
 ---
-
-
-
-
 
 # company name (stocks/INOD), company name
 

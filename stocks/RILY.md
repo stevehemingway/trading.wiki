@@ -1,15 +1,5 @@
 ---
-analyst: wolfpack
-sector: finance
-tags:
-- short
-- analyst/friendly-bear
-- analyst/wolfpack
-- analyst/wolfpack-research
-- focus/security
-- potential/short
-- sector/finance
-- thesis/bad-lending
+tags: [short, "analyst/friendly-bear", "analyst/wolfpack", "analyst/wolfpack-research", "focus/security", "potential/short", "sector/finance", "thesis/bad-lending", "sector/finance", "analyst/wolfpack"]
 ---
 
 # Riley Financial

@@ -1,3 +1,7 @@
+---
+tags: []
+---
+
 # Why is Musk so rich?
 
 I was chatting to some friends on Signal, and ended up with a too-long reply. I saved it here. These are my raw thoughts, untainted by AI editing!

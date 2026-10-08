@@ -1,19 +1,6 @@
 ---
-thesis: thesis
-analyst: safkhet-capital
-sector: universities
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/safkhet-capital
-- sector/universities
-- thesis/thesis
+tags: [short, "focus/security", "potential/short", "analyst/safkhet-capital", "sector/universities", "thesis/thesis", "sector/universities", "analyst/safkhet-capital"]
 ---
-
-
-
-
 
 # Adtalem Global Education (stocks/ATGE), Adtalem Global Education
 
@@ -21,7 +8,7 @@ Thesis: thesis, analyst: safkhet-capital, sector: universities.
 
 <blockquote>
 <pre>
-Safkhet Capital published an update on Adtalem Global Education (NYSE: ATGE — $1.96 billion), “a for-profit university operator that has benefited from billions in public funds.” Safkhet raised concerns about the company’s online for-profit Walden University and wrote, in part,
+Safkhet Capital published an update on Adtalem Global Education (NYSE: ATGE — $1.96 billion), “a for-profit university operator that has benefited from billions in public funds.” Safkhet raised concerns about the company’s online for-profit Walden University and wrote, in part,
 
     “Every single former Walden student we spoke to expressed concerns with institutional delays in program completion. Various methods of determining Walden's doctoral graduation rates average at 30%, compared to the 50% national average. Walden students are paying more, earning less, and creating greater potential losses for taxpayers due to their lower repayment capacity.”
 </pre>

@@ -1,20 +1,6 @@
 ---
-analyst: muddy-waters
-sector: finance
-thesis: fraud
-tags:
-- short
-- analyst/muddy-waters
-- focus/security
-- potential/long
-- sector/finance
-- thesis/fraud
+tags: [short, "analyst/muddy-waters", "focus/security", "potential/long", "sector/finance", "thesis/fraud", "thesis/fraud", "sector/finance", "analyst/muddy-waters"]
 ---
-
-
-
-
-
 
 # Sunrun (stocks/RUN), Sunrun
 

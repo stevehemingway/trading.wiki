@@ -1,3 +1,7 @@
+---
+tags: [short, "analyst/manatee"]
+---
+
 # Amprius Technologies
 
 Manatee Research published on Amprius Technologies (NYSE: AMPX — $2.31 billion), a lithium-ion battery company. Manatee noted that the “stock has run up ~490% in the last year on a flurry of new unnamed customer and key supplier announcements” and argued that many of the company’s suppliers lacked substance. Manatee also highlighted that the company’s CEO previously ran a startup that now appears to be worthless and wrote:

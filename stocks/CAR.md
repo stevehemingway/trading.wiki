@@ -1,8 +1,5 @@
 ---
-tags:
-  - focus/security
-  - analyst/fugazi-research
-  - short
+tags: ["focus/security", "analyst/fugazi-research", short]
 ---
 
 # Avis Budget Group

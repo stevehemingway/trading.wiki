@@ -1,7 +1,5 @@
 ---
-thesis: accounting-fraud
-analyst: jehosaphat-research
-sector: sector
+tags: ["thesis/accounting-fraud", "analyst/jehosaphat-research"]
 ---
 
 # Doximity Inc (DOCS)

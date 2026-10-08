@@ -1,7 +1,5 @@
 ---
-thesis: competition
-analyst: bleeker-street-research and Night Market Research
-sector: tech
+tags: ["thesis/competition", "sector/tech", "analyst/bleeker-street-research and Night Market Research"]
 ---
 
 # NextNav (NN)

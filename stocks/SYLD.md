@@ -1,19 +1,6 @@
 ---
-analyst: ben carlson
-sector: mining
-thesis: cashflow
-tags:
-- analyst/ben-carlson
-- focus/security
-- potential/long
-- sector/mining
-- thesis/cashflow
+tags: ["analyst/ben-carlson", "focus/security", "potential/long", "sector/mining", "thesis/cashflow", "thesis/cashflow", "sector/mining", "analyst/ben carlson"]
 ---
-
-
-
-
-
 
 # etf (stocks/SYLD), etf
 

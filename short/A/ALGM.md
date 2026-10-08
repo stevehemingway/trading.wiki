@@ -1,8 +1,6 @@
 ---
-tags:
- - thesis/fraud
- - analyst/edwin-dorsey
-...
+tags: ["thesis/fraud", "analyst/edwin-dorsey"]
+---
 
 # Allegro MicroSystems
 

@@ -1,7 +1,5 @@
 ---
-thesis: resignations
-analyst: bear-cave
-sector: electricity
+tags: ["thesis/resignations", "sector/electricity", "analyst/bear-cave"]
 ---
 
 # Avangrid (AGR)

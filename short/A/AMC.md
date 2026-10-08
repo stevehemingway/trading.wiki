@@ -1,7 +1,5 @@
 ---
-thesis: everything
-analyst: dorsey
-sector: cinemas
+tags: ["thesis/everything", "sector/cinemas", "analyst/dorsey"]
 ---
 
 # AMC Entertainment (A/AMC)

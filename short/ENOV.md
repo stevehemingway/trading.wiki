@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: jehoshaphat-reesarch
-sector: medical technology
+tags: ["thesis/economics", "sector/medical technology", "analyst/jehoshaphat-reesarch"]
 ---
 
 # Enovis (ENOV)

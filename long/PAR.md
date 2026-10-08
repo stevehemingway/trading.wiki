@@ -1,7 +1,5 @@
 ---
-thesis: growth
-analyst: bristlemoon-capital
-sector: software
+tags: ["thesis/growth", "sector/software", "analyst/bristlemoon-capital"]
 ---
 
 # PAR Technology Corp. (PAR)

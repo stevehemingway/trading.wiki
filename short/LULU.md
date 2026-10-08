@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: me
-sector: retail
+tags: ["thesis/economics", "sector/retail", "analyst/me"]
 ---
 
 # Lululemon Athletica (LULU)

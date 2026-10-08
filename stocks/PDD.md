@@ -1,21 +1,6 @@
 ---
-analyst: grizzly-research
-sector: Chinese listing
-thesis: spyware
-tags:
-- short
-- analyst/grizzly-research
-- focus/security
-- potential/short
-- sector/Chinese-listing
-- sector/chinese-listing
-- thesis/spyware
+tags: [short, "analyst/grizzly-research", "focus/security", "potential/short", "sector/Chinese-listing", "sector/chinese-listing", "thesis/spyware", "thesis/spyware", "sector/Chinese listing", "analyst/grizzly-research"]
 ---
-
-
-
-
-
 
 # PDD Holdings (stocks/PDD), PDD Holdings
 

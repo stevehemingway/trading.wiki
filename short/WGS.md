@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: grizzly-research
-sector: biotech
+tags: ["thesis/fraud", "sector/biotech", "analyst/grizzly-research"]
 ---
 
 # GeneDx (WGS)

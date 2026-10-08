@@ -1,21 +1,6 @@
 ---
-analyst: hunterbrook
-sector: green energy
-thesis: economics
-tags:
-- short
-- analyst/hunterbrook
-- focus/security
-- potential/short
-- sector/green-energy
-- sector/green-energy
-- thesis/economics
+tags: [short, "analyst/hunterbrook", "focus/security", "potential/short", "sector/green-energy", "sector/green-energy", "thesis/economics", "thesis/economics", "sector/green energy", "analyst/hunterbrook"]
 ---
-
-
-
-
-
 
 # Plug Power Inc (stocks/PLUG), Plug Power Inc
 

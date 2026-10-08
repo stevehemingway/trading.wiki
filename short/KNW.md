@@ -1,6 +1,7 @@
 ---
-tags: [analyst/white-diamond-research, potential/short, thesis/fraud]
+tags: ["analyst/white-diamond-research", "potential/short", "thesis/fraud"]
 ---
+
 # Know Labs
 
 ## We've just published a new bearish report on Know Labs (KNW).  
@@ -9,7 +10,7 @@ tags: [analyst/white-diamond-research, potential/short, thesis/fraud]
 
 -   Know Labs (KNW) is a blatant and obvious medical device scam, claiming to be able to non-invasively measure glucose without skin penetration, which has never been done.
 -   KNW has been pitching their device, the “Bio-RFID”, to investors since 2018, but there still aren’t any peer-reviewed publications about its design or performance.
--   KNW claims the Bio-RFID works but hasn’t reported any 3rd party tests or studies outside of the company.
+-   KNW claims the Bio-RFID works but hasn’t reported any 3rd party tests or studies outside of the company.
 -   We interviewed a medical sensor expert who researched the Bio-RFID device and concluded that it wouldn’t work consistently in clinical settings. He said: “the dielectric constant of salty water in the skin dominates any meaningful isolation of a glucose-specific signal”.
 -   Other firms are further along than KNW in this area of research but are still miles away from FDA approval.
 -   KNW has no collaborations with respected medical or academic institutions, and there aren’t any influential people behind its technology.

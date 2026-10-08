@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: bristlemoon-capital
-sector: sector
+tags: ["thesis/fraud", "analyst/bristlemoon-capital"]
 ---
 
 # Fair-Isaac Corp. (FICO)

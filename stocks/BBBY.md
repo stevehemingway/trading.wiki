@@ -1,16 +1,6 @@
 ---
-sector: retail
-tags:
-- focus/security
-- potential/long
-- potential/short
-- sector/retail
+tags: ["focus/security", "potential/long", "potential/short", "sector/retail", "sector/retail"]
 ---
-
-
-
-
-
 
 # Bed, Bath & Beyond Inc
 

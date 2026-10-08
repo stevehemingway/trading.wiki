@@ -1,20 +1,6 @@
 ---
-analyst: me
-sector: commodity
-thesis: commodity
-tags:
-- analyst/me
-- focus/security
-- focus/theme
-- potential/long
-- sector/commodity
-- thesis/commodity
+tags: ["analyst/me", "focus/security", "focus/theme", "potential/long", "sector/commodity", "thesis/commodity", "thesis/commodity", "sector/commodity", "analyst/me"]
 ---
-
-
-
-
-
 
 # Natural Gas (stocks/NAT-GAS), Natural Gas
 

@@ -1,7 +1,5 @@
 ---
-thesis: economics and fraud
-analyst: hindenberg-research
-sector: https://hindenburgresearch.com/sezzle/
+tags: ["thesis/economics and fraud", "sector/https://hindenburgresearch.com/sezzle/", "analyst/hindenberg-research"]
 ---
 
 # personal-finance (SEZL)

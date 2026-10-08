@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: Hunterbrook Media
-sector: oil-and-gas
+tags: ["thesis/economics", "sector/oil-and-gas", "analyst/Hunterbrook Media"]
 ---
 
 # Sable Offshore (SOC)

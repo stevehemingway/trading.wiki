@@ -1,3 +1,6 @@
+---
+tags: ["analyst/fugazi", "thesis/vaporware"]
+---
 
 #analyst/fugazi-research
 #thesis/vaporware

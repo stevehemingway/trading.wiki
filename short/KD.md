@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: analyst
-sector: IT
+tags: ["thesis/fraud", "sector/IT"]
 ---
 
 # Kyndryl (KD)

@@ -1,10 +1,6 @@
 ---
-tags:
-  - analyst/boxer-capital
-  - sector/phama
-  - sector/biotech
-  - thesis/call-option
-...
+tags: ["analyst/boxer-capital", "sector/phama", "sector/biotech", "thesis/call-option"]
+---
 
 # Mirati Therapeutics
 

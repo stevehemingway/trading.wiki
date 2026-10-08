@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: culpeper-research
-sector: payments
+tags: ["thesis/fraud", "sector/payments", "analyst/culpeper-research"]
 ---
 
 # Kaspi (KSPI)

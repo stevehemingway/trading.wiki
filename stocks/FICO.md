@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: bristlemoon-capital
-sector: sector
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/bristlemoon-capital
-- sector/sector
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/bristlemoon-capital", "sector/sector", "thesis/fraud", "thesis/fraud", "analyst/bristlemoon-capital"]
 ---
-
-
-
-
 
 # Fair-Isaac Corp. (stocks/FICO), Fair-Isaac Corp.
 

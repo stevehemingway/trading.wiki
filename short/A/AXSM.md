@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: culper-research
-sector: sector
+tags: ["thesis/fraud", "analyst/culper-research"]
 ---
 
 # company_name (A/AXSM)

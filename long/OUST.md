@@ -1,7 +1,5 @@
 ---
-thesis: technology edge
-analyst: citrini-research
-sector: technlogy
+tags: ["thesis/technology edge", "sector/technlogy", "analyst/citrini-research"]
 ---
 
 # Ouster Lidar Sensors (OUST)

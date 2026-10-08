@@ -1,3 +1,7 @@
+---
+tags: [short, "analyst/bireme"]
+---
+
 > # Bireme Capital picks
  
 > What did I miss????

@@ -1,7 +1,5 @@
 ---
-thesis: legal-threats
-analyst: bleeker-street-research
-sector: finance
+tags: ["thesis/legal-threats", "sector/finance", "analyst/bleeker-street-research"]
 ---
 
 # Upstart Holdings (UPST)

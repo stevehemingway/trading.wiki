@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: ningi-research
-sector: dating
+tags: ["thesis/economics", "sector/dating", "analyst/ningi-research"]
 ---
 
 # Grindr Inc. (G/GRND)

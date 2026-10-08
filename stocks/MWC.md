@@ -1,3 +1,7 @@
+---
+tags: [9]
+---
+
 # Investment Report: Micware Co., Ltd. (Nasdaq: MWC)
 
 **Date:** July 24, 2026

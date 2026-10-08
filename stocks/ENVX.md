@@ -1,17 +1,6 @@
 ---
-sector: finance
-tags:
-- short
-- analyst/pig-farmer-capital
-- focus/security
-- potential/short
-- sector/finance
+tags: [short, "analyst/pig-farmer-capital", "focus/security", "potential/short", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 # Enovix
 

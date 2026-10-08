@@ -1,10 +1,6 @@
 ---
-tags:
-  - thesis/hype
-  - analyst/edwin-dorsey
-  - sector/AI
-  - sector/tech
-...
+tags: ["thesis/hype", "analyst/edwin-dorsey", "sector/AI", "sector/tech"]
+---
 
 # Palantir
 

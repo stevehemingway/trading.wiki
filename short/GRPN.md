@@ -1,7 +1,5 @@
 ---
-thesis: dubious practice
-analyst: lauren-balik
-sector: web marketing
+tags: ["thesis/dubious practice", "sector/web marketing", "analyst/lauren-balik"]
 ---
 
 # Groupon Inc. (GRPN)

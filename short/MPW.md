@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: viceroy-research
-sector: REIT
+tags: ["thesis/fraud", "sector/REIT", "analyst/viceroy-research"]
 ---
 
 # Medical Properties Trust (MPW)

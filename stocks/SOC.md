@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: hunterbrook-media
-sector: oil-and-gas
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hunterbrook-media
-- sector/oil-and-gas
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/hunterbrook-media", "sector/oil-and-gas", "thesis/economics", "thesis/economics", "sector/oil-and-gas", "analyst/hunterbrook-media"]
 ---
-
-
-
-
 
 # Sable Offshore (stocks/SOC), Sable Offshore
 

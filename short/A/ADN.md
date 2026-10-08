@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: Fugazi Research
-sector: hydrogen fuel cells
+tags: ["thesis/fraud", "sector/hydrogen fuel cells", "analyst/Fugazi Research"]
 ---
 
 # Advent Technologies (A/ADN)

@@ -1,22 +1,6 @@
 ---
-analyst: edwin-dorsey and hindenberg
-sector: health
-thesis: fraud
-tags:
-- short
-- analyst/edwin-dorsey
-- analyst/hindenberg
-- analyst/hindenburg-research
-- focus/security
-- potential/short
-- sector/health
-- thesis/fraud
+tags: [short, "analyst/edwin-dorsey", "analyst/hindenberg", "analyst/hindenburg-research", "focus/security", "potential/short", "sector/health", "thesis/fraud", "thesis/fraud", "sector/health", "analyst/edwin-dorsey and hindenberg"]
 ---
-
-
-
-
-
 
 # LifeStance Health (stocks/LFST), LifeStance Health
 

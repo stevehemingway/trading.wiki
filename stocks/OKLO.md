@@ -1,19 +1,6 @@
 ---
-thesis: regulator-approval
-analyst: kerrisdale-capital
-sector: energy
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/kerrisdale-capital
-- sector/energy
-- thesis/regulator-approval
+tags: [short, "focus/security", "potential/short", "analyst/kerrisdale-capital", "sector/energy", "thesis/regulator-approval", "thesis/regulator-approval", "sector/energy", "analyst/kerrisdale-capital"]
 ---
-
-
-
-
 
 # Oklo Inc (stocks/OKLO), Oklo Inc
 

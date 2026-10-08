@@ -1,7 +1,5 @@
 ---
-thesis: economics
-analyst: wasteland-capital
-sector: defence
+tags: ["thesis/economics", "sector/defence", "analyst/wasteland-capital"]
 ---
 
 # AVIO SPA (AVIO.BVME)

@@ -1,19 +1,6 @@
 ---
-thesis: economics
-analyst: hunterbrook
-sector: energy
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hunterbrook
-- sector/energy
-- thesis/economics
+tags: [short, "focus/security", "potential/short", "analyst/hunterbrook", "sector/energy", "thesis/economics", "thesis/economics", "sector/energy", "analyst/hunterbrook"]
 ---
-
-
-
-
 
 # Nanu Nuclear (stocks/NNE), Nanu Nuclear
 
@@ -29,7 +16,7 @@ Building a single small modular reactor, the product closest to what NNE is pitc
 
 NNE’s executive chairman and president, CEO, and CFO work as independent contractors at the company and continue to hold senior management positions at other public companies. The stock price of each of those companies sits below $1.00 — and several have market caps under $5 million.
 
-The company’s auditor was recently sanctioned and fined by the Public Company Accounting Oversight Board for taking on hundreds of SPAC clients without necessary resources. 
+The company’s auditor was recently sanctioned and fined by the Public Company Accounting Oversight Board for taking on hundreds of SPAC clients without necessary resources. 
 
 As of July 2024, the U.S. Nuclear Regulatory Commission does not list NNE among the companies that have begun pre-application activities for the kind of reactor NNE is pitching. An NRC spokesperson told Hunterbrook Media that the Advanced Reactor department is “not aware of this company” and “we have not had any pre-application dealings with them.”
 

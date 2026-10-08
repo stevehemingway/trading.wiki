@@ -1,7 +1,5 @@
 ---
-thesis: thesis
-analyst: Byrne Hobart
-sector: aerospace
+tags: ["sector/aerospace", "analyst/Byrne Hobart"]
 ---
 
 # Transdigm (TGD)

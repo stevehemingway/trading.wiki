@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: hindenburg-research
-sector: aviation
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/hindenburg-research
-- sector/aviation
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/hindenburg-research", "sector/aviation", "thesis/fraud", "thesis/fraud", "sector/aviation", "analyst/hindenburg-research"]
 ---
-
-
-
-
 
 # EHang Holdings (stocks/EH), EHang Holdings
 

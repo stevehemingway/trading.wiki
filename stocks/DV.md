@@ -1,3 +1,6 @@
+---
+tags: []
+---
 
 ---
 tags: [analyst/spruce-point-capital, thesis/fraud]

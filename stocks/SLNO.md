@@ -1,19 +1,6 @@
 ---
-thesis: fraud
-analyst: scorpion-capital
-sector: pharma
-tags:
-- short
-- focus/security
-- potential/short
-- analyst/scorpion-capital
-- sector/pharma
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "analyst/scorpion-capital", "sector/pharma", "thesis/fraud", "thesis/fraud", "sector/pharma", "analyst/scorpion-capital"]
 ---
-
-
-
-
 
 # Soleno Therapeutics (stocks/SLNO), Soleno Therapeutics
 

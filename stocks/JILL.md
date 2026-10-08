@@ -1,17 +1,6 @@
 ---
-sector: retail
-tags:
-- analyst/vince-martin
-- focus/security
-- potential/long
-- sector/retail
-- thesis/growth
+tags: ["analyst/vince-martin", "focus/security", "potential/long", "sector/retail", "thesis/growth", "sector/retail"]
 ---
-
-
-
-
-
 
 # J. Jill
 

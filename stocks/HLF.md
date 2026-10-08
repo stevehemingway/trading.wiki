@@ -1,17 +1,6 @@
 ---
-sector: real-estate
-tags:
-- short
-- focus/security
-- potential/short
-- sector/real-estate
-- thesis/fraud
+tags: [short, "focus/security", "potential/short", "sector/real-estate", "thesis/fraud", "sector/real-estate"]
 ---
-
-
-
-
-
 
 # Herbalife Nutrition Ltd.
 

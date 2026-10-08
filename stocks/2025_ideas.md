@@ -1,13 +1,6 @@
 ---
-tags:
-- focus/security
-- focus/theme
+tags: ["focus/security", "focus/theme"]
 ---
-
-
-
-
-
 
 Fannie May and Freddie Mac (xx)
 

@@ -1,14 +1,6 @@
 ---
-sector: finance
-tags:
-- focus/security
-- sector/finance
+tags: ["focus/security", "sector/finance", "sector/finance"]
 ---
-
-
-
-
-
 
 tags: [potential/long]
 ---

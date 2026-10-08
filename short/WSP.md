@@ -1,7 +1,5 @@
 ---
-thesis: fraud
-analyst: spruce-point-capital
-sector: not sure
+tags: ["thesis/fraud", "sector/not sure", "analyst/spruce-point-capital"]
 ---
 
 # WSP Global Inc. (WSP)

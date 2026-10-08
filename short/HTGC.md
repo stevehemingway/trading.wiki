@@ -1,6 +1,6 @@
 ---
-tags: [thesis/fraud, potential/short, analyst/edwin-dorsey, problem/unborrowable]
-...
+tags: ["thesis/fraud", "potential/short", "analyst/edwin-dorsey", "problem/unborrowable"]
+---
 
 # Hercules Capital
 
