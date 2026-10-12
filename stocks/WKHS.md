@@ -4,3 +4,7 @@ tags: [short, "focus/security", "analyst/fuzzy-panda", "thesis/fraud", "potentia
 
 ---
 *Last updated: 2026-03-07 by automated standardization process*
+---
+tags: ["analyst/fuzzy-panda", "thesis/fraud", "potential/short"]
+---
+

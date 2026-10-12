@@ -71,3 +71,17 @@ At ~$9.83, the market is capitalising this at ~$5B for a company that produces ~
 - **Q4 FY2026 results** (expected ~Sep 2026) — production ramp still unproven
 - **Further dilution at lower prices** — death spiral as ATM gets drawn during weakness
 - **enCore Energy relative value trade** — institutional rotation from UEC to actually-contracted peers
+---
+tags: ["thesis/fraud", "sector/Uranium Enrichment Corporation", "analyst/spruce-point-research"]
+---
+
+# see below (UEC)
+
+<blockquote>
+<pre>
+
+</pre>
+</blockquote>
+
+[More ...](mining)
+latest change: 2025-10-29

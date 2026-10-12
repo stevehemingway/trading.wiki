@@ -1,41 +1,70 @@
 #!/usr/bin/env python3
 """
-Move all .m4 and .md files from single-character subdirectories
-of the 'short' directory into the 'short' directory itself.
+Merge markdown files from the 'short' directory into the 'stocks' directory.
+
+All .md files under 'short' are moved into 'stocks' by basename, appending
+their content to any existing file with the same name. .m4 files under 'short'
+are deleted because they are redundant.
 """
 
-import shutil
 from pathlib import Path
 
+SHORT_DIR_NAME = "short"
+STOCKS_DIR_NAME = "stocks"
 
-def unify_files(root: Path, extensions: tuple[str, ...] = (".m4", ".md")) -> None:
-    """
-    Move files matching any of the given extensions from immediate
-    single-character subdirectories into the root directory.
-    Existing files in the root will be overwritten without warning.
-    """
-    # Collect every file we intend to move first, so we can report collisions
-    moves: list[tuple[Path, Path]] = []
 
-    for subdir in root.iterdir():
-        if not subdir.is_dir():
-            continue
-        # Only process directories whose name is exactly one character
-        if len(subdir.name) != 1:
-            continue
+def merge_short_into_stocks(root: Path) -> None:
+    short_dir = root / SHORT_DIR_NAME
+    stocks_dir = root / STOCKS_DIR_NAME
 
-        for ext in extensions:
-            for file in subdir.glob(f"*{ext}"):
-                destination = root / file.name
-                moves.append((file, destination))
+    if not short_dir.is_dir() or not stocks_dir.is_dir():
+        print(f"Expected both '{SHORT_DIR_NAME}' and '{STOCKS_DIR_NAME}' directories under {root}")
+        return
 
-    # Perform the moves
-    for src, dst in moves:
-        shutil.move(str(src), str(dst))
+    # Gather all .md files recursively under short/
+    md_files = sorted(short_dir.rglob("*.md"))
+
+    for src in md_files:
+        dest = stocks_dir / src.name
+
+        # Read source content before deleting anything
+        content = src.read_text(encoding="utf-8")
+
+        if dest.exists():
+            # Merge by appending. Ensure there's a newline separator if needed.
+            existing = dest.read_text(encoding="utf-8")
+            if existing and not existing.endswith("\n"):
+                existing += "\n"
+            combined = existing + content
+            dest.write_text(combined, encoding="utf-8")
+        else:
+            # Move the content without leaving a copy in short/
+            dest.write_text(content, encoding="utf-8")
+
+        # Remove the source .md file and any empty parent directories
+        src.unlink()
+        parent = src.parent
+        while parent != short_dir and parent != root:
+            try:
+                parent.rmdir()
+            except OSError:
+                break
+            parent = parent.parent
+
+    # Delete all .m4 files under short/ (redundant)
+    for m4_file in sorted(short_dir.rglob("*.m4")):
+        m4_file.unlink()
+        parent = m4_file.parent
+        while parent != short_dir and parent != root:
+            try:
+                parent.rmdir()
+            except OSError:
+                break
+            parent = parent.parent
 
 
 def main() -> None:
-    unify_files(Path("."))
+    merge_short_into_stocks(Path("."))
 
 
 if __name__ == "__main__":
