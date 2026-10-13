@@ -1,0 +1,1471 @@
+Return-Path: <spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net>
+Received: from ams-compute-02.internal (ams-compute-02.internal [10.64.2.62])
+	 by slotai03m07 (Cyrus 3.13.7-1030-g9846dbeacf-fm-20261008.001-g9846dbea) with LMTPA;
+	 Tue, 13 Oct 2026 13:51:09 -0400
+X-Cyrus-Session-Id: slotai03m07-1791913869-3364476-2-16218616864798215130
+X-Sieve: CMU Sieve 3.0
+X-Spam-known-sender: no
+X-Spam-sender-reputation: 500 (none)
+X-Spam-score: 1.5
+X-Spam-hits: DCC_CHECK 1.1, DCC_REPUT_70_89 0.1, HEADER_FROM_DIFFERENT_DOMAINS 0.25,
+  HTML_FONT_LOW_CONTRAST 0.001, HTML_MESSAGE 0.001, INVESTMENT_ADVICE 0.1,
+  ME_SENDERREP_NEUTRAL 0.001, RCVD_IN_DNSWL_NONE -0.0001,
+  SPF_HELO_NONE 0.001, SPF_PASS -0.001, LANGUAGES en, BAYES_USED none,
+  SA_VERSION 4.0.1
+X-Spam-source: IP='72.167.172.56', Host='m56.cloud2.em.secureserver.net', Country='US',
+  FromHeader='com', MailFrom='net'
+X-Spam-charsets: plain='UTF-8', html='UTF-8'
+X-Resolved-to: stephen.hemingway@acksam.co.uk
+X-Delivered-to: steve@acksam.com
+X-Mail-from: spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net
+Received: from ams-mx-01 ([10.64.2.216])
+  by ams-compute-02.internal (LMTPProxy); Tue, 13 Oct 2026 13:51:09 -0400
+Received: from ams-mx-01.messagingengine.com (localhost [127.0.0.1])
+	by mailmx.ams.internal (Postfix) with ESMTP id BE1E919400A3
+	for <steve@acksam.com>; Tue, 13 Oct 2026 13:51:07 -0400 (EDT)
+Received: from mailmx.ams.internal (localhost [127.0.0.1])
+    by ams-mx-01.messagingengine.com (Authentication Milter) with ESMTP
+    id 86C4BF2FE2A.1F0011940093;
+    Tue, 13 Oct 2026 13:51:07 -0400
+ARC-Seal: i=1; a=rsa-sha256; cv=none; d=messagingengine.com; s=fm2; t=
+    1791913867; b=dqwgDDIzkVEfSxrEcsovoVL340WrCj8k0ikEOpPRpH9dIbLbH/
+    MCfjs+1+GJgILwnvyCv9M6sIoAmQraGLXRroETybo3Ntunrl8O42uFpn3uU57oia
+    jbwbmi3gAAbxqw7Nq2EKhEdzF3mOgvXuqxzHivm/GYoMqE2f+cXl4i/fpZ3sMg9G
+    wxnIyw2mMkAsdyLacU59YKiXQkImcRJtpuuAtSuUc2zsaWQaakI9MIVp9E0hkj66
+    tKnkZbW8nFsCQbhxWFppCl7COaOoA7ctyALjc97fEkhMa9Y1qe/xFeMnWH6IiK7B
+    H7WSS1cMSgD0bLM1inYNkoxzZQ9sUVixcCsg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=
+    messagingengine.com; h=date:from:to:message-id:subject
+    :mime-version:content-type:content-transfer-encoding
+    :list-unsubscribe; s=fm2; t=1791913867; bh=QXDx307hGLyfl4DEBrPsP
+    IVWI3oY2+TkWa4O20AnRH4=; b=by93r5bkXvttFyRKSgMQi4X4b36G8jR2UVzXd
+    7RKA/d2qu+wEj4il0OV/bHe+Lzb1OJdaAV3PkZgHCaDU6gUUhg035LbAnjmPTEJW
+    HBHSRzOYzM5YrvuOP8+O432xuLLRT1qae5sUWDnEVqL8YdQHnzkpYtsMaBD6jNQP
+    4WRJMSE+fscAGd9mEtqWUsAa8jJ5CKmkv+sN9HwzwXkUgQz9A1BWN0Xbjch9dJ3L
+    JFNoHZFbczX2k1K2R+A1WVbIh13j9Da8nIMaNw89AISyDg8hj8MP9O/nUeMB4rVW
+    dXjP9ljWcW3+5RmRVlP6c1xV32CLq0UOp+pLFR8Ouh1lOIQbQ==
+ARC-Authentication-Results: i=1; ams-mx-01.messagingengine.com;
+    x-csa=none;
+    x-me-sender=none;
+    x-ptr=pass smtp.helo=m56.cloud2.em.secureserver.net
+    policy.ptr=m56.cloud2.em.secureserver.net;
+    bimi=skipped (DMARC did not pass);
+    arc=none (no signatures found);
+    dkim2=none (no signatures found);
+    dkim=pass (2048-bit rsa key sha256) header.d=cloud2.em.secureserver.net
+    header.i=@cloud2.em.secureserver.net header.b=llHZXYbr
+    header.a=rsa-sha256 header.s=nov01em;
+    dmarc=none policy.published-domain-policy=none
+    policy.applied-disposition=none policy.evaluated-disposition=none
+    (p=none,d=none,d.eval=none) policy.policy-from=p
+    header.from=muddywatersresearch.com;
+    iprev=pass smtp.remote-ip=72.167.172.56
+    (m56.cloud2.em.secureserver.net);
+    spf=pass
+    smtp.mailfrom=
+    spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net
+    smtp.helo=m56.cloud2.em.secureserver.net
+X-ME-Authentication-Results: ams-mx-01.messagingengine.com;
+    x-tls=pass smtp.version=TLSv1.3 smtp.cipher=TLS_AES_256_GCM_SHA384
+      smtp.bits=256/256;
+    x-vs=commercial:mce score=17 state=11
+Authentication-Results: ams-mx-01.messagingengine.com;
+    x-csa=none;
+    x-me-sender=none;
+    x-ptr=pass smtp.helo=m56.cloud2.em.secureserver.net
+      policy.ptr=m56.cloud2.em.secureserver.net
+Authentication-Results: ams-mx-01.messagingengine.com;
+    bimi=skipped (DMARC did not pass)
+Authentication-Results: ams-mx-01.messagingengine.com;
+    arc=none (no signatures found)
+Authentication-Results: ams-mx-01.messagingengine.com;
+    dkim2=none (no signatures found);
+    dkim=pass (2048-bit rsa key sha256) header.d=cloud2.em.secureserver.net
+      header.i=@cloud2.em.secureserver.net header.b=llHZXYbr
+      header.a=rsa-sha256 header.s=nov01em;
+    dmarc=none policy.published-domain-policy=none
+      policy.applied-disposition=none policy.evaluated-disposition=none
+      (p=none,d=none,d.eval=none) policy.policy-from=p
+      header.from=muddywatersresearch.com;
+    iprev=pass smtp.remote-ip=72.167.172.56
+      (m56.cloud2.em.secureserver.net);
+    spf=pass
+      smtp.mailfrom=
+      spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net
+      smtp.helo=m56.cloud2.em.secureserver.net
+X-ME-VSCause: dmFkZTGt51HXefboPuGkjD8K1ORL2t1/dcDqIwYw1aHhmnEbg3lOGDIIDo9d90plE9hG2T
+    kj90UYykph0XwvZ5q9nJqMdyfPIcZVDCLHS7EOpnkrpw20ANP4ACrMd5bP+QxW93D1GyGs
+    xnTQ+ZVh8VK+BvgxbGlINgXRVF6LwDx3OZ6hhdXEWa9U1EiSi7gmQaUUkQbV40l3bPk+pL
+    chxhHZ1oRXU8x+A5xiIWSOws+z0I92Iw3G+GqSt8ahddWFSPMP2JsiVHxJQgGUKyusFXeb
+    Gvu2QoHpgL4f4sn4n/cBDNfSpWOWOP756l2crFGAELyZi2VOAu/6k0432mV28nBTRwtclS
+    srbowZkD8CeHykOBAfOcnPuQ0wO/wdKq+GAtZqlNmpUHx/96VhoT2GYeoA1yvq/27k0k3v
+    XVU4vbOo0v+59WulAHnkMDrqSwotG3KIl+ihDK2lP9D4ug72hik0xJcui6CtRdOuB/TfiT
+    3q1IbUogorbzRTVIB6JakdueXINS/BjHp5Cv0t3uVcoWwldoxvltzZ8gahaSIsS4LQEPJZ
+    /SnT9xo2MfFhNnOiW7/7V4yvJQQAatvZd95jsT3wFBYOIrzLAQLb8V1i2pjUKFELLp+/lV
+    5hJ2szeuNxiMHdlGdpOY0nhOwyneYzC5XtugFPXb3mtHLlN6LbY6SHbPgj9A
+X-ME-VSScore: 17
+X-ME-VSCategory: commercial:mce
+X-ME-CSA: none
+Received-SPF: pass
+    (bounces.cloud2.em.secureserver.net: Sender is authorized to use 'spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net' in 'mfrom' identity (mechanism 'include:spf.cloud2.em.secureserver.net' matched))
+    receiver=ams-mx-01.messagingengine.com;
+    identity=mailfrom;
+    envelope-from="spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net";
+    helo=m56.cloud2.em.secureserver.net;
+    client-ip=72.167.172.56
+Received: from m56.cloud2.em.secureserver.net (m56.cloud2.em.secureserver.net [72.167.172.56])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by ams-mx-01.messagingengine.com (Postfix) with ESMTPS id 1F0011940093
+	for <steve@acksam.com>; Tue, 13 Oct 2026 13:51:05 -0400 (EDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=nov01em; d=cloud2.em.secureserver.net;
+ h=Date:From:To:Message-ID:Subject:MIME-Version:Content-Type:
+ Content-Transfer-Encoding:List-Unsubscribe:List-Unsubscribe-Post;
+ bh=QXDx307hGLyfl4DEBrPsPIVWI3oY2+TkWa4O20AnRH4=;
+ b=llHZXYbrR4e1y2p1x09UiSCd1AR3HAl7rfzJWlryebmQGOLVCWHLmcrTVbcye87gcFXoJGZ5WlCW
+   hPAmzFmacueMfBcuUCsB46M19HuENJLoWM9wrTABphs5F1GsZH0JHN+X/Eo1mAqYirhRwYN7oTNu
+   Eq/XbAcK9IebVWsVl9AQCpLkpz/VvdufHH//Qs7I64L8E7qIWDrnhKYEa5arekuyUnjuS11+/Rlz
+   E+XBb9JZSb5ZzCvsM2bJ+/97woZBNkcPiYFaU9B45p+gQaT74cWP2ynP/1CbvbJ110K2ryALvy+B
+   q1AY05J8reddgWLmgQlpx0kEwdFPwd0/OOMIzQ==
+Received: by m56.cloud2.em.secureserver.net id hppnoe3dam8a for <steve@acksam.com>; Tue, 13 Oct 2026 17:51:03 +0000 (envelope-from <spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@bounces.cloud2.em.secureserver.net>)
+Date: Tue, 13 Oct 2026 17:51:03 +0000
+From: Muddy Waters Research <info@muddywatersresearch.com>
+To: Steve Hemingway <steve@acksam.com>
+Message-ID: <ua.5334.650.573858.1791913863.1o2@cloud2.em.secureserver.net>
+Subject: Muddy Waters is Short Edison International (NYSE: EIX)
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--==_mimepart_6ace6f872ece6_16cb7680191170ec"
+Content-Transfer-Encoding: 7bit
+X-Personalized-By: Temple
+X-Mimiaid: 573858-192445669-12675128727-292be92ca6333b80bcc4d8a07a751e4b4d0a6cb5
+X-Member-ID: 12675128727
+Feedback-ID: u4937757:m192445669:madmimi
+Precedence: bulk
+List-Unsubscribe: <mailto:spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc@unsubscribes.cloud2.em.secureserver.net?subject=Unsubscribe
+ 5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc>,
+ <https://gem.godaddy.com/unsubscribe?pact=573858-192445669-12675128727-292be92ca6333b80bcc4d8a07a751e4b4d0a6cb5>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Sable-ID: spc2_5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc
+X-Report-Abuse: Report abuse here:
+ https://email.cloud2.secureclick.net/abuse/new?id=5334.573858.1.5bb0ae218962d5679a6f874f0c6034dc
+X-Virtual-MTA: m56
+
+
+----==_mimepart_6ace6f872ece6_16cb7680191170ec
+Content-Type: text/plain;
+ charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Muddy Waters is Short Edison International (NYSE: EIX)
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+
+Muddy Waters is short Edison International (NYSE: EIX, see Disclaimer).
+
+Newly assembled evidence drawn entirely from Southern California Edison=E2=
+=80=99s own regulatory filings indicates the utility consciously disregar=
+ded public safety when it failed to consider de-energizing the four 220-k=
+ilovolt Transmission Circuits running through Eaton Canyon on the evening=
+ of January 7, 2025 =E2=80=94 the transmission corridor that Los Angeles =
+County fire investigators have now formally concluded started the Eaton F=
+ire. If the California Wildfire Fund Administrator finds Edison acted wit=
+h =E2=80=9Cconscious or willful disregard of the rights and safety of oth=
+ers=E2=80=9D, it would mean the utility is liable to reimburse the fund a=
+pproximately $20 billion, which would be ~$20 per share discounted, post-=
+tax. Regardless, Edison=E2=80=99s failures over years and in the days and=
+ hours leading up to the ignition of the Eaton Fire almost certainly amou=
+nt to =E2=80=9Cimprudence=E2=80=9D, which would mean a $4.3 billion liabi=
+lity, or approximately $6.50 per share discounted, post-tax. The facts we=
+ have uncovered show that the Transmission Circuits=E2=80=99 ignition of =
+the fire wasn=E2=80=99t only foreseeable =E2=80=93 it was preventable; an=
+d, Edison seemingly failed at every turn to avert the disaster.
+
+**"Left Disclosure"** : As of the time and date of this report, Muddy Wat=
+ers (defined below) is short the securities of, or derivatives linked to =
+Edison International (EIX) (the =E2=80=9CCovered Issuer=E2=80=9D). Upon p=
+ublication, we intend to begin covering a substantial majority =E2=80=93 =
+possibly all =E2=80=93 of our short positions. As we elaborate below, our=
+ risk reduction is not a reflection of a lack of conviction in our opinio=
+ns or the facts presented; rather, it has to do with managing risk in a m=
+anner that is prudent for a fiduciary of our investors=E2=80=99 money.
+
+To download the Report (PDF format), go to our website at:
+
+Muddy Waters is Short Edison International (NYSE: EIX) ( https://email.cl=
+oud2.secureclick.net/c/5334?id=3D573858.369.1.d089ee70ce23a28ef2eb28bb7a5=
+4f58f )
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+
+_Use of Muddy Waters Research reports is limited by the Terms of Use on i=
+ts website. These Terms of Use govern current reports published by Muddy =
+Waters Research and supersede any prior Terms of Use for older reports of=
+ Muddy Waters Research, which you may download from the Muddy Waters Rese=
+arch=E2=80=99s website._
+
+**Terms of Use:**
+
+This report has been published by Muddy Waters, LLC (=E2=80=9CMuddy Water=
+s Research=E2=80=9D or =E2=80=9Cwe=E2=80=9D or =E2=80=9Cus=E2=80=9D). Mud=
+dy Waters Research is under common control and affiliated with Muddy Wate=
+rs Capital LLC (=E2=80=9CMuddy Waters Capital=E2=80=9D). Muddy Waters Res=
+earch is an online research publication that produces due diligence-based=
+ reports on publicly traded securities, and Muddy Waters Capital LLC is a=
+n investment adviser registered with the U.S. Securities and Exchange Com=
+mission. This presentation is the property of Muddy Waters Research. Mudd=
+y Waters Research and Muddy Waters Capital, collectively their respective=
+ affiliates and related parties, including, but not limited to any princi=
+pals, officers, directors, employees, members, clients, investors, consul=
+tants and agents, are referred herein to as =E2=80=9CMuddy Waters=E2=80=9D=
+=2E
+
+Muddy Waters will continue transacting in the securities of Covered Issue=
+r for an indefinite period after this report on the Covered Issuer, and w=
+e may be net short, net long or flat positions in the Covered Issuer=E2=80=
+=99s securities after the initial publication of this report, regardless =
+of our initial position and views herein.
+
+We are a =E2=80=9Cfor profit=E2=80=9D journalistic organization with a no=
+n-traditional revenue model =E2=80=93 rather than accepting advertising m=
+oney or subscriptions, we finance our journalism through taking positions=
+ in the securities of companies on which we report. This revenue model en=
+ables us to report in great depth on a limited number of investigations a=
+nd also entails our taking significant financial risk on behalf of oursel=
+ves and our clients. In order to manage risk, we must close open position=
+s as we deem prudent. We do not provide =E2=80=9Cprice targets=E2=80=9D, =
+although we may express our opinion of what the security is worth. An opi=
+nion of the value of a security differs from a price target in that we do=
+ not purport to have any insight as to how the market as a whole might va=
+lue a security =E2=80=93 we can only speak for how we, ourselves, view it=
+s value. We therefore do not hold a position until it reaches a certain p=
+rice target, nor do we hold positions until they reach the price at which=
+ we have expressed a valuation opinion. There are numerous factors that e=
+nter into investment decisions aside from opinions of the value of the se=
+curity, including without limitation, the borrow cost of a shorted securi=
+ty, the potential for a =E2=80=9Cshort squeeze=E2=80=9D, prudent risk siz=
+ing relative to capital and volatility, reduced information asymmetry, th=
+e opportunity cost of capital, client expectations, the ability to hedge =
+market risk, our perception of the efficacy of market regulators and gate=
+keepers, our perception of the resource imbalance between us and Covered =
+Issuers, and our moods and gut feelings. Therefore, you should assume tha=
+t upon publication of this report, we will, or have begun to, close a sub=
+stantial portion =E2=80=93 possibly the entirety =E2=80=93 of our positio=
+ns in the Covered Issuer=E2=80=99s securities.
+
+We are not providing you with a recommendation to buy or sell securities =
+of the Covered Issuer. We are articulating our reasons at the time of pub=
+lication we have positions in the securities of the Covered Issuer.
+
+We have no duty or obligation to update this report or update you on the =
+size or direction of any position we hold in a Covered Issuer. We do not =
+provide investment advice to any person, unless our affiliate has entered=
+ into an investment adviser-client relationship with that person in writi=
+ng.
+
+All information and opinions set forth herein are for informational purpo=
+ses only. Under no circumstances should any information or opinions herei=
+n be construed as investment advice, as an offer to sell, or the solicita=
+tion of an offer to buy any securities or other financial instruments.
+
+This report is opinion journalism. We are providing our journalistic opin=
+ions about issues of concern to the general public. The opinions, informa=
+tion, and reports set forth herein are solely attributable to Muddy Water=
+s Research. Before making any investment decision, you should do your own=
+ research and due diligence before making any investment decision with re=
+spect to securities of or derivatives linked to the Covered Issuer.
+
+This report represents the views of Muddy Waters Research only and is bas=
+ed on publicly available information. To the best of our knowledge, all i=
+nformation contained herein is accurate and reliable and has been obtaine=
+d from publicly available sources that we believe to be accurate and reli=
+able. The information presented herein is =E2=80=9Cas is,=E2=80=9D withou=
+t warranty of any kind, whether express or implied. This report contains =
+a large measure of analysis and opinion. All expressions of opinion are s=
+ubject to change without notice.
+
+By viewing and accessing this report, you further agree to the following =
+terms of use:
+
+Muddy Waters shall not be liable for any claims, losses, costs, or damage=
+s of any kind, including direct, indirect, punitive, exemplary, incidenta=
+l, special or consequential damages, arising out of or in any way connect=
+ed with this report. This limitation of liability applies regardless of a=
+ny negligence or gross negligence of Muddy Waters. You accept all risks i=
+n relying on the information and opinions in this report.
+
+You agree that any dispute between you and Muddy Waters arising from or r=
+elated to this presentation shall be governed by the laws of the State of=
+ Texas, without regard to any conflict of law provisions. You knowingly a=
+nd independently agree to submit to the personal and exclusive jurisdicti=
+on of the state and federal courts located in Austin, Texas and waive you=
+r right to any other jurisdiction or applicable law, given that Muddy Wat=
+ers are based in Austin, Texas.
+
+The failure of Muddy Waters to exercise or enforce any right or provision=
+ herein shall not constitute a waiver of such right or provision. If any =
+provision of these terms of use is found by a court of competent jurisdic=
+tion to be invalid, the parties nevertheless agree that the court should =
+endeavor to give effect to the parties=E2=80=99 intentions as reflected i=
+n the other provisions set forth herein, in particular as to this governi=
+ng law and jurisdiction provision.
+
+You agree and understand that, by the time you read this report, we may b=
+e covering or have already covered (i.e., bought back) our short position=
+, and we are unlikely to increase our short positions unless it is in our=
+ financial interest to do so. You should not make any investment decision=
+ based your interpreted view of our positioning in the Covered Issuer=E2=80=
+=99s securities.
+
+You agree that regardless of any statute or law to the contrary, any clai=
+m or cause of action arising out of or related to this presentation must =
+be filed within one (1) year after the occurrence of the alleged harm tha=
+t gave rise to such claim or cause of action, or such claim or cause of a=
+ction be forever barred.
+
+Muddy Waters, LLC
+
+October 13, 2026
+
+Web Version
+https://email.cloud2.secureclick.net/c/5334?id=3D573858.371.1.3fae1248145=
+76d3fc502e057596b7fdf&p=3DeyJ7e21pbWktc2lnbmF0dXJlfX0iOiIxOTI0NDU2NjktMTI=
+2NzUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGEwN2E3NTFlNGI0ZDBhNmNiNSIsInt7=
+ZW1haWxJZH19IjoiNTczODU4In0=3D
+
+Unsubscribe
+https://gem.godaddy.com/opt_out?pact=3D573858-192445669-12675128727-292be=
+92ca6333b80bcc4d8a07a751e4b4d0a6cb5
+
+Muddy Waters, LLC | 714 Congress Avenue, Austin TX 78701=
+
+----==_mimepart_6ace6f872ece6_16cb7680191170ec
+Content-Type: text/html;
+ charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://ww=
+w.w3.org/TR/html4/loose.dtd"><html xmlns=3D"http://www.w3.org/1999/xhtml"=
+ xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schemas-microso=
+ft-com:office:word" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+  <head>
+  <title>Muddy Waters is Short Edison International (NYSE: EIX)</title>
+
+  <!--[if gte mso 9]><xml>
+    <o:officedocumentsettings>
+      <o:pixelsperinch>96</o:pixelsperinch>
+    </o:officedocumentsettings>
+  </xml><![endif]-->
+
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+">
+
+  =
+
+
+  <style> =
+
+        div.OutlookMessageHeader { background-image:url('https://gem.goda=
+ddy.com/images/573858-192445669-12675128727-292be92ca6333b80bcc4d8a07a751=
+e4b4d0a6cb5/native_forward.gif') }
+        table.moz-email-headers-table, .moz-forward-container { backgroun=
+d-image:url('https://gem.godaddy.com/images/573858-192445669-12675128727-=
+292be92ca6333b80bcc4d8a07a751e4b4d0a6cb5/native_forward.gif') }
+        blockquote #_t { background-image:url('https://gem.godaddy.com/im=
+ages/573858-192445669-12675128727-292be92ca6333b80bcc4d8a07a751e4b4d0a6cb=
+5/native_forward.gif') }
+        #MailContainerBody #_t { background-image:url('https://gem.godadd=
+y.com/images/573858-192445669-12675128727-292be92ca6333b80bcc4d8a07a751e4=
+b4d0a6cb5/native_forward.gif') }
+        .gmail_quote { background-image:url('https://gem.godaddy.com/imag=
+es/573858-192445669-12675128727-292be92ca6333b80bcc4d8a07a751e4b4d0a6cb5/=
+native_forward.gif') }
+       </style>
+
+<style> table.full{clear:both}span.list{display:none}</style>
+
+<style> table div table+table{width:100%}table div table+table td{padding=
+:0 3%}table div table td img+p,table div table td img+div+p,table div tab=
+le td a+p{text-align:left !important}@media only screen and (max-width: 6=
+40px){html,body,#mimi_background_color_wrapper,#container,#outer_wrapper,=
+#madmimi_tools_footer,#branding{width:100% !important}#mimi_background_co=
+lor_wrapper{min-width:0 !important}#mimi_background_color_wrapper table>t=
+r>td>table,#mimi_background_color_wrapper table>tbody>tr>td>table,#mimi_b=
+ackground_color_wrapper table#footer_wrapper{width:96% !important}#mimi_b=
+ackground_color_wrapper .container.logoless>tr>td,#mimi_background_color_=
+wrapper .container.logoless>tbody>tr>td{padding-top:2% !important}#mimi_b=
+ackground_color_wrapper table div table{float:none !important;width:100% =
+!important}#mimi_background_color_wrapper .module.image table table td{pa=
+dding:0 0 18px 0 !important}#mimi_background_color_wrapper .module.combo-=
+left table,#mimi_background_color_wrapper .module.combo-right table,#mimi=
+_background_color_wrapper table div table td{padding:0;width:100% !import=
+ant}#mimi_background_color_wrapper .container div table td{padding-left:3=
+0px;padding-right:30px}#mimi_background_color_wrapper .module.combo-left =
+table td.combo-image,#mimi_background_color_wrapper .module.combo-right t=
+able td.combo-image{padding:0 0 18px 0 !important}#mimi_background_color_=
+wrapper .container,#mimi_background_color_wrapper .header-image,#mimi_bac=
+kground_color_wrapper .header-image a,#mimi_background_color_wrapper .hea=
+der-image img,#mimi_background_color_wrapper .module.combo-left .text-con=
+tainer,#mimi_background_color_wrapper .module.combo-right .text-container=
+,#mimi_background_color_wrapper .module.image table,#mimi_background_colo=
+r_wrapper .module.image table td,#mimi_background_color_wrapper .module.i=
+mage table td table,#mimi_background_color_wrapper .module.image table td=
+ table td,#mimi_background_color_wrapper .module.image table td table td =
+img{width:100% !important}#mimi_background_color_wrapper .module.image ta=
+ble td,#mimi_background_color_wrapper .module.image table td table td{pad=
+ding-left:0 !important;padding-right:0 !important}#mimi_background_color_=
+wrapper table.last-list-item td.bullet,#mimi_background_color_wrapper tab=
+le.list-item td.bullet{text-align:center !important}#mimi_background_colo=
+r_wrapper table.last-list-item td.bullet,#mimi_background_color_wrapper t=
+able.last-list-item td.numeric,#mimi_background_color_wrapper table.list-=
+item td.bullet,#mimi_background_color_wrapper table.list-item td.numeric{=
+width:7% !important;padding:0 3% 0 0 !important}#mimi_background_color_wr=
+apper table.last-list-item td.numeric,#mimi_background_color_wrapper tabl=
+e.list-item td.numeric{width:12% !important}#mimi_background_color_wrappe=
+r table.last-list-item td.bullet-text,#mimi_background_color_wrapper tabl=
+e.list-item td.bullet-text{width:90% !important}#mimi_background_color_wr=
+apper table.last-list-item td.numeric-text,#mimi_background_color_wrapper=
+ table.list-item td.numeric-text{width:85% !important}#mimi_background_co=
+lor_wrapper div.madmimi-image-container,#mimi_background_color_wrapper ta=
+ble p.caption{text-align:center !important}#mimi_background_color_wrapper=
+ table.logo-container tbody tr td{text-align:center !important}#outer_wra=
+pper .call-to-action-container table>tbody>tr>td>table{width:100% !import=
+ant;min-width:100% !important;display:table !important}#social_share_tabl=
+e{width:100% !important}#logo_container img{max-width:100% !important}.lo=
+goless #social_share_table td#social_share_buttons{padding-top:5px !impor=
+tant;padding-bottom:5px !important}}@media only screen and (min-width: 64=
+0px){a:hover{text-decoration:underline !important}#outer_wrapper .call-to=
+-action-container table tbody tr td table{width:auto !important;min-width=
+:0 !important;display:inline-block !important}#outer_wrapper .call-to-act=
+ion-container a{text-decoration:none !important}}</style>
+
+
+
+
+
+
+
+    <style> table div table.table-6 div table{  width: 100%; padding: 0; =
+}table div table.table-6 div table img{  width: 96.23%; padding: 0; float=
+: none; }table div table.table-6 div table td{  width: 100%; padding: 0 1=
+=2E88% 18px; }</style>
+
+      <style> table.module-7{ width: 21.7%; float: left; padding: 0; }tab=
+le div table.table-7 div{ text-align: center; }table div table.table-7 di=
+v table{  width: 21.7%; float: left; padding: 0; }div.module-7{ width: 78=
+=2E3% !important; float: right !important; }table div table.table-7 div spa=
+n div{ width: 78.3%; float: right; }table div table.table-7 div table a{ =
+border: 0 none; text-decoration: none; }table div table.table-7 div table=
+ img{ width: 100% !important; border: 0 none; text-decoration: none; }tab=
+le div table.table-7 div table td{  width: 100%; padding: 0 20px 20px 0; =
+}</style>
+
+
+
+        <!--[if (lte mso 14)|(IE)]>
+          <![endif]--><!--[if (lte mso 14)|(IE)]><style> .list{ mso-hide:=
+all; }h1, h2, .call-to-action-container{ padding-bottom: 0px !important; =
+margin-bottom: 18px !important; }</style><![endif]--><!--[if (lte mso 14)=
+|(IE)]>
+
+        <![endif]-->
+      =
+
+
+
+        <!--[if IE]>
+          <![endif]--><!--[if IE]><style> .call-to-action-container{ padd=
+ing-bottom: 18px !important; margin-bottom: 0px !important; }</style><![e=
+ndif]--><!--[if IE]>
+
+        <![endif]-->
+      =
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> ol{ list-style-ty=
+pe: square !important; }.text-container ul, .text-container ol{ padding: =
+0 !important; margin: 0 !important; list-style: square inside none !impor=
+tant; }li.p_line_height{ line-height:1em !important; margin-bottom:0.5em;=
+ }.text-container ul li span{ font-size: 13px !important; }.image-contain=
+er p{ mso-text-raise:0; mso-line-height-rule:exactly; -mso-line-height-ru=
+le:exactly; mso-table-lspace:0; mso-table-rspace:0; }.text-container, p, =
+h1, h2{ mso-line-height-rule:exactly; -mso-line-height-rule:exactly; line=
+-height: 130% !important; }h2.center{ text-align: center !important; }div=
+=2Eimage-container p{ line-height:1em !important; }#outer_wrapper ul{ verti=
+cal-align:middle; }td#footer_content table, td#footer_content tbody, td#f=
+ooter_content tr, td#footer_content td{ width: 100%; }td#body_content{ pa=
+dding-left: 30px !important; padding-right: 30px !important; }table#wrapp=
+er, table#wrapper table#subtle_wrapper, table#body, table#header, table#f=
+ooter{ border-collapse: collapse !important; mso-table-lspace:0pt; mso-ta=
+ble-rspace:0pt; }#wrapper.borders table#header{ mso-border-right-alt: 1px=
+; mso-border-left-alt: 1px; mso-border-top-alt: 1px; mso-border-bottom-al=
+t: 0; }#wrapper.borders.footer-subtle table#body{ mso-border-right-alt: 1=
+px; mso-border-left-alt: 1px; mso-border-top-alt: 0; mso-border-bottom-al=
+t: 1px; }#wrapper.borderless table#body{ mso-border-right-alt: 0; mso-bor=
+der-left-alt: 0; mso-border-top-alt: 0; mso-border-bottom-alt: 0; }#wrapp=
+er.borders table#body{ mso-border-right-alt: 1px; mso-border-left-alt: 1p=
+x; mso-border-top-alt: 0; mso-border-bottom-alt: 0; }#wrapper.borderless =
+table#body, #wrapper.borderless table#footer, #wrapper.borderless table#h=
+eader{ mso-border-right-alt: 0; mso-border-left-alt: 0; mso-border-top-al=
+t: 0; mso-border-bottom-alt: 0; border-color: transparent; border: none; =
+border-width: 0; }#wrapper.borders table#footer{ mso-border-right-alt: 1p=
+x; mso-border-left-alt: 1px; mso-border-top-alt: 0; mso-border-bottom-alt=
+: 1px; }#wrapper.borders.footer-subtle table#footer{ border-width: 0; }.t=
+ext-container span.list{ line-height: 120% !important; margin-bottom: 0 !=
+important; }#social_share_table td, #social_share_table td#social_share_t=
+weakers{ padding-bottom: 20px !important; }table.list-item td.bullet{ wid=
+th: 14px !important; }table.list-item td{ width: 506px !important; }.call=
+-to-action-container a{ text-decoration: none; display: inline-block; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -webkit-text-size-adjust: none=
+; font-weight: bold; }table.outlook-wrapper{ width: 590px; }table.header-=
+image{ width: 590px !important; }table.header-image img{ display: block !=
+important; }table.logo-container, table.full, table#footer_wrapper{ width=
+: 590px; }table.full, table#footer_wrapper{ padding: 0 20px; }table.logo-=
+container, table#outer_wrapper{ border-collapse:collapse; }table#outer_wr=
+apper td{ mso-table-lspace:0; mso-table-rspace:0; }table.last-list-item t=
+d.numeric, table.list-item td.numeric{ width: 30px !important; padding-ri=
+ght: 7px !important; }table.last-list-item td.bullet, table.list-item td.=
+bullet{ width: 10px !important; padding-right: 7px !important; }table.las=
+t-list-item td, table.list-item td{ width: 486px !important; }td.combo-im=
+age{ padding-bottom: 5px !important; }span.hide_from_outlook{ display: no=
+ne !important; }v\:*{ behavior: url(#default#VML); display:inline-block; =
+}#outer_wrapper .call-to-action-container table{ width: 530px !important;=
+ }#outer_wrapper .call-to-action-container table tbody tr td table, #oute=
+r_wrapper .call-to-action-container table tbody tr td table tbody tr td{ =
+display: inline !important; zoom: 1; text-align: center !important; }#out=
+er_wrapper .call-to-action-container table tbody tr td table{ width: 250p=
+x !important; }#outer_wrapper .call-to-action-container table tbody tr td=
+ table tbody tr td{ width: 230px !important; padding: 10px !important; }#=
+outer_wrapper .call-to-action-container table tbody tr td table tbody tr.=
+shadow td{ width: 250px !important; padding: 0px !important; }#outer_wrap=
+per .call-to-action-container table tbody tr td table tbody tr td, #outer=
+_wrapper .call-to-action-container table tbody tr td table tbody tr td a,=
+ #outer_wrapper .call-to-action-container table tbody tr td table tbody t=
+r td a font{ line-height: 1.5; }</style><![endif]--><!--[if (gte mso 9)|(=
+IE)]>
+
+        <![endif]-->
+      =
+
+</head>
+
+  <body style=3D"background-color: #290101; margin-top: 0; margin-right: =
+0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; pa=
+dding-bottom: 0; padding-left: 0;" bgcolor=3D"#290101"><p style=3D"mso-hi=
+de:all;font-size:0px;background-color:transparent;position:absolute;heigh=
+t:1px"><img src=3D"https://email.cloud2.secureclick.net/view?id=3D5334.57=
+3858.1.5bb0ae218962d5679a6f874f0c6034dc" alt=3D"" border=3D"0" width=3D"0=
+" height=3D"0"></p>
+  <p class=3D"subject" style=3D"display: none; font-size: 0px; color: tra=
+nsparent;">Muddy Waters is Short Edison International (NYSE: EIX) Muddy W=
+aters is short Edison International (NYSE: EIX, see Disclaimer). Newly as=
+sembled evide</p>
+  <p class=3D"tracking-beacon" style=3D"mso-hide: all; font-size: 0px; ba=
+ckground-color: transparent; position: absolute; height: 1px;"></p>
+
+  =
+
+<table class=3D"" id=3D"mimi_background_color_wrapper" align=3D"" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" bgcolor=3D"#290101" style=3D"=
+table-layout: fixed; border-collapse: collapse; border-spacing: 0; width:=
+ 100%; min-width: 640px; background-color: #290101;">
+  <tr>
+    <td align=3D"center" id=3D"">
+      =
+
+    =
+
+<table class=3D"container " id=3D"container" align=3D"center" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"table-layout: fixed; border-collapse: c=
+ollapse; border-spacing: 0; width: 640px;">
+  <tr>
+    <td align=3D"center" id=3D"">
+      =
+
+        =
+
+  <table style=3D"table-layout: fixed; border-collapse: collapse; border-=
+spacing: 0;"></table>
+
+        =
+
+<table class=3D"logo-container center" id=3D"logo_container" align=3D"cen=
+ter" cellpadding=3D"0" cellspacing=3D"0" width=3D"590" style=3D"table-lay=
+out: fixed; border-collapse: collapse; border-spacing: 0; margin-top: 0; =
+margin-right: auto; margin-bottom: 0; margin-left: auto;">
+  <tr>
+    <td align=3D"center" id=3D"logo" style=3D"padding-top: 15px; padding-=
+right: 0; padding-bottom: 15px; padding-left: 0;">
+      =
+
+  <a target=3D"_blank" style=3D"text-decoration: none;" href=3D"https://e=
+mail.cloud2.secureclick.net/c/5334?id=3D573858.368.1.425f7f25c63e600b75cf=
+fead75a60ce0"><img width=3D"88" height=3D"75" src=3D"https://files.gem.go=
+daddy.com/theme_logos/0198/3776/promotion/mwr-logo-130x110.jpg?1773767554=
+" style=3D"width: auto; height: auto; max-width: 590px; max-height: 75px;=
+ display: inline-block; border-top-width: 0; border-right-width: 0; borde=
+r-bottom-width: 0; border-left-width: 0;"></a>
+
+    </td>
+  </tr>
+</table>
+
+
+      =
+
+<table class=3D"" id=3D"outer_wrapper" align=3D"center" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"590" bgcolor=3D"#FFFFFF" style=3D"table-layou=
+t: fixed; border-collapse: collapse; border-spacing: 0; border-radius: 4p=
+x; background-color: #FFFFFF;">
+  <tr>
+    <td align=3D"" id=3D"" style=3D"mso-table-lspace: 0; mso-table-rspace=
+: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0=
+;">
+      =
+
+        <div class=3D"borderless" style=3D"border-radius: 4px;">
+          =
+
+          =
+
+<table class=3D"full spacer spacer-top radius-top" id=3D"" align=3D"" cel=
+lpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layou=
+t: fixed; border-collapse: collapse; border-spacing: 0; width: 100% !impo=
+rtant; min-width: 100% !important; border-radius: 4px 4px; background-col=
+or: #FFFFFF; border-top-style: none; border-right-style: none; border-bot=
+tom-style: none; border-left-style: none;">
+  <tr>
+    <td align=3D"" id=3D"" style=3D"height: 30px; line-height: 30px; marg=
+in-top: 0; margin-right: auto; margin-bottom: 0; margin-left: auto; paddi=
+ng-top: 0; padding-right: 30px; padding-bottom: 0; padding-left: 30px;">
+      =
+
+  =C2=A0
+
+    </td>
+  </tr>
+</table>
+
+          =
+
+          =
+
+<table class=3D"full text table-1 middle" id=3D"" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout: fi=
+xed; border-collapse: collapse; border-spacing: 0; width: 100% !important=
+; min-width: 100% !important; background-color: #FFFFFF; border-top-style=
+: none; border-right-style: none; border-bottom-style: none; border-left-=
+style: none;">
+  <tr>
+    <td align=3D"left" id=3D"" style=3D"padding-top: 0; padding-right: 30=
+px; padding-bottom: 20px; padding-left: 30px;">
+      =
+
+  =
+
+<style> /* styles */</style>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> /* styles */</sty=
+le><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module text" dir=3D"ltr">
+    <span class=3D"module-1 text-container" style=3D"text-align: left;">
+  <h1 align=3D"left" style=3D"display: block; width: 100%; line-height: 1=
+=2E5em; vertical-align: baseline; color: #6B0001; font-family: &#39;Helveti=
+ca Neue&#39;, Helvetica, Arial, sans-serif; font-size: 20px; text-align: =
+left; margin-top: 0; margin-right: 0; margin-bottom: 0.5em; margin-left: =
+0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"=
+>Muddy Waters is Short Edison International (NYSE: EIX)</h1>
+</span>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+<table class=3D"full text table-2 middle" id=3D"" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout: fi=
+xed; border-collapse: collapse; border-spacing: 0; width: 100% !important=
+; min-width: 100% !important; background-color: #FFFFFF; border-top-style=
+: none; border-right-style: none; border-bottom-style: none; border-left-=
+style: none;">
+  <tr>
+    <td align=3D"left" id=3D"" style=3D"padding-top: 0; padding-right: 30=
+px; padding-bottom: 20px; padding-left: 30px;">
+      =
+
+  =
+
+<style> /* styles */</style>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> /* styles */</sty=
+le><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module text" dir=3D"ltr">
+    <span class=3D"module-2 text-container" style=3D"text-align: left;">
+  <p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em=
+; color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial=
+, sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; mar=
+gin-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; paddin=
+g-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">Muddy Wa=
+ters is short Edison International (NYSE: EIX, see Disclaimer).</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">Newly asse=
+mbled evidence drawn entirely from Southern California Edison=E2=80=99s o=
+wn regulatory filings indicates the utility consciously disregarded publi=
+c safety when it failed to consider de-energizing the four 220-kilovolt T=
+ransmission Circuits running through Eaton Canyon on the evening of Janua=
+ry 7, 2025 =E2=80=94 the transmission corridor that Los Angeles County fi=
+re investigators have now formally concluded started the Eaton Fire. If t=
+he California Wildfire Fund Administrator finds Edison acted with =E2=80=9C=
+conscious or willful disregard of the rights and safety of others=E2=80=9D=
+, it would mean the utility is liable to reimburse the fund approximately=
+ $20 billion, which would be ~$20 per share discounted, post-tax. Regardl=
+ess, Edison=E2=80=99s failures over years and in the days and hours leadi=
+ng up to the ignition of the Eaton Fire almost certainly amount to =E2=80=
+=9Cimprudence=E2=80=9D, which would mean a $4.3 billion liability, or app=
+roximately $6.50 per share discounted, post-tax. The facts we have uncove=
+red show that the Transmission Circuits=E2=80=99 ignition of the fire was=
+n=E2=80=99t only foreseeable =E2=80=93 it was preventable; and, Edison se=
+emingly failed at every turn to avert the disaster.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"><strong st=
+yle=3D"font-weight: bold;">"Left Disclosure"</strong>: As of the time and=
+ date of this report, Muddy Waters (defined below) is short the securitie=
+s of, or derivatives linked to Edison International (EIX) (the =E2=80=9CC=
+overed Issuer=E2=80=9D).  Upon publication, we intend to begin covering a=
+ substantial majority =E2=80=93 possibly all =E2=80=93 of our short posit=
+ions.  As we elaborate below, our risk reduction is not a reflection of a=
+ lack of conviction in our opinions or the facts presented; rather, it ha=
+s to do with managing risk in a manner that is prudent for a fiduciary of=
+ our investors=E2=80=99 money.</p>
+</span>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+<table class=3D"full text table-3 middle" id=3D"" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout: fi=
+xed; border-collapse: collapse; border-spacing: 0; width: 100% !important=
+; min-width: 100% !important; background-color: #FFFFFF; border-top-style=
+: none; border-right-style: none; border-bottom-style: none; border-left-=
+style: none;">
+  <tr>
+    <td align=3D"left" id=3D"" style=3D"padding-top: 0; padding-right: 30=
+px; padding-bottom: 20px; padding-left: 30px;">
+      =
+
+  =
+
+<style> /* styles */</style>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> /* styles */</sty=
+le><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module text" dir=3D"ltr">
+    <span class=3D"module-3 text-container" style=3D"text-align: left;">
+  <p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em=
+; color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial=
+, sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; mar=
+gin-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; paddin=
+g-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">To downl=
+oad the Report (PDF format), go to our website at:</p>
+
+<h1 align=3D"left" style=3D"display: block; width: 100%; line-height: 1.5=
+em; vertical-align: baseline; color: #6B0001; font-family: &#39;Helvetica=
+ Neue&#39;, Helvetica, Arial, sans-serif; font-size: 20px; text-align: le=
+ft; margin-top: 0; margin-right: 0; margin-bottom: 0.5em; margin-left: 0;=
+ padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"><=
+a target=3D"_blank" style=3D"text-decoration: none; color: #3693CC;" href=
+=3D"https://email.cloud2.secureclick.net/c/5334?id=3D573858.369.1.d089ee7=
+0ce23a28ef2eb28bb7a54f58f">Muddy Waters is Short Edison International (NY=
+SE: EIX)</a></h1>
+</span>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+<table class=3D"full text table-4 middle" id=3D"" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout: fi=
+xed; border-collapse: collapse; border-spacing: 0; width: 100% !important=
+; min-width: 100% !important; background-color: #FFFFFF; border-top-style=
+: none; border-right-style: none; border-bottom-style: none; border-left-=
+style: none;">
+  <tr>
+    <td align=3D"left" id=3D"" style=3D"padding-top: 0; padding-right: 30=
+px; padding-bottom: 20px; padding-left: 30px;">
+      =
+
+  =
+
+<style> /* styles */</style>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> /* styles */</sty=
+le><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module text" dir=3D"ltr">
+    <span class=3D"module-4 text-container" style=3D"text-align: left;">
+  <p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em=
+; color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial=
+, sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; mar=
+gin-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; paddin=
+g-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"><em styl=
+e=3D"font-style: italic;">Use of Muddy Waters Research reports is limited=
+ by the Terms of Use on its website. These Terms of Use govern current re=
+ports published by Muddy Waters Research and supersede any prior Terms of=
+ Use for older reports of Muddy Waters Research, which you may download f=
+rom the Muddy Waters Research=E2=80=99s website.</em></p>
+</span>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+<table class=3D"full text table-5 middle" id=3D"" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout: fi=
+xed; border-collapse: collapse; border-spacing: 0; width: 100% !important=
+; min-width: 100% !important; background-color: #FFFFFF; border-top-style=
+: none; border-right-style: none; border-bottom-style: none; border-left-=
+style: none;">
+  <tr>
+    <td align=3D"left" id=3D"" style=3D"padding-top: 0; padding-right: 30=
+px; padding-bottom: 20px; padding-left: 30px;">
+      =
+
+  =
+
+<style> /* styles */</style>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> /* styles */</sty=
+le><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module text" dir=3D"ltr">
+    <span class=3D"module-5 text-container" style=3D"text-align: left;">
+  <p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em=
+; color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial=
+, sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; mar=
+gin-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; paddin=
+g-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"><strong =
+style=3D"font-weight: bold;">Terms of Use:</strong>
+<br>
+This report has been published by Muddy Waters, LLC (=E2=80=9CMuddy Water=
+s Research=E2=80=9D or =E2=80=9Cwe=E2=80=9D or =E2=80=9Cus=E2=80=9D).  Mu=
+ddy Waters Research is under common control and affiliated with Muddy Wat=
+ers Capital LLC (=E2=80=9CMuddy Waters Capital=E2=80=9D). Muddy Waters Re=
+search is an online research publication that produces due diligence-base=
+d reports on publicly traded securities, and Muddy Waters Capital LLC is =
+an investment adviser registered with the U.S. Securities and Exchange Co=
+mmission. This presentation is the property of Muddy Waters Research. Mud=
+dy Waters Research and Muddy Waters Capital, collectively their respectiv=
+e affiliates and related parties, including, but not limited to any princ=
+ipals, officers, directors, employees, members, clients, investors, consu=
+ltants and agents, are referred herein to as =E2=80=9CMuddy Waters=E2=80=9D=
+=2E</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">Muddy Wate=
+rs will continue transacting in the securities of Covered Issuer for an i=
+ndefinite period after this report on the Covered Issuer, and we may be n=
+et short, net long or flat positions in the Covered Issuer=E2=80=99s secu=
+rities after the initial publication of this report, regardless of our in=
+itial position and views herein.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">We are a =E2=
+=80=9Cfor profit=E2=80=9D journalistic organization with a non-traditiona=
+l revenue model =E2=80=93 rather than accepting advertising money or subs=
+criptions, we finance our journalism through taking positions in the secu=
+rities of companies on which we report. This revenue model enables us to =
+report in great depth on a limited number of investigations and also enta=
+ils our taking significant financial risk on behalf of ourselves and our =
+clients.  In order to manage risk, we must close open positions as we dee=
+m prudent. We do not provide =E2=80=9Cprice targets=E2=80=9D, although we=
+ may express our opinion of what the security is worth.  An opinion of th=
+e value of a security differs from a price target in that we do not purpo=
+rt to have any insight as to how the market as a whole might value a secu=
+rity =E2=80=93 we can only speak for how we, ourselves, view its value. W=
+e therefore do not hold a position until it reaches a certain price targe=
+t, nor do we hold positions until they reach the price at which we have e=
+xpressed a valuation opinion. There are numerous factors that enter into =
+investment decisions aside from opinions of the value of the security, in=
+cluding without limitation, the borrow cost of a shorted security, the po=
+tential for a =E2=80=9Cshort squeeze=E2=80=9D, prudent risk sizing relati=
+ve to capital and volatility, reduced information asymmetry, the opportun=
+ity cost of capital, client expectations, the ability to hedge market ris=
+k, our perception of the efficacy of market regulators and gatekeepers, o=
+ur perception of the resource imbalance between us and Covered Issuers, a=
+nd our moods and gut feelings. Therefore, you should assume that upon pub=
+lication of this report, we will, or have begun to, close a substantial p=
+ortion =E2=80=93 possibly the entirety =E2=80=93 of our positions in the =
+Covered Issuer=E2=80=99s securities.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">We are not=
+ providing you with a recommendation to buy or sell securities of the Cov=
+ered Issuer.  We are articulating our reasons at the time of publication =
+we have positions in the securities of the Covered Issuer.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">We have no=
+ duty or obligation to update this report or update you on the size or di=
+rection of any position we hold in a Covered Issuer.  We do not provide i=
+nvestment advice to any person, unless our affiliate has entered into an =
+investment adviser-client relationship with that person in writing.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">All inform=
+ation and opinions set forth herein are for informational purposes only. =
+ Under no circumstances should any information or opinions herein be cons=
+trued as investment advice, as an offer to sell, or the solicitation of a=
+n offer to buy any securities or other financial instruments.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">This repor=
+t is opinion journalism. We are providing our journalistic opinions about=
+ issues of concern to the general public. The opinions, information, and =
+reports set forth herein are solely attributable to Muddy Waters Research=
+=2E  Before making any investment decision, you should do your own research=
+ and due diligence before making any investment decision with respect to =
+securities of or derivatives linked to the Covered Issuer.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">This repor=
+t represents the views of Muddy Waters Research only and is based on publ=
+icly available information. To the best of our knowledge, all information=
+ contained herein is accurate and reliable and has been obtained from pub=
+licly available sources that we believe to be accurate and reliable. The =
+information presented herein is =E2=80=9Cas is,=E2=80=9D without warranty=
+ of any kind, whether express or implied. This report contains a large me=
+asure of analysis and opinion. All expressions of opinion are subject to =
+change without notice.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">By viewing=
+ and accessing this report, you further agree to the following terms of u=
+se:</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">Muddy Wate=
+rs shall not be liable for any claims, losses, costs, or damages of any k=
+ind, including direct, indirect, punitive, exemplary, incidental, special=
+ or consequential damages, arising out of or in any way connected with th=
+is report. This limitation of liability applies regardless of any neglige=
+nce or gross negligence of Muddy Waters. You accept all risks in relying =
+on the information and opinions in this report.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">You agree =
+that any dispute between you and Muddy Waters arising from or related to =
+this presentation shall be governed by the laws of the State of Texas, wi=
+thout regard to any conflict of law provisions. You knowingly and indepen=
+dently agree to submit to the personal and exclusive jurisdiction of the =
+state and federal courts located in Austin, Texas and waive your right to=
+ any other jurisdiction or applicable law, given that Muddy Waters are ba=
+sed in Austin, Texas.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">The failur=
+e of Muddy Waters to exercise or enforce any right or provision herein sh=
+all not constitute a waiver of such right or provision. If any provision =
+of these terms of use is found by a court of competent jurisdiction to be=
+ invalid, the parties nevertheless agree that the court should endeavor t=
+o give effect to the parties=E2=80=99 intentions as reflected in the othe=
+r provisions set forth herein, in particular as to this governing law and=
+ jurisdiction provision.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">You agree =
+and understand that, by the time you read this report, we may be covering=
+ or have already covered (i.e., bought back) our short position, and we a=
+re unlikely to increase our short positions unless it is in our financial=
+ interest to do so.  You should not make any investment decision based yo=
+ur interpreted view of our positioning in the Covered Issuer=E2=80=99s se=
+curities.</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">You agree =
+that regardless of any statute or law to the contrary, any claim or cause=
+ of action arising out of or related to this presentation must be filed w=
+ithin one (1) year after the occurrence of the alleged harm that gave ris=
+e to such claim or cause of action, or such claim or cause of action be f=
+orever barred.</p>
+</span>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+<table class=3D"full divider table-6 middle" id=3D"" align=3D"left" cellp=
+adding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout:=
+ fixed; border-collapse: collapse; border-spacing: 0; width: 100% !import=
+ant; min-width: 100% !important; background-color: #FFFFFF; border-top-st=
+yle: none; border-right-style: none; border-bottom-style: none; border-le=
+ft-style: none;">
+  <tr>
+    <td align=3D"left" id=3D"" style=3D"padding-top: 0; padding-right: 30=
+px; padding-bottom: 20px; padding-left: 30px;">
+      =
+
+  =
+
+<style> table div table+table+table+table+table+table+table div table{wid=
+th:100%;padding:0}table div table+table+table+table+table+table+table div=
+ table img{width:96.23%;padding:0;float:none}table div table+table+table+=
+table+table+table+table div table td{width:100%;padding:0 1.88% 18px}/* s=
+tyles */</style>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> /* styles */</sty=
+le><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module divider" dir=3D"ltr">
+    <div class=3D"divider-container module-6">
+  <img alt=3D"***" width=3D"530" src=3D"https://blobby.wsimg.com/go/madmi=
+mi-assets/static/assets/responsive_divider-9b113f4308bfb656413281acf5a522=
+77430e99e06ccb20b7d6eec7e0f3eb4d40.png" style=3D"width: 100% !important; =
+height: auto !important;">
+</div>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+<table class=3D"full combo-left table-7 last" id=3D"" align=3D"left" cell=
+padding=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout=
+: fixed; border-collapse: collapse; border-spacing: 0; text-align: left; =
+width: 100% !important; min-width: 100% !important; background-color: #FF=
+FFFF; border-top-style: none; border-right-style: none; border-bottom-sty=
+le: none; border-left-style: none;">
+  <tr>
+    <td align=3D"center" id=3D"" style=3D"padding-top: 0; padding-right: =
+30px; padding-bottom: 0; padding-left: 30px;">
+      =
+
+  =
+
+<style> table.module-7{width:21.7%;float:left;padding:0}table div table+t=
+able+table+table+table+table+table+table div table{width:21.7%;float:left=
+;padding:0}table div table+table+table+table+table+table+table+table div =
+table a{border:0 none;text-decoration:none}table div table+table+table+ta=
+ble+table+table+table+table div table img{width:100% !important;border:0 =
+none;text-decoration:none}table div table+table+table+table+table+table+t=
+able+table div table td{width:100%;padding:0 20px 20px 0}/* styles */</st=
+yle>
+
+
+
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><style> div.module-7 tabl=
+e.list-item td.numeric-text, div.module-7 table.last-list-item td.numeric=
+-text{  width: 378px !important; }div.module-7 table.list-item td.bullet-=
+text, div.module-7 table.last-list-item td.bullet-text{  width: 398px !im=
+portant; }table.image-7-1{ width: 100.0% !important; }table.module-7, tab=
+le.module-7 td.image-1{  width: 115px; padding: 0 20px 0 0; }/* styles */=
+</style><![endif]--><!--[if (gte mso 9)|(IE)]>
+
+        <![endif]-->
+      =
+
+
+  <div class=3D"module combo-left" dir=3D"ltr" align=3D"left" style=3D"te=
+xt-align: left;">
+    <table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" class=3D"mo=
+dule-7" style=3D"table-layout: fixed; border-collapse: collapse; border-s=
+pacing: 0; float: left !important;">
+  <tr>
+    <td class=3D"combo-image" style=3D"padding-bottom: 18px; padding-righ=
+t: 20px;">
+      <div class=3D"image-container" align=3D"center" style=3D"text-align=
+: center;">
+          <a target=3D"_blank" style=3D"text-decoration: none; color: #36=
+93CC;" href=3D"https://email.cloud2.secureclick.net/c/5334?id=3D573858.37=
+0.1.e5e4ba533050a465b33cf7e40e1cfd5b">
+            <img width=3D"95" alt=3D"x logo" src=3D"https://files.gem.god=
+addy.com/promotion_images/6073/0266/original/x_logo.png?1776874710" style=
+=3D"height: auto; width: 100%;">
+</a>      </div>
+    </td>
+  </tr>
+</table>
+<span class=3D"module-7 text-container" style=3D"text-align: left !import=
+ant;">
+  <p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em=
+; color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial=
+, sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; mar=
+gin-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; paddin=
+g-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">Muddy Wa=
+ters, LLC</p>
+
+<p align=3D"left" style=3D"vertical-align: baseline; line-height: 1.5em; =
+color: #555555; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, =
+sans-serif; font-size: 15px; text-align: left; unicode-bidi: embed; margi=
+n-top: 0; margin-right: 0; margin-bottom: 1.3em; margin-left: 0; padding-=
+top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">October 13=
+, 2026</p>
+</span>
+
+  </div>
+
+    </td>
+  </tr>
+</table>
+
+          =
+
+          =
+
+<table class=3D"full spacer spacer-bottom" id=3D"" align=3D"" cellpadding=
+=3D"0" cellspacing=3D"0" bgcolor=3D"#FFFFFF" style=3D"table-layout: fixed=
+; border-collapse: collapse; border-spacing: 0; width: 100% !important; m=
+in-width: 100% !important; background-color: #FFFFFF; border-top-style: n=
+one; border-right-style: none; border-bottom-style: none; border-left-sty=
+le: none;">
+  <tr>
+    <td align=3D"" id=3D"" style=3D"height: 30px; line-height: 30px; marg=
+in-top: 0; margin-right: auto; margin-bottom: 0; margin-left: auto; paddi=
+ng-top: 0; padding-right: 30px; padding-bottom: 0; padding-left: 30px;">
+      =
+
+  =C2=A0
+
+    </td>
+  </tr>
+</table>
+
+          <table id=3D"footer_wrapper" class=3D"full " cellpadding=3D"0" =
+cellspacing=3D"0" border=3D"0" align=3D"center" width=3D"590" bgcolor=3D"=
+#FFFFFF" style=3D"table-layout: fixed; border-collapse: collapse; border-=
+spacing: 0; width: 100% !important; min-width: 100% !important; border-ra=
+dius: 0 0 3px 3px; background-color: #FFFFFF; border-top-style: none; bor=
+der-right-style: none; border-bottom-style: none; border-left-style: none=
+;">
+
+  <tr>
+    <td class=3D"footer" style=3D"color: #999999; font-family: &#39;Helve=
+tica Neue&#39;, Helvetica, Arial, sans-serif; font-size: 13px; background=
+-color: #EFE3D3; mso-table-lspace: 0; mso-table-rspace: 0; width: 100%; b=
+order-radius: 0px 0px 3px 3px; text-align: center; padding-top: 15px; pad=
+ding-right: 30px; padding-bottom: 15px; padding-left: 30px;" align=3D"cen=
+ter" bgcolor=3D"#EFE3D3">
+      <p style=3D"color: #999999; font-family: &#39;Helvetica Neue&#39;, =
+Helvetica, Arial, sans-serif; font-size: 13px; text-align: center; unicod=
+e-bidi: embed; margin-top: 10px; margin-right: 0; margin-bottom: 10px; ma=
+rgin-left: 0;" align=3D"center">
+        =C2=A92026
+        Muddy Waters, LLC | 714 Congress Avenue, Austin TX 78701
+      </p>
+    </td>
+  </tr>
+</table>
+
+        </div>
+
+    </td>
+  </tr>
+</table>
+
+    </td>
+  </tr>
+</table>
+    =
+
+    =
+
+      <table id=3D"madmimi_tools_footer" cellspacing=3D"0" cellpadding=3D=
+"0" class=3D"ui_light" align=3D"center" style=3D"table-layout: fixed; bor=
+der-collapse: collapse; border-spacing: 0; width: 590px; margin-top: 0; m=
+argin-right: auto; margin-bottom: 0; margin-left: auto;">
+    <tr>
+      <td id=3D"madmimi_footer_content" class=3D"tools" align=3D"center">=
+
+        <table class=3D"toolbar" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"table-layout: fixed; border-collapse: collapse; border-spacing: 0; w=
+idth: 100% !important; min-width: 100% !important; border-top-style: none=
+; border-right-style: none; border-bottom-style: none; border-left-style:=
+ none;">
+          <tr>
+            <td id=3D"madmimi_footer_right" class=3D"with_logo " align=3D=
+"center" style=3D"padding-top: 20px; padding-bottom: 5px;">
+              =
+
+      <span style=3D"display:inline-block;font-size:13px;" class=3D"web-v=
+iew">
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><v:roundrect style=3D"hei=
+ght:22px;v-text-anchor:middle;width:88px;" arcsize=3D"50%" stroke=3D"f" f=
+illcolor=3D"#690000" href=3D"https://email.cloud2.secureclick.net/c/5334?=
+id=3D573858.371.1.3fae124814576d3fc502e057596b7fdf&p=3DeyJ7e21pbWktc2lnbm=
+F0dXJlfX0iOiIxOTI0NDU2NjktMTI2NzUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGE=
+wN2E3NTFlNGI0ZDBhNmNiNSIsInt7ZW1haWxJZH19IjoiNTczODU4In0=3D">
+            <w:anchorlock></w:anchorlock>
+            <v:textbox inset=3D"0,0,0,0">
+              <center>
+                <a style=3D"text-decoration: none; display: inline-block;=
+ white-space: nowrap; margin-right: 2px; height: 20px; font-family: Helve=
+tica Neue, Helvetica, Arial, Verdana, sans-serif; font-size: 13px; line-h=
+eight: 170%; font-weight: normal; mso-text-raise: 4px; background-color: =
+#690000; text-align: left; direction: ltr; padding-top: 0; padding-right:=
+ 7px; padding-bottom: 0; padding-left: 7px;" title=3D"Web Version" href=3D=
+"https://email.cloud2.secureclick.net/c/5334?id=3D573858.371.1.3fae124814=
+576d3fc502e057596b7fdf&p=3DeyJ7e21pbWktc2lnbmF0dXJlfX0iOiIxOTI0NDU2NjktMT=
+I2NzUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGEwN2E3NTFlNGI0ZDBhNmNiNSIsInt=
+7ZW1haWxJZH19IjoiNTczODU4In0=3D"><span style=3D"color: #ff9090; backgroun=
+d-color: #690000; font-size: 13px;">Web Version</span></a>
+              </center>
+            </v:textbox>
+          </v:roundrect><![endif]--><!--[if (gte mso 9)|(IE)]>
+        <![endif]-->
+        <span class=3D"hide_from_outlook"><a style=3D"text-decoration: no=
+ne; display: inline-block; white-space: nowrap; margin-right: 2px; backgr=
+ound-color: #690000; border-radius: 12px; color: #ff9090; margin-bottom: =
+10px; font-family: Helvetica Neue, Helvetica, Arial, Verdana, sans-serif;=
+ font-size: 13px; font-weight: normal; line-height: 165%; text-align: lef=
+t; width: auto; -webkit-text-size-adjust: none; direction: ltr; padding-t=
+op: 0; padding-right: 7px; padding-bottom: 0; padding-left: 7px;" title=3D=
+"Web Version" href=3D"https://email.cloud2.secureclick.net/c/5334?id=3D57=
+3858.371.1.3fae124814576d3fc502e057596b7fdf&p=3DeyJ7e21pbWktc2lnbmF0dXJlf=
+X0iOiIxOTI0NDU2NjktMTI2NzUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGEwN2E3NT=
+FlNGI0ZDBhNmNiNSIsInt7ZW1haWxJZH19IjoiNTczODU4In0=3D"><span style=3D"colo=
+r: #ff9090;font-size: 13px;">Web Version</span></a></span>
+      </span>=C2=A0
+    =
+
+
+
+
+      <span style=3D"display:inline-block;font-size:13px;" class=3D"forwa=
+rd-to">
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><v:roundrect style=3D"hei=
+ght:22px;v-text-anchor:middle;width:60px;" arcsize=3D"50%" stroke=3D"f" f=
+illcolor=3D"#690000" href=3D"https://email.cloud2.secureclick.net/c/5334?=
+id=3D573858.372.1.9bf2953ca328ecd68e600af01dda92fe&p=3DeyJ7e21pbWktc2lnbm=
+F0dXJlfX0iOiIxOTI0NDU2NjktMTI2NzUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGE=
+wN2E3NTFlNGI0ZDBhNmNiNSIsInt7ZW1haWxJZH19IjoiNTczODU4In0=3D">
+            <w:anchorlock></w:anchorlock>
+            <v:textbox inset=3D"0,0,0,0">
+              <center>
+                <a style=3D"text-decoration: none; display: inline-block;=
+ white-space: nowrap; margin-right: 2px; height: 20px; font-family: Helve=
+tica Neue, Helvetica, Arial, Verdana, sans-serif; font-size: 13px; line-h=
+eight: 170%; font-weight: normal; mso-text-raise: 4px; background-color: =
+#690000; text-align: left; direction: ltr; padding-top: 0; padding-right:=
+ 7px; padding-bottom: 0; padding-left: 7px;" title=3D"Forward" href=3D"ht=
+tps://email.cloud2.secureclick.net/c/5334?id=3D573858.372.1.9bf2953ca328e=
+cd68e600af01dda92fe&p=3DeyJ7e21pbWktc2lnbmF0dXJlfX0iOiIxOTI0NDU2NjktMTI2N=
+zUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGEwN2E3NTFlNGI0ZDBhNmNiNSIsInt7ZW=
+1haWxJZH19IjoiNTczODU4In0=3D"><span style=3D"color: #ff9090; background-c=
+olor: #690000; font-size: 13px;">Forward</span></a>
+              </center>
+            </v:textbox>
+          </v:roundrect><![endif]--><!--[if (gte mso 9)|(IE)]>
+        <![endif]-->
+        <span class=3D"hide_from_outlook"><a style=3D"text-decoration: no=
+ne; display: inline-block; white-space: nowrap; margin-right: 2px; backgr=
+ound-color: #690000; border-radius: 12px; color: #ff9090; margin-bottom: =
+10px; font-family: Helvetica Neue, Helvetica, Arial, Verdana, sans-serif;=
+ font-size: 13px; font-weight: normal; line-height: 165%; text-align: lef=
+t; width: auto; -webkit-text-size-adjust: none; direction: ltr; padding-t=
+op: 0; padding-right: 7px; padding-bottom: 0; padding-left: 7px;" title=3D=
+"Forward" href=3D"https://email.cloud2.secureclick.net/c/5334?id=3D573858=
+=2E372.1.9bf2953ca328ecd68e600af01dda92fe&p=3DeyJ7e21pbWktc2lnbmF0dXJlfX0iO=
+iIxOTI0NDU2NjktMTI2NzUxMjg3MjctMjkyYmU5MmNhNjMzM2I4MGJjYzRkOGEwN2E3NTFlNG=
+I0ZDBhNmNiNSIsInt7ZW1haWxJZH19IjoiNTczODU4In0=3D"><span style=3D"color: #=
+ff9090;font-size: 13px;">Forward</span></a></span>
+      </span>=C2=A0
+    =
+
+
+      <span style=3D"display:inline-block;font-size:13px;" class=3D"unsub=
+scribe">
+        <!--[if (gte mso 9)|(IE)]>
+          <![endif]--><!--[if (gte mso 9)|(IE)]><v:roundrect style=3D"hei=
+ght:22px;v-text-anchor:middle;width:88px;" arcsize=3D"50%" stroke=3D"f" f=
+illcolor=3D"#690000" href=3D"https://gem.godaddy.com/opt_out?pact=3D57385=
+8-192445669-12675128727-292be92ca6333b80bcc4d8a07a751e4b4d0a6cb5">
+            <w:anchorlock></w:anchorlock>
+            <v:textbox inset=3D"0,0,0,0">
+              <center>
+                <a style=3D"text-decoration: none; display: inline-block;=
+ white-space: nowrap; margin-right: 2px; height: 20px; font-family: Helve=
+tica Neue, Helvetica, Arial, Verdana, sans-serif; font-size: 13px; line-h=
+eight: 170%; font-weight: normal; mso-text-raise: 4px; background-color: =
+#690000; text-align: left; direction: ltr; padding-top: 0; padding-right:=
+ 7px; padding-bottom: 0; padding-left: 7px;" title=3D"Unsubscribe" href=3D=
+"https://gem.godaddy.com/opt_out?pact=3D573858-192445669-12675128727-292b=
+e92ca6333b80bcc4d8a07a751e4b4d0a6cb5"><span style=3D"color: #ff9090; back=
+ground-color: #690000; font-size: 13px;">Unsubscribe</span></a>
+              </center>
+            </v:textbox>
+          </v:roundrect><![endif]--><!--[if (gte mso 9)|(IE)]>
+        <![endif]-->
+        <span class=3D"hide_from_outlook"><a style=3D"text-decoration: no=
+ne; display: inline-block; white-space: nowrap; margin-right: 2px; backgr=
+ound-color: #690000; border-radius: 12px; color: #ff9090; margin-bottom: =
+10px; font-family: Helvetica Neue, Helvetica, Arial, Verdana, sans-serif;=
+ font-size: 13px; font-weight: normal; line-height: 165%; text-align: lef=
+t; width: auto; -webkit-text-size-adjust: none; direction: ltr; padding-t=
+op: 0; padding-right: 7px; padding-bottom: 0; padding-left: 7px;" title=3D=
+"Unsubscribe" href=3D"https://gem.godaddy.com/opt_out?pact=3D573858-19244=
+5669-12675128727-292be92ca6333b80bcc4d8a07a751e4b4d0a6cb5"><span style=3D=
+"color: #ff9090;font-size: 13px;">Unsubscribe</span></a></span>
+      </span>=C2=A0
+    =
+
+
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+    <table id=3D"branding" class=3D"branding" align=3D"center" cellspacin=
+g=3D"0" cellpadding=3D"0" style=3D"table-layout: fixed; border-collapse: =
+collapse; border-spacing: 0; margin-left: auto; margin-right: auto; width=
+: 590px;">
+  <tr>
+    <td align=3D"center" style=3D"text-align: center; color: #999999; fon=
+t-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif; font-si=
+ze: 13px;">
+      <table cellspacing=3D"0" cellpadding=3D"0" align=3D"center" style=3D=
+"table-layout: fixed; border-collapse: collapse; border-spacing: 0; text-=
+align: center; font-size: 11px; font-weight: normal; white-space: nowrap;=
+ -webkit-text-size-adjust: none; background-image: none !important; width=
+: 100%;">
+        <tr>
+          <td align=3D"center" style=3D"text-align: center; color: #99999=
+9; font-family: &#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif; f=
+ont-size: 13px; width: 100%; padding-top: 20px;">
+            <span style=3D"line-height: 15px;">=C2=A0</span>
+            <br>
+            <a class=3D"mimi_powered_by" rel=3D"nofollow" style=3D"text-d=
+ecoration: none; color: #999999; font-family: &#39;Helvetica Neue&#39;, H=
+elvetica, Arial, sans-serif; font-size: 13px; display: block; padding-bot=
+tom: 20px;" href=3D"https://gem.godaddy.com/">
+              <span style=3D"line-height: 15px; opacity: 0.75; color: #ff=
+9090;">Powered by<br><em style=3D"font-style: normal; text-decoration: un=
+derline; font-weight: bold;">GoDaddy Email Marketing</em> =C2=AE</span>
+            </a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+
+    </td>
+  </tr>
+</table>
+
+  =
+
+
+</body>
+
+</html>=
+
+----==_mimepart_6ace6f872ece6_16cb7680191170ec--
