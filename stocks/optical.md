@@ -7,8 +7,6 @@ tags: ["theme/optical-electronics", "potential/long", "analyst/citrini"]
 (Citrini wrote why optical electronics was a big thing.)[https://open.substack.com/pub/citrini/p/let-there-be-light?utm_campaign=post&utm_medium=email]
 
 
-
-
 Himax: Stealth Supplier for NVIDIA's Optics Revolution
 $HIMX appears to be manufacturing critical optical components for NVIDIA's AI data center supply chain. Clues indicate it may be supplying Apple's new smart glasses, too.
 HUNTERBROOK
@@ -32,3 +30,4 @@ Until that moment, it had been a sleepy earnings call.
 
 After detailing the inventory levels of car dashboards and the “seasonal softness” of tablet displays, Himax CEO Jordan Wu sprinkled breadcrumbs that lead straight to the center of the AI revolution.
 
+#analyst/citrini-research 

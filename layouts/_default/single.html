@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article>
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{ with .Date }}
+      <time datetime='{{ .Format "2006-01-02" }}'>{{ .Format "January 2, 2006" }}</time>
+    {{ end }}
+    {{ with .Params.tags }}
+      <ul class="tags">
+        {{ range . }}
+          <li><a href='{{ "tags/" | relLangURL }}{{ . | urlize }}'>#{{ . }}</a></li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </header>
+  <div class="content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

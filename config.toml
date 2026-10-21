@@ -1,0 +1,6 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Notes"
+contentDir = "stocks"
+publishDir = "public"
+ignoreFiles = ["\\.m4$"]
