@@ -1,0 +1,624 @@
+Return-Path: <spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net>
+Received: from ams-compute-02.internal (ams-compute-02.internal [10.64.2.62])
+	 by slotai03m07 (Cyrus 3.13.7-1330-g065a28430a-fm-20261026.004-g065a2843) with LMTPA;
+	 Wed, 28 Oct 2026 09:52:00 -0400
+X-Cyrus-Session-Id: slotai03m07-1793195520-890300-2-16043115490765448883
+X-Sieve: CMU Sieve 3.0
+X-Spam-known-sender: no
+X-Spam-sender-reputation: 500 (none)
+X-Spam-score: 3.6
+X-Spam-hits: BAYES_00 -1.9, DCC_REPUT_70_89 0.1, FREEMAIL_FORGED_REPLYTO 2.095,
+  HTML_MESSAGE 0.001, LOTS_OF_MONEY 0.001, ME_SC_NH -0.001,
+  ME_SENDERREP_NEUTRAL 0.001, ME_VADEPHISHING 2,
+  MONEY_FREEMAIL_REPTO 0.963, RCVD_IN_DNSWL_NONE -0.0001,
+  SPF_HELO_NONE 0.001, SPF_PASS -0.001, URIBL_GREY 0.424, LANGUAGES en,
+  BAYES_USED user, SA_VERSION 4.0.1
+X-Spam-source: IP='72.167.172.15', Host='m15.cloud2.em.secureserver.net', Country='US',
+  FromHeader='net', MailFrom='net'
+X-Spam-charsets: plain='UTF-8', html='UTF-8'
+X-Resolved-to: stephen.hemingway@acksam.co.uk
+X-Delivered-to: steve@stevehemingway.com
+X-Mail-from: spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net
+Received: from ams-mx-01 ([10.64.2.216])
+  by ams-compute-02.internal (LMTPProxy); Wed, 28 Oct 2026 09:52:00 -0400
+Received: from ams-mx-01.messagingengine.com (localhost [127.0.0.1])
+	by mailmx.ams.internal (Postfix) with ESMTP id 4993E19400BF
+	for <steve@stevehemingway.com>; Wed, 28 Oct 2026 09:51:58 -0400 (EDT)
+Received: from mailmx.ams.internal (localhost [127.0.0.1])
+    by ams-mx-01.messagingengine.com (Authentication Milter) with ESMTP
+    id BD88A693819.6EC7719400B4;
+    Wed, 28 Oct 2026 09:51:58 -0400
+ARC-Seal: i=1; a=rsa-sha256; cv=none; d=messagingengine.com; s=fm2; t=
+    1793195518; b=gtIpeLE+5tzprQUS977qEw21Fhp27cf1HTPdiIQ7eU6N4rSdM9
+    a1CoqRpCMMEb33kf5XLRFGZlg4e4gUxMr6h6sDCVeZoiZlw9UPLsIpnCMbo6+880
+    akwO35WNwrqXznHV32d/MX05U0otthKJGJcOHhd3WqteS55/hL/in+QO5evqjX+i
+    CMMO4rMqqPsmwzE5r8Xs5AAi1RFWj0L/E6MgTseWpu/AT6QZ4f9QUSg0uuubYVfH
+    FbWXtKPGY5gEh+5ELr8hgCSVy7LjXQ+d49YJ/zhNzu12e6GhKyET4Bje6T6TRnUG
+    kr+vrrqBEtNXl8eeXRVkD65qR+BNN0I7fogA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=
+    messagingengine.com; h=date:from:reply-to:to:message-id:subject
+    :mime-version:content-type:content-transfer-encoding
+    :list-unsubscribe; s=fm2; t=1793195518; bh=BfADxk8EjgjdMWti4iw0a
+    /ekAAdCLKub1DKFzNX9ZZE=; b=xM0UTZFmQWHQG0reR9OdDxcgCik3jDL+J56OH
+    /04MIBD8Y6HgUDsV6GAYveKUQtXXutGHmIusrP1RaBTiWjCB2D1Zt+0SmXzNEcw9
+    XJ1MJlrxOlXGl6O1jaE53LACGV+uR9HwrXFdODa28gXl9w5N4ZlNPjRXKzyd69vM
+    0ulhMJ5aCKQq5kFKRqrPDBrPpX69OTMID0tZVTdDsY/bXTIg+g+iDQ71hoAhuJ56
+    L/U6TmqhxpvxY5SwBkbbr7+XLcOU79ju2B+PI8akwhOsjhOnXiZTRx5B2tLJ5tLr
+    7MuduHqXOzHoh8rvB7qUNdo3iZwi6+27Cc14O9OXNtYeGwLLw==
+ARC-Authentication-Results: i=1; ams-mx-01.messagingengine.com;
+    x-csa=none;
+    x-me-sender=none;
+    x-ptr=pass smtp.helo=m15.cloud2.em.secureserver.net
+    policy.ptr=m15.cloud2.em.secureserver.net;
+    bimi=skipped (DMARC Policy is not at enforcement);
+    arc=none (no signatures found);
+    dkim2=none (no signatures found);
+    dkim=pass (2048-bit rsa key sha256) header.d=cloud2.em.secureserver.net
+    header.i=@cloud2.em.secureserver.net header.b=io52zRV2
+    header.a=rsa-sha256 header.s=nov01em;
+    dmarc=pass policy.published-domain-policy=reject
+    policy.applied-disposition=none policy.evaluated-disposition=none
+    (p=reject,d=none,d.eval=none) policy.policy-from=p
+    header.from=bounces.cloud2.em.secureserver.net;
+    iprev=pass smtp.remote-ip=72.167.172.15
+    (m15.cloud2.em.secureserver.net);
+    spf=pass
+    smtp.mailfrom=
+    spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net
+    smtp.helo=m15.cloud2.em.secureserver.net
+X-ME-Authentication-Results: ams-mx-01.messagingengine.com;
+    x-tls=pass smtp.version=TLSv1.3 smtp.cipher=TLS_AES_256_GCM_SHA384
+      smtp.bits=256/256;
+    x-vs=phishing score=300 state=101
+Authentication-Results: ams-mx-01.messagingengine.com;
+    x-csa=none;
+    x-me-sender=none;
+    x-ptr=pass smtp.helo=m15.cloud2.em.secureserver.net
+      policy.ptr=m15.cloud2.em.secureserver.net
+Authentication-Results: ams-mx-01.messagingengine.com;
+    bimi=skipped (DMARC Policy is not at enforcement)
+Authentication-Results: ams-mx-01.messagingengine.com;
+    arc=none (no signatures found)
+Authentication-Results: ams-mx-01.messagingengine.com;
+    dkim2=none (no signatures found);
+    dkim=pass (2048-bit rsa key sha256) header.d=cloud2.em.secureserver.net
+      header.i=@cloud2.em.secureserver.net header.b=io52zRV2
+      header.a=rsa-sha256 header.s=nov01em;
+    dmarc=pass policy.published-domain-policy=reject
+      policy.applied-disposition=none policy.evaluated-disposition=none
+      (p=reject,d=none,d.eval=none) policy.policy-from=p
+      header.from=bounces.cloud2.em.secureserver.net;
+    iprev=pass smtp.remote-ip=72.167.172.15
+      (m15.cloud2.em.secureserver.net);
+    spf=pass
+      smtp.mailfrom=
+      spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net
+      smtp.helo=m15.cloud2.em.secureserver.net
+X-ME-VSCause: dmFkZTGaU8yqLgBYyE2gPhxDXOR990BFg9PXQyh10vEcY8LLpg8sprh9nDBCpGd6wnrkmH
+    gKQuyNp0sDcBWLAKz3FeiDCUTCGSkRvEMY281YXRCnRSMJysr0OfrzzlmaQLgoTpBz3A0g
+    SiXg/Bhe80r3YERJScHx/zCShwOBFsRvu0zq+MrV/4iVfQQq19DunZjoNobsdwiiAZzWXJ
+    zmS1d1TW6GX+MowzjAOo73suYP6XTgTobP1JlG6n19zK0A/8DYs0i5rlyn+AwzdYiEL8Ur
+    RR5wezixxYinreaGxYrux9rLlU11P8y4ld8ujUNXjzxVd0v4jS7hRr3xnznEu6DFGCWUIc
+    LuQQz47Zsy++R8sVFYdX0Qt/ZmVGE3ZN+dPgOp5Btk6AgMT956Wn26C6OHVK8RxTBrSUM7
+    rgTy1uEPXqk6RdsEHlz32nbXlLcVQsApheo6R4XyMrPk7aTlvL3d8zIZi1VyjRo7UiluTJ
+    +A5dQmWfBxXexhW7bqm9Iyn7qZpMYaHp7CShIdc8XiP3Bd2PsEiGHO1cfus2ap7QgnbyO/
+    q1YyYkDfXDQTEvigQE7Zg5ri0gVkDYwpJALDj8Adxfp+KbO4iTAjao219to5dMfwhjDqb2
+    5fuuEvzI4FWnxvj1ktge+jcgkRCnMBC6lgcO4BVnZndMFkV10aOTnt/tjYTA
+X-ME-VSScore: 300
+X-ME-VSCategory: phishing
+X-ME-CSA: none
+X-ME-Received: <xmx:_f3hav5yzXqGQN0sY8s4vHQTl76gq4Qq4G4lez4nR1hFZaBIeNha7w>
+X-ME-Received: <xmx:_f3haquGL6o4XwOXyQWN4BgGDVaq0Ml0wLSdsWa3IFJeaV2amWWNow>
+Received-SPF: pass
+    (bounces.cloud2.em.secureserver.net: Sender is authorized to use 'spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net' in 'mfrom' identity (mechanism 'include:spf.cloud2.em.secureserver.net' matched))
+    receiver=ams-mx-01.messagingengine.com;
+    identity=mailfrom;
+    envelope-from="spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net";
+    helo=m15.cloud2.em.secureserver.net;
+    client-ip=72.167.172.15
+Received: from m15.cloud2.em.secureserver.net (m15.cloud2.em.secureserver.net [72.167.172.15])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by ams-mx-01.messagingengine.com (Postfix) with ESMTPS id 6EC7719400B4
+	for <steve@stevehemingway.com>; Wed, 28 Oct 2026 09:51:56 -0400 (EDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=nov01em; d=cloud2.em.secureserver.net;
+ h=Date:From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:
+ Content-Transfer-Encoding:List-Unsubscribe:List-Unsubscribe-Post;
+ bh=BfADxk8EjgjdMWti4iw0a/ekAAdCLKub1DKFzNX9ZZE=;
+ b=io52zRV2EpzWal8wxfQ9zGBU5VZbK8D4Gk5S0wGGcaGbL4c5x6Q3COsZE68i9jSFbzy3WPYRCPwW
+   p0wKZGGjp71Z9haaNaAqE3YYzly4Gg20sVJylfDo+kf7AkLKJd0aQkHnMszwF2zH6cV2vSJD9BDp
+   P9M6tMXoJpLqWns5AFx1zakY6I0mUTxXcnk5+guiAuvRZFbrNhs4KLOgaeUnpoXhFrcgjx5LuRvE
+   oB2zhXoIbvA1mKxHRmogKtaK+Rq4vZzjTmsNyWhL+dpR034OmN4N4e2qgF1QVYG4sC6GRtyNqVhF
+   VIW4aGkqIeRMyuOxfv4WpYz5saNxywaAKyM0Ew==
+Received: by m15.cloud2.em.secureserver.net id hs7uvk3dvq4g for <steve@stevehemingway.com>; Wed, 28 Oct 2026 13:51:53 +0000 (envelope-from <spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@bounces.cloud2.em.secureserver.net>)
+Date: Wed, 28 Oct 2026 13:51:53 +0000
+From: Pelican Way Research <pelicanwayresearch.gmail.com@bounces.cloud2.em.secureserver.net>
+Reply-To: pelicanwayresearch@gmail.com
+To: steve@stevehemingway.com
+Message-ID: <81.72250.70.1488.1793195513.iNk@cloud2.em.secureserver.net>
+Subject: We are short Shoals Technologies Group Inc ($SHLS)
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--==_mimepart_6ae1fdf9d8db1_18be8184874d"
+Content-Transfer-Encoding: 7bit
+X-Personalized-By: Temple
+X-Mimiaid: 1488-192559550-019a8e3a-c026-724e-98e7-65a8686c7e89-23901b810f9c9d18ce918821f0761a44dbc8db8c
+X-Member-ID: 019a8e3a-c026-724e-98e7-65a8686c7e89
+Feedback-ID: u16419173:m192559550:madmimi
+X-Original-Sender: pelicanwayresearch@gmail.com
+Precedence: bulk
+List-Unsubscribe: <mailto:spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58@unsubscribes.cloud2.em.secureserver.net?subject=Unsubscribe
+ 72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58>,
+ <https://gem.godaddy.com/unsubscribe?pact=1488-192559550-019a8e3a-c026-724e-98e7-65a8686c7e89-23901b810f9c9d18ce918821f0761a44dbc8db8c>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Sable-ID: spc2_72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58
+X-Report-Abuse: Report abuse here:
+ https://email.cloud2.secureclick.net/abuse/new?id=72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58
+X-Virtual-MTA: m15
+
+
+----==_mimepart_6ae1fdf9d8db1_18be8184874d
+Content-Type: text/plain;
+ charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+|
+  |
+ |
+
+ =
+
+ =
+
+
+We short $SHLS because of serious problems we have found with some of the=
+ deals they have announced to shore up their legacy business, which has r=
+ecently experienced significant margin compression. SHLS touted an MOU wi=
+th UGT Renewables/Sun Africa, but we discovered this company is in chaos =
+due to the actions of its founder, a convicted felon. We are also skeptic=
+al of a data center pivot that relies heavily on a tiny battery company, =
+Terraflow, which apparently has only raised ~$20m so far and whose new he=
+adquarters was still under construction when our investigator visited ear=
+lier this month. For the full short thesis, including our very important =
+disclaimer about our financial interests and how they work, please visit =
+the Pelican Way Research website (www.pelicanway-research.com)
+
+ |
+  |
+ |
+
+ =
+
+ =
+
+->
+
+ ( https://email.cloud2.secureclick.net/c/72250?id=3D1488.17.1.a002943fcb=
+5038ecf443b2fd0ee22b14 )
+<-
+ |
+  |
+ |
+
+ Manhattan, NY
+Unsubscribe ( https://gem.godaddy.com/opt_out?pact=3D1488-192559550-019a8=
+e3a-c026-724e-98e7-65a8686c7e89-23901b810f9c9d18ce918821f0761a44dbc8db8c =
+)
+
+ =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=
+ =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=
+
+----==_mimepart_6ae1fdf9d8db1_18be8184874d
+Content-Type: text/html;
+ charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.o=
+rg/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns=3D"http://www.w3.org/1999=
+/xhtml" style=3D"min-height: 100%; background-color: #F8F8F8;">
+  <head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf=
+-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width">
+
+    =
+
+
+    <link rel=3D"preconnect" href=3D"https://fonts.gstatic.com">
+
+
+      =
+
+    =
+
+  <style>a:hover { color: #44D4B7; }a:active { color: #44D4B7; }a:visited=
+ { color: #44D4B7; }h1 a:visited { color: #44D4B7; }h2 a:visited { color:=
+ #44D4B7; }h3 a:visited { color: #44D4B7; }h4 a:visited { color: #44D4B7;=
+ }h5 a:visited { color: #44D4B7; }h6 a:visited { color: #44D4B7; }table.b=
+utton:hover table tr td a { color: #fff; }table.button:active table tr td=
+ a { color: #fff; }table.button table tr td a:visited { color: #fff; }tab=
+le.button.tiny:hover table tr td a { color: #fff; }table.button.tiny:acti=
+ve table tr td a { color: #fff; }table.button.tiny table tr td a:visited =
+{ color: #fff; }table.button.small:hover table tr td a { color: #fff; }ta=
+ble.button.small:active table tr td a { color: #fff; }table.button.small =
+table tr td a:visited { color: #fff; }table.button.large:hover table tr t=
+d a { color: #fff; }table.button.large:active table tr td a { color: #fff=
+; }table.button.large table tr td a:visited { color: #fff; }table.button:=
+hover table td { background: #43629a; color: #fff; }table.button:visited =
+table td { background: #43629a; color: #fff; }table.button:active table t=
+d { background: #43629a; color: #fff; }table.button:hover table a { borde=
+r: 0 solid #43629a; }table.button:visited table a { border: 0 solid #4362=
+9a; }table.button:active table a { border: 0 solid #43629a; }table.button=
+=2Esecondary:hover table td { background: #919191; color: #fff; }table.butt=
+on.secondary:hover table a { border: 0 solid #919191; }table.button.secon=
+dary:hover table td a { color: #fff; }table.button.secondary:active table=
+ td a { color: #fff; }table.button.secondary table td a:visited { color: =
+#fff; }table.button.success:hover table td { background: #23bf5d; }table.=
+button.success:hover table a { border: 0 solid #23bf5d; }table.button.ale=
+rt:hover table td { background: #e23317; }table.button.alert:hover table =
+a { border: 0 solid #e23317; }table.button.warning:hover table td { backg=
+round: #cc8b00; }table.button.warning:hover table a { border: 0px solid #=
+cc8b00; }.thumbnail:hover { box-shadow: 0 0 6px 1px rgba(221,234,248,0.5)=
+; }.thumbnail:focus { box-shadow: 0 0 6px 1px rgba(221,234,248,0.5); }@fo=
+nt-face { font-family: 'gdsherpa'; font-weight: 1 900; src: url('https://=
+img6.wsimg.com/ux-assets/@ux/fonts/4.5.0/GDSherpa-vf4.woff2') format('wof=
+f2'), url('https://img6.wsimg.com/ux-assets/@ux/fonts/4.5.0/GDSherpa-vf4.=
+woff2') format('woff2-variations'); unicode-range: U+0-10FFFF; font-displ=
+ay: swap; }@font-face { font-family: 'gd-sage'; font-weight: 700; src: ur=
+l('https://img6.wsimg.com/ux-assets/@ux/fonts/4.5.0/GDSage-bold.woff2') f=
+ormat('woff2'), url('https://img6.wsimg.com/ux-assets/@ux/fonts/4.5.0/GDS=
+age-bold.woff') format('woff'),url('https://img6.wsimg.com/ux-assets/@ux/=
+fonts/4.5.0/GDSage-bold.ttf') format('truetype'); unicode-range: U+0-10FF=
+FF; font-display: swap; }@font-face { font-family: 'gd-sage'; font-weight=
+: 400; src: url('https://img6.wsimg.com/ux-assets/@ux/fonts/4.5.0/GDSage-=
+regular.woff2') format('woff2'), url('https://img6.wsimg.com/ux-assets/@u=
+x/fonts/4.5.0/GDSage-regular.woff') format('woff'); unicode-range: U+0-10=
+FFFF; font-display: swap; }@font-face { font-family: 'Roboto'; font-style=
+: italic; font-weight: 400; font-stretch: normal; font-display: swap; src=
+: url(https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1=
+gIhOszmOClHrs6ljXfMMLoHQiA8.ttf) format('truetype'); }@font-face { font-f=
+amily: 'Roboto'; font-style: italic; font-weight: 700; font-stretch: norm=
+al; font-display: swap; src: url(https://fonts.gstatic.com/s/roboto/v51/K=
+FOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXiA8.ttf) format('truet=
+ype'); }@font-face { font-family: 'Roboto'; font-style: normal; font-weig=
+ht: 400; font-stretch: normal; font-display: swap; src: url(https://fonts=
+=2Egstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub=
+EbWmT.ttf) format('truetype'); }@font-face { font-family: 'Roboto'; font-=
+style: normal; font-weight: 700; font-stretch: normal; font-display: swap=
+; src: url(https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66a=
+GLdTylUAMQXC89YmC2DPNWuYjammT.ttf) format('truetype'); }@font-face { font=
+-family: 'Ubuntu'; font-style: italic; font-weight: 400; font-display: sw=
+ap; src: url(https://fonts.gstatic.com/s/ubuntu/v21/4iCu6KVjbNBYlgoKeg7z.=
+ttf) format('truetype'); }@font-face { font-family: 'Ubuntu'; font-style:=
+ italic; font-weight: 700; font-display: swap; src: url(https://fonts.gst=
+atic.com/s/ubuntu/v21/4iCp6KVjbNBYlgoKejZPsmyI.ttf) format('truetype'); }=
+@font-face { font-family: 'Ubuntu'; font-style: normal; font-weight: 400;=
+ font-display: swap; src: url(https://fonts.gstatic.com/s/ubuntu/v21/4iCs=
+6KVjbNBYlgo6eA.ttf) format('truetype'); }@font-face { font-family: 'Ubunt=
+u'; font-style: normal; font-weight: 700; font-display: swap; src: url(ht=
+tps://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvTtw.ttf) format('=
+truetype'); }</style><style>@media only screen and (max-width: 702px) { .=
+small-float-center { margin: 0 auto !important; float: none !important; t=
+ext-align: center !important; }.small-text-center { text-align: center !i=
+mportant; }.small-text-left { text-align: left !important; }.small-text-r=
+ight { text-align: right !important; }.hide-for-large { display: block !i=
+mportant; width: auto !important; overflow: visible !important; max-heigh=
+t: none !important; font-size: inherit !important; line-height: inherit !=
+important; }table.body table.container .hide-for-large { display: table !=
+important; width: 100% !important; }table.body table.container .row.hide-=
+for-large { display: table !important; width: 100% !important; }table.bod=
+y table.container .callout-inner.hide-for-large { display: table-cell !im=
+portant; width: 100% !important; }table.body table.container .show-for-la=
+rge { display: none !important; width: 0; mso-hide: all; overflow: hidden=
+; }table.body img { width: auto; height: auto; }table.body center { min-w=
+idth: 0 !important; }table.body .container { width: 95% !important; }tabl=
+e.body .columns { height: auto !important; -moz-box-sizing: border-box; -=
+webkit-box-sizing: border-box; box-sizing: border-box; padding-left: 16px=
+ !important; padding-right: 16px !important; }table.body .column { height=
+: auto !important; -moz-box-sizing: border-box; -webkit-box-sizing: borde=
+r-box; box-sizing: border-box; padding-left: 16px !important; padding-rig=
+ht: 16px !important; }table.body .columns .column { padding-left: 0 !impo=
+rtant; padding-right: 0 !important; }table.body .columns .columns { paddi=
+ng-left: 0 !important; padding-right: 0 !important; }table.body .column .=
+column { padding-left: 0 !important; padding-right: 0 !important; }table.=
+body .column .columns { padding-left: 0 !important; padding-right: 0 !imp=
+ortant; }table.body .collapse .columns { padding-left: 0 !important; padd=
+ing-right: 0 !important; }table.body .collapse .column { padding-left: 0 =
+!important; padding-right: 0 !important; }td.small-1 { display: inline-bl=
+ock !important; width: 8.333333% !important; }th.small-1 { display: inlin=
+e-block !important; width: 8.333333% !important; }td.small-2 { display: i=
+nline-block !important; width: 16.666666% !important; }th.small-2 { displ=
+ay: inline-block !important; width: 16.666666% !important; }td.small-3 { =
+display: inline-block !important; width: 25% !important; }th.small-3 { di=
+splay: inline-block !important; width: 25% !important; }td.small-4 { disp=
+lay: inline-block !important; width: 33.333333% !important; }th.small-4 {=
+ display: inline-block !important; width: 33.333333% !important; }td.smal=
+l-5 { display: inline-block !important; width: 41.666666% !important; }th=
+=2Esmall-5 { display: inline-block !important; width: 41.666666% !important=
+; }td.small-6 { display: inline-block !important; width: 50% !important; =
+}th.small-6 { display: inline-block !important; width: 50% !important; }t=
+d.small-7 { display: inline-block !important; width: 58.333333% !importan=
+t; }th.small-7 { display: inline-block !important; width: 58.333333% !imp=
+ortant; }td.small-8 { display: inline-block !important; width: 66.666666%=
+ !important; }th.small-8 { display: inline-block !important; width: 66.66=
+6666% !important; }td.small-9 { display: inline-block !important; width: =
+75% !important; }th.small-9 { display: inline-block !important; width: 75=
+% !important; }td.small-10 { display: inline-block !important; width: 83.=
+333333% !important; }th.small-10 { display: inline-block !important; widt=
+h: 83.333333% !important; }td.small-11 { display: inline-block !important=
+; width: 91.666666% !important; }th.small-11 { display: inline-block !imp=
+ortant; width: 91.666666% !important; }td.small-12 { display: inline-bloc=
+k !important; width: 100% !important; }th.small-12 { display: inline-bloc=
+k !important; width: 100% !important; }.columns td.small-12 { display: bl=
+ock !important; width: 100% !important; }.column td.small-12 { display: b=
+lock !important; width: 100% !important; }.columns th.small-12 { display:=
+ block !important; width: 100% !important; }.column th.small-12 { display=
+: block !important; width: 100% !important; }table.body td.small-offset-1=
+ { margin-left: 8.333333% !important; }table.body th.small-offset-1 { mar=
+gin-left: 8.333333% !important; }table.body td.small-offset-2 { margin-le=
+ft: 16.666666% !important; }table.body th.small-offset-2 { margin-left: 1=
+6.666666% !important; }table.body td.small-offset-3 { margin-left: 25% !i=
+mportant; }table.body th.small-offset-3 { margin-left: 25% !important; }t=
+able.body td.small-offset-4 { margin-left: 33.333333% !important; }table.=
+body th.small-offset-4 { margin-left: 33.333333% !important; }table.body =
+td.small-offset-5 { margin-left: 41.666666% !important; }table.body th.sm=
+all-offset-5 { margin-left: 41.666666% !important; }table.body td.small-o=
+ffset-6 { margin-left: 50% !important; }table.body th.small-offset-6 { ma=
+rgin-left: 50% !important; }table.body td.small-offset-7 { margin-left: 5=
+8.333333% !important; }table.body th.small-offset-7 { margin-left: 58.333=
+333% !important; }table.body td.small-offset-8 { margin-left: 66.666666% =
+!important; }table.body th.small-offset-8 { margin-left: 66.666666% !impo=
+rtant; }table.body td.small-offset-9 { margin-left: 75% !important; }tabl=
+e.body th.small-offset-9 { margin-left: 75% !important; }table.body td.sm=
+all-offset-10 { margin-left: 83.333333% !important; }table.body th.small-=
+offset-10 { margin-left: 83.333333% !important; }table.body td.small-offs=
+et-11 { margin-left: 91.666666% !important; }table.body th.small-offset-1=
+1 { margin-left: 91.666666% !important; }table.body table.columns td.expa=
+nder { display: none !important; }table.body table.columns th.expander { =
+display: none !important; }table.body .right-text-pad { padding-left: 10p=
+x !important; }table.body .text-pad-right { padding-left: 10px !important=
+; }table.body .left-text-pad { padding-right: 10px !important; }table.bod=
+y .text-pad-left { padding-right: 10px !important; }table.menu { width: 1=
+00% !important; }table.menu td { width: auto !important; display: inline-=
+block !important; }table.menu th { width: auto !important; display: inlin=
+e-block !important; }table.menu.vertical td { display: block !important; =
+}table.menu.vertical th { display: block !important; }table.menu.small-ve=
+rtical td { display: block !important; }table.menu.small-vertical th { di=
+splay: block !important; }table.menu[align=3D"center"] { width: auto !imp=
+ortant; }table.button.small-expand { width: 100% !important; }table.butto=
+n.small-expanded { width: 100% !important; }table.button.small-expand tab=
+le { width: 100%; }table.button.small-expanded table { width: 100%; }tabl=
+e.button.small-expand table a { text-align: center !important; width: 100=
+% !important; padding-left: 0 !important; padding-right: 0 !important; }t=
+able.button.small-expanded table a { text-align: center !important; width=
+: 100% !important; padding-left: 0 !important; padding-right: 0 !importan=
+t; }table.button.small-expand center { min-width: 0; }table.button.small-=
+expanded center { min-width: 0; } }</style></head>
+
+  <body style=3D"width: 100% !important; min-width: 100%; -webkit-text-si=
+ze-adjust: 100%; -ms-text-size-adjust: 100%; -moz-box-sizing: border-box;=
+ -webkit-box-sizing: border-box; box-sizing: border-box; color: #000; fon=
+t-family: &quot;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Roboto,=
+Arial,sans-serif; font-weight: normal; text-align: left; line-height: 150=
+%; font-size: 13px; margin-top: 0; margin-right: 0; margin-bottom: 0; mar=
+gin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding=
+-left: 0;"><p style=3D"mso-hide:all;font-size:0px;background-color:transp=
+arent;position:absolute;height:1px"><img src=3D"https://email.cloud2.secu=
+reclick.net/view?id=3D72250.1488.1.1c5d06a43838ce7ffcf62d7e80fb1f58" alt=3D=
+"" border=3D"0" width=3D"0" height=3D"0"></p>
+    <table class=3D"body" data-made-with-foundation=3D"" style=3D"border-=
+spacing: 0; border-collapse: collapse; vertical-align: top; text-align: l=
+eft; background-color: #F8F8F8; height: 100%; width: 100%; color: #000; f=
+ont-family: &quot;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Robot=
+o,Arial,sans-serif; font-weight: normal; line-height: 150%; font-size: 13=
+px; margin: 0; padding: 0;" bgcolor=3D"#F8F8F8">
+      <tr style=3D"vertical-align: top; text-align: left; padding: 0;" al=
+ign=3D"left">
+        <td class=3D"center" align=3D"center" valign=3D"top" style=3D"wor=
+d-wrap: break-word; -webkit-hyphens: auto; -moz-hyphens: auto; hyphens: a=
+uto; border-collapse: collapse !important; vertical-align: top; text-alig=
+n: left; color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica Neu=
+e&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; line-heig=
+ht: 150%; font-size: 13px; margin: 0; padding: 0;">
+            <table class=3D"container--header container" align=3D"center"=
+ style=3D"border-spacing: 0; border-collapse: collapse; vertical-align: t=
+op; text-align: inherit; background-image: none; width: 686px; margin: 12=
+px auto 0; padding: 0;" background=3D"https://go.madmimi.com/none"><tbody=
+><tr style=3D"vertical-align: top; text-align: left; padding: 0;" align=3D=
+"left"><td style=3D"word-wrap: break-word; -webkit-hyphens: auto; -moz-hy=
+phens: auto; hyphens: auto; border-collapse: collapse !important; vertica=
+l-align: top; text-align: left; color: #000; font-family: &quot;Ubuntu&qu=
+ot;,&quot;Helvetica Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-we=
+ight: normal; line-height: 150%; font-size: 13px; margin: 0; padding: 0;"=
+ align=3D"left" valign=3D"top">
+              =
+
+        <header class=3D"header-center">
+          <img src=3D"https://img1.wsimg.com/isteam/ip/6b78f767-7b40-4b8b=
+-940d-a14d7514072f/blob.png" class=3D"logo float-center" style=3D"outline=
+: none; text-decoration: none; -ms-interpolation-mode: bicubic; width: au=
+to; max-width: 100%; clear: both; display: block; float: none; text-align=
+: center; max-height: 130px; margin-top: 0; margin-right: auto; margin-bo=
+ttom: 0; margin-left: auto;" align=3D"none">
+        </header>
+                  </td></tr></tbody></table>
+          <table class=3D"container--body container" align=3D"center" sty=
+le=3D"border-spacing: 0; border-collapse: initial; vertical-align: top; t=
+ext-align: inherit; width: 686px; border-radius: 10px; overflow: hidden; =
+background: #fff none; margin: 24px auto 0; padding: 0; border: 1px none =
+#B4121B;" bgcolor=3D"#fff" background=3D"https://go.madmimi.com/none"><tb=
+ody><tr style=3D"vertical-align: top; text-align: left; padding: 0;" alig=
+n=3D"left"><td style=3D"word-wrap: break-word; -webkit-hyphens: auto; -mo=
+z-hyphens: auto; hyphens: auto; border-collapse: collapse !important; ver=
+tical-align: top; text-align: left; color: #000; font-family: &quot;Ubunt=
+u&quot;,&quot;Helvetica Neue&quot;,Helvetica,Roboto,Arial,sans-serif; fon=
+t-weight: normal; line-height: 150%; font-size: 13px; margin: 0; padding:=
+ 0;" align=3D"left" valign=3D"top">
+            =
+
+<div>
+          <table class=3D"atomic collapse row" style=3D"border-spacing: 0=
+; border-collapse: collapse; vertical-align: top; text-align: left; width=
+: 100%; position: relative; display: table; padding: 0;"><tbody><tr style=
+=3D"vertical-align: top; text-align: left; padding: 0;" align=3D"left">
+            <th class=3D"small-12 large-12 columns first last" style=3D"w=
+idth: 694px; color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica=
+ Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; text-=
+align: left; line-height: 150%; font-size: 13px; vertical-align: top; mar=
+gin: 0 auto; padding: 0 0 16px;" align=3D"left" valign=3D"top"><table sty=
+le=3D"border-spacing: 0; border-collapse: collapse; vertical-align: top; =
+text-align: left; width: 100%; padding: 0;"><tr style=3D"vertical-align: =
+top; text-align: left; padding: 0;" align=3D"left">
+<th style=3D"color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica=
+ Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; text-=
+align: left; line-height: 150%; font-size: 13px; margin: 0; padding: 0;" =
+align=3D"left">
+              =
+
+          =
+
+            <img src=3D"https://img1.wsimg.com/isteam/ip/6b78f767-7b40-4b=
+8b-940d-a14d7514072f/IMG_5989.JPG/:/rs=3Dw:686" alt=3D"" width=3D"684" cl=
+ass=3D"banner" style=3D"outline: none; text-decoration: none; -ms-interpo=
+lation-mode: bicubic; width: 100% !important; max-width: 100%; clear: bot=
+h; display: block;">
+          =
+
+        =
+
+            </th>
+<th class=3D"expander" style=3D"visibility: hidden; width: 0; color: #000=
+; font-family: &quot;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Ro=
+boto,Arial,sans-serif; font-weight: normal; text-align: left; line-height=
+: 150%; font-size: 13px; margin: 0; padding: 0;" align=3D"left"></th>
+</tr></table></th>
+          </tr></tbody></table>
+        =
+
+          <table class=3D"row" style=3D"border-spacing: 0; border-collaps=
+e: collapse; vertical-align: top; text-align: left; width: 100%; position=
+: relative; display: table; padding: 0;"><tbody><tr style=3D"vertical-ali=
+gn: top; text-align: left; padding: 0;" align=3D"left">
+            <th class=3D"small-12 large-12 columns first last" style=3D"w=
+idth: 670px; color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica=
+ Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; text-=
+align: left; line-height: 150%; font-size: 13px; vertical-align: top; mar=
+gin: 0 auto; padding: 0 16px 16px;" align=3D"left" valign=3D"top"><table =
+style=3D"border-spacing: 0; border-collapse: collapse; vertical-align: to=
+p; text-align: left; width: 100%; padding: 0;"><tr style=3D"vertical-alig=
+n: top; text-align: left; padding: 0;" align=3D"left">
+<th style=3D"color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica=
+ Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; text-=
+align: left; line-height: 150%; font-size: 13px; margin: 0; padding: 0;" =
+align=3D"left">
+              =
+
+          <p dir=3D"auto" class=3D"" style=3D"color: #000; font-family: &=
+quot;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Roboto,Arial,sans-=
+serif; font-weight: normal; text-align: start; line-height: 150%; font-si=
+ze: 13px; margin: 0; padding: 0;" align=3D"start">We short $SHLS because =
+of serious problems we have found with some of the deals they have announ=
+ced to shore up their legacy business, which has recently experienced sig=
+nificant margin compression. SHLS touted an MOU with UGT Renewables/Sun A=
+frica, but we discovered this company is in chaos due to the actions of i=
+ts founder, a convicted felon. We are also skeptical of a data center piv=
+ot that relies heavily on a tiny battery company, Terraflow, which appare=
+ntly has only raised ~$20m so far and whose new headquarters was still un=
+der construction when our investigator visited earlier this month. For th=
+e full short thesis, including our very important disclaimer about our fi=
+nancial interests and how they work, please visit the Pelican Way Researc=
+h website (www.pelicanway-research.com)</p>
+        =
+
+            </th>
+<th class=3D"expander" style=3D"visibility: hidden; width: 0; color: #000=
+; font-family: &quot;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Ro=
+boto,Arial,sans-serif; font-weight: normal; text-align: left; line-height=
+: 150%; font-size: 13px; margin: 0; padding: 0;" align=3D"left"></th>
+</tr></table></th>
+          </tr></tbody></table>
+        </div>
+          </td></tr></tbody></table>
+          <table class=3D"container--footer container" align=3D"center" s=
+tyle=3D"border-spacing: 0; border-collapse: collapse; vertical-align: top=
+; text-align: inherit; background-image: none; width: 686px; margin: 0 au=
+to; padding: 0;" background=3D"https://go.madmimi.com/none"><tbody><tr st=
+yle=3D"vertical-align: top; text-align: left; padding: 0;" align=3D"left"=
+><td style=3D"word-wrap: break-word; -webkit-hyphens: auto; -moz-hyphens:=
+ auto; hyphens: auto; border-collapse: collapse !important; vertical-alig=
+n: top; text-align: left; color: #000; font-family: &quot;Ubuntu&quot;,&q=
+uot;Helvetica Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: =
+normal; line-height: 150%; font-size: 13px; margin: 0; padding: 16px;" al=
+ign=3D"left" valign=3D"top">
+            =
+
+        <div class=3D"footer" style=3D"text-align: center; font-size: 80%=
+; color: #949799; padding-bottom: 5px;" align=3D"center">
+          =
+
+          =
+
+          <table class=3D"row" style=3D"border-spacing: 0; border-collaps=
+e: collapse; vertical-align: top; text-align: left; width: 100%; position=
+: relative; display: table; padding: 0;"><tbody><tr style=3D"vertical-ali=
+gn: top; text-align: left; padding: 0;" align=3D"left">
+            <th class=3D"small-12 large-12 columns first last" style=3D"w=
+idth: 670px; color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica=
+ Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; text-=
+align: left; line-height: 150%; font-size: 13px; vertical-align: top; mar=
+gin: 0 auto; padding: 0 16px 16px;" align=3D"left" valign=3D"top"><table =
+style=3D"border-spacing: 0; border-collapse: collapse; vertical-align: to=
+p; text-align: left; width: 100%; padding: 0;"><tr style=3D"vertical-alig=
+n: top; text-align: left; padding: 0;" align=3D"left">
+<th style=3D"color: #000; font-family: &quot;Ubuntu&quot;,&quot;Helvetica=
+ Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: normal; text-=
+align: left; line-height: 150%; font-size: 13px; margin: 0; padding: 0;" =
+align=3D"left">
+              <center style=3D"width: 100%; min-width: 638px;">
+          <a class=3D"social-icon float-center" target=3D"_blank" align=3D=
+"center" style=3D"color: #949799; font-family: &quot;Ubuntu&quot;,&quot;H=
+elvetica Neue&quot;,Helvetica,Roboto,Arial,sans-serif; font-weight: norma=
+l; text-align: left; line-height: 150%; text-decoration: underline; displ=
+ay: inline-block; margin: 0; padding: 0;" href=3D"https://email.cloud2.se=
+cureclick.net/c/72250?id=3D1488.17.1.a002943fcb5038ecf443b2fd0ee22b14">
+            <img src=3D"https://gem.godaddy.com/assets/img/social/gray/x-=
+box.png" width=3D"24" height=3D"24" style=3D"outline: none; text-decorati=
+on: none; -ms-interpolation-mode: bicubic; width: auto; max-width: 100%; =
+clear: both; display: block; border-top-style: none; border-right-style: =
+none; border-bottom-style: none; border-left-style: none;">
+          </a>
+        </center>
+            </th>
+<th class=3D"expander" style=3D"visibility: hidden; width: 0; color: #000=
+; font-family: &quot;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Ro=
+boto,Arial,sans-serif; font-weight: normal; text-align: left; line-height=
+: 150%; font-size: 13px; margin: 0; padding: 0;" align=3D"left"></th>
+</tr></table></th>
+          </tr></tbody></table>
+        =
+
+          Manhattan, NY
+          <a target=3D"_blank" style=3D"color: #949799; font-family: &quo=
+t;Ubuntu&quot;,&quot;Helvetica Neue&quot;,Helvetica,Roboto,Arial,sans-ser=
+if; font-weight: normal; text-align: left; line-height: 150%; text-decora=
+tion: underline; margin: 0; padding: 0;" href=3D"https://gem.godaddy.com/=
+opt_out?pact=3D1488-192559550-019a8e3a-c026-724e-98e7-65a8686c7e89-23901b=
+810f9c9d18ce918821f0761a44dbc8db8c">Unsubscribe</a>
+        </div>
+                </td></tr></tbody></table>
+        </td>
+      </tr>
+    </table>
+    =
+
+    <div style=3D"display: none; white-space: nowrap; font: 15px/0 courie=
+r;"> =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0=
+ =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 </div>=
+
+  </body>
+</html>=
+
+----==_mimepart_6ae1fdf9d8db1_18be8184874d--
